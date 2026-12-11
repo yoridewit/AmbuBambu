@@ -7,8 +7,9 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const EXPORT = path.join(ROOT, "content", "lpa", "export");
 const OUT = path.join(ROOT, "src", "generated");
 const IMG_OUT = path.join(ROOT, "public", "lpa-img");
