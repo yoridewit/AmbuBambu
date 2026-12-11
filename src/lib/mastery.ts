@@ -20,8 +20,9 @@ function fromCards(ids: string[], p: Progress): Mastery {
   let seen = 0;
   for (const id of ids) {
     const s = p.cards[id];
-    if (s) seen++;
-    sum += strength(s);
+    const mc = p.mc?.[id] ?? 0;
+    if (s || mc) seen++;
+    sum += s ? strength(s) : mc * 0.1;
   }
   return { pct: sum / ids.length, seen, total: ids.length };
 }

@@ -184,7 +184,14 @@ function stripLinks(s) {
   return s.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1");
 }
 
+const plat = (s) => stripLinks(s).toLowerCase().replace(/[^a-z0-9à-ü]+/g, " ").trim();
+let weggelaten = 0;
 function addCard(c) {
+  const b = plat(c.back);
+  if (!b || (b.length > 2 && plat(c.front).includes(b))) {
+    weggelaten++;
+    return;
+  }
   c.id = c.type + "-" + hash(c.pageId + "|" + c.key);
   delete c.key;
   if (cards.some((x) => x.id === c.id)) return;
@@ -240,7 +247,7 @@ function parseMedBlocks(p) {
     for (const b of bullets) {
       const gm = b.match(GROUP_RE);
       if (gm) g = gm[1].toLowerCase();
-      const text = b.replace(GROUP_RE, "");
+      const text = b.replace(GROUP_RE, "").replace(/^:\s*(.+?)\s*\((i\.v\.|i\.m\.|oraal|intranasaal)\)\s*$/, "$2: $1").replace(/^:\s*/, "");
       if (!groups.has(g)) groups.set(g, []);
       groups.get(g).push(text);
     }
@@ -274,8 +281,10 @@ for (const p of protocols) {
         back,
         variant,
       });
+      const isTabel = lines.filter((l) => /^[<≥>]?\s*\d+(,\d+)?\s*(-\s*\d+(,\d+)?\s*)?kg\s*:/.test(l)).length >= 3;
       for (const l of lines) {
-        if (!/\d/.test(l)) continue;
+        if (isTabel) continue;
+        if (!/\d(?:[\d,.\s-]*)\s*(mg|ml|IE|g|microgram|mcg|joule|%)\b/i.test(l)) continue;
         doses.push({
           pageId: p.id,
           protocol: p.title,
@@ -345,16 +354,6 @@ for (const m of medPages) {
     addCard({ type: "medicijn", pageId: m.id, thema: "medicatie", key: sec, front: `${lbl} **${m.title}**?`, back: txt });
   }
   m.secties = sections;
-  if (m.gebruiktIn.length) {
-    addCard({
-      type: "medicijn",
-      pageId: m.id,
-      thema: "medicatie",
-      key: "protocollen",
-      front: `📚 In welke protocollen komt **${m.title}** voor?`,
-      back: m.gebruiktIn.map((id) => "- " + pages.find((p) => p.id === id).title).join("\n"),
-    });
-  }
 }
 
 // ziektescripts + redeneerhulpen + verrichtingen: per sectie
@@ -365,7 +364,7 @@ function sectionCards(p, type, emoji, skip = [], only = null) {
     const text = stripLinks(rest.join("\n")).replace(/_disclaimer[^_]*_/g, "").trim();
     if (skip.some((s) => head.toLowerCase().includes(s))) continue;
     if (only && !only.some((s) => head.toLowerCase().includes(s))) continue;
-    if (text.length < 10 || text.length > 900 || /!\[/.test(text)) continue;
+    if (text.length < 20 || text.length > 900 || /!\[|afbeelding/.test(text) || /^geen specifieke/i.test(text)) continue;
     addCard({
       type,
       pageId: p.id,
@@ -376,7 +375,8 @@ function sectionCards(p, type, emoji, skip = [], only = null) {
     });
   }
 }
-for (const p of pages.filter((x) => x.cat === "ziektescripts" && !/disclaimer/i.test(x.title))) sectionCards(p, "ziektescript", "🧠");
+for (const p of pages.filter((x) => x.cat === "ziektescripts" && !/disclaimer/i.test(x.title)))
+  sectionCards(p, "ziektescript", "🧠", [], ["mechanisme", "klinische presentatie", "tijdsaspect", "epidemiologie"]);
 for (const p of pages.filter((x) => x.cat === "redeneerhulpen")) sectionCards(p, "redeneerhulp", "🧭");
 for (const p of pages.filter((x) => x.cat === "verrichtingen" && !/NIET ACTUEEL|voorwoord/i.test(x.title)))
   sectionCards(p, "verrichting", "🛠️", [], ["verrichting", "complicaties"]);
@@ -426,4 +426,4 @@ fs.writeFileSync(
 );
 
 const byType = cards.reduce((a, c) => ((a[c.type] = (a[c.type] || 0) + 1), a), {});
-console.log(`[content] ${pages.length} pagina's, ${cards.length} kaarten`, byType, `${doses.length} doseringsregels`);
+console.log(`[content] ${pages.length} pagina's, ${cards.length} kaarten (${weggelaten} triviale weggelaten)`, byType, `${doses.length} doseringsregels`);

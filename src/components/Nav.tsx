@@ -5,11 +5,12 @@ import { useProgress, levelInfo } from "@/lib/progress";
 
 const LINKS = [
   { href: "/", label: "Home", icon: "🏠" },
-  { href: "/leren", label: "Kaarten", icon: "🃏" },
+  { href: "/leerpad", label: "Leerpad", icon: "🧭" },
+  { href: "/leren", label: "Herhalen", icon: "🃏" },
   { href: "/quiz", label: "Quiz", icon: "❓" },
   { href: "/casussen", label: "Casussen", icon: "🚑" },
-  { href: "/rekenen", label: "Rekenen", icon: "🧮" },
   { href: "/naslag", label: "Naslag", icon: "📖" },
+  { href: "/rekenen", label: "Rekenen", icon: "🧮", desktop: true },
 ];
 
 export function Nav() {
@@ -67,7 +68,7 @@ export function Nav() {
         </div>
       </header>
       <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-6 border-t border-black/10 bg-white pb-[env(safe-area-inset-bottom)] sm:hidden">
-        {LINKS.map((l) => (
+        {LINKS.filter((l) => !("desktop" in l)).map((l) => (
           <Link key={l.href} href={l.href} className={`flex flex-col items-center py-2 text-[11px] ${active(l.href) ? "text-ambu-groen font-semibold" : "text-slate-500"}`}>
             <span className="text-lg leading-none">{l.icon}</span>
             {l.label}

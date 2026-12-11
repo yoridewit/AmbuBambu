@@ -106,7 +106,12 @@ export function Quiz() {
   if (!running && !klaar) {
     return (
       <div className="space-y-5">
-        <h1 className="text-2xl font-extrabold">❓ Quiz</h1>
+        <div className="flex items-center">
+          <h1 className="text-2xl font-extrabold">❓ Quiz</h1>
+          <Link href="/rekenen" className="ml-auto rounded-xl bg-white px-3 py-1.5 text-sm font-semibold shadow-sm">
+            🧮 Rekentrainer
+          </Link>
+        </div>
         <div className="flex gap-2">
           <Tab on={!snel} onClick={() => setSnel(false)}>
             🎯 Normale ronde

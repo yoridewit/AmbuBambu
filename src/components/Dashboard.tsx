@@ -5,6 +5,7 @@ import { useProgress, levelInfo, rang } from "@/lib/progress";
 import { CARDS, PROTOCOLS, THEMAS, pageHref } from "@/lib/data";
 import { pageMastery, themaMastery, totalMastery, masteryColor } from "@/lib/mastery";
 import { isDue } from "@/lib/srs";
+import { volgende } from "@/lib/leerpad";
 import { dayKey, addDays } from "@/lib/dates";
 import { Ring, Bar } from "./Ring";
 
@@ -14,6 +15,7 @@ export function Dashboard() {
   const due = useMemo(() => CARDS.filter((c) => isDue(progress.cards[c.id], now)).length, [progress.cards, now]);
   const nieuw = CARDS.filter((c) => !progress.cards[c.id]).length;
   const lv = levelInfo(progress.xp);
+  const next = ready ? volgende(progress) : null;
   const today = dayKey();
   const vandaag = progress.days[today] ?? 0;
   const tot = totalMastery(progress);
@@ -59,7 +61,11 @@ export function Dashboard() {
       )}
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <Action href="/leren" emoji="🃏" title="Herhalen" sub={due ? `${due} kaarten klaar` : `${nieuw} nieuwe kaarten`} hot={due > 0} />
+        {due > 0 ? (
+          <Action href="/leren" emoji="🃏" title="Herhalen" sub={`${due} kaarten klaar`} hot />
+        ) : (
+          <Action href={next ? `/leerpad/${next.cat}/${next.slug}` : "/leerpad"} emoji="🧭" title="Leerpad" sub={next ? `Verder: ${next.title}` : `${nieuw} kaarten te leren`} hot />
+        )}
         <Action href="/quiz?snel=1" emoji="⚡" title="Snelronde" sub="60 seconden doseringen" />
         <Action href="/casussen" emoji="🚑" title="Casus" sub="Klinisch redeneren" />
         <Action href="/rekenen" emoji="🧮" title="Rekentrainer" sub="mg/kg bij kinderen" />
@@ -90,7 +96,7 @@ export function Dashboard() {
             const m = themaMastery(t.key, progress);
             if (!m.total) return null;
             return (
-              <Link key={t.key} href={`/leren?thema=${t.key}`} className="flex flex-col items-center gap-1 rounded-xl p-2 text-center hover:bg-slate-50">
+              <Link key={t.key} href={`/leerpad`} className="flex flex-col items-center gap-1 rounded-xl p-2 text-center hover:bg-slate-50">
                 <Ring pct={m.pct} />
                 <span className="text-xs font-medium leading-tight">{t.label}</span>
                 <span className="text-[10px] text-slate-400">
@@ -114,7 +120,7 @@ export function Dashboard() {
                 <div className="flex-1">
                   <Bar pct={m.pct} />
                 </div>
-                <Link href={`/leren?p=${encodeURIComponent(p.id)}`} className="rounded-lg bg-slate-100 px-2 py-1 text-xs font-medium hover:bg-slate-200">
+                <Link href={`/leerpad/${p.cat}/${p.slug}`} className="rounded-lg bg-slate-100 px-2 py-1 text-xs font-medium hover:bg-slate-200">
                   Oefen
                 </Link>
               </li>

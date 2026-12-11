@@ -9,7 +9,6 @@ import { useProgress } from "@/lib/progress";
 import { isDue, previewInterval, type Rating } from "@/lib/srs";
 import type { Card } from "@/lib/types";
 
-const NIEUW_PER_SESSIE = 15;
 
 export function Flashcards() {
   const sp = useSearchParams();
@@ -33,13 +32,12 @@ export function Flashcards() {
   const start = useCallback(
     (alles = false) => {
       const due = [...dueCards].sort((a, b) => progress.cards[a.id].d - progress.cards[b.id].d);
-      const fresh = alles ? shuffle(pool) : newCards.slice(0, NIEUW_PER_SESSIE);
-      setQueue(alles ? fresh : [...due, ...fresh]);
+      setQueue(alles ? shuffle(pool) : due);
       setFlipped(false);
       setDone(0);
       setGoed(0);
     },
-    [dueCards, newCards, pool, progress.cards],
+    [dueCards, pool, progress.cards],
   );
 
   const current = queue?.[0];
@@ -76,9 +74,10 @@ export function Flashcards() {
   if (!queue) {
     return (
       <div className="space-y-5">
-        <h1 className="text-2xl font-extrabold">🃏 Flashcards</h1>
+        <h1 className="text-2xl font-extrabold">🃏 Herhalen</h1>
         <p className="text-sm text-slate-600">
-          Slimme herhaling: kaarten die je lastig vindt komen snel terug, kaarten die je goed kent pas na dagen of weken. Elke dag een beetje werkt het best.
+          Hier herhaal je kaarten die je in het <Link href="/leerpad" className="font-semibold text-ambu-blauw underline">Leerpad</Link> al hebt geleerd. Je haalt
+          het antwoord nu uit je hoofd. Kaarten die je lastig vindt komen snel terug, kaarten die je goed kent pas na dagen of weken.
         </p>
         <div className="grid gap-3 rounded-2xl bg-white p-4 shadow-sm sm:grid-cols-3">
           <Select label="Thema" value={thema} onChange={setThema} options={[["", "Alle thema's"], ...THEMAS.map((t) => [t.key, t.label] as [string, string])]} />
@@ -92,23 +91,30 @@ export function Flashcards() {
         </div>
         <div className="grid gap-3 sm:grid-cols-3">
           <Info n={dueCards.length} label="klaar om te herhalen" />
-          <Info n={newCards.length} label="nog nooit gezien" />
+          <Info n={pool.length - newCards.length} label="al geleerd" />
           <Info n={pool.length} label="kaarten in deze selectie" />
         </div>
         <div className="flex flex-wrap gap-3">
           <button
             onClick={() => start(false)}
-            disabled={!dueCards.length && !newCards.length}
+            disabled={!dueCards.length}
             className="rounded-xl bg-ambu-groen px-5 py-3 font-bold text-white shadow hover:brightness-110 disabled:opacity-40"
           >
-            Start sessie ({dueCards.length + Math.min(NIEUW_PER_SESSIE, newCards.length)})
+            Herhaal ({dueCards.length})
           </button>
+          <Link href="/leerpad" className="rounded-xl bg-ambu-geel px-5 py-3 font-bold shadow-sm">
+            🧭 Nieuwe kaarten leren
+          </Link>
           <button onClick={() => start(true)} disabled={!pool.length} className="rounded-xl bg-white px-5 py-3 font-semibold shadow-sm hover:bg-slate-50 disabled:opacity-40">
-            Alles door elkaar oefenen
+            Vrij oefenen (alles)
           </button>
         </div>
-        {!dueCards.length && !newCards.length && pool.length > 0 && (
-          <p className="rounded-xl bg-ambu-geel/40 p-3 text-sm">🎉 Alles in deze selectie is bijgewerkt! Kom later terug, of oefen alles door elkaar.</p>
+        {!dueCards.length && (
+          <p className="rounded-xl bg-ambu-geel/40 p-3 text-sm">
+            {pool.length - newCards.length === 0
+              ? "Je hebt hier nog geen kaarten geleerd. Begin in het Leerpad: eerst lezen, dan meerkeuze."
+              : "🎉 Niets te herhalen in deze selectie. Kom later terug, of leer nieuwe kaarten in het Leerpad."}
+          </p>
         )}
       </div>
     );

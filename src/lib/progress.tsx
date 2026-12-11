@@ -9,7 +9,8 @@ import { addDays, dayKey } from "./dates";
 
 const LOCAL_KEY = "ambubambu:progress:v1";
 
-export const XP = { kaart: 2, kaartGoed: 3, quizGoed: 5, rekenGoed: 6, casusStap: 10 };
+export const XP = { kaart: 2, kaartGoed: 3, quizGoed: 5, rekenGoed: 6, casusStap: 10, lezen: 5 };
+export const MC_NODIG = 2;
 
 function empty(): Progress {
   return {
@@ -20,6 +21,8 @@ function empty(): Progress {
     cards: {},
     quiz: {},
     casussen: {},
+    gelezen: {},
+    mc: {},
     dagdoel: 30,
     updatedAt: 0,
   };
@@ -53,6 +56,8 @@ export function merge(a: Progress, b: Progress): Progress {
       if (!cur || q[1] > cur[1]) out.quiz[id] = q;
     }
     for (const [id, sc] of Object.entries(src.casussen)) out.casussen[id] = Math.max(out.casussen[id] ?? 0, sc);
+    for (const [id, t] of Object.entries(src.gelezen ?? {})) out.gelezen[id] = Math.max(out.gelezen[id] ?? 0, t);
+    for (const [id, n] of Object.entries(src.mc ?? {})) out.mc[id] = Math.max(out.mc[id] ?? 0, n);
   }
   out.streak.best = Math.max(a.streak.best, b.streak.best);
   out.updatedAt = Math.max(a.updatedAt, b.updatedAt);
@@ -62,7 +67,10 @@ export function merge(a: Progress, b: Progress): Progress {
 function loadLocal(): Progress {
   try {
     const raw = localStorage.getItem(LOCAL_KEY);
-    if (raw) return withStreak({ ...empty(), ...JSON.parse(raw) });
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return withStreak({ ...empty(), ...parsed, gelezen: parsed.gelezen ?? {}, mc: parsed.mc ?? {} });
+    }
   } catch {}
   return empty();
 }
@@ -77,6 +85,9 @@ type Ctx = {
   recordQuiz: (pageId: string | undefined, correct: boolean, xp?: number) => void;
   recordCasus: (id: string, score: number, xp: number) => void;
   addXp: (xp: number) => void;
+  markGelezen: (pageId: string) => void;
+  /** meerkeuze in de leerfase; na MC_NODIG keer goed gaat de kaart de herhaling in */
+  answerMc: (cardId: string, correct: boolean) => void;
   setDagdoel: (n: number) => void;
   reset: () => void;
 };
@@ -115,6 +126,10 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
         try {
           const snap = await getDoc(doc(f.db, "users", u.uid));
           const remote = snap.exists() ? ({ ...empty(), ...(snap.data().progress as Progress) } as Progress) : null;
+          if (remote) {
+            remote.gelezen = remote.gelezen ?? {};
+            remote.mc = remote.mc ?? {};
+          }
           const merged = remote ? merge(latest.current, remote) : latest.current;
           setProgress(merged);
           await saveRemote(u, merged);
@@ -190,6 +205,18 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       recordCasus: (id, score, xp) =>
         setProgress((p) => bump({ ...p, casussen: { ...p.casussen, [id]: Math.max(p.casussen[id] ?? 0, score) } }, xp)),
       addXp: (xp) => setProgress((p) => bump(p, xp)),
+      markGelezen: (pageId) => setProgress((p) => bump({ ...p, gelezen: { ...p.gelezen, [pageId]: Date.now() } }, XP.lezen)),
+      answerMc: (cardId, correct) =>
+        setProgress((p) => {
+          if (!correct) return bump({ ...p, mc: { ...p.mc, [cardId]: 0 } }, 1);
+          const n = (p.mc[cardId] ?? 0) + 1;
+          if (n >= MC_NODIG) {
+            const mc = { ...p.mc };
+            delete mc[cardId];
+            return bump({ ...p, mc, cards: { ...p.cards, [cardId]: schedule(p.cards[cardId], 2) } }, XP.kaartGoed + 2);
+          }
+          return bump({ ...p, mc: { ...p.mc, [cardId]: n } }, XP.kaartGoed);
+        }),
       setDagdoel: (n) => setProgress((p) => ({ ...p, dagdoel: n, updatedAt: Date.now() })),
       reset: () => setProgress({ ...empty(), updatedAt: Date.now() }),
     }),

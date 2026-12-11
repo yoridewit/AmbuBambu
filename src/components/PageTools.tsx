@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useProgress } from "@/lib/progress";
 import { pageMastery, masteryColor } from "@/lib/mastery";
-import { CARDS } from "@/lib/data";
+import { CARDS, PAGE } from "@/lib/data";
 import { Ring } from "./Ring";
 
 export function MasteryDot({ id }: { id: string }) {
@@ -29,8 +29,8 @@ export function PageTools({ id, isProtocol }: { id: string; isProtocol: boolean 
       </div>
       <div className="flex flex-wrap gap-2">
         {n > 0 && (
-          <Link href={`/leren?p=${encodeURIComponent(id)}`} className="rounded-xl bg-ambu-groen px-3 py-2 text-sm font-semibold text-white">
-            🃏 Kaarten ({n})
+          <Link href={`/leerpad/${PAGE[id]?.cat}/${PAGE[id]?.slug}`} className="rounded-xl bg-ambu-groen px-3 py-2 text-sm font-semibold text-white">
+            🧭 Leren ({n} kaarten)
           </Link>
         )}
         {isProtocol && (

@@ -64,6 +64,10 @@ export type Progress = {
   quiz: Record<string, [number, number]>;
   /** beste score per casus (0-100) */
   casussen: Record<string, number>;
+  /** leerpad: intro gelezen (epoch ms) per pagina */
+  gelezen: Record<string, number>;
+  /** leerfase: aantal keer meerkeuze goed per kaart (nog niet in herhaling) */
+  mc: Record<string, number>;
   dagdoel: number;
   updatedAt: number;
 };
