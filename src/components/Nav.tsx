@@ -25,7 +25,7 @@ export function Nav() {
           <Link href="/" className="flex items-center gap-2 font-extrabold tracking-tight text-ambu-donker">
             <span className="grid h-8 w-8 place-items-center rounded-lg bg-ambu-geel text-lg">🚑</span>
             <span className="text-lg">
-              Ambu<span className="text-ambu-groen">Bambu</span>
+              Ambu<span className="text-ambu-blauw">Bambu</span>
             </span>
           </Link>
           <nav className="ml-4 hidden gap-1 sm:flex">

@@ -1,9 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ambu-geel: #ffd200;
-  --color-ambu-groen: #00803d;
-  --color-ambu-donker: #0f2d22;
+  /* kleuren van de Nederlandse ambulance en het uniform */
+  --color-ambu-geel: #ffe500; /* RAL 1016 zwavelgeel */
+  --color-ambu-groen: #0f9b8e; /* turquoise uniformjas (hoofdkleur knoppen) */
+  --color-ambu-donker: #1b2a52; /* marineblauw uniformbroek */
+  --color-ambu-blauw: #1f4ea1; /* blauwe blok van de striping */
+  --color-ambu-rood: #d7263d; /* rode blok van de striping */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -12,12 +15,13 @@
 }
 
 body {
-  background: #f6f7f4;
-  color: #10201a;
+  background: #f5f6f8;
+  color: #14203d;
 }
 
 .battenburg {
-  background-image: repeating-linear-gradient(90deg, #ffd200 0 28px, #00803d 28px 56px);
+  /* schuine blauw/rode striping zoals op de ambulance */
+  background-image: repeating-linear-gradient(-60deg, #1f4ea1 0 16px, #d7263d 16px 32px);
 }
 
 /* Markdown uit de LPA */
@@ -29,15 +33,15 @@ body {
   font-weight: 700;
   margin: 1.4rem 0 0.5rem;
   padding: 0.35rem 0.75rem;
-  background: #e8f3ec;
-  border-left: 4px solid #00803d;
+  background: #e6f5f3;
+  border-left: 4px solid #1f4ea1;
   border-radius: 0.4rem;
 }
 .md h3 {
   font-size: 1.02rem;
   font-weight: 700;
   margin: 1.1rem 0 0.4rem;
-  color: #0b5d30;
+  color: #1f4ea1;
 }
 .md h4 {
   font-weight: 700;

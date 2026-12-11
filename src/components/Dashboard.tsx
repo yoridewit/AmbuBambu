@@ -38,7 +38,7 @@ export function Dashboard() {
               Level {lv.level} · <span className="text-ambu-geel">{rang(lv.level)}</span>
             </h1>
             <div className="mt-3 max-w-sm">
-              <Bar pct={lv.pct} color="#ffd200" />
+              <Bar pct={lv.pct} color="#ffe500" />
               <p className="mt-1 text-xs text-white/60">
                 {progress.xp - lv.from} / {lv.to - lv.from} punten naar level {lv.level + 1}
               </p>
@@ -74,7 +74,7 @@ export function Dashboard() {
             return (
               <div key={d} className="flex flex-1 flex-col items-center gap-1" title={`${d}: ${n} activiteiten`}>
                 <div className="flex h-16 w-full items-end overflow-hidden rounded-md bg-slate-100">
-                  <div className="w-full rounded-md" style={{ height: `${Math.max(n ? 8 : 0, pct * 100)}%`, background: pct >= 1 ? "#00803d" : "#ffd200" }} />
+                  <div className="w-full rounded-md" style={{ height: `${Math.max(n ? 8 : 0, pct * 100)}%`, background: pct >= 1 ? "#0f9b8e" : "#ffe500" }} />
                 </div>
                 <span className="text-[10px] text-slate-400">{d.slice(8)}</span>
               </div>
