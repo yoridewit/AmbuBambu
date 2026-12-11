@@ -1,0 +1,322 @@
+{
+ "protocolTypes": [
+  {
+   "id": 1,
+   "short": "LPA-HC",
+   "description": "Hoogcomplex",
+   "color": "#2072ba",
+   "appShort": "LPA",
+   "appName": "Landelijk Protocol Ambulancezorg"
+  },
+  {
+   "id": 2,
+   "short": "LPA-MC",
+   "description": "Middencomplex",
+   "color": "#E5BA00",
+   "appShort": "LPLMA",
+   "appName": "Landelijke Protocol Laag- en Middencomplexe Ambulancezorg"
+  },
+  {
+   "id": 3,
+   "short": "LPA-LC",
+   "description": "Laagcomplex",
+   "color": "#439f28",
+   "appShort": "LC",
+   "appName": "LC"
+  }
+ ],
+ "pageTypes": [
+  {
+   "id": 1,
+   "key": "protocol",
+   "name": "Protocollen",
+   "hasVlpa": "1",
+   "color": "#12439B",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": true,
+   "visible": true,
+   "sortindex": 2
+  },
+  {
+   "id": 2,
+   "key": "medicine",
+   "name": "Medicatie",
+   "hasVlpa": "0",
+   "color": "#339912",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": true,
+   "visible": true,
+   "sortindex": 9
+  },
+  {
+   "id": 3,
+   "key": "reasoning",
+   "name": "Redeneerhulpen",
+   "hasVlpa": "0",
+   "color": "#E5BA00",
+   "backgroundColor": "#E6F0F8",
+   "visibleHomescreen": true,
+   "visible": true,
+   "sortindex": 5
+  },
+  {
+   "id": 4,
+   "key": "workinstructions",
+   "name": "Werkinstructies",
+   "hasVlpa": "1",
+   "color": "#000000",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": false,
+   "visible": false,
+   "sortindex": 200
+  },
+  {
+   "id": 5,
+   "key": "C2000",
+   "name": "C2000",
+   "hasVlpa": "0",
+   "color": "#563112",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": true,
+   "visible": true,
+   "sortindex": 500
+  },
+  {
+   "id": 7,
+   "key": "news",
+   "name": "Nieuws",
+   "hasVlpa": "1",
+   "color": "#363430",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": false,
+   "visible": false,
+   "sortindex": 9999
+  },
+  {
+   "id": 8,
+   "key": "verrichtingen",
+   "name": "Verrichtingen",
+   "hasVlpa": "0",
+   "color": "#1381D3",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": true,
+   "visible": true,
+   "sortindex": 10
+  },
+  {
+   "id": 9,
+   "key": "ingangsklacht",
+   "name": "Ingangsklachten",
+   "hasVlpa": "0",
+   "color": "#E37000",
+   "backgroundColor": "#E6F0F8",
+   "visibleHomescreen": true,
+   "visible": true,
+   "sortindex": 1
+  },
+  {
+   "id": 10,
+   "key": "ziektescript",
+   "name": "Ziektescripts",
+   "hasVlpa": "0",
+   "color": "#51BCB8",
+   "backgroundColor": "#E6F0F8",
+   "visibleHomescreen": true,
+   "visible": true,
+   "sortindex": 3
+  },
+  {
+   "id": 11,
+   "key": "regional",
+   "name": "Regionaal",
+   "hasVlpa": "1",
+   "color": "#702672",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": true,
+   "visible": true,
+   "sortindex": 100
+  },
+  {
+   "id": 12,
+   "key": "glossary",
+   "name": "Begrippenlijsten",
+   "hasVlpa": "1",
+   "color": "#363636",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": false,
+   "visible": true,
+   "sortindex": 1000
+  },
+  {
+   "id": 13,
+   "key": "publication",
+   "name": "Publicaties",
+   "hasVlpa": "1",
+   "color": "#363430",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": false,
+   "visible": false,
+   "sortindex": 9999
+  },
+  {
+   "id": 14,
+   "key": "app-content",
+   "name": "Services",
+   "hasVlpa": "0",
+   "color": "#702672",
+   "backgroundColor": "#E6F0F8",
+   "visibleHomescreen": false,
+   "visible": false,
+   "sortindex": 99999
+  },
+  {
+   "id": 15,
+   "key": "introduction",
+   "name": "Inleiding",
+   "hasVlpa": "0",
+   "color": "#702672",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": false,
+   "visible": false,
+   "sortindex": 11
+  },
+  {
+   "id": 16,
+   "key": "VLPA",
+   "name": "VLPA",
+   "hasVlpa": "0",
+   "color": "#12439B",
+   "backgroundColor": "#FFFFFF",
+   "visibleHomescreen": false,
+   "visible": false,
+   "sortindex": 10
+  }
+ ],
+ "regions": [
+  {
+   "id": 1,
+   "number": 1,
+   "region": "Groningen"
+  },
+  {
+   "id": 2,
+   "number": 2,
+   "region": "Fryslân"
+  },
+  {
+   "id": 3,
+   "number": 3,
+   "region": "Drenthe"
+  },
+  {
+   "id": 4,
+   "number": 4,
+   "region": "IJsselland"
+  },
+  {
+   "id": 5,
+   "number": 5,
+   "region": "Twente"
+  },
+  {
+   "id": 6,
+   "number": 6,
+   "region": "Noord- en Oost-Gelderland"
+  },
+  {
+   "id": 7,
+   "number": 7,
+   "region": "Gelderland Midden"
+  },
+  {
+   "id": 8,
+   "number": 8,
+   "region": "Gelderland Zuid"
+  },
+  {
+   "id": 9,
+   "number": 9,
+   "region": "Utrecht"
+  },
+  {
+   "id": 10,
+   "number": 10,
+   "region": "Noord-Holland-Noord"
+  },
+  {
+   "id": 11,
+   "number": 11,
+   "region": "Zaanstreek-Waterland"
+  },
+  {
+   "id": 12,
+   "number": 12,
+   "region": "Kennemerland"
+  },
+  {
+   "id": 13,
+   "number": 13,
+   "region": "Amsterdam-Amstelland"
+  },
+  {
+   "id": 14,
+   "number": 14,
+   "region": "Gooi en Vechtstreek"
+  },
+  {
+   "id": 15,
+   "number": 15,
+   "region": "Haaglanden"
+  },
+  {
+   "id": 16,
+   "number": 16,
+   "region": "Hollands Midden"
+  },
+  {
+   "id": 17,
+   "number": 17,
+   "region": "Rotterdam-Rijnmond"
+  },
+  {
+   "id": 18,
+   "number": 18,
+   "region": "Zuid-Holland-Zuid"
+  },
+  {
+   "id": 19,
+   "number": 19,
+   "region": "Zeeland"
+  },
+  {
+   "id": 20,
+   "number": 20,
+   "region": "Midden- en West-Brabant"
+  },
+  {
+   "id": 21,
+   "number": 21,
+   "region": "Brabant-Noord"
+  },
+  {
+   "id": 22,
+   "number": 22,
+   "region": "Brabant-Zuidoost"
+  },
+  {
+   "id": 23,
+   "number": 23,
+   "region": "Limburg-Noord"
+  },
+  {
+   "id": 24,
+   "number": 24,
+   "region": "Zuid-Limburg"
+  },
+  {
+   "id": 25,
+   "number": 25,
+   "region": "Flevoland"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "_uitleg": "Thema's voor het dashboard. Een protocol krijgt het eerste thema waarvan een 'match'-woord in de titel staat. Pas gerust aan.",
+  "themas": [
+    { "key": "abcde", "label": "ABCDE & basis", "kleur": "#0ea5e9", "match": ["ABCDE"] },
+    { "key": "reanimatie", "label": "Reanimatie", "kleur": "#ef4444", "match": ["Reanimatie", "ROSC", "Overleden"] },
+    { "key": "kind", "label": "Kind & neonaat", "kleur": "#f59e0b", "match": ["kind", "BRUE", "Pasgeborene", "Laryngitis", "Epiglottitis"] },
+    { "key": "obstetrie", "label": "Obstetrie", "kleur": "#ec4899", "match": ["zwangerschap", "partu", "Partus", "Hemorraghia", "navelstreng"] },
+    { "key": "cardio", "label": "Cardiovasculair", "kleur": "#dc2626", "match": ["Coronair", "hartfalen", "Bradycardie", "Tachycardie", "Cardiogene", "ICD", "LVAD", "Syncope", "Obstructieve shock"] },
+    { "key": "respiratoir", "label": "Respiratoir", "kleur": "#14b8a6", "match": ["astma", "Corpus alienum", "beademing"] },
+    { "key": "trauma", "label": "Trauma", "kleur": "#8b5cf6", "match": ["letsel", "Brandwonden", "Verbloeding", "Neusbloeding", "Tetanus"] },
+    { "key": "neuro", "label": "Neurologie", "kleur": "#6366f1", "match": ["Beroerte", "Convulsie"] },
+    { "key": "intern", "label": "Interne & shock", "kleur": "#22c55e", "match": ["Allergie", "Bijnierschors", "Dehydratie", "glykemie", "Sepsis", "Misselijkheid", "sikkelcel", "Pijnbestrijding"] },
+    { "key": "omgeving", "label": "Omgeving & intoxicatie", "kleur": "#f97316", "match": ["Duik", "thermie", "Intoxicatie"] },
+    { "key": "psych", "label": "Psyche & gedrag", "kleur": "#a855f7", "match": ["Agitatie", "delirium", "Paniek", "psychiatrisch"] },
+    { "key": "organisatie", "label": "Organisatie & communicatie", "kleur": "#64748b", "match": ["Communicatie", "Gegevens", "Grootschalig", "Infectie", "overplaatsing", "Inzet", "Keuze ziekenhuis", "Meldcode", "Toestemming", "Transfer", "Veiligheid", "Verklaring"] }
+  ],
+  "extra": [
+    { "key": "medicatie", "label": "Medicatie", "kleur": "#16a34a" },
+    { "key": "redeneerhulp", "label": "Redeneerhulpen", "kleur": "#eab308" },
+    { "key": "ziektescript", "label": "Ziektescripts", "kleur": "#0891b2" },
+    { "key": "verrichting", "label": "Verrichtingen", "kleur": "#475569" },
+    { "key": "overig", "label": "Overig", "kleur": "#94a3b8" }
+  ]
+}

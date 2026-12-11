@@ -1,0 +1,240 @@
+"use client";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
+import { CARDS, CARD_TYPES, PAGE, THEMA, THEMAS, PROTOCOLS, pageHref } from "@/lib/data";
+import { useProgress } from "@/lib/progress";
+import { isDue, previewInterval, type Rating } from "@/lib/srs";
+import type { Card } from "@/lib/types";
+
+const NIEUW_PER_SESSIE = 15;
+
+export function Flashcards() {
+  const sp = useSearchParams();
+  const { progress, ready, reviewCard } = useProgress();
+  const [thema, setThema] = useState(sp.get("thema") ?? "");
+  const [type, setType] = useState(sp.get("type") ?? "");
+  const [pageId, setPageId] = useState(sp.get("p") ?? "");
+  const [queue, setQueue] = useState<Card[] | null>(null);
+  const [flipped, setFlipped] = useState(false);
+  const [done, setDone] = useState(0);
+  const [goed, setGoed] = useState(0);
+
+  const pool = useMemo(
+    () => CARDS.filter((c) => (!thema || c.thema === thema) && (!type || c.type === type) && (!pageId || c.pageId === pageId)),
+    [thema, type, pageId],
+  );
+  const now = Date.now();
+  const dueCards = pool.filter((c) => isDue(progress.cards[c.id], now));
+  const newCards = pool.filter((c) => !progress.cards[c.id]);
+
+  const start = useCallback(
+    (alles = false) => {
+      const due = [...dueCards].sort((a, b) => progress.cards[a.id].d - progress.cards[b.id].d);
+      const fresh = alles ? shuffle(pool) : newCards.slice(0, NIEUW_PER_SESSIE);
+      setQueue(alles ? fresh : [...due, ...fresh]);
+      setFlipped(false);
+      setDone(0);
+      setGoed(0);
+    },
+    [dueCards, newCards, pool, progress.cards],
+  );
+
+  const current = queue?.[0];
+
+  const rate = useCallback(
+    (r: Rating) => {
+      if (!current || !queue) return;
+      reviewCard(current.id, r);
+      setDone((d) => d + 1);
+      if (r >= 2) setGoed((g) => g + 1);
+      const rest = queue.slice(1);
+      if (r === 0) rest.splice(Math.min(3, rest.length), 0, current);
+      setQueue(rest);
+      setFlipped(false);
+    },
+    [current, queue, reviewCard],
+  );
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!current) return;
+      if (e.key === " " || e.key === "Enter") {
+        e.preventDefault();
+        setFlipped(true);
+      } else if (flipped && ["1", "2", "3", "4"].includes(e.key)) rate((Number(e.key) - 1) as Rating);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [current, flipped, rate]);
+
+  if (!ready) return null;
+
+  // ---------- startscherm ----------
+  if (!queue) {
+    return (
+      <div className="space-y-5">
+        <h1 className="text-2xl font-extrabold">🃏 Flashcards</h1>
+        <p className="text-sm text-slate-600">
+          Slimme herhaling: kaarten die je lastig vindt komen snel terug, kaarten die je goed kent pas na dagen of weken. Elke dag een beetje werkt het best.
+        </p>
+        <div className="grid gap-3 rounded-2xl bg-white p-4 shadow-sm sm:grid-cols-3">
+          <Select label="Thema" value={thema} onChange={setThema} options={[["", "Alle thema's"], ...THEMAS.map((t) => [t.key, t.label] as [string, string])]} />
+          <Select label="Soort" value={type} onChange={setType} options={[["", "Alle soorten"], ...Object.entries(CARD_TYPES)]} />
+          <Select
+            label="Protocol"
+            value={pageId}
+            onChange={setPageId}
+            options={[["", "Alle protocollen"], ...PROTOCOLS.map((p) => [p.id, p.title] as [string, string]), ...(pageId && !PAGE[pageId]?.cat.endsWith("protocollen") && PAGE[pageId] ? [[pageId, PAGE[pageId].title] as [string, string]] : [])]}
+          />
+        </div>
+        <div className="grid gap-3 sm:grid-cols-3">
+          <Info n={dueCards.length} label="klaar om te herhalen" />
+          <Info n={newCards.length} label="nog nooit gezien" />
+          <Info n={pool.length} label="kaarten in deze selectie" />
+        </div>
+        <div className="flex flex-wrap gap-3">
+          <button
+            onClick={() => start(false)}
+            disabled={!dueCards.length && !newCards.length}
+            className="rounded-xl bg-ambu-groen px-5 py-3 font-bold text-white shadow hover:brightness-110 disabled:opacity-40"
+          >
+            Start sessie ({dueCards.length + Math.min(NIEUW_PER_SESSIE, newCards.length)})
+          </button>
+          <button onClick={() => start(true)} disabled={!pool.length} className="rounded-xl bg-white px-5 py-3 font-semibold shadow-sm hover:bg-slate-50 disabled:opacity-40">
+            Alles door elkaar oefenen
+          </button>
+        </div>
+        {!dueCards.length && !newCards.length && pool.length > 0 && (
+          <p className="rounded-xl bg-ambu-geel/40 p-3 text-sm">🎉 Alles in deze selectie is bijgewerkt! Kom later terug, of oefen alles door elkaar.</p>
+        )}
+      </div>
+    );
+  }
+
+  // ---------- klaar ----------
+  if (!current) {
+    return (
+      <div className="pop mx-auto max-w-md space-y-4 rounded-2xl bg-white p-8 text-center shadow">
+        <div className="text-5xl">🏁</div>
+        <h2 className="text-xl font-extrabold">Sessie klaar!</h2>
+        <p className="text-slate-600">
+          {done} kaarten beoordeeld, waarvan {goed} goed ({done ? Math.round((goed / done) * 100) : 0}%).
+        </p>
+        <div className="flex justify-center gap-3">
+          <button onClick={() => setQueue(null)} className="rounded-xl bg-ambu-groen px-4 py-2 font-semibold text-white">
+            Nieuwe sessie
+          </button>
+          <Link href="/" className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
+            Naar dashboard
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
+  // ---------- kaart ----------
+  const state = progress.cards[current.id];
+  const page = PAGE[current.pageId];
+  const th = current.thema ? THEMA[current.thema] : null;
+  return (
+    <div className="mx-auto max-w-2xl space-y-4">
+      <div className="flex items-center gap-3 text-sm text-slate-500">
+        <button onClick={() => setQueue(null)} className="hover:text-slate-800">
+          ✕ Stop
+        </button>
+        <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-200">
+          <div className="h-full bg-ambu-groen transition-all" style={{ width: `${(done / (done + queue.length)) * 100}%` }} />
+        </div>
+        <span className="tabular-nums">{queue.length} te gaan</span>
+      </div>
+
+      <div key={current.id + done} className="pop rounded-2xl bg-white shadow-md">
+        <div className="flex flex-wrap items-center gap-2 border-b border-slate-100 px-5 py-2.5 text-xs">
+          {th && (
+            <span className="rounded-full px-2 py-0.5 font-semibold text-white" style={{ background: th.kleur }}>
+              {th.label}
+            </span>
+          )}
+          <span className="rounded-full bg-slate-100 px-2 py-0.5">{CARD_TYPES[current.type] ?? current.type}</span>
+          {!state && <span className="rounded-full bg-ambu-geel px-2 py-0.5 font-semibold">Nieuw</span>}
+          {current.controleren && <span className="rounded-full bg-orange-100 px-2 py-0.5 text-orange-800">zelf samengesteld: controleer</span>}
+        </div>
+        <div className="md min-h-32 px-5 py-5 text-[17px]">
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>{current.front}</ReactMarkdown>
+        </div>
+        {flipped ? (
+          <div className="md border-t-2 border-dashed border-ambu-groen/30 bg-ambu-groen/5 px-5 py-5">
+            <ReactMarkdown remarkPlugins={[remarkGfm]}>{current.back}</ReactMarkdown>
+            {page && (
+              <p className="mt-3 text-xs">
+                <Link href={pageHref(page.id)} target="_blank">
+                  📖 {page.title} openen
+                </Link>
+                {current.bron && <span className="text-slate-500"> · bron: {current.bron}</span>}
+              </p>
+            )}
+          </div>
+        ) : null}
+      </div>
+
+      {!flipped ? (
+        <button onClick={() => setFlipped(true)} className="w-full rounded-xl bg-ambu-donker py-4 text-lg font-bold text-white shadow hover:brightness-125">
+          Toon antwoord <span className="text-xs font-normal opacity-60">(spatie)</span>
+        </button>
+      ) : (
+        <div className="grid grid-cols-4 gap-2">
+          {(
+            [
+              [0, "Opnieuw", "bg-red-500"],
+              [1, "Moeilijk", "bg-orange-400"],
+              [2, "Goed", "bg-ambu-groen"],
+              [3, "Makkelijk", "bg-sky-500"],
+            ] as [Rating, string, string][]
+          ).map(([r, l, c]) => (
+            <button key={r} onClick={() => rate(r)} className={`${c} rounded-xl py-3 text-white shadow hover:brightness-110`}>
+              <div className="font-bold">{l}</div>
+              <div className="text-[11px] opacity-80">{previewInterval(state, r)}</div>
+            </button>
+          ))}
+        </div>
+      )}
+      <p className="text-center text-xs text-slate-400">Tip: spatie = omdraaien, toetsen 1 - 4 = beoordelen</p>
+    </div>
+  );
+}
+
+function shuffle<T>(a: T[]) {
+  const b = [...a];
+  for (let i = b.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]];
+  }
+  return b;
+}
+
+export function Select({ label, value, onChange, options }: { label: string; value: string; onChange: (v: string) => void; options: [string, string][] }) {
+  return (
+    <label className="flex flex-col gap-1 text-xs font-semibold text-slate-500">
+      {label}
+      <select value={value} onChange={(e) => onChange(e.target.value)} className="rounded-lg border border-slate-200 bg-white px-2 py-2 text-sm font-normal text-slate-900">
+        {options.map(([v, l]) => (
+          <option key={v} value={v}>
+            {l}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+}
+
+function Info({ n, label }: { n: number; label: string }) {
+  return (
+    <div className="rounded-2xl bg-white p-4 shadow-sm">
+      <div className="text-3xl font-extrabold text-ambu-donker">{n}</div>
+      <div className="text-xs text-slate-500">{label}</div>
+    </div>
+  );
+}
