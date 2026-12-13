@@ -67,7 +67,7 @@ export function Dashboard() {
           <Action href={next ? `/leerpad/${next.cat}/${next.slug}` : "/leerpad"} emoji="🧭" title="Leerpad" sub={next ? `Verder: ${next.title}` : `${nieuw} kaarten te leren`} hot />
         )}
         <Action href="/quiz?snel=1" emoji="⚡" title="Snelronde" sub="60 seconden doseringen" />
-        <Action href="/casussen" emoji="🚑" title="Casus" sub="Klinisch redeneren" />
+        <Action href="/casussen" emoji="🚨" title="Inzet" sub="Casus met PAT/PAP" />
         <Action href="/rekenen" emoji="🧮" title="Rekentrainer" sub="mg/kg bij kinderen" />
       </section>
 

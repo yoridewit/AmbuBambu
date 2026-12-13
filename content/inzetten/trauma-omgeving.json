@@ -1,0 +1,531 @@
+{
+  "inzetten": [
+    {
+      "id": "fietser-hoofdletsel",
+      "titel": "Fietser tegen een paal",
+      "thema": "trauma",
+      "niveau": "gevorderd",
+      "protocollen": ["protocollen/075-traumatisch-hoofd-hersenletsel", "protocollen/076-traumatisch-letsel-wervelkolom"],
+      "melding": { "urgentie": "A1", "tekst": "Man, 67 jaar, met de e-bike tegen een paal gereden, zonder helm. Ligt op het fietspad, is aanspreekbaar maar 'raar'. Bloedend hoofd." },
+      "pat": {
+        "hypothesen": [
+          { "tekst": "Traumatisch hoofd-/hersenletsel", "past": true },
+          { "tekst": "Wervelletsel", "past": true },
+          { "tekst": "Medische oorzaak van de val (onwel, hypo, beroerte, ritmestoornis)", "past": true },
+          { "tekst": "Paniekaanval", "past": false }
+        ],
+        "verwacht": ["D", "E"],
+        "materiaal": { "kern": ["tas", "o2", "monitor", "schep", "vacuum", "brancard"], "nuttig": ["trauma"] },
+        "extra": { "kern": [], "nuttig": ["politie"] },
+        "uitleg": "Hoofdletsel bij een oudere zonder helm, verward: verwacht een afwijkende D en letsel in de E. De wervelkolom is mogelijk onbeoordeelbaar, dus neem immobilisatiemateriaal mee. Vraag je ook af waarom hij tegen die paal reed."
+      },
+      "terPlaatse": "Een man ligt op zijn rug op het fietspad, bloed in het haar. Hij vraagt steeds wat er gebeurd is.",
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 16/min, SpO2 96%.",
+        "C": "Pols 76/min, RR 158/88. Geen uitwendige bloeding behalve hoofdwond.",
+        "D": "Verward, herhaalt vragen. EMV 13 (E3M6V4). Weet niets meer van de val.",
+        "E": "Hoofdwond 3 cm pariëtaal rechts met hematoom. Verder geen zichtbaar letsel."
+      },
+      "afwijkend": ["D", "E"],
+      "onderzoek": {
+        "pupil": { "uitkomst": "Isocoor, reageren op licht.", "belang": "kern" },
+        "glucose": { "uitkomst": "6,2 mmol/l.", "belang": "kern" },
+        "sample": { "uitkomst": "Volgens zijn vrouw (telefonisch): gebruikt acenocoumarol vanwege een kunstklep. Geen bekende epilepsie of diabetes.", "belang": "kern" },
+        "wervel": { "uitkomst": "Geeft geen pijn aan, maar door zijn verwardheid is de wervelkolom niet betrouwbaar te beoordelen.", "belang": "kern" },
+        "secundair": { "uitkomst": "Hoofdwond, geen tekenen van schedelbasisfractuur, thorax en buik zonder afwijkingen, extremiteiten intact.", "belang": "kern" },
+        "fast": { "uitkomst": "Geen lateralisatie, beweegt alle ledematen.", "belang": "nuttig" },
+        "ecg12": { "uitkomst": "Sinusritme 76/min.", "belang": "nuttig" }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "In welke categorie van het protocol Traumatisch hoofd-/hersenletsel valt hij?",
+          "opties": [
+            { "tekst": "Sterk verhoogd risico op hersenletsel", "juist": true },
+            { "tekst": "Ernstig hersenletsel", "juist": false, "feedback": "Ernstig hersenletsel is een initiële (P)GCS ≤ 12, aanhoudend bewustzijnsverlies of bewustzijnsverlies ≥ 30 minuten." },
+            { "tekst": "Verhoogd risico op hersenletsel", "juist": false, "feedback": "Hij heeft ook antistolling (verhoogd risico), maar een GCS < 15 maakt het 'sterk verhoogd'." },
+            { "tekst": "Geen verhoogd risico, minder dan 3 risicofactoren", "juist": false }
+          ],
+          "uitleg": "(P)GCS < 15 = aanwijzing sterk verhoogd risico op hersenletsel. Gebruik van anti-coagulantia en retrograde amnesie zijn aanwijzingen voor verhoogd risico. Beleid: transfer ziekenhuis.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Is wervelkolomimmobilisatie nodig?",
+          "opties": [
+            { "tekst": "Ja: de wervelkolom is onbeoordeelbaar door zijn verlaagde (P)GCS", "juist": true },
+            { "tekst": "Nee: hij geeft geen nekpijn aan", "juist": false, "feedback": "Bij een verlaagde GCS is zijn pijnaangifte niet betrouwbaar." },
+            { "tekst": "Ja, met een nekkraag tijdens de hele rit", "juist": false, "feedback": "Hoofd-/hersenletsel is een contra-indicatie voor de nekspalk (behalve kort bij extricatie of verplaatsen)." },
+            { "tekst": "Alleen als hij het hoofd niet 45° kan draaien", "juist": false, "feedback": "Die rotatietest geldt alleen als er geen risicofactoren zijn." }
+          ],
+          "uitleg": "Risicofactor wervelletsel: wervelkolom onbeoordeelbaar door verlaagde (P)GCS, intoxicatie of afleidend letsel. Immobiliseer met vacuümmatras en (schep)brancard met headblocks. Ouderen hebben bij ieder trauma een verhoogd risico op wervelletsel met minder klachten.",
+          "pagina": "protocollen/076-traumatisch-letsel-wervelkolom"
+        },
+        {
+          "soort": "kennis",
+          "situatie": "Stel: onderweg daalt zijn EMV naar 9 en de RR naar 100/60.",
+          "vraag": "Wat zegt het protocol over vocht bij ernstig hersenletsel?",
+          "opties": [
+            { "tekst": "Ringerlactaat 500 ml i.v., herhalen tot systolische RR > 110 mmHg", "juist": true },
+            { "tekst": "Ringerlactaat tot alert of systolische RR > 80 mmHg (permissieve hypotensie)", "juist": false, "feedback": "Permissieve hypotensie hoort bij verbloeding, niet bij hersenletsel." },
+            { "tekst": "Geen vocht, dat verhoogt de hersendruk", "juist": false },
+            { "tekst": "Ringerlactaat 10 ml/kg, maximaal 3 keer", "juist": false }
+          ],
+          "uitleg": "Bij ernstig hersenletsel verhoogt vocht de MAP en daarmee de cerebrale perfusiedruk, ter compensatie van de verhoogde intracraniële druk. Doel: systolisch > 110 mmHg. Onmiddellijk transfer ziekenhuis.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        }
+      ],
+      "nabespreking": "Ouderen met antistolling en hoofdletsel zijn een risicogroep: zelfs met 'maar' een GCS van 13 ga je naar het ziekenhuis, met immobilisatie. Zoek ook naar een medische oorzaak van de val.",
+      "controleren": ["Ziekenhuiskeuze (traumalevel) is bewust weggelaten: RTS 12 met antistolling en leeftijd vraagt om regionale afspraken."],
+      "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Traumatisch letsel wervelkolom"
+    },
+    {
+      "id": "zaagongeluk",
+      "titel": "Zaagongeluk in de schuur",
+      "thema": "trauma",
+      "niveau": "basis",
+      "protocollen": ["protocollen/079-verbloeding-hypovolemische-shock", "protocollen/029-extremiteitenletsel"],
+      "melding": { "urgentie": "A1", "tekst": "Man, 52 jaar, heeft met een cirkelzaag in zijn onderarm gezaagd. Het bloed spuit eruit, partner drukt met een handdoek." },
+      "pat": {
+        "hypothesen": [
+          { "tekst": "Arteriële bloeding met hypovolemische shock", "past": true },
+          { "tekst": "Pees- of zenuwletsel", "past": true },
+          { "tekst": "Amputatieletsel", "past": true },
+          { "tekst": "Acuut coronair syndroom", "past": false }
+        ],
+        "verwacht": ["C", "E"],
+        "materiaal": { "kern": ["tas", "o2", "monitor", "trauma"], "nuttig": ["brancard"] },
+        "extra": { "kern": [] },
+        "uitleg": "Spuitende bloeding: de C staat voorop en je wilt drukverband en tourniquet direct bij de hand. De traumatas gaat dus mee."
+      },
+      "terPlaatse": "In de schuur zit een bleke man op een kruk, zijn partner drukt een doordrenkte handdoek op zijn onderarm. Er ligt een plas bloed.",
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 22/min, SpO2 97%.",
+        "C": "Pulserende bloeding onderarm. Pols 124/min, RR 98/60. Bleek, klam, CRT 3 s.",
+        "D": "Alert, angstig, EMV 15.",
+        "E": "Diepe snijwond volaire zijde linkeronderarm. Geschat bloedverlies 1 liter."
+      },
+      "afwijkend": ["C", "E"],
+      "onderzoek": {
+        "extremiteit": { "uitkomst": "Diepe snijwond 8 cm, pulserende bloeding. Gevoel in duim en wijsvinger verminderd, vingers bewegen.", "belang": "kern" },
+        "sample": { "uitkomst": "Geen antistolling, geen allergieën. Laatste tetanusprik meer dan 10 jaar geleden.", "belang": "kern" },
+        "pijn": { "uitkomst": "NRS 8.", "belang": "nuttig" }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je als eerste aan de bloeding?",
+          "opties": [
+            { "tekst": "Afdrukken en een wonddrukverband aanleggen; tourniquet als dat onvoldoende helpt", "juist": true },
+            { "tekst": "Direct een tourniquet plaatsen", "juist": false, "feedback": "Volgens het LPA is de tourniquet het laatste redmiddel (of bij grote aantallen slachtoffers)." },
+            { "tekst": "Eerst een infuus prikken", "juist": false, "feedback": "Eerst stelpen, dan pas vullen." },
+            { "tekst": "Arm omhoog houden en afwachten", "juist": false }
+          ],
+          "uitleg": "Stelp de bloeding: druk af, leg een wonddrukverband aan, plaats een tourniquet. De tourniquet is alleen het laatste redmiddel of bij grote aantallen patiënten. Geef adequate pijnbestrijding na aanbrengen.",
+          "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hoe ga je om met vocht?",
+          "opties": [
+            { "tekst": "Ringerlactaat 500 ml i.v., herhalen tot alert of systolisch > 80 mmHg; is hij alert, accepteer dan hypotensie", "juist": true },
+            { "tekst": "Ringerlactaat tot systolisch > 110 mmHg", "juist": false, "feedback": "Dat is het doel bij ernstig hersenletsel." },
+            { "tekst": "Zo veel mogelijk vocht om de bloeddruk normaal te krijgen", "juist": false, "feedback": "Agressief vullen verdunt stollingsfactoren en kan de bloeding verergeren." },
+            { "tekst": "Geen vocht bij een geïsoleerde armwond", "juist": false }
+          ],
+          "uitleg": "Verbloeding: zuurstof FiO2 1,0, ringerlactaat 500 ml i.v. tot alert of systolische RR > 80 mmHg. Indien alert: accepteer hypotensie (permissieve hypotensie).",
+          "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Voor welke groepen geldt permissieve hypotensie niet?",
+          "opties": [
+            { "tekst": "Kinderen en zwangeren", "juist": true },
+            { "tekst": "Ouderen en diabeten", "juist": false },
+            { "tekst": "Patiënten met antistolling", "juist": false },
+            { "tekst": "Iedereen boven de 65 jaar", "juist": false }
+          ],
+          "uitleg": "Bij kinderen is hypotensie een allerlaatste symptoom: ga af op de hartfrequentie. Bij zwangeren is er al foetale nood voordat de moeder shockverschijnselen heeft.",
+          "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Als de bloeding niet te stelpen is: welke dosering tranexaminezuur?",
+          "opties": [
+            { "tekst": "1000 mg i.v. in 1 - 2 minuten, eenmalig herhalen na 30 minuten", "juist": true },
+            { "tekst": "500 mg i.v., herhalen iedere 5 minuten", "juist": false },
+            { "tekst": "20 mg/kg i.v.", "juist": false, "feedback": "20 mg/kg is de kinderdosering." },
+            { "tekst": "2000 mg i.v. in één keer", "juist": false }
+          ],
+          "uitleg": "Niet te stelpen bloeding: tranexaminezuur volwassene 1000 mg i.v. (kind 20 mg/kg), in 1 - 2 minuten, eenmalig herhalen op geleide van effect na 30 minuten.",
+          "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
+        }
+      ],
+      "nabespreking": "Bij massaal bloedverlies komt de C eerst (denk aan cABCDE). Druk, drukverband en pas dan de tourniquet. Vergeet de tetanusprofylaxe niet bij de overdracht.",
+      "bron": "LPA 11: Verbloeding/hypovolemische shock, Extremiteitenletsel"
+    },
+    {
+      "id": "motor-bekken",
+      "titel": "Motorrijder uit de bocht",
+      "thema": "trauma",
+      "niveau": "gevorderd",
+      "protocollen": ["protocollen/012-bekkenletsel", "protocollen/046-keuze-ziekenhuis-trauma", "protocollen/043-inzet-mmt"],
+      "melding": { "urgentie": "A1", "tekst": "Provinciale weg, motorrijder met hoge snelheid uit de bocht gevlogen en tegen de vangrail. Slachtoffer ligt in de berm, aanspreekbaar, veel pijn." },
+      "pat": {
+        "hypothesen": [
+          { "tekst": "Bekkenletsel met inwendige bloeding", "past": true },
+          { "tekst": "Wervelletsel", "past": true },
+          { "tekst": "Thorax- of buikletsel", "past": true },
+          { "tekst": "Femurfractuur", "past": true },
+          { "tekst": "Hypoglykemie", "past": false }
+        ],
+        "verwacht": ["C", "E"],
+        "materiaal": { "kern": ["tas", "o2", "monitor", "trauma", "bekken", "schep", "vacuum"], "nuttig": ["spalken", "brancard"] },
+        "extra": { "kern": ["mmt"], "nuttig": ["politie", "brandweer", "tweede"] },
+        "uitleg": "Hoge snelheid motor tegen vangrail: denk aan bekken, femur, wervelkolom, thorax en buik. Neem bekkenband, schepbrancard en vacuümmatras mee. Het event (ongeval met hoge snelheid) en het verwachte letsel (fracturen bekken/bovenbeen bij ernstig mechanisme) zijn inzetcriteria voor het MMT."
+      },
+      "terPlaatse": "Een man van rond de 40 ligt op zijn rug in de berm, helm nog op. Hij kreunt en zegt dat hij zijn benen voelt maar dat zijn heup 'kapot' is.",
+      "abcde": {
+        "A": "Vrij, praat (helm afgenomen met twee hulpverleners, CWK manueel gefixeerd).",
+        "B": "AF 24/min, SpO2 96%, symmetrische thoraxexcursies.",
+        "C": "Pols 128/min, RR 88/55. Bleek, klam, CRT 3 s. Geen uitwendige bloeding.",
+        "D": "Alert, EMV 15.",
+        "E": "Pijn in het bekken bij aanraken, rechterbeen geëxoroteerd. Schaafwonden."
+      },
+      "afwijkend": ["C", "E"],
+      "onderzoek": {
+        "secundair": { "uitkomst": "Thorax stabiel, buik soepel, pijn over het bekken bij lichte palpatie (niet veren). Rechterbeen geëxoroteerd. Geen andere letsels.", "belang": "kern" },
+        "wervel": { "uitkomst": "Geen drukpijn wervelkolom, maar het mechanisme is relevant en er is afleidend letsel.", "belang": "kern" },
+        "extremiteit": { "uitkomst": "Beide benen: PMS intact. Geen open fracturen.", "belang": "nuttig" },
+        "ausc": { "uitkomst": "Beiderzijds gelijk ademgeruis.", "belang": "nuttig" },
+        "sample": { "uitkomst": "Gezond, geen medicatie, geen allergieën.", "belang": "nuttig" },
+        "pijn": { "uitkomst": "NRS 9.", "belang": "nuttig" },
+        "pupil": { "uitkomst": "Isocoor, reageren.", "belang": "nuttig" }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je bij verdenking bekkenletsel?",
+          "opties": [
+            { "tekst": "Benen endoroteren en bodysplinten, bekken stabiliseren met de bekkenstabilisator", "juist": true },
+            { "tekst": "Bekken eerst nog een keer goed veren om de fractuur te bevestigen", "juist": false, "feedback": "Veren kan het bloeden verergeren. Bij verdenking: stabiliseren." },
+            { "tekst": "Alleen vacuümmatras, de bekkenband is pas nodig bij een open fractuur", "juist": false },
+            { "tekst": "Benen in exorotatie laten liggen voor comfort", "juist": false }
+          ],
+          "uitleg": "(Verdenking) bekkenletsel: endoroteer en bodysplint de onderste extremiteiten, stabiliseer met de bekkenstabilisator.",
+          "pagina": "protocollen/012-bekkenletsel"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hij heeft een RR van 88/55 en is alert. Wat doe je met vocht?",
+          "opties": [
+            { "tekst": "Ringerlactaat 500 ml i.v. tot alert of systolisch > 80 mmHg; hij is alert, dus accepteer de hypotensie", "juist": true },
+            { "tekst": "Ringerlactaat tot een systolische RR van 120 mmHg", "juist": false },
+            { "tekst": "Geen vocht, hij is alert", "juist": false, "feedback": "Je accepteert hypotensie, maar volgt de patiënt nauwkeurig en vult als hij suf wordt of de RR < 80 daalt." },
+            { "tekst": "Ringerlactaat 2 liter snel", "juist": false }
+          ],
+          "uitleg": "Verbloeding/hypovolemische shock: ringerlactaat 500 ml tot alert of systolisch > 80 mmHg; indien alert accepteer hypotensie. Bij een niet te stelpen (inwendige) bloeding: tranexaminezuur 1000 mg i.v.",
+          "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
+        },
+        {
+          "soort": "ziekenhuis",
+          "vraag": "Naar welk ziekenhuis vervoer je hem?",
+          "opties": [
+            { "tekst": "Traumacentrum (level 1)", "juist": true },
+            { "tekst": "Regionaal ziekenhuis (minimaal level 2)", "juist": false, "feedback": "Een C die niet te stabiliseren is of relevant letsel in meerdere regio's: level 1." },
+            { "tekst": "Dichtstbijzijnde ziekenhuis (level 3)", "juist": false },
+            { "tekst": "Het ziekenhuis waar het MMT vandaan komt", "juist": false }
+          ],
+          "uitleg": "Indicatie level 1: A, B en/of C niet te stabiliseren, RTS < 12, multiple relevante verwondingen. Hier: shock bij bekkenletsel met hoogenergetisch mechanisme.",
+          "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
+        }
+      ],
+      "nabespreking": "Bij een hoogenergetisch trauma denk je in de PAT/PAP al aan bekken, wervelkolom en het MMT. Het bekken veer je niet: verdenking is genoeg om te stabiliseren. Beperk de tijd ter plaatse.",
+      "controleren": ["Inzet tranexaminezuur bij inwendige bloeding door bekkenletsel: het LPA zegt 'niet te stelpen bloeding'; check hoe jouw RAV dit toepast."],
+      "bron": "LPA 11: Bekkenletsel, Verbloeding, Keuze ziekenhuis trauma, Inzet MMT"
+    },
+    {
+      "id": "steekwond-thorax",
+      "titel": "Steekpartij voor een café",
+      "thema": "trauma",
+      "niveau": "gevorderd",
+      "protocollen": ["protocollen/052-obstructieve-shock", "protocollen/059-penetrerend-letsel", "protocollen/078-veiligheid"],
+      "melding": { "urgentie": "A1", "tekst": "Uitgaansgebied, 02:30 uur. Man, ongeveer 28 jaar, neergestoken in de borst na een ruzie. Dader mogelijk nog in de buurt." },
+      "pat": {
+        "hypothesen": [
+          { "tekst": "Spanningspneumothorax", "past": true },
+          { "tekst": "Harttamponade", "past": true },
+          { "tekst": "Hemothorax / verbloeding", "past": true },
+          { "tekst": "Intoxicatie (alcohol/drugs)", "past": true },
+          { "tekst": "Acuut coronair syndroom", "past": false }
+        ],
+        "verwacht": ["B", "C"],
+        "materiaal": { "kern": ["tas", "o2", "monitor", "trauma"], "nuttig": ["brancard", "afzuig"] },
+        "extra": { "kern": ["politie", "mmt"], "nuttig": ["tweede"] },
+        "uitleg": "Eigen veiligheid eerst: de dader is mogelijk in de buurt, dus politie. Een steekwond in de borst is een inzetcriterium voor het MMT. Verwacht problemen in B (pneumothorax) en C (bloeding, tamponade)."
+      },
+      "terPlaatse": "De politie heeft de omgeving veiliggesteld. Een man zit tegen een gevel, grijpt naar zijn borst en is erg benauwd.",
+      "abcde": {
+        "A": "Vrij, praat in woorden.",
+        "B": "AF 36/min, SpO2 85%. Links nauwelijks thoraxexcursie. Steekwond links op de borst.",
+        "C": "Pols 136/min, RR 80/50. Gestuwde halsvenen. Bleek, klam.",
+        "D": "Alert maar onrustig, EMV 15.",
+        "E": "Steekwond 2 cm, 4e intercostaalruimte links midclaviculair. Geen mes in situ."
+      },
+      "afwijkend": ["B", "C", "E"],
+      "onderzoek": {
+        "ausc": { "uitkomst": "Links geen ademgeruis, rechts normaal vesiculair.", "belang": "kern" },
+        "secundair": { "uitkomst": "Eén steekwond links op de borst. Rug, buik en flanken gecontroleerd: geen andere wonden.", "belang": "kern" },
+        "etco2": { "uitkomst": "EtCO2 4,2 kPa.", "belang": "nuttig" },
+        "sample": { "uitkomst": "Paar biertjes gedronken. Geen medicatie.", "belang": "nuttig" }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            { "tekst": "Spanningspneumothorax links met obstructieve shock", "juist": true },
+            { "tekst": "Harttamponade", "juist": false, "feedback": "Een tamponade geeft ook gestuwde halsvenen en hypotensie, maar geen eenzijdig afwezig ademgeruis." },
+            { "tekst": "Hypovolemische shock door bloeding", "juist": false, "feedback": "Bij een hypovolemische shock zijn de halsvenen juist plat." },
+            { "tekst": "Hyperventilatie door de stress", "juist": false }
+          ],
+          "uitleg": "Eenzijdig afwezig ademgeruis, hypoxie, hypotensie en gestuwde halsvenen na een steekwond: spanningspneumothorax (obstructieve shock).",
+          "pagina": "protocollen/052-obstructieve-shock"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat is je behandeling?",
+          "opties": [
+            { "tekst": "Zuurstof FiO2 1,0, spanningspneumothorax draineren (thoracocentese), borstwond afdekken en onmiddellijk transfer ziekenhuis", "juist": true },
+            { "tekst": "Eerst 1 liter ringerlactaat voor de bloeddruk", "juist": false, "feedback": "Vocht lost de obstructie niet op. Ontlast eerst de spanning." },
+            { "tekst": "Zuurstof op 96 - 98% en uitgebreid stabiliseren ter plaatse", "juist": false, "feedback": "Bij een levensbedreigende aandoening is het FiO2 1,0, en bij obstructieve shock geldt onmiddellijk transfer." },
+            { "tekst": "Wond volledig luchtdicht dichtplakken en afwachten", "juist": false }
+          ],
+          "uitleg": "Obstructieve shock: zuurstof FiO2 1,0. Spanningspneumothorax: draineren/thoracocentese en onmiddellijk transfer ziekenhuis. Breathing, levensbedreigend: plak (zuigende) borstwond af.",
+          "pagina": "protocollen/052-obstructieve-shock"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Is wervelkolomimmobilisatie nodig bij deze geïsoleerde steekwond zonder neurologische uitval?",
+          "opties": [
+            { "tekst": "Nee, bij geïsoleerd penetrerend letsel zonder uitval is dat niet nodig", "juist": true },
+            { "tekst": "Ja, bij elk trauma aan de romp", "juist": false },
+            { "tekst": "Alleen een nekkraag", "juist": false },
+            { "tekst": "Ja, omdat hij gedronken heeft", "juist": false }
+          ],
+          "uitleg": "Immobilisatie is niet nodig bij geïsoleerd penetrerend letsel van hoofd, nek/hals, thorax of abdomen zonder neurologische uitval. Het zou ook de behandeling vertragen.",
+          "pagina": "protocollen/076-traumatisch-letsel-wervelkolom"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Stel dat het mes nog in de borst had gezeten. Wat doe je?",
+          "opties": [
+            { "tekst": "Laten zitten en vastzetten", "juist": true },
+            { "tekst": "Voorzichtig verwijderen en de wond afdrukken", "juist": false },
+            { "tekst": "Verwijderen als het de transfer hindert", "juist": false },
+            { "tekst": "Inkorten en laten zitten", "juist": false }
+          ],
+          "uitleg": "Penetrerend letsel: laat het vreemde voorwerp in situ en zet het vast.",
+          "pagina": "protocollen/059-penetrerend-letsel"
+        },
+        {
+          "soort": "ziekenhuis",
+          "vraag": "Naar welk ziekenhuis ga je?",
+          "opties": [
+            { "tekst": "Traumacentrum (level 1)", "juist": true },
+            { "tekst": "Dichtstbijzijnde ziekenhuis, dat is sneller", "juist": false, "feedback": "Alleen als stabilisatie dichterbij noodzakelijk is." },
+            { "tekst": "Regionaal ziekenhuis level 2", "juist": false },
+            { "tekst": "Ziekenhuis met thoraxchirurgie, maakt niet uit welk level", "juist": false }
+          ],
+          "uitleg": "Penetrerend letsel van hoofd, thorax of abdomen is een indicatie voor level 1.",
+          "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
+        }
+      ],
+      "nabespreking": "Veiligheid, dan B en C. Een steekwond in de borst vraagt om korte tijd ter plaatse en een level 1-centrum. Combineer altijd hypovolemische en obstructieve shock in je denken.",
+      "controleren": ["De verrichting thoracocentese staat in de LPA-export als 'niet actueel, wordt herzien'. Check wat jouw RAV nu hanteert."],
+      "bron": "LPA 11: Obstructieve shock, Penetrerend letsel, Traumatisch letsel wervelkolom, Keuze ziekenhuis trauma"
+    },
+    {
+      "id": "opiaat-portiek",
+      "titel": "Bewusteloze man in een portiek",
+      "thema": "omgeving",
+      "niveau": "basis",
+      "protocollen": ["protocollen/041-intoxicatie", "medicatie/021-naloxon"],
+      "melding": { "urgentie": "A1", "tekst": "Man, ongeveer 30 jaar, ligt bewusteloos in een portiek in het centrum. Een voorbijganger ziet een spuit naast hem liggen." },
+      "pat": {
+        "hypothesen": [
+          { "tekst": "Opiaatintoxicatie", "past": true },
+          { "tekst": "Hypoglykemie", "past": true },
+          { "tekst": "Hoofdletsel", "past": true },
+          { "tekst": "Andere intoxicatie (alcohol, GHB, medicatie)", "past": true },
+          { "tekst": "Paniekaanval", "past": false }
+        ],
+        "verwacht": ["A", "B", "D"],
+        "materiaal": { "kern": ["tas", "o2", "monitor", "afzuig"], "nuttig": ["brancard"] },
+        "extra": { "kern": [], "nuttig": ["politie"] },
+        "uitleg": "Bewusteloos met een spuit erbij: verwacht een opiaatintoxicatie met ademdepressie, dus A- en B-problemen. Neem afzuiging mee. Let op naaldaccidenten."
+      },
+      "terPlaatse": "Een magere man ligt op zijn rug, grauw, met blauwe lippen. Hij snurkt zacht.",
+      "abcde": {
+        "A": "Snurkende ademhaling, tong zakt naar achteren.",
+        "B": "AF 5/min, oppervlakkig. SpO2 82%, cyanotisch.",
+        "C": "Pols 58/min, RR 105/65.",
+        "D": "Reageert alleen op pijn (P), EMV 7 (E2M4V1).",
+        "E": "Injectieplaatsen in beide elleboogplooien. Temperatuur voelt koud."
+      },
+      "afwijkend": ["A", "B", "D"],
+      "onderzoek": {
+        "pupil": { "uitkomst": "Speldenknoppupillen beiderzijds.", "belang": "kern" },
+        "glucose": { "uitkomst": "5,4 mmol/l.", "belang": "kern" },
+        "secundair": { "uitkomst": "Verse en oude injectieplaatsen. Geen hoofdletsel.", "belang": "kern" },
+        "temp": { "uitkomst": "35,6 °C.", "belang": "nuttig" },
+        "etco2": { "uitkomst": "EtCO2 7,8 kPa (hypoventilatie).", "belang": "nuttig" }
+      },
+      "vragen": [
+        {
+          "soort": "beleid",
+          "vraag": "Wat is je eerste prioriteit?",
+          "opties": [
+            { "tekst": "Ademweg vrijmaken en beademen met masker-ballon en zuurstof", "juist": true },
+            { "tekst": "Direct naloxon geven", "juist": false, "feedback": "Naloxon werkt pas na enige tijd. Zorg eerst voor oxygenatie en ventilatie." },
+            { "tekst": "Eerst de glucose bepalen", "juist": false, "feedback": "Belangrijk, maar A en B gaan voor D." },
+            { "tekst": "Stabiele zijligging en afwachten", "juist": false }
+          ],
+          "uitleg": "ABCDE: A en B zijn bedreigd. Maak de ademweg vrij en beadem. Naloxon is het middel om de ademhaling te herstellen, maar beademen gaat voor.",
+          "pagina": "protocollen/003-abcde-breathing-ademhaling"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Welke dosering naloxon geef je?",
+          "opties": [
+            { "tekst": "0,1 mg intranasaal/i.v., iedere 2 - 4 minuten herhalen op geleide van effect tot maximaal 0,4 mg", "juist": true },
+            { "tekst": "0,4 mg i.v. in één keer", "juist": false, "feedback": "Titreren in stappen van 0,1 mg voorkomt een acuut onttrekkingssyndroom." },
+            { "tekst": "2 mg i.m.", "juist": false },
+            { "tekst": "0,01 mg/kg", "juist": false, "feedback": "Dat is de kinderdosering (maximaal 0,1 mg per dosis)." }
+          ],
+          "uitleg": "Zuivere opiaten/intoxicatie met ernstige ademdepressie: naloxon volwassene 0,1 mg intranasaal/i.v., herhaal iedere 2 - 4 minuten op geleide van effect tot maximaal 0,4 mg.",
+          "pagina": "protocollen/041-intoxicatie"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Waarom geef je naloxon alleen bij een bedreigde A/B en titreer je voorzichtig?",
+          "opties": [
+            { "tekst": "Naloxon werkt korter dan de meeste opiaten (de ademdepressie kan terugkomen) en kan een acuut onttrekkingssyndroom geven", "juist": true },
+            { "tekst": "Naloxon is erg duur", "juist": false },
+            { "tekst": "Naloxon heeft veel contra-indicaties", "juist": false, "feedback": "Naloxon heeft volgens het LPA geen contra-indicaties." },
+            { "tekst": "Naloxon werkt alleen intranasaal goed", "juist": false }
+          ],
+          "uitleg": "Naloxon heeft een kortere halfwaardetijd dan opioïden in het algemeen. Bij verslaafden is er kans op een acuut ontwenningssyndroom (onrust, agressie, braken).",
+          "pagina": "medicatie/021-naloxon"
+        },
+        {
+          "soort": "beleid",
+          "situatie": "Na 0,3 mg naloxon ademt hij goed en is hij wakker. Hij wil weg.",
+          "vraag": "Wat doe je?",
+          "opties": [
+            { "tekst": "Uitleggen dat de naloxon korter werkt dan de heroïne, wilsbekwaamheid beoordelen en proberen hem mee te nemen", "juist": true },
+            { "tekst": "Laten gaan, hij is wakker en ademt goed", "juist": false, "feedback": "De ademdepressie kan binnen een uur terugkomen." },
+            { "tekst": "Midazolam geven zodat hij meegaat", "juist": false },
+            { "tekst": "Nog 0,4 mg naloxon geven voor de zekerheid", "juist": false }
+          ],
+          "uitleg": "Weigering van zorg vraagt om een beoordeling van de wilsbekwaamheid en goede voorlichting over het risico. Leg alles vast. Zie ook Toestemming zorg.",
+          "pagina": "protocollen/073-toestemming-zorg"
+        }
+      ],
+      "nabespreking": "Ventileren gaat voor naloxon. Titreer de naloxon zodat hij weer ademt, niet zodat hij helemaal wakker is. Denk aan je eigen veiligheid: naalden en een plotseling onrustige patiënt.",
+      "bron": "LPA 11: Intoxicatie, medicatie naloxon, Toestemming zorg"
+    },
+    {
+      "id": "hypothermie-tuin",
+      "titel": "Gevonden in de tuin",
+      "thema": "omgeving",
+      "niveau": "gevorderd",
+      "protocollen": ["protocollen/037-hypothermie", "protocollen/029-extremiteitenletsel"],
+      "melding": { "urgentie": "A1", "tekst": "Vrouw, 84 jaar, met dementie. Haar zoon vond haar vanochtend om 07:00 uur in de tuin, in nachtjapon. Het heeft vannacht gevroren. Ze is suf." },
+      "pat": {
+        "hypothesen": [
+          { "tekst": "Hypothermie", "past": true },
+          { "tekst": "Val met heupfractuur", "past": true },
+          { "tekst": "Beroerte", "past": true },
+          { "tekst": "Hypoglykemie", "past": true },
+          { "tekst": "Paniekaanval", "past": false }
+        ],
+        "verwacht": ["C", "D", "E"],
+        "materiaal": { "kern": ["tas", "o2", "monitor", "isolatie", "brancard"], "nuttig": ["schep", "vacuum"] },
+        "extra": { "kern": [] },
+        "uitleg": "Een nacht buiten bij vorst: hypothermie. Maar waarom lag ze daar? Denk aan een val met heupfractuur, een beroerte of een hypo. Neem isolatiemateriaal mee en een schepbrancard of vacuümmatras voor als ze niet kan staan."
+      },
+      "terPlaatse": "Een kleine vrouw ligt op het gras naast het terras, nachtjapon nat van de dauw. Ze mompelt.",
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 12/min, SpO2 niet goed meetbaar (koude vingers), op het oor 94%.",
+        "C": "Pols 48/min, regulair. RR 100/60. Bleek, koud.",
+        "D": "Reageert op aanspreken (V), suf, EMV 12 (E3M6V3).",
+        "E": "Natte kleding, ijskoude huid. Rechterbeen verkort en naar buiten gedraaid."
+      },
+      "afwijkend": ["C", "D", "E"],
+      "onderzoek": {
+        "temp": { "uitkomst": "Rectaal 31,2 °C.", "belang": "kern" },
+        "glucose": { "uitkomst": "4,6 mmol/l.", "belang": "kern" },
+        "extremiteit": { "uitkomst": "Rechterbeen verkort en geëxoroteerd, pijn bij bewegen: verdenking heupfractuur. PMS intact.", "belang": "kern" },
+        "ecg12": { "uitkomst": "Sinusbradycardie 48/min met Osborn-golven (J-golven).", "belang": "nuttig" },
+        "fast": { "uitkomst": "Geen asymmetrie in gelaat of armen.", "belang": "nuttig" },
+        "sample": { "uitkomst": "Dementie, hypertensie. Gebruikt donepezil en metoprolol.", "belang": "nuttig" }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Wat is je eerste maatregel tegen de hypothermie?",
+          "opties": [
+            { "tekst": "Verdere afkoeling voorkomen: natte kleding verwijderen, naar de warme ambulance, isolatiepakket", "juist": true },
+            { "tekst": "Opwarmen met verwarmde infuusvloeistof", "juist": false, "feedback": "Een hemodynamisch stabiele hypotherme patiënt krijgt geen warme infusievloeistof als behandeling: dat warmt niet op." },
+            { "tekst": "Warme, zoete drank laten drinken", "juist": false, "feedback": "Ze is suf: verslikkingsgevaar. Warme drank alleen als de patiënt veilig kan drinken." },
+            { "tekst": "Actief wrijven over armen en benen", "juist": false }
+          ],
+          "uitleg": "Temperatuur < 35 °C: voorkom verdere afkoeling, verwijder natte kleding, verwarm (warme omgeving/kleding), gebruik het isolatiepakket.",
+          "pagina": "protocollen/037-hypothermie"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Ze heeft veel pijn aan de heup. Mag je bij 31,2 °C pijnmedicatie geven?",
+          "opties": [
+            { "tekst": "Ja, maar verdubbel de medicatie-intervallen (30 - 35 °C)", "juist": true },
+            { "tekst": "Nee, onder 35 °C geen medicatie", "juist": false, "feedback": "Geen medicatie geldt bij < 30 °C." },
+            { "tekst": "Ja, in de normale dosering en intervallen", "juist": false },
+            { "tekst": "Ja, maar alleen de halve dosis", "juist": false }
+          ],
+          "uitleg": "Dien geen medicatie toe bij een temperatuur < 30 °C. Verdubbel alle medicatie-intervallen bij 30 - 35 °C, om overdosering te voorkomen.",
+          "pagina": "protocollen/037-hypothermie"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Wanneer overweeg je overleg met een ECLS-centrum?",
+          "opties": [
+            { "tekst": "Bij verminderd bewustzijn met cardiale instabiliteit, hypotensie, ventriculaire aritmieën of temperatuur < 28 °C", "juist": true },
+            { "tekst": "Bij elke temperatuur onder 32 °C", "juist": false },
+            { "tekst": "Alleen bij een circulatiestilstand", "juist": false },
+            { "tekst": "Bij rillen dat niet stopt", "juist": false }
+          ],
+          "uitleg": "Uit de toelichting: overweeg overleg met een Extra Corporeal Life Support (ECLS)-centrum bij verminderd bewustzijn met cardiale instabiliteit, hypotensie, ventriculaire aritmieën of lichaamstemperatuur < 28 °C.",
+          "pagina": "protocollen/037-hypothermie"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Welke temperatuurmeting is in de ambulancezorg het meest accuraat?",
+          "opties": [
+            { "tekst": "Rectaal", "juist": true },
+            { "tekst": "Tympanaal (oor)", "juist": false },
+            { "tekst": "Temporaal (voorhoofd)", "juist": false },
+            { "tekst": "Axillair", "juist": false }
+          ],
+          "uitleg": "Binnen de ambulancezorg is rectale temperatuurmeting het meest accuraat.",
+          "pagina": "protocollen/037-hypothermie"
+        }
+      ],
+      "nabespreking": "Hypothermie is hier het gevolg, niet de oorzaak. Zoek de reden waarom ze buiten lag (heupfractuur). Beweeg haar voorzichtig en horizontaal, en voorkom verdere afkoeling.",
+      "bron": "LPA 11: Hypothermie, Extremiteitenletsel"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+import cardio from "../../content/inzetten/cardio-respiratoir.json";
+import intern from "../../content/inzetten/intern-neuro.json";
+import trauma from "../../content/inzetten/trauma-omgeving.json";
+import kind from "../../content/inzetten/kind-obstetrie.json";
+
+export type Letter = "A" | "B" | "C" | "D" | "E";
+export const LETTERS: Letter[] = ["A", "B", "C", "D", "E"];
+export const LETTER_NAAM: Record<Letter, string> = {
+  A: "Airway",
+  B: "Breathing",
+  C: "Circulation",
+  D: "Disability",
+  E: "Exposure",
+};
+
+export type Optie = { tekst: string; juist: boolean; feedback?: string };
+
+export type InzetVraag = {
+  soort: "diagnose" | "behandeling" | "kennis" | "ziekenhuis" | "beleid";
+  vraag: string;
+  /** extra situatie-informatie vóór de vraag (optioneel) */
+  situatie?: string;
+  opties: Optie[];
+  uitleg: string;
+  /** naslagpagina waar deze vraag bij hoort; telt mee in de LPA-beheersing */
+  pagina: string;
+};
+
+export type Inzet = {
+  id: string;
+  titel: string;
+  thema: string;
+  niveau: "basis" | "gevorderd";
+  protocollen: string[];
+  melding: { urgentie: "A0" | "A1" | "A2" | "B"; tekst: string };
+  pat: {
+    hypothesen: { tekst: string; past: boolean }[];
+    /** letters waar je op basis van de melding afwijkingen kunt verwachten */
+    verwacht: Letter[];
+    materiaal: { kern: string[]; nuttig?: string[]; afgeraden?: Record<string, string> };
+    extra: { kern: string[]; nuttig?: string[] };
+    uitleg: string;
+  };
+  terPlaatse: string;
+  abcde: Record<Letter, string>;
+  afwijkend: Letter[];
+  onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig" }>;
+  vragen: InzetVraag[];
+  nabespreking: string;
+  /** punten die Yori nog moet controleren (onzeker of regionaal) */
+  controleren?: string[];
+  bron: string;
+};
+
+export const MATERIAAL: { id: string; label: string; emoji: string; standaard?: boolean }[] = [
+  { id: "tas", label: "Ambulancetas (infuus, medicatie)", emoji: "🎒", standaard: true },
+  { id: "o2", label: "Zuurstof (draagbaar)", emoji: "🫁", standaard: true },
+  { id: "monitor", label: "Monitor / defibrillator", emoji: "📈", standaard: true },
+  { id: "afzuig", label: "Afzuigunit", emoji: "🌀" },
+  { id: "vernevel", label: "Vernevelset", emoji: "💨" },
+  { id: "cpap", label: "CPAP", emoji: "😷" },
+  { id: "kind", label: "Kindertas / pediatrische set", emoji: "🧸" },
+  { id: "verlos", label: "Verlostas", emoji: "👶" },
+  { id: "trauma", label: "Traumatas (drukverband, tourniquet)", emoji: "🩹" },
+  { id: "bekken", label: "Bekkenband", emoji: "🦴" },
+  { id: "spalken", label: "Vacuümspalken", emoji: "🦵" },
+  { id: "schep", label: "Schepbrancard", emoji: "🥄" },
+  { id: "vacuum", label: "Vacuümmatras", emoji: "🛏️" },
+  { id: "brancard", label: "Brancard", emoji: "🛒" },
+  { id: "trapstoel", label: "Trapstoel", emoji: "🪜" },
+  { id: "isolatie", label: "Isolatiepakket / extra dekens", emoji: "🧣" },
+];
+export const MATERIAAL_LABEL = Object.fromEntries(MATERIAAL.map((m) => [m.id, m.label]));
+
+export const EXTRA: { id: string; label: string; emoji: string }[] = [
+  { id: "mmt", label: "MMT", emoji: "🚁" },
+  { id: "politie", label: "Politie", emoji: "🚓" },
+  { id: "brandweer", label: "Brandweer", emoji: "🚒" },
+  { id: "tweede", label: "Tweede ambulance", emoji: "🚑" },
+];
+export const EXTRA_LABEL = Object.fromEntries(EXTRA.map((m) => [m.id, m.label]));
+
+export const ONDERZOEK: { id: string; label: string; min: number }[] = [
+  { id: "sample", label: "SAMPLE-anamnese / medicatie", min: 2 },
+  { id: "ausc", label: "Ausculteren longen", min: 1 },
+  { id: "ecg12", label: "12-afleidingen-ECG", min: 3 },
+  { id: "glucose", label: "Bloedglucose", min: 1 },
+  { id: "temp", label: "Temperatuur", min: 1 },
+  { id: "pupil", label: "Pupillen", min: 1 },
+  { id: "fast", label: "FAST-test / neurologisch onderzoek", min: 2 },
+  { id: "meningeaal", label: "Meningeale prikkeling / petechiën", min: 1 },
+  { id: "buik", label: "Buik palperen", min: 1 },
+  { id: "extremiteit", label: "Extremiteitenonderzoek (PMS)", min: 2 },
+  { id: "wervel", label: "Wervelkolom beoordelen", min: 1 },
+  { id: "secundair", label: "Secondary survey (head-to-toe)", min: 4 },
+  { id: "pijn", label: "Pijnscore (NRS) en OPQRST", min: 1 },
+  { id: "etco2", label: "Capnografie (EtCO2)", min: 1 },
+];
+export const ONDERZOEK_LABEL = Object.fromEntries(ONDERZOEK.map((m) => [m.id, m.label]));
+
+type Bestand = { inzetten: Inzet[] };
+export const INZETTEN: Inzet[] = [cardio, intern, trauma, kind].flatMap((b) => (b as unknown as Bestand).inzetten);
+
+export const inzetKey = (id: string) => `inzet:${id}`;
+
+/** 0..1, met een minimum van 0 */
+const clamp = (x: number) => Math.max(0, Math.min(1, x));
+
+export type PatKeuze = { hypothesen: number[]; verwacht: Letter[]; materiaal: string[]; extra: string[] };
+
+export function scorePat(inzet: Inzet, k: PatKeuze) {
+  const pastIdx = inzet.pat.hypothesen.map((h, i) => (h.past ? i : -1)).filter((i) => i >= 0);
+  const hypGoed = k.hypothesen.filter((i) => inzet.pat.hypothesen[i]?.past).length;
+  const hypFout = k.hypothesen.length - hypGoed;
+  const hyp = clamp(hypGoed / Math.max(1, pastIdx.length) - 0.15 * hypFout);
+
+  const abcde = LETTERS.filter((l) => k.verwacht.includes(l) === inzet.afwijkend.includes(l)).length / 5;
+
+  const m = inzet.pat.materiaal;
+  const vergeten = m.kern.filter((x) => !k.materiaal.includes(x));
+  const afgeraden = k.materiaal.filter((x) => m.afgeraden?.[x]);
+  const overbodigMat = k.materiaal.filter((x) => !m.kern.includes(x) && !(m.nuttig ?? []).includes(x) && !m.afgeraden?.[x] && !MATERIAAL.find((y) => y.id === x)?.standaard);
+  const mat = clamp((m.kern.length - vergeten.length) / Math.max(1, m.kern.length) - 0.15 * afgeraden.length - 0.05 * overbodigMat.length);
+
+  const e = inzet.pat.extra;
+  const extraGemist = e.kern.filter((x) => !k.extra.includes(x));
+  const extraOverbodig = k.extra.filter((x) => !e.kern.includes(x) && !(e.nuttig ?? []).includes(x));
+  const extra = clamp(1 - (e.kern.length ? extraGemist.length / e.kern.length : 0) - 0.25 * extraOverbodig.length);
+
+  return {
+    hyp,
+    abcde,
+    mat,
+    extra,
+    totaal: (hyp + abcde + mat + extra) / 4,
+    vergeten,
+    afgeraden,
+    overbodigMat,
+    extraGemist,
+    extraOverbodig,
+  };
+}
+
+export function scoreOnderzoek(inzet: Inzet, gekozen: string[]) {
+  const kern = Object.entries(inzet.onderzoek).filter(([, v]) => v.belang === "kern").map(([id]) => id);
+  const gemist = kern.filter((id) => !gekozen.includes(id));
+  const overbodig = gekozen.filter((id) => !inzet.onderzoek[id]);
+  const minuten = gekozen.reduce((s, id) => s + (ONDERZOEK.find((o) => o.id === id)?.min ?? 1), 0);
+  return { score: clamp((kern.length - gemist.length) / Math.max(1, kern.length) - 0.1 * overbodig.length), gemist, overbodig, minuten };
+}
+
+export function totaalScore(pat: number, onderzoek: number, vragen: number) {
+  return Math.round((0.25 * pat + 0.2 * onderzoek + 0.55 * vragen) * 100);
+}

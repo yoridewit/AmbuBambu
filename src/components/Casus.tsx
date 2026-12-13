@@ -11,9 +11,9 @@ export function CasusLijst({ casussen }: { casussen: Kort[] }) {
   const { progress } = useProgress();
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-extrabold">🚑 Casussen</h1>
+      <h2 className="text-xl font-extrabold">🚑 Korte casussen</h2>
       <p className="text-sm text-slate-600">
-        Een melding komt binnen. Je loopt stap voor stap door de casus: beoordelen, werkdiagnose, behandeling en overdracht. Elke keuze krijgt feedback met de
+        De oudere, lineaire casussen. Een melding komt binnen en je loopt stap voor stap door de casus: beoordelen, werkdiagnose, behandeling en overdracht. Elke keuze krijgt feedback met de
         redenering uit het protocol.
       </p>
       <div className="grid gap-3 sm:grid-cols-2">
