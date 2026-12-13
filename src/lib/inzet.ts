@@ -53,21 +53,22 @@ export type Inzet = {
 };
 
 export const MATERIAAL: { id: string; label: string; emoji: string; standaard?: boolean }[] = [
-  { id: "tas", label: "Ambulancetas (infuus, medicatie)", emoji: "🎒", standaard: true },
-  { id: "o2", label: "Zuurstof (draagbaar)", emoji: "🫁", standaard: true },
+  { id: "tas", label: "Spoedkoffer (medicatie, infuus, tubes, glucose)", emoji: "🧰", standaard: true },
   { id: "monitor", label: "Monitor / defibrillator", emoji: "📈", standaard: true },
-  { id: "afzuig", label: "Afzuigunit", emoji: "🌀" },
+  { id: "o2", label: "Zuurstof (draagbaar)", emoji: "🫁" },
+  { id: "afzuig", label: "Uitzuigunit", emoji: "🌀" },
   { id: "vernevel", label: "Vernevelset", emoji: "💨" },
   { id: "cpap", label: "CPAP", emoji: "😷" },
-  { id: "kind", label: "Kindertas / pediatrische set", emoji: "🧸" },
+  { id: "perfusor", label: "Perfusorpomp", emoji: "💉" },
+  { id: "troponine", label: "Troponine-POCT", emoji: "🧪" },
+  { id: "kind", label: "Kinderkoffer", emoji: "🧸" },
   { id: "verlos", label: "Verlostas", emoji: "👶" },
-  { id: "trauma", label: "Traumatas (drukverband, tourniquet)", emoji: "🩹" },
+  { id: "trauma", label: "Verbandkoffer (drukverband, brandwonden, zwachtels)", emoji: "🩹" },
   { id: "bekken", label: "Bekkenband", emoji: "🦴" },
   { id: "spalken", label: "Vacuümspalken", emoji: "🦵" },
   { id: "schep", label: "Schepbrancard", emoji: "🥄" },
   { id: "vacuum", label: "Vacuümmatras", emoji: "🛏️" },
   { id: "brancard", label: "Brancard", emoji: "🛒" },
-  { id: "trapstoel", label: "Trapstoel", emoji: "🪜" },
   { id: "isolatie", label: "Isolatiepakket / extra dekens", emoji: "🧣" },
 ];
 export const MATERIAAL_LABEL = Object.fromEntries(MATERIAAL.map((m) => [m.id, m.label]));

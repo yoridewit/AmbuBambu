@@ -265,7 +265,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               ))}
             </div>
           </Blok>
-          <Blok titel="3. Wat neem je mee naar de patiënt?" sub="De standaardset staat al aan. Voeg toe wat je gericht nodig denkt te hebben.">
+          <Blok titel="3. Wat neem je mee naar de patiënt?" sub="Spoedkoffer en monitor staan al aan. Voeg toe wat je gericht nodig denkt te hebben (ook zuurstof, uitzuigunit en perfusorpomp neem je los mee).">
             <div className="flex flex-wrap gap-2">
               {MATERIAAL.map((m) => (
                 <Chip key={m.id} aan={mat.includes(m.id)} onClick={() => setMat(toggle(mat, m.id))}>

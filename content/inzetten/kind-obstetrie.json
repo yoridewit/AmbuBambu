@@ -5,20 +5,56 @@
       "titel": "Peuter met koorts schokt",
       "thema": "kind",
       "niveau": "basis",
-      "protocollen": ["protocollen/022-convulsie", "ziektescripts/009-koortsconvulsie"],
-      "melding": { "urgentie": "A1", "tekst": "Meisje, 18 maanden, ongeveer 12 kg. Had koorts en begon ineens te schokken. Moeder is in paniek. Volgens moeder duurde het schokken 'een paar minuten'." },
+      "protocollen": [
+        "protocollen/022-convulsie",
+        "ziektescripts/009-koortsconvulsie"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Meisje, 18 maanden, ongeveer 12 kg. Had koorts en begon ineens te schokken. Moeder is in paniek. Volgens moeder duurde het schokken 'een paar minuten'."
+      },
       "pat": {
         "hypothesen": [
-          { "tekst": "Koortsconvulsie", "past": true },
-          { "tekst": "Meningitis / sepsis", "past": true },
-          { "tekst": "Hypoglykemie", "past": true },
-          { "tekst": "Intoxicatie", "past": false },
-          { "tekst": "Corpus alienum", "past": false }
+          {
+            "tekst": "Koortsconvulsie",
+            "past": true
+          },
+          {
+            "tekst": "Meningitis / sepsis",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Intoxicatie",
+            "past": false
+          },
+          {
+            "tekst": "Corpus alienum",
+            "past": false
+          }
         ],
-        "verwacht": ["D", "E"],
-        "materiaal": { "kern": ["tas", "o2", "monitor", "kind"], "nuttig": ["afzuig"] },
-        "extra": { "kern": [] },
-        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem de kindertas mee (kleine maskers, intranasale verstuiver)."
+        "verwacht": [
+          "D",
+          "E"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "monitor",
+            "kind"
+          ],
+          "nuttig": [
+            "o2",
+            "afzuig"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem de kinderkoffer mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert."
       },
       "terPlaatse": "Het meisje ligt slap in de armen van haar moeder, ogen dicht. Ze schokt niet meer.",
       "abcde": {
@@ -28,23 +64,54 @@
         "D": "Reageert op pijn (P), postictaal. Wordt na 10 minuten geleidelijk wakkerder.",
         "E": "Voelt heet. Geen huidafwijkingen gezien."
       },
-      "afwijkend": ["D", "E"],
+      "afwijkend": [
+        "D",
+        "E"
+      ],
       "onderzoek": {
-        "temp": { "uitkomst": "39,4 °C.", "belang": "kern" },
-        "meningeaal": { "uitkomst": "Geen nekstijfheid, fontanel niet bomberend, geen petechiën (glastest negatief).", "belang": "kern" },
-        "sample": { "uitkomst": "Eerste keer. Gegeneraliseerd schokken, ongeveer 2 minuten, geen focale verschijnselen. Gezond, sinds gisteren verkouden. Geen neurologische voorgeschiedenis.", "belang": "kern" },
-        "glucose": { "uitkomst": "5,6 mmol/l.", "belang": "nuttig" },
-        "pupil": { "uitkomst": "Isocoor, reageren.", "belang": "nuttig" }
+        "temp": {
+          "uitkomst": "39,4 °C.",
+          "belang": "kern"
+        },
+        "meningeaal": {
+          "uitkomst": "Geen nekstijfheid, fontanel niet bomberend, geen petechiën (glastest negatief).",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Eerste keer. Gegeneraliseerd schokken, ongeveer 2 minuten, geen focale verschijnselen. Gezond, sinds gisteren verkouden. Geen neurologische voorgeschiedenis.",
+          "belang": "kern"
+        },
+        "glucose": {
+          "uitkomst": "5,6 mmol/l.",
+          "belang": "nuttig"
+        },
+        "pupil": {
+          "uitkomst": "Isocoor, reageren.",
+          "belang": "nuttig"
+        }
       },
       "vragen": [
         {
           "soort": "beleid",
           "vraag": "Het schokken is gestopt bij aankomst. Ga je couperen?",
           "opties": [
-            { "tekst": "Nee, couperen doe je bij een (persisterende) convulsie", "juist": true },
-            { "tekst": "Ja, midazolam 0,2 mg/kg intranasaal ter voorkoming van een nieuwe aanval", "juist": false, "feedback": "Midazolam is voor een convulsie die (nog) bezig is, niet als profylaxe." },
-            { "tekst": "Ja, paracetamol rectaal om de koorts te verlagen", "juist": false },
-            { "tekst": "Ja, midazolam 0,1 mg/kg i.v.", "juist": false }
+            {
+              "tekst": "Nee, couperen doe je bij een (persisterende) convulsie",
+              "juist": true
+            },
+            {
+              "tekst": "Ja, midazolam 0,2 mg/kg intranasaal ter voorkoming van een nieuwe aanval",
+              "juist": false,
+              "feedback": "Midazolam is voor een convulsie die (nog) bezig is, niet als profylaxe."
+            },
+            {
+              "tekst": "Ja, paracetamol rectaal om de koorts te verlagen",
+              "juist": false
+            },
+            {
+              "tekst": "Ja, midazolam 0,1 mg/kg i.v.",
+              "juist": false
+            }
           ],
           "uitleg": "Couperen gebeurt bij een (persisterende) convulsie langer dan 5 minuten. Een gestopte aanval coupeer je niet.",
           "pagina": "protocollen/022-convulsie"
@@ -53,10 +120,24 @@
           "soort": "kennis",
           "vraag": "Stel dat ze nog wel schokt en er is geen i.v.-toegang. Hoeveel midazolam intranasaal geef je bij 12 kg?",
           "opties": [
-            { "tekst": "2,5 mg = 0,5 ml (5 mg/ml)", "juist": true },
-            { "tekst": "1,2 mg = 0,24 ml", "juist": false, "feedback": "Dat is 0,1 mg/kg, de i.v.-dosering." },
-            { "tekst": "5 mg = 1 ml", "juist": false },
-            { "tekst": "10 mg = 2 ml", "juist": false, "feedback": "Dat is de volwassen dosering." }
+            {
+              "tekst": "2,5 mg = 0,5 ml (5 mg/ml)",
+              "juist": true
+            },
+            {
+              "tekst": "1,2 mg = 0,24 ml",
+              "juist": false,
+              "feedback": "Dat is 0,1 mg/kg, de i.v.-dosering."
+            },
+            {
+              "tekst": "5 mg = 1 ml",
+              "juist": false
+            },
+            {
+              "tekst": "10 mg = 2 ml",
+              "juist": false,
+              "feedback": "Dat is de volwassen dosering."
+            }
           ],
           "uitleg": "Kind intranasaal of i.m.: 0,2 mg/kg. De tabel geeft voor 10 - 12,5 kg: 2,5 mg = 0,5 ml. Maximaal 1 ml per neusgat.",
           "pagina": "protocollen/022-convulsie"
@@ -65,10 +146,24 @@
           "soort": "kennis",
           "vraag": "Welk kenmerk maakt een koortsconvulsie atypisch?",
           "opties": [
-            { "tekst": "Duur langer dan 15 minuten", "juist": true },
-            { "tekst": "Koorts boven 39 °C", "juist": false },
-            { "tekst": "Leeftijd 18 maanden", "juist": false, "feedback": "Atypisch is bij kinderen < 6 maanden of ≥ 6 jaar." },
-            { "tekst": "Gegeneraliseerd schokken", "juist": false, "feedback": "Juist focale aspecten maken het atypisch." }
+            {
+              "tekst": "Duur langer dan 15 minuten",
+              "juist": true
+            },
+            {
+              "tekst": "Koorts boven 39 °C",
+              "juist": false
+            },
+            {
+              "tekst": "Leeftijd 18 maanden",
+              "juist": false,
+              "feedback": "Atypisch is bij kinderen < 6 maanden of ≥ 6 jaar."
+            },
+            {
+              "tekst": "Gegeneraliseerd schokken",
+              "juist": false,
+              "feedback": "Juist focale aspecten maken het atypisch."
+            }
           ],
           "uitleg": "Atypische koortsconvulsie: focale aspecten, recidief in dezelfde koortsperiode, geen volledig herstel < 60 minuten, kind < 6 maanden of ≥ 6 jaar, duur > 15 minuten, neurologische aandoening in de voorgeschiedenis, postictale neurologische uitval.",
           "pagina": "protocollen/022-convulsie"
@@ -78,17 +173,31 @@
           "situatie": "Na 25 minuten is ze volledig hersteld, speelt en drinkt. Geen tekenen van meningitis.",
           "vraag": "Wat is het beleid volgens het protocol?",
           "opties": [
-            { "tekst": "Geen atypische koortsconvulsie en geen meningitis: 'transfer' (geen ziekenhuis nodig), met goede uitleg en vangnet", "juist": true },
-            { "tekst": "Altijd naar het ziekenhuis bij een eerste koortsconvulsie", "juist": false },
-            { "tekst": "Transfer ziekenhuis omdat de koorts boven 39 °C is", "juist": false },
-            { "tekst": "Midazolam meegeven aan de ouders", "juist": false }
+            {
+              "tekst": "Geen atypische koortsconvulsie en geen meningitis: 'transfer' (geen ziekenhuis nodig), met goede uitleg en vangnet",
+              "juist": true
+            },
+            {
+              "tekst": "Altijd naar het ziekenhuis bij een eerste koortsconvulsie",
+              "juist": false
+            },
+            {
+              "tekst": "Transfer ziekenhuis omdat de koorts boven 39 °C is",
+              "juist": false
+            },
+            {
+              "tekst": "Midazolam meegeven aan de ouders",
+              "juist": false
+            }
           ],
           "uitleg": "Atypische koortsconvulsie of tekenen van meningitis: transfer ziekenhuis. Geen atypische koortsconvulsie en geen meningitis: transfer.",
           "pagina": "protocollen/022-convulsie"
         }
       ],
       "nabespreking": "Bij een koortsconvulsie zijn je belangrijkste taken: meningitis uitsluiten, atypische kenmerken nagaan en de ouders goed informeren. Een kind dat niet volledig herstelt, of met petechiën, gaat naar het ziekenhuis.",
-      "controleren": ["'Transfer' zonder ziekenhuis: of je in jouw regio overlegt met de huisarts(enpost), staat niet in het LPA."],
+      "controleren": [
+        "'Transfer' zonder ziekenhuis: of je in jouw regio overlegt met de huisarts(enpost), staat niet in het LPA."
+      ],
       "bron": "LPA 11: Convulsie, ziektescript koortsconvulsie"
     },
     {
@@ -96,19 +205,54 @@
       "titel": "Blafhoest midden in de nacht",
       "thema": "kind",
       "niveau": "basis",
-      "protocollen": ["protocollen/047-laryngitis-subglottica", "protocollen/026-epiglottitis"],
-      "melding": { "urgentie": "A1", "tekst": "Jongen, 2 jaar. Werd 's nachts wakker met een blaffende hoest en piept bij het inademen. Ouders zijn erg ongerust." },
+      "protocollen": [
+        "protocollen/047-laryngitis-subglottica",
+        "protocollen/026-epiglottitis"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Jongen, 2 jaar. Werd 's nachts wakker met een blaffende hoest en piept bij het inademen. Ouders zijn erg ongerust."
+      },
       "pat": {
         "hypothesen": [
-          { "tekst": "Laryngitis subglottica (pseudokroep)", "past": true },
-          { "tekst": "Epiglottitis", "past": true },
-          { "tekst": "Corpus alienum", "past": true },
-          { "tekst": "Astma", "past": false },
-          { "tekst": "Anafylaxie", "past": false }
+          {
+            "tekst": "Laryngitis subglottica (pseudokroep)",
+            "past": true
+          },
+          {
+            "tekst": "Epiglottitis",
+            "past": true
+          },
+          {
+            "tekst": "Corpus alienum",
+            "past": true
+          },
+          {
+            "tekst": "Astma",
+            "past": false
+          },
+          {
+            "tekst": "Anafylaxie",
+            "past": false
+          }
         ],
-        "verwacht": ["A", "B"],
-        "materiaal": { "kern": ["tas", "o2", "monitor", "kind", "vernevel"], "nuttig": [] },
-        "extra": { "kern": [] },
+        "verwacht": [
+          "A",
+          "B"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "o2",
+            "monitor",
+            "kind",
+            "vernevel"
+          ],
+          "nuttig": []
+        },
+        "extra": {
+          "kern": []
+        },
         "uitleg": "Blafhoest met inspiratoir piepen ('s nachts, peuter) is klassiek voor laryngitis subglottica. Neem de vernevelset mee (adrenaline en budesonide). Epiglottitis en corpus alienum zijn de gevaarlijke alternatieven."
       },
       "terPlaatse": "Een jongetje zit rechtop op schoot bij zijn vader. Je hoort bij elke inademing een hoog, gierend geluid. Hij hoest blaffend.",
@@ -119,21 +263,48 @@
         "D": "Alert, angstig, huilt hees.",
         "E": "Geen huidafwijkingen."
       },
-      "afwijkend": ["A", "B"],
+      "afwijkend": [
+        "A",
+        "B"
+      ],
       "onderzoek": {
-        "sample": { "uitkomst": "Sinds gisteren verkouden, vanavond blafhoest. Kan slikken, geen kwijlen. Volledig gevaccineerd. Geen verslikincident.", "belang": "kern" },
-        "temp": { "uitkomst": "38,1 °C.", "belang": "nuttig" },
-        "ausc": { "uitkomst": "Voortgeleide stridor, ademgeruis beiderzijds gelijk.", "belang": "nuttig" }
+        "sample": {
+          "uitkomst": "Sinds gisteren verkouden, vanavond blafhoest. Kan slikken, geen kwijlen. Volledig gevaccineerd. Geen verslikincident.",
+          "belang": "kern"
+        },
+        "temp": {
+          "uitkomst": "38,1 °C.",
+          "belang": "nuttig"
+        },
+        "ausc": {
+          "uitkomst": "Voortgeleide stridor, ademgeruis beiderzijds gelijk.",
+          "belang": "nuttig"
+        }
       },
       "vragen": [
         {
           "soort": "diagnose",
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
-            { "tekst": "Laryngitis subglottica met dreigende respiratoire insufficiëntie", "juist": true },
-            { "tekst": "Epiglottitis", "juist": false, "feedback": "Epiglottitis geeft eerder een ziek, toxisch kind met kwijlen, slikklachten en hoge koorts, zonder blafhoest." },
-            { "tekst": "Corpus alienum", "juist": false, "feedback": "Geen verslikincident, en er is een geleidelijk begin met verkoudheid." },
-            { "tekst": "Laryngitis subglottica, mild", "juist": false, "feedback": "Stridor in rust met intrekkingen is geen milde vorm." }
+            {
+              "tekst": "Laryngitis subglottica met dreigende respiratoire insufficiëntie",
+              "juist": true
+            },
+            {
+              "tekst": "Epiglottitis",
+              "juist": false,
+              "feedback": "Epiglottitis geeft eerder een ziek, toxisch kind met kwijlen, slikklachten en hoge koorts, zonder blafhoest."
+            },
+            {
+              "tekst": "Corpus alienum",
+              "juist": false,
+              "feedback": "Geen verslikincident, en er is een geleidelijk begin met verkoudheid."
+            },
+            {
+              "tekst": "Laryngitis subglottica, mild",
+              "juist": false,
+              "feedback": "Stridor in rust met intrekkingen is geen milde vorm."
+            }
           ],
           "uitleg": "Blafhoest, heesheid en inspiratoire stridor na een verkoudheid: laryngitis subglottica. Stridor in rust met intrekkingen wijst op (dreigende) respiratoire insufficiëntie.",
           "pagina": "protocollen/047-laryngitis-subglottica"
@@ -142,10 +313,25 @@
           "soort": "behandeling",
           "vraag": "Wat geef je?",
           "opties": [
-            { "tekst": "Adrenaline 5 mg vernevelen, daarna budesonide 2 mg vernevelen", "juist": true },
-            { "tekst": "Alleen budesonide 2 mg vernevelen", "juist": false, "feedback": "Budesonide alleen is voor blafhoest zonder (dreigende) respiratoire insufficiëntie." },
-            { "tekst": "Adrenaline 0,15 mg i.m.", "juist": false, "feedback": "Dat is de behandeling van anafylaxie bij een kind < 6 jaar." },
-            { "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen", "juist": false, "feedback": "Dat werkt op de lagere luchtwegen, niet op zwelling subglottisch." }
+            {
+              "tekst": "Adrenaline 5 mg vernevelen, daarna budesonide 2 mg vernevelen",
+              "juist": true
+            },
+            {
+              "tekst": "Alleen budesonide 2 mg vernevelen",
+              "juist": false,
+              "feedback": "Budesonide alleen is voor blafhoest zonder (dreigende) respiratoire insufficiëntie."
+            },
+            {
+              "tekst": "Adrenaline 0,15 mg i.m.",
+              "juist": false,
+              "feedback": "Dat is de behandeling van anafylaxie bij een kind < 6 jaar."
+            },
+            {
+              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen",
+              "juist": false,
+              "feedback": "Dat werkt op de lagere luchtwegen, niet op zwelling subglottisch."
+            }
           ],
           "uitleg": "(Dreigende) respiratoire insufficiëntie: eerst vernevelen met 5 ml adrenaline (1:1000) = 5 mg, daarna budesonide 2 mg. Bij alleen blafhoest volstaat budesonide.",
           "pagina": "protocollen/047-laryngitis-subglottica"
@@ -154,17 +340,32 @@
           "soort": "kennis",
           "vraag": "Hij raakt erg gestrest van het vernevelmasker tijdens de budesonide. Wat doe je?",
           "opties": [
-            { "tekst": "Stop de budesonide-verneveling", "juist": true },
-            { "tekst": "Doorzetten, de medicatie is belangrijker", "juist": false, "feedback": "Stress en huilen verergeren de stridor." },
-            { "tekst": "Midazolam intranasaal geven om hem rustig te krijgen", "juist": false },
-            { "tekst": "Het masker strakker vastzetten", "juist": false }
+            {
+              "tekst": "Stop de budesonide-verneveling",
+              "juist": true
+            },
+            {
+              "tekst": "Doorzetten, de medicatie is belangrijker",
+              "juist": false,
+              "feedback": "Stress en huilen verergeren de stridor."
+            },
+            {
+              "tekst": "Midazolam intranasaal geven om hem rustig te krijgen",
+              "juist": false
+            },
+            {
+              "tekst": "Het masker strakker vastzetten",
+              "juist": false
+            }
           ],
           "uitleg": "Uit de toelichting: staak toediening budesonide bij een kind dat gestrest raakt van de verneveling. Laat het kind bij de ouder op schoot.",
           "pagina": "protocollen/047-laryngitis-subglottica"
         }
       ],
       "nabespreking": "Rust is medicijn: laat het kind bij de ouder en vermijd onnodige handelingen (geen keelinspectie, zeker niet bij twijfel aan epiglottitis). Medicamenteuze behandeling is niet bij ieder kind nodig.",
-      "controleren": ["'Geen keelinspectie' bij twijfel aan epiglottitis is algemene kennis, niet letterlijk uit de LPA-export."],
+      "controleren": [
+        "'Geen keelinspectie' bij twijfel aan epiglottitis is algemene kennis, niet letterlijk uit de LPA-export."
+      ],
       "bron": "LPA 11: Laryngitis subglottica, Epiglottitis"
     },
     {
@@ -172,23 +373,58 @@
       "titel": "Veel bloedverlies na een thuisbevalling",
       "thema": "obstetrie",
       "niveau": "gevorderd",
-      "protocollen": ["protocollen/032-hemorraghia-post-partum", "medicatie/024-oxytocine"],
-      "melding": { "urgentie": "A1", "tekst": "Verloskundige vraagt een ambulance. Vrouw, 31 jaar, 30 minuten na een thuisbevalling. Placenta is geboren, maar ze blijft bloeden: geschat 1500 ml. Slaapkamer op de 1e verdieping, smalle trap." },
+      "protocollen": [
+        "protocollen/032-hemorraghia-post-partum",
+        "medicatie/024-oxytocine"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Verloskundige vraagt een ambulance. Vrouw, 31 jaar, 30 minuten na een thuisbevalling. Placenta is geboren, maar ze blijft bloeden: geschat 1500 ml. Slaapkamer op de 1e verdieping, smalle trap."
+      },
       "pat": {
         "hypothesen": [
-          { "tekst": "Hemorraghia post partum door uterusatonie", "past": true },
-          { "tekst": "Achtergebleven placentaresten", "past": true },
-          { "tekst": "Baringsletsel / scheur", "past": true },
-          { "tekst": "Longembolie", "past": false },
-          { "tekst": "Pre-eclampsie", "past": false }
+          {
+            "tekst": "Hemorraghia post partum door uterusatonie",
+            "past": true
+          },
+          {
+            "tekst": "Achtergebleven placentaresten",
+            "past": true
+          },
+          {
+            "tekst": "Baringsletsel / scheur",
+            "past": true
+          },
+          {
+            "tekst": "Longembolie",
+            "past": false
+          },
+          {
+            "tekst": "Pre-eclampsie",
+            "past": false
+          }
         ],
-        "verwacht": ["C"],
+        "verwacht": [
+          "C"
+        ],
         "materiaal": {
-          "kern": ["tas", "o2", "monitor"],
-          "nuttig": ["schep", "brancard", "verlos"],
-          "afgeraden": { "trapstoel": "Bij HPP vervoer je horizontaal: rechtop zitten op een trapstoel verergert de shock. Kies een schepbrancard of iets anders waarop ze plat ligt." }
+          "kern": [
+            "tas",
+            "o2",
+            "monitor"
+          ],
+          "nuttig": [
+            "schep",
+            "brancard",
+            "verlos"
+          ]
         },
-        "extra": { "kern": [], "nuttig": ["tweede"] },
+        "extra": {
+          "kern": [],
+          "nuttig": [
+            "tweede"
+          ]
+        },
         "uitleg": "Meer dan 1000 ml na de bevalling is een HPP. Verwacht een C-probleem. Ze moet horizontaal naar beneden: denk vooraf na over de smalle trap (schepbrancard). De verloskundige is al ter plaatse."
       },
       "terPlaatse": "De vrouw ligt bleek in bed, de verloskundige masseert de baarmoeder. Op de vloer liggen doorweekte matjes. De baby ligt bij de partner.",
@@ -199,21 +435,45 @@
         "D": "Alert, maar suf en duizelig. EMV 15.",
         "E": "Geschat bloedverlies 1500 ml (gewogen door de verloskundige)."
       },
-      "afwijkend": ["C"],
+      "afwijkend": [
+        "C"
+      ],
       "onderzoek": {
-        "buik": { "uitkomst": "Uterus slap, fundus boven de navel. Wordt harder tijdens massage, slapt daarna weer af. Blaas voelbaar gevuld.", "belang": "kern" },
-        "sample": { "uitkomst": "Verloskundige gaf 10 IE oxytocine i.m. na de geboorte. Placenta compleet volgens verloskundige. Niet geplast sinds de bevalling. Geen pre-eclampsie.", "belang": "kern" },
-        "secundair": { "uitkomst": "Kleine perineumscheur, bloedt niet actief.", "belang": "nuttig" }
+        "buik": {
+          "uitkomst": "Uterus slap, fundus boven de navel. Wordt harder tijdens massage, slapt daarna weer af. Blaas voelbaar gevuld.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Verloskundige gaf 10 IE oxytocine i.m. na de geboorte. Placenta compleet volgens verloskundige. Niet geplast sinds de bevalling. Geen pre-eclampsie.",
+          "belang": "kern"
+        },
+        "secundair": {
+          "uitkomst": "Kleine perineumscheur, bloedt niet actief.",
+          "belang": "nuttig"
+        }
       },
       "vragen": [
         {
           "soort": "behandeling",
           "vraag": "Hoeveel oxytocine mag ze nog krijgen?",
           "opties": [
-            { "tekst": "10 IE i.v. in 5 - 10 minuten (maximaal 20 IE inclusief de gift van de verloskundige)", "juist": true },
-            { "tekst": "20 IE i.v. als bolus", "juist": false, "feedback": "Het maximum is 20 IE in totaal, inclusief de 10 IE van de verloskundige. Snelle i.v.-toediening kan hypotensie met reflextachycardie geven." },
-            { "tekst": "Niets meer, de verloskundige heeft al oxytocine gegeven", "juist": false },
-            { "tekst": "10 IE i.v. snel, herhalen iedere 5 minuten", "juist": false }
+            {
+              "tekst": "10 IE i.v. in 5 - 10 minuten (maximaal 20 IE inclusief de gift van de verloskundige)",
+              "juist": true
+            },
+            {
+              "tekst": "20 IE i.v. als bolus",
+              "juist": false,
+              "feedback": "Het maximum is 20 IE in totaal, inclusief de 10 IE van de verloskundige. Snelle i.v.-toediening kan hypotensie met reflextachycardie geven."
+            },
+            {
+              "tekst": "Niets meer, de verloskundige heeft al oxytocine gegeven",
+              "juist": false
+            },
+            {
+              "tekst": "10 IE i.v. snel, herhalen iedere 5 minuten",
+              "juist": false
+            }
           ],
           "uitleg": "Oxytocine volwassene 10 IE i.v. in 5 - 10 minuten, maximaal 20 IE inclusief de gift van de verloskundige/huisarts. Lukt i.v. niet, dan i.m. Contra-indicatie: (pre-)eclampsie.",
           "pagina": "protocollen/032-hemorraghia-post-partum"
@@ -222,10 +482,23 @@
           "soort": "kennis",
           "vraag": "De blaas is gevuld. Wat doe je daarmee?",
           "opties": [
-            { "tekst": "(Laten) catheteriseren vóór de transfer, want een volle blaas belemmert het samentrekken van de uterus", "juist": true },
-            { "tekst": "Niets, dat doet het ziekenhuis", "juist": false },
-            { "tekst": "Haar laten plassen op de wc", "juist": false, "feedback": "Ze is in shock: niet laten opstaan." },
-            { "tekst": "Furosemide geven", "juist": false }
+            {
+              "tekst": "(Laten) catheteriseren vóór de transfer, want een volle blaas belemmert het samentrekken van de uterus",
+              "juist": true
+            },
+            {
+              "tekst": "Niets, dat doet het ziekenhuis",
+              "juist": false
+            },
+            {
+              "tekst": "Haar laten plassen op de wc",
+              "juist": false,
+              "feedback": "Ze is in shock: niet laten opstaan."
+            },
+            {
+              "tekst": "Furosemide geven",
+              "juist": false
+            }
           ],
           "uitleg": "Bij een volle blaas trekt de uterus minder goed samen. Catheteriseer (of laat catheteriseren) voor de transfer, en voer continu uterusmassage uit.",
           "pagina": "protocollen/032-hemorraghia-post-partum"
@@ -234,10 +507,23 @@
           "soort": "behandeling",
           "vraag": "Welke andere medicatie geef je?",
           "opties": [
-            { "tekst": "Zuurstof FiO2 1,0, tranexaminezuur 1000 mg i.v. in 1 - 2 minuten en ringerlactaat 500 ml herhalen tot maximaal het geschatte bloedverlies", "juist": true },
-            { "tekst": "Ringerlactaat tot alert of systolisch > 80 mmHg (permissieve hypotensie)", "juist": false, "feedback": "Permissieve hypotensie geldt niet bij zwangeren, en bij HPP is het doel vullen tot maximaal het geschatte bloedverlies." },
-            { "tekst": "Tranexaminezuur 20 mg/kg", "juist": false },
-            { "tekst": "Alleen zuurstof, vocht verdunt de stolling", "juist": false }
+            {
+              "tekst": "Zuurstof FiO2 1,0, tranexaminezuur 1000 mg i.v. in 1 - 2 minuten en ringerlactaat 500 ml herhalen tot maximaal het geschatte bloedverlies",
+              "juist": true
+            },
+            {
+              "tekst": "Ringerlactaat tot alert of systolisch > 80 mmHg (permissieve hypotensie)",
+              "juist": false,
+              "feedback": "Permissieve hypotensie geldt niet bij zwangeren, en bij HPP is het doel vullen tot maximaal het geschatte bloedverlies."
+            },
+            {
+              "tekst": "Tranexaminezuur 20 mg/kg",
+              "juist": false
+            },
+            {
+              "tekst": "Alleen zuurstof, vocht verdunt de stolling",
+              "juist": false
+            }
           ],
           "uitleg": "HPP: zuurstof FiO2 1,0; tranexaminezuur 1000 mg i.v. in 1 - 2 minuten (eenmalig herhalen na 30 minuten); ringerlactaat 500 ml, herhalen tot (maximaal) het geschatte bloedverlies.",
           "pagina": "protocollen/032-hemorraghia-post-partum"
@@ -246,17 +532,31 @@
           "soort": "beleid",
           "vraag": "Wat neem je mee bij de transfer?",
           "opties": [
-            { "tekst": "De placenta, en de verloskundige gaat mee in de ambulance omdat ze instabiel is", "juist": true },
-            { "tekst": "Alleen de patiënt, de verloskundige blijft bij de baby", "juist": false },
-            { "tekst": "De baby, zodat er borstvoeding gegeven kan worden", "juist": false },
-            { "tekst": "Niets bijzonders", "juist": false }
+            {
+              "tekst": "De placenta, en de verloskundige gaat mee in de ambulance omdat ze instabiel is",
+              "juist": true
+            },
+            {
+              "tekst": "Alleen de patiënt, de verloskundige blijft bij de baby",
+              "juist": false
+            },
+            {
+              "tekst": "De baby, zodat er borstvoeding gegeven kan worden",
+              "juist": false
+            },
+            {
+              "tekst": "Niets bijzonders",
+              "juist": false
+            }
           ],
           "uitleg": "Onmiddellijk transfer ziekenhuis. Neem bij een instabiele patiënt de verloskundige mee in de ambulance, neem de placenta mee naar het ziekenhuis en meet het bloedverlies door te wegen.",
           "pagina": "protocollen/032-hemorraghia-post-partum"
         }
       ],
       "nabespreking": "Bij een ernstige HPP blijf je zo kort mogelijk ter plaatse. Horizontaal vervoeren, continu masseren, oxytocine aanvullen tot maximaal 20 IE en tranexaminezuur. Denk in de PAT/PAP al aan de trap.",
-      "controleren": ["Of je de baby meeneemt of bij de partner laat, verschilt per situatie en regio."],
+      "controleren": [
+        "Of je de baby meeneemt of bij de partner laat, verschilt per situatie en regio."
+      ],
       "bron": "LPA 11: Hemorraghia post partum, medicatie oxytocine"
     }
   ]

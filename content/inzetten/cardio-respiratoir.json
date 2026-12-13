@@ -5,21 +5,59 @@
       "titel": "Drukkende pijn op de borst",
       "thema": "cardio",
       "niveau": "basis",
-      "protocollen": ["protocollen/008-acuut-coronair-syndroom-acs", "protocollen/045-keuze-ziekenhuis-non-trauma"],
-      "melding": { "urgentie": "A1", "tekst": "Man, 58 jaar, thuis. Sinds een half uur drukkende pijn op de borst die uitstraalt naar de linkerarm. Zweterig en misselijk. Woonkamer op de begane grond." },
+      "protocollen": [
+        "protocollen/008-acuut-coronair-syndroom-acs",
+        "protocollen/045-keuze-ziekenhuis-non-trauma"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 58 jaar, thuis. Sinds een half uur drukkende pijn op de borst die uitstraalt naar de linkerarm. Zweterig en misselijk. Woonkamer op de begane grond."
+      },
       "pat": {
         "hypothesen": [
-          { "tekst": "Acuut coronair syndroom", "past": true },
-          { "tekst": "Aortadissectie", "past": true },
-          { "tekst": "Longembolie", "past": true },
-          { "tekst": "Paniekaanval", "past": false },
-          { "tekst": "Hypoglykemie", "past": false },
-          { "tekst": "Exacerbatie COPD", "past": false }
+          {
+            "tekst": "Acuut coronair syndroom",
+            "past": true
+          },
+          {
+            "tekst": "Aortadissectie",
+            "past": true
+          },
+          {
+            "tekst": "Longembolie",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": false
+          },
+          {
+            "tekst": "Exacerbatie COPD",
+            "past": false
+          }
         ],
-        "verwacht": ["C"],
-        "materiaal": { "kern": ["tas", "o2", "monitor"], "nuttig": ["brancard"] },
-        "extra": { "kern": [] },
-        "uitleg": "Pijn op de borst met zweten en misselijkheid: denk aan de 'killers' (ACS, aortadissectie, longembolie). De monitor gaat mee voor het 12-afleidingen-ECG en omdat ritmestoornissen kunnen optreden. Begane grond: de brancard kan direct mee naar binnen."
+        "verwacht": [
+          "C"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "brancard",
+            "troponine"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Pijn op de borst met zweten en misselijkheid: denk aan de 'killers' (ACS, aortadissectie, longembolie). De monitor gaat mee voor het 12-afleidingen-ECG en omdat ritmestoornissen kunnen optreden. Begane grond: de brancard kan direct mee naar binnen. Zuurstof is alleen nodig bij een SpO2 < 96%, dus niet standaard. Troponine-POCT is hier niet bepalend: het ECG beslist."
       },
       "terPlaatse": "Een bleke man zit op de bank, hand op de borst. Hij praat in hele zinnen.",
       "abcde": {
@@ -29,23 +67,55 @@
         "D": "Alert (A), EMV 15, georiënteerd.",
         "E": "Retrosternale drukkende pijn NRS 7, uitstralend naar de linkerarm. Verder geen bijzonderheden."
       },
-      "afwijkend": ["C"],
+      "afwijkend": [
+        "C"
+      ],
       "onderzoek": {
-        "ecg12": { "uitkomst": "Sinusritme 88/min. ST-elevatie 3 mm in V1-V4 met spiegelbeeld-ST-depressie in II, III en aVF: STEMI anterior.", "belang": "kern" },
-        "sample": { "uitkomst": "Hypertensie, rookt 20 per dag. Geen antistolling, geen allergieën. Pijn begon in rust, 30 minuten geleden.", "belang": "kern" },
-        "ausc": { "uitkomst": "Vesiculair ademgeruis beiderzijds, geen crepitaties.", "belang": "nuttig" },
-        "pijn": { "uitkomst": "NRS 7, drukkend, in rust ontstaan, uitstraling linkerarm, niet afhankelijk van houding of ademhaling.", "belang": "nuttig" },
-        "glucose": { "uitkomst": "7,2 mmol/l.", "belang": "nuttig" }
+        "ecg12": {
+          "uitkomst": "Sinusritme 88/min. ST-elevatie 3 mm in V1-V4 met spiegelbeeld-ST-depressie in II, III en aVF: STEMI anterior.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Hypertensie, rookt 20 per dag. Geen antistolling, geen allergieën. Pijn begon in rust, 30 minuten geleden.",
+          "belang": "kern"
+        },
+        "ausc": {
+          "uitkomst": "Vesiculair ademgeruis beiderzijds, geen crepitaties.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "NRS 7, drukkend, in rust ontstaan, uitstraling linkerarm, niet afhankelijk van houding of ademhaling.",
+          "belang": "nuttig"
+        },
+        "glucose": {
+          "uitkomst": "7,2 mmol/l.",
+          "belang": "nuttig"
+        }
       },
       "vragen": [
         {
           "soort": "diagnose",
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
-            { "tekst": "STEMI anterior", "juist": true },
-            { "tekst": "Non-STEMI / instabiele angina pectoris", "juist": false, "feedback": "Er is duidelijke ST-elevatie in twee of meer aangrenzende afleidingen met spiegelbeeld: dat is een STEMI." },
-            { "tekst": "Pericarditis", "juist": false, "feedback": "Pericarditis geeft diffuse ST-elevatie zonder spiegelbeeld en pijn die afhangt van houding en ademhaling." },
-            { "tekst": "Aortadissectie", "juist": false, "feedback": "Goed om te overwegen (RR links = rechts gecontroleerd), maar het ECG wijst duidelijk op een STEMI." }
+            {
+              "tekst": "STEMI anterior",
+              "juist": true
+            },
+            {
+              "tekst": "Non-STEMI / instabiele angina pectoris",
+              "juist": false,
+              "feedback": "Er is duidelijke ST-elevatie in twee of meer aangrenzende afleidingen met spiegelbeeld: dat is een STEMI."
+            },
+            {
+              "tekst": "Pericarditis",
+              "juist": false,
+              "feedback": "Pericarditis geeft diffuse ST-elevatie zonder spiegelbeeld en pijn die afhangt van houding en ademhaling."
+            },
+            {
+              "tekst": "Aortadissectie",
+              "juist": false,
+              "feedback": "Goed om te overwegen (RR links = rechts gecontroleerd), maar het ECG wijst duidelijk op een STEMI."
+            }
           ],
           "uitleg": "ST-elevatie in V1-V4 met spiegelbeeld in de onderwand: STEMI anterior. Bij een STEMI is PCI in een interventiecentrum de eerst aangewezen behandeling.",
           "pagina": "protocollen/008-acuut-coronair-syndroom-acs"
@@ -54,10 +124,25 @@
           "soort": "behandeling",
           "vraag": "Welke medicatie geef je volgens het landelijke protocol ACS bij een STEMI?",
           "opties": [
-            { "tekst": "Acetylsalicylzuur 500 mg i.v., een P2Y12-remmer (ticagrelor 180 mg of prasugrel 60 mg oraal, regioafhankelijk), heparine 5000 IE i.v. en nitroglycerine 0,4 mg s.l.", "juist": true },
-            { "tekst": "Acetylsalicylzuur 160 - 320 mg oraal als eerste keus, heparine 5000 IE i.v.", "juist": false, "feedback": "Oraal is bij een STEMI alleen de uitwijk als i.v. niet mogelijk is. Bij non-STEMI is oraal juist de eerste keus." },
-            { "tekst": "Acetylsalicylzuur 500 mg i.v. en heparine 10.000 IE i.v.", "juist": false, "feedback": "Heparine is 5000 IE i.v." },
-            { "tekst": "Alleen nitroglycerine en fentanyl, de rest doet het PCI-centrum", "juist": false, "feedback": "De antistolling start al in de ambulance om stenttrombose te voorkomen." }
+            {
+              "tekst": "Acetylsalicylzuur 500 mg i.v., een P2Y12-remmer (ticagrelor 180 mg of prasugrel 60 mg oraal, regioafhankelijk), heparine 5000 IE i.v. en nitroglycerine 0,4 mg s.l.",
+              "juist": true
+            },
+            {
+              "tekst": "Acetylsalicylzuur 160 - 320 mg oraal als eerste keus, heparine 5000 IE i.v.",
+              "juist": false,
+              "feedback": "Oraal is bij een STEMI alleen de uitwijk als i.v. niet mogelijk is. Bij non-STEMI is oraal juist de eerste keus."
+            },
+            {
+              "tekst": "Acetylsalicylzuur 500 mg i.v. en heparine 10.000 IE i.v.",
+              "juist": false,
+              "feedback": "Heparine is 5000 IE i.v."
+            },
+            {
+              "tekst": "Alleen nitroglycerine en fentanyl, de rest doet het PCI-centrum",
+              "juist": false,
+              "feedback": "De antistolling start al in de ambulance om stenttrombose te voorkomen."
+            }
           ],
           "uitleg": "STEMI: acetylsalicylzuur 500 mg i.v. (oraal 160 - 320 mg als i.v. niet lukt), prasugrel 60 mg of ticagrelor 180 mg (keuze regioafhankelijk), heparine 5000 IE i.v. Nitroglycerine 0,4 mg s.l. herhaal je iedere 5 minuten op geleide van pijn en bloeddruk.",
           "pagina": "protocollen/008-acuut-coronair-syndroom-acs"
@@ -66,10 +151,22 @@
           "soort": "kennis",
           "vraag": "Waarom heeft acetylsalicylzuur i.v. bij een STEMI de voorkeur boven oraal?",
           "opties": [
-            { "tekst": "Matige absorptie van orale medicatie bij STEMI en korte tijd tot de PCI: oraal werkt dan nog niet optimaal, met risico op stenttrombose", "juist": true },
-            { "tekst": "Oraal acetylsalicylzuur geeft bij STEMI meer maagbloedingen", "juist": false },
-            { "tekst": "Patiënten met een STEMI moeten nuchter blijven voor de PCI", "juist": false },
-            { "tekst": "I.v. werkt langer dan oraal", "juist": false }
+            {
+              "tekst": "Matige absorptie van orale medicatie bij STEMI en korte tijd tot de PCI: oraal werkt dan nog niet optimaal, met risico op stenttrombose",
+              "juist": true
+            },
+            {
+              "tekst": "Oraal acetylsalicylzuur geeft bij STEMI meer maagbloedingen",
+              "juist": false
+            },
+            {
+              "tekst": "Patiënten met een STEMI moeten nuchter blijven voor de PCI",
+              "juist": false
+            },
+            {
+              "tekst": "I.v. werkt langer dan oraal",
+              "juist": false
+            }
           ],
           "uitleg": "Uit de toelichting bij ACS: bij STEMI is de absorptie en biologische beschikbaarheid van orale medicatie matig. In de korte tijd tot de primaire PCI is oraal nog niet optimaal werkzaam, waardoor er in het eerste uur na PCI risico op acute stenttrombose is.",
           "pagina": "protocollen/008-acuut-coronair-syndroom-acs"
@@ -79,10 +176,23 @@
           "situatie": "Na de eerste nitroglycerine daalt de bloeddruk naar 85/55 mmHg.",
           "vraag": "Herhaal je de nitroglycerine na 5 minuten?",
           "opties": [
-            { "tekst": "Nee, hypotensie is een contra-indicatie voor nitroglycerine", "juist": true },
-            { "tekst": "Ja, de pijn is er nog en nitro herhaal je iedere 5 minuten", "juist": false, "feedback": "Herhalen gaat op geleide van pijn én bloeddruk." },
-            { "tekst": "Ja, maar dan in een halve dosis", "juist": false },
-            { "tekst": "Ja, samen met 500 ml ringerlactaat", "juist": false }
+            {
+              "tekst": "Nee, hypotensie is een contra-indicatie voor nitroglycerine",
+              "juist": true
+            },
+            {
+              "tekst": "Ja, de pijn is er nog en nitro herhaal je iedere 5 minuten",
+              "juist": false,
+              "feedback": "Herhalen gaat op geleide van pijn én bloeddruk."
+            },
+            {
+              "tekst": "Ja, maar dan in een halve dosis",
+              "juist": false
+            },
+            {
+              "tekst": "Ja, samen met 500 ml ringerlactaat",
+              "juist": false
+            }
           ],
           "uitleg": "Nitroglycerine heeft als contra-indicatie hypotensie. Bij onvoldoende resultaat op de pijn kun je volgens het protocol paracetamol 1000 mg en fentanyl 1 - 4 microgram/kg (0,001 - 0,004 mg/kg) intranasaal/i.v. geven.",
           "pagina": "medicatie/022-nitroglycerine"
@@ -91,17 +201,32 @@
           "soort": "ziekenhuis",
           "vraag": "Naar welk ziekenhuis vervoer je deze patiënt?",
           "opties": [
-            { "tekst": "PCI-centrum (interventiecentrum), met vooraankondiging", "juist": true },
-            { "tekst": "Dichtstbijzijnde ziekenhuis met eerste harthulp", "juist": false, "feedback": "Bij een STEMI ga je direct naar een PCI-centrum, tenzij stabilisatie dichterbij noodzakelijk is." },
-            { "tekst": "Huisartsenpost", "juist": false },
-            { "tekst": "Het ziekenhuis waar de patiënt bekend is", "juist": false }
+            {
+              "tekst": "PCI-centrum (interventiecentrum), met vooraankondiging",
+              "juist": true
+            },
+            {
+              "tekst": "Dichtstbijzijnde ziekenhuis met eerste harthulp",
+              "juist": false,
+              "feedback": "Bij een STEMI ga je direct naar een PCI-centrum, tenzij stabilisatie dichterbij noodzakelijk is."
+            },
+            {
+              "tekst": "Huisartsenpost",
+              "juist": false
+            },
+            {
+              "tekst": "Het ziekenhuis waar de patiënt bekend is",
+              "juist": false
+            }
           ],
           "uitleg": "STEMI: transfer PCI-centrum. Keuze ziekenhuis non-trauma: kies het ziekenhuis met adequate opvang, tenzij stabilisatie in een dichterbij gelegen ziekenhuis noodzakelijk is.",
           "pagina": "protocollen/045-keuze-ziekenhuis-non-trauma"
         }
       ],
       "nabespreking": "De kern van deze inzet: snel een 12-afleidingen-ECG (binnen 10 minuten na aankomst), STEMI herkennen, antistolling starten en zonder omweg naar het PCI-centrum. Laat de aortadissectie niet uit beeld verdwijnen (RR links en rechts, scheurende pijn naar de rug).",
-      "controleren": ["Keuze P2Y12-remmer (prasugrel of ticagrelor) verschilt per regio; jouw regio (IJsselland) gebruikt ticagrelor."],
+      "controleren": [
+        "Keuze P2Y12-remmer (prasugrel of ticagrelor) verschilt per regio; jouw regio (IJsselland) gebruikt ticagrelor."
+      ],
       "bron": "LPA 11: Acuut Coronair Syndroom, medicatie nitroglycerine"
     },
     {
@@ -109,20 +234,57 @@
       "titel": "Benauwd midden in de nacht",
       "thema": "cardio",
       "niveau": "gevorderd",
-      "protocollen": ["protocollen/009-acuut-hartfalen", "protocollen/003-abcde-breathing-ademhaling"],
-      "melding": { "urgentie": "A1", "tekst": "Vrouw, 78 jaar. Werd om 03:00 uur wakker van benauwdheid, kan niet plat liggen. Flat op de 3e verdieping, lift buiten gebruik." },
+      "protocollen": [
+        "protocollen/009-acuut-hartfalen",
+        "protocollen/003-abcde-breathing-ademhaling"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 78 jaar. Werd om 03:00 uur wakker van benauwdheid, kan niet plat liggen. Flat op de 3e verdieping."
+      },
       "pat": {
         "hypothesen": [
-          { "tekst": "Acuut hartfalen", "past": true },
-          { "tekst": "Exacerbatie COPD / astma", "past": true },
-          { "tekst": "Pneumonie", "past": true },
-          { "tekst": "Paniekaanval", "past": false },
-          { "tekst": "Corpus alienum", "past": false }
+          {
+            "tekst": "Acuut hartfalen",
+            "past": true
+          },
+          {
+            "tekst": "Exacerbatie COPD / astma",
+            "past": true
+          },
+          {
+            "tekst": "Pneumonie",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          },
+          {
+            "tekst": "Corpus alienum",
+            "past": false
+          }
         ],
-        "verwacht": ["B", "C"],
-        "materiaal": { "kern": ["tas", "o2", "monitor", "cpap", "trapstoel"], "nuttig": ["vernevel"] },
-        "extra": { "kern": [] },
-        "uitleg": "Nachtelijke benauwdheid en niet plat kunnen liggen (orthopneu) wijst richting hartfalen. CPAP gaat mee: je wilt niet drie trappen op en af om hem te halen. Geen lift: de trapstoel is nodig. Een vernevelset is handig als het toch COPD blijkt."
+        "verwacht": [
+          "B",
+          "C"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "o2",
+            "monitor",
+            "cpap"
+          ],
+          "nuttig": [
+            "vernevel",
+            "troponine"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Nachtelijke benauwdheid en niet plat kunnen liggen (orthopneu) wijst richting hartfalen. Zuurstof en CPAP gaan mee: je wilt niet drie trappen op en af om ze alsnog te halen. Troponine-POCT kan helpen bij een cardiale oorzaak, en een vernevelset is handig als het toch COPD blijkt."
       },
       "terPlaatse": "Een angstige vrouw zit rechtop op de rand van het bed, handen op de knieën. Je hoort haar reutelen vanaf de deur.",
       "abcde": {
@@ -132,23 +294,56 @@
         "D": "Alert (A), angstig, EMV 15.",
         "E": "Pitting oedeem aan beide enkels. Verder geen bijzonderheden."
       },
-      "afwijkend": ["B", "C"],
+      "afwijkend": [
+        "B",
+        "C"
+      ],
       "onderzoek": {
-        "ausc": { "uitkomst": "Fijne crepitaties beiderzijds tot halverwege de longvelden. Geen piepen.", "belang": "kern" },
-        "ecg12": { "uitkomst": "Sinustachycardie 112/min, linkerventrikelhypertrofie, geen ST-elevatie.", "belang": "kern" },
-        "sample": { "uitkomst": "Bekend met hartfalen en hypertensie, gebruikt furosemide en metoprolol. Afgelopen week 3 kg aangekomen. Geen COPD.", "belang": "kern" },
-        "temp": { "uitkomst": "36,9 °C.", "belang": "nuttig" },
-        "glucose": { "uitkomst": "8,1 mmol/l.", "belang": "nuttig" }
+        "ausc": {
+          "uitkomst": "Fijne crepitaties beiderzijds tot halverwege de longvelden. Geen piepen.",
+          "belang": "kern"
+        },
+        "ecg12": {
+          "uitkomst": "Sinustachycardie 112/min, linkerventrikelhypertrofie, geen ST-elevatie.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Bekend met hartfalen en hypertensie, gebruikt furosemide en metoprolol. Afgelopen week 3 kg aangekomen. Geen COPD.",
+          "belang": "kern"
+        },
+        "temp": {
+          "uitkomst": "36,9 °C.",
+          "belang": "nuttig"
+        },
+        "glucose": {
+          "uitkomst": "8,1 mmol/l.",
+          "belang": "nuttig"
+        }
       },
       "vragen": [
         {
           "soort": "diagnose",
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
-            { "tekst": "Acuut hartfalen met longoedeem", "juist": true },
-            { "tekst": "Exacerbatie COPD", "juist": false, "feedback": "Geen COPD in de voorgeschiedenis en je hoort crepitaties in plaats van piepen." },
-            { "tekst": "Pneumonie", "juist": false, "feedback": "Geen koorts, beiderzijds crepitaties, hypertensie en oedeem passen beter bij hartfalen." },
-            { "tekst": "Cardiogene shock", "juist": false, "feedback": "De bloeddruk is juist hoog." }
+            {
+              "tekst": "Acuut hartfalen met longoedeem",
+              "juist": true
+            },
+            {
+              "tekst": "Exacerbatie COPD",
+              "juist": false,
+              "feedback": "Geen COPD in de voorgeschiedenis en je hoort crepitaties in plaats van piepen."
+            },
+            {
+              "tekst": "Pneumonie",
+              "juist": false,
+              "feedback": "Geen koorts, beiderzijds crepitaties, hypertensie en oedeem passen beter bij hartfalen."
+            },
+            {
+              "tekst": "Cardiogene shock",
+              "juist": false,
+              "feedback": "De bloeddruk is juist hoog."
+            }
           ],
           "uitleg": "Orthopneu, crepitaties beiderzijds, hypertensie, gestuwde halsvenen, enkeloedeem en gewichtstoename: acuut hartfalen. Twijfel je tussen hartfalen en COPD, dan start je volgens de toelichting de meest voor de hand liggende therapie.",
           "pagina": "protocollen/009-acuut-hartfalen"
@@ -157,10 +352,25 @@
           "soort": "behandeling",
           "vraag": "Wat is de behandeling volgens het protocol Acuut hartfalen?",
           "opties": [
-            { "tekst": "Nitroglycerine 0,4 mg s.l. (iedere 5 min herhalen op geleide van effect en RR), furosemide 80 mg i.v. en CPAP", "juist": true },
-            { "tekst": "Furosemide 40 mg i.v. en zuurstof via non-rebreathing-masker", "juist": false, "feedback": "Furosemide is 80 mg i.v. Bij ernstig acuut hartfalen plaats je een CPAP-masker." },
-            { "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen en hydrocortison 200 mg i.v.", "juist": false, "feedback": "Dat is de behandeling van een exacerbatie astma/COPD." },
-            { "tekst": "Ringerlactaat 500 ml voor een betere cardiac output", "juist": false, "feedback": "Vocht maakt het longoedeem erger." }
+            {
+              "tekst": "Nitroglycerine 0,4 mg s.l. (iedere 5 min herhalen op geleide van effect en RR), furosemide 80 mg i.v. en CPAP",
+              "juist": true
+            },
+            {
+              "tekst": "Furosemide 40 mg i.v. en zuurstof via non-rebreathing-masker",
+              "juist": false,
+              "feedback": "Furosemide is 80 mg i.v. Bij ernstig acuut hartfalen plaats je een CPAP-masker."
+            },
+            {
+              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen en hydrocortison 200 mg i.v.",
+              "juist": false,
+              "feedback": "Dat is de behandeling van een exacerbatie astma/COPD."
+            },
+            {
+              "tekst": "Ringerlactaat 500 ml voor een betere cardiac output",
+              "juist": false,
+              "feedback": "Vocht maakt het longoedeem erger."
+            }
           ],
           "uitleg": "De primaire behandeling is nitroglycerine en furosemide 80 mg i.v. Plaats een CPAP-masker bij ernstig acuut hartfalen of onvoldoende effect van zuurstoftherapie. Ook na plaatsen van de CPAP kun je om de 5 minuten nitroglycerine geven als de bloeddruk het toelaat.",
           "pagina": "protocollen/009-acuut-hartfalen"
@@ -169,10 +379,24 @@
           "soort": "kennis",
           "vraag": "Wat is je streefsaturatie bij deze patiënte (geen COPD)?",
           "opties": [
-            { "tekst": "96 - 98%", "juist": true },
-            { "tekst": "88 - 92%", "juist": false, "feedback": "Dat is de streefsaturatie bij COPD." },
-            { "tekst": "100%, met FiO2 1,0", "juist": false, "feedback": "FiO2 1,0 is voor levensbedreigende aandoeningen zoals spanningspneumothorax. Hier titreer je op streefsaturatie." },
-            { "tekst": "> 90%", "juist": false }
+            {
+              "tekst": "96 - 98%",
+              "juist": true
+            },
+            {
+              "tekst": "88 - 92%",
+              "juist": false,
+              "feedback": "Dat is de streefsaturatie bij COPD."
+            },
+            {
+              "tekst": "100%, met FiO2 1,0",
+              "juist": false,
+              "feedback": "FiO2 1,0 is voor levensbedreigende aandoeningen zoals spanningspneumothorax. Hier titreer je op streefsaturatie."
+            },
+            {
+              "tekst": "> 90%",
+              "juist": false
+            }
           ],
           "uitleg": "ABCDE Breathing, overige aandoeningen: zuurstof op geleide van de streefsaturatie, 96 - 98% (COPD 88 - 92%).",
           "pagina": "protocollen/003-abcde-breathing-ademhaling"
@@ -181,17 +405,31 @@
           "soort": "kennis",
           "vraag": "Wanneer plaats je volgens het LPA een CPAP-masker bij acuut hartfalen?",
           "opties": [
-            { "tekst": "Bij ernstig acuut hartfalen of onvoldoende effect van zuurstoftherapie", "juist": true },
-            { "tekst": "Alleen als de saturatie onder 80% komt", "juist": false },
-            { "tekst": "Pas als furosemide na 15 minuten niet werkt", "juist": false },
-            { "tekst": "Nooit, CPAP is alleen voor COPD", "juist": false }
+            {
+              "tekst": "Bij ernstig acuut hartfalen of onvoldoende effect van zuurstoftherapie",
+              "juist": true
+            },
+            {
+              "tekst": "Alleen als de saturatie onder 80% komt",
+              "juist": false
+            },
+            {
+              "tekst": "Pas als furosemide na 15 minuten niet werkt",
+              "juist": false
+            },
+            {
+              "tekst": "Nooit, CPAP is alleen voor COPD",
+              "juist": false
+            }
           ],
           "uitleg": "\"Plaats CPAP-masker bij ernstig acuut hartfalen of onvoldoende effect zuurstoftherapie.\"",
           "pagina": "protocollen/009-acuut-hartfalen"
         }
       ],
-      "nabespreking": "Bij deze patiënte draait het om herkennen (orthopneu, crepitaties, hypertensie) en direct starten: nitro, furosemide en vroeg CPAP. Denk bij de PAT/PAP aan de logistiek: zonder lift en met een benauwde patiënt wil je niet nog eens naar de wagen voor CPAP of trapstoel.",
-      "controleren": ["Keuze ziekenhuis bij acuut hartfalen is regionaal (eerste harthulp/cardiologie); daarom geen ziekenhuisvraag in deze casus."],
+      "nabespreking": "Bij deze patiënte draait het om herkennen (orthopneu, crepitaties, hypertensie) en direct starten: nitro, furosemide en vroeg CPAP. Denk bij de PAT/PAP aan de logistiek: drie hoog met een benauwde patiënt wil je niet nog eens naar de wagen voor zuurstof of CPAP.",
+      "controleren": [
+        "Keuze ziekenhuis bij acuut hartfalen is regionaal (eerste harthulp/cardiologie); daarom geen ziekenhuisvraag in deze casus."
+      ],
       "bron": "LPA 11: Acuut hartfalen, ABCDE Breathing"
     },
     {
@@ -199,19 +437,53 @@
       "titel": "Duizelig en wit weggetrokken",
       "thema": "cardio",
       "niveau": "gevorderd",
-      "protocollen": ["protocollen/017-bradycardie-volwassene", "protocollen/004-abcde-circulation-circulatie"],
-      "melding": { "urgentie": "A1", "tekst": "Man, 74 jaar. Voelt zich sinds vanochtend duizelig en slap, is bijna flauwgevallen in de badkamer. Echtgenote belt." },
+      "protocollen": [
+        "protocollen/017-bradycardie-volwassene",
+        "protocollen/004-abcde-circulation-circulatie"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 74 jaar. Voelt zich sinds vanochtend duizelig en slap, is bijna flauwgevallen in de badkamer. Echtgenote belt."
+      },
       "pat": {
         "hypothesen": [
-          { "tekst": "Cardiale ritmestoornis", "past": true },
-          { "tekst": "Acuut coronair syndroom", "past": true },
-          { "tekst": "Hypoglykemie", "past": true },
-          { "tekst": "Beroerte", "past": false },
-          { "tekst": "Paniekaanval", "past": false }
+          {
+            "tekst": "Cardiale ritmestoornis",
+            "past": true
+          },
+          {
+            "tekst": "Acuut coronair syndroom",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Beroerte",
+            "past": false
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          }
         ],
-        "verwacht": ["C"],
-        "materiaal": { "kern": ["tas", "o2", "monitor"], "nuttig": ["brancard"] },
-        "extra": { "kern": [] },
+        "verwacht": [
+          "C"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
         "uitleg": "(Bijna) wegraking bij een oudere: denk aan een cardiale oorzaak (ritmestoornis, ACS) en sluit een hypo uit. De monitor is hier extra belangrijk: je hebt hem nodig voor ritme, ECG en eventueel pacen."
       },
       "terPlaatse": "Een grauwe man zit op de badkamervloer tegen de muur. Hij reageert, maar wat traag.",
@@ -222,22 +494,50 @@
         "D": "Alert, iets traag maar georiënteerd, EMV 15.",
         "E": "Geen letsel na de bijna-val. Geen bijzonderheden."
       },
-      "afwijkend": ["C"],
+      "afwijkend": [
+        "C"
+      ],
       "onderzoek": {
-        "ecg12": { "uitkomst": "Derdegraads AV-blok: P-toppen 80/min zonder relatie met de QRS-complexen, breedcomplex escaperitme 34/min. Geen ST-elevatie.", "belang": "kern" },
-        "sample": { "uitkomst": "Hypertensie, gebruikt metoprolol. Geen pacemaker, nooit een harttransplantatie gehad.", "belang": "kern" },
-        "glucose": { "uitkomst": "6,4 mmol/l.", "belang": "nuttig" },
-        "ausc": { "uitkomst": "Vesiculair ademgeruis, geen crepitaties.", "belang": "nuttig" }
+        "ecg12": {
+          "uitkomst": "Derdegraads AV-blok: P-toppen 80/min zonder relatie met de QRS-complexen, breedcomplex escaperitme 34/min. Geen ST-elevatie.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Hypertensie, gebruikt metoprolol. Geen pacemaker, nooit een harttransplantatie gehad.",
+          "belang": "kern"
+        },
+        "glucose": {
+          "uitkomst": "6,4 mmol/l.",
+          "belang": "nuttig"
+        },
+        "ausc": {
+          "uitkomst": "Vesiculair ademgeruis, geen crepitaties.",
+          "belang": "nuttig"
+        }
       },
       "vragen": [
         {
           "soort": "diagnose",
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
-            { "tekst": "Bradycardie met instabiele circulatie door een derdegraads AV-blok", "juist": true },
-            { "tekst": "Reflexsyncope", "juist": false, "feedback": "Een reflexsyncope herstelt snel. Deze man heeft een aanhoudende bradycardie met shockverschijnselen." },
-            { "tekst": "Cardiogene shock door een STEMI", "juist": false, "feedback": "Het ECG toont geen ST-elevatie." },
-            { "tekst": "Hypovolemische shock", "juist": false }
+            {
+              "tekst": "Bradycardie met instabiele circulatie door een derdegraads AV-blok",
+              "juist": true
+            },
+            {
+              "tekst": "Reflexsyncope",
+              "juist": false,
+              "feedback": "Een reflexsyncope herstelt snel. Deze man heeft een aanhoudende bradycardie met shockverschijnselen."
+            },
+            {
+              "tekst": "Cardiogene shock door een STEMI",
+              "juist": false,
+              "feedback": "Het ECG toont geen ST-elevatie."
+            },
+            {
+              "tekst": "Hypovolemische shock",
+              "juist": false
+            }
           ],
           "uitleg": "Pols 34, hypotensie en tekenen van verminderde cardiac output: instabiele circulatie door een bradycardie. Op het ECG een AV-dissociatie: derdegraads AV-blok.",
           "pagina": "protocollen/017-bradycardie-volwassene"
@@ -246,10 +546,24 @@
           "soort": "behandeling",
           "vraag": "Wat is je eerste medicamenteuze stap?",
           "opties": [
-            { "tekst": "Atropine 0,5 mg i.v., iedere 2 - 4 minuten herhalen op geleide van effect tot maximaal 3 mg", "juist": true },
-            { "tekst": "Atropine 1 mg i.v., herhalen tot maximaal 3 mg", "juist": false, "feedback": "De dosering is 0,5 mg per gift." },
-            { "tekst": "Adenosine 6 mg snel i.v.", "juist": false, "feedback": "Adenosine is voor smal-complex regulaire tachycardie. Bij een AV-blok is het juist gecontra-indiceerd." },
-            { "tekst": "Ringerlactaat 500 ml en afwachten", "juist": false }
+            {
+              "tekst": "Atropine 0,5 mg i.v., iedere 2 - 4 minuten herhalen op geleide van effect tot maximaal 3 mg",
+              "juist": true
+            },
+            {
+              "tekst": "Atropine 1 mg i.v., herhalen tot maximaal 3 mg",
+              "juist": false,
+              "feedback": "De dosering is 0,5 mg per gift."
+            },
+            {
+              "tekst": "Adenosine 6 mg snel i.v.",
+              "juist": false,
+              "feedback": "Adenosine is voor smal-complex regulaire tachycardie. Bij een AV-blok is het juist gecontra-indiceerd."
+            },
+            {
+              "tekst": "Ringerlactaat 500 ml en afwachten",
+              "juist": false
+            }
           ],
           "uitleg": "Bradycardie met instabiele circulatie: atropine 0,5 mg i.v., herhaal iedere 2 - 4 minuten tot maximaal 3 mg (inclusief de eerste gift). Overweeg transcutaan pacen bij onvoldoende resultaat na de eerste gift of bij een ernstig/unresponsive toestandsbeeld.",
           "pagina": "protocollen/017-bradycardie-volwassene"
@@ -259,10 +573,24 @@
           "situatie": "Na de eerste atropine verandert de frequentie niet. Hij wordt suffer.",
           "vraag": "Wat doe je nu?",
           "opties": [
-            { "tekst": "Transcutaan pacen, met pijnstilling en sedatie (fentanyl getitreerd, midazolam)", "juist": true },
-            { "tekst": "Eerst nog vijf keer atropine 0,5 mg", "juist": false, "feedback": "Bij een breedcomplex escaperitme werkt atropine vaak niet. Wacht niet: bij onvoldoende resultaat na de eerste gift overweeg je pacen." },
-            { "tekst": "Een pacemakermagneet plaatsen", "juist": false, "feedback": "Hij heeft geen pacemaker." },
-            { "tekst": "Elektrisch cardioverteren", "juist": false }
+            {
+              "tekst": "Transcutaan pacen, met pijnstilling en sedatie (fentanyl getitreerd, midazolam)",
+              "juist": true
+            },
+            {
+              "tekst": "Eerst nog vijf keer atropine 0,5 mg",
+              "juist": false,
+              "feedback": "Bij een breedcomplex escaperitme werkt atropine vaak niet. Wacht niet: bij onvoldoende resultaat na de eerste gift overweeg je pacen."
+            },
+            {
+              "tekst": "Een pacemakermagneet plaatsen",
+              "juist": false,
+              "feedback": "Hij heeft geen pacemaker."
+            },
+            {
+              "tekst": "Elektrisch cardioverteren",
+              "juist": false
+            }
           ],
           "uitleg": "Bij transcutaan pacen: fentanyl 1 - 4 microgram/kg (titreer) en midazolam 2,5 mg i.v. (maximaal 15 mg) of 5 - 10 mg intranasaal.",
           "pagina": "protocollen/017-bradycardie-volwassene"
@@ -271,10 +599,22 @@
           "soort": "kennis",
           "vraag": "Bij welke patiënt heeft atropine volgens het LPA geen effect?",
           "opties": [
-            { "tekst": "Na een harttransplantatie", "juist": true },
-            { "tekst": "Bij patiënten met een bètablokker", "juist": false },
-            { "tekst": "Bij een sinusbradycardie", "juist": false },
-            { "tekst": "Bij patiënten ouder dan 80 jaar", "juist": false }
+            {
+              "tekst": "Na een harttransplantatie",
+              "juist": true
+            },
+            {
+              "tekst": "Bij patiënten met een bètablokker",
+              "juist": false
+            },
+            {
+              "tekst": "Bij een sinusbradycardie",
+              "juist": false
+            },
+            {
+              "tekst": "Bij patiënten ouder dan 80 jaar",
+              "juist": false
+            }
           ],
           "uitleg": "Het getransplanteerde hart is niet geïnnerveerd door de nervus vagus, dus een vagolyticum zoals atropine werkt niet.",
           "pagina": "protocollen/017-bradycardie-volwassene"
@@ -288,19 +628,53 @@
       "titel": "Hartkloppingen op het werk",
       "thema": "cardio",
       "niveau": "basis",
-      "protocollen": ["protocollen/070-tachycardie-volwassene", "medicatie/002-adenosine"],
-      "melding": { "urgentie": "A1", "tekst": "Vrouw, 32 jaar, op kantoor. Plotseling heftige hartkloppingen, licht in het hoofd. Collega's zeggen dat ze erg bleek is." },
+      "protocollen": [
+        "protocollen/070-tachycardie-volwassene",
+        "medicatie/002-adenosine"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 32 jaar, op kantoor. Plotseling heftige hartkloppingen, licht in het hoofd. Collega's zeggen dat ze erg bleek is."
+      },
       "pat": {
         "hypothesen": [
-          { "tekst": "Tachycardie / ritmestoornis", "past": true },
-          { "tekst": "Paniekaanval", "past": true },
-          { "tekst": "Longembolie", "past": true },
-          { "tekst": "Hypoglykemie", "past": false },
-          { "tekst": "Beroerte", "past": false }
+          {
+            "tekst": "Tachycardie / ritmestoornis",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": true
+          },
+          {
+            "tekst": "Longembolie",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": false
+          },
+          {
+            "tekst": "Beroerte",
+            "past": false
+          }
         ],
-        "verwacht": ["C"],
-        "materiaal": { "kern": ["tas", "o2", "monitor"], "nuttig": ["brancard", "trapstoel"] },
-        "extra": { "kern": [] },
+        "verwacht": [
+          "C"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
         "uitleg": "Plotseling ontstane hartkloppingen: een ritmestoornis ligt voor de hand. Je wilt het ritme registreren, dus de monitor gaat mee."
       },
       "terPlaatse": "Een jonge vrouw ligt op de bank in de kantine, bleek, hand op de borst.",
@@ -311,21 +685,46 @@
         "D": "Alert, EMV 15.",
         "E": "Geen bijzonderheden."
       },
-      "afwijkend": ["C"],
+      "afwijkend": [
+        "C"
+      ],
       "onderzoek": {
-        "ecg12": { "uitkomst": "Smal-complex regulaire tachycardie 196/min, geen zichtbare P-toppen: supraventriculaire tachycardie (AVNRT).", "belang": "kern" },
-        "sample": { "uitkomst": "Eerder korte episodes die vanzelf stopten. Geen medicatie, geen astma, niet zwanger, geen harttransplantatie.", "belang": "kern" },
-        "ausc": { "uitkomst": "Vesiculair, geen crepitaties.", "belang": "nuttig" }
+        "ecg12": {
+          "uitkomst": "Smal-complex regulaire tachycardie 196/min, geen zichtbare P-toppen: supraventriculaire tachycardie (AVNRT).",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Eerder korte episodes die vanzelf stopten. Geen medicatie, geen astma, niet zwanger, geen harttransplantatie.",
+          "belang": "kern"
+        },
+        "ausc": {
+          "uitkomst": "Vesiculair, geen crepitaties.",
+          "belang": "nuttig"
+        }
       },
       "vragen": [
         {
           "soort": "diagnose",
           "vraag": "In welke tak van het protocol Tachycardie volwassene zit je?",
           "opties": [
-            { "tekst": "Instabiele circulatie, responsive, smal complex regulair", "juist": true },
-            { "tekst": "Instabiele circulatie, unresponsive", "juist": false, "feedback": "Ze is aanspreekbaar en alert." },
-            { "tekst": "Breed complex regulair", "juist": false },
-            { "tekst": "Geen interventie: stabiele sinustachycardie", "juist": false, "feedback": "196/min zonder P-toppen is geen sinustachycardie, en ze is hypotensief." }
+            {
+              "tekst": "Instabiele circulatie, responsive, smal complex regulair",
+              "juist": true
+            },
+            {
+              "tekst": "Instabiele circulatie, unresponsive",
+              "juist": false,
+              "feedback": "Ze is aanspreekbaar en alert."
+            },
+            {
+              "tekst": "Breed complex regulair",
+              "juist": false
+            },
+            {
+              "tekst": "Geen interventie: stabiele sinustachycardie",
+              "juist": false,
+              "feedback": "196/min zonder P-toppen is geen sinustachycardie, en ze is hypotensief."
+            }
           ],
           "uitleg": "Behandeling vindt alleen plaats als de patiënt hemodynamisch instabiel is. Ze is responsive met een smal-complex regulair ritme.",
           "pagina": "protocollen/070-tachycardie-volwassene"
@@ -334,10 +733,25 @@
           "soort": "behandeling",
           "vraag": "Wat is de volgorde van behandelen?",
           "opties": [
-            { "tekst": "Gemodificeerde Valsalva, daarna adenosine 6 - 12 - 18 mg i.v., snel toedienen en flushen met minimaal 10 ml", "juist": true },
-            { "tekst": "Adenosine 6 - 12 - 18 mg, langzaam i.v. in 2 minuten", "juist": false, "feedback": "Adenosine heeft een halfwaardetijd van 10 seconden: snel toedienen en direct flushen." },
-            { "tekst": "Amiodaron 300 mg in 15 minuten", "juist": false, "feedback": "Amiodaron is voor breed-complex regulaire tachycardie, of na mislukte cardioversie bij een unresponsive patiënt." },
-            { "tekst": "Direct cardioverteren met 150 joule", "juist": false, "feedback": "Cardioversie is voor de unresponsive patiënt." }
+            {
+              "tekst": "Gemodificeerde Valsalva, daarna adenosine 6 - 12 - 18 mg i.v., snel toedienen en flushen met minimaal 10 ml",
+              "juist": true
+            },
+            {
+              "tekst": "Adenosine 6 - 12 - 18 mg, langzaam i.v. in 2 minuten",
+              "juist": false,
+              "feedback": "Adenosine heeft een halfwaardetijd van 10 seconden: snel toedienen en direct flushen."
+            },
+            {
+              "tekst": "Amiodaron 300 mg in 15 minuten",
+              "juist": false,
+              "feedback": "Amiodaron is voor breed-complex regulaire tachycardie, of na mislukte cardioversie bij een unresponsive patiënt."
+            },
+            {
+              "tekst": "Direct cardioverteren met 150 joule",
+              "juist": false,
+              "feedback": "Cardioversie is voor de unresponsive patiënt."
+            }
           ],
           "uitleg": "Responsive, smal complex regulair: gemodificeerde Valsalva-manoeuvre, dan adenosine 6 mg, 12 mg en 18 mg i.v., telkens snel toedienen en flushen met minimaal 10 ml. Doe alles onder monitorregistratie.",
           "pagina": "protocollen/070-tachycardie-volwassene"
@@ -346,10 +760,22 @@
           "soort": "kennis",
           "vraag": "Welke van deze is een contra-indicatie voor adenosine?",
           "opties": [
-            { "tekst": "Astma bronchiale", "juist": true },
-            { "tekst": "Zwangerschap", "juist": false },
-            { "tekst": "Leeftijd onder 40 jaar", "juist": false },
-            { "tekst": "Gebruik van de anticonceptiepil", "juist": false }
+            {
+              "tekst": "Astma bronchiale",
+              "juist": true
+            },
+            {
+              "tekst": "Zwangerschap",
+              "juist": false
+            },
+            {
+              "tekst": "Leeftijd onder 40 jaar",
+              "juist": false
+            },
+            {
+              "tekst": "Gebruik van de anticonceptiepil",
+              "juist": false
+            }
           ],
           "uitleg": "Contra-indicaties adenosine: tweede- en derdegraads AV-blok, verlengd QT, sick sinus syndrome, atriumflutter, atriumfibrilleren en astma bronchiale. Na een recente (< 1 jaar) harttransplantatie is de dosering 2 - 4 - 4 mg.",
           "pagina": "medicatie/002-adenosine"
@@ -358,10 +784,22 @@
           "soort": "kennis",
           "vraag": "Waarom registreer je de omslag naar sinusritme op de monitor?",
           "opties": [
-            { "tekst": "Het omslagpunt is van grote waarde voor de cardioloog om de oorzaak vast te stellen", "juist": true },
-            { "tekst": "Dat is verplicht voor de declaratie", "juist": false },
-            { "tekst": "Zodat je de adenosine-dosis kunt berekenen", "juist": false },
-            { "tekst": "Het is niet nodig als het ECG vooraf is gemaakt", "juist": false }
+            {
+              "tekst": "Het omslagpunt is van grote waarde voor de cardioloog om de oorzaak vast te stellen",
+              "juist": true
+            },
+            {
+              "tekst": "Dat is verplicht voor de declaratie",
+              "juist": false
+            },
+            {
+              "tekst": "Zodat je de adenosine-dosis kunt berekenen",
+              "juist": false
+            },
+            {
+              "tekst": "Het is niet nodig als het ECG vooraf is gemaakt",
+              "juist": false
+            }
           ],
           "uitleg": "Uit de toelichting: alle interventies die tot cardioversie kunnen leiden vinden plaats onder monitorregistratie. Het omslagpunt naar een normaal ritme is van grote waarde voor de cardioloog.",
           "pagina": "protocollen/070-tachycardie-volwassene"
@@ -375,19 +813,55 @@
       "titel": "Benauwde man met COPD",
       "thema": "respiratoir",
       "niveau": "basis",
-      "protocollen": ["protocollen/027-exacerbatie-astma-copd", "protocollen/003-abcde-breathing-ademhaling"],
-      "melding": { "urgentie": "A1", "tekst": "Man, 69 jaar, bekend met ernstig COPD. Sinds twee dagen steeds benauwder en hoest groen slijm op. Eigen puffers helpen niet meer. Woont in een seniorenflat met lift." },
+      "protocollen": [
+        "protocollen/027-exacerbatie-astma-copd",
+        "protocollen/003-abcde-breathing-ademhaling"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 69 jaar, bekend met ernstig COPD. Sinds twee dagen steeds benauwder en hoest groen slijm op. Eigen puffers helpen niet meer. Woont in een seniorenflat."
+      },
       "pat": {
         "hypothesen": [
-          { "tekst": "Exacerbatie COPD", "past": true },
-          { "tekst": "Pneumonie", "past": true },
-          { "tekst": "Acuut hartfalen", "past": true },
-          { "tekst": "Paniekaanval", "past": false },
-          { "tekst": "Hypoglykemie", "past": false }
+          {
+            "tekst": "Exacerbatie COPD",
+            "past": true
+          },
+          {
+            "tekst": "Pneumonie",
+            "past": true
+          },
+          {
+            "tekst": "Acuut hartfalen",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": false
+          }
         ],
-        "verwacht": ["B"],
-        "materiaal": { "kern": ["tas", "o2", "monitor", "vernevel"], "nuttig": ["cpap", "brancard", "trapstoel"] },
-        "extra": { "kern": [] },
+        "verwacht": [
+          "B"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "o2",
+            "monitor",
+            "vernevel"
+          ],
+          "nuttig": [
+            "cpap",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
         "uitleg": "Een bekende COPD-patiënt met toenemende benauwdheid en gekleurd sputum: exacerbatie, mogelijk door een infectie. Neem de vernevelset mee. Hartfalen blijft een differentiaaldiagnose."
       },
       "terPlaatse": "Een magere man zit voorovergebogen aan tafel, steunend op zijn armen, en ademt met getuite lippen.",
@@ -398,23 +872,54 @@
         "D": "Alert, EMV 15, kan korte zinnen spreken.",
         "E": "Geen oedeem. Geen bijzonderheden."
       },
-      "afwijkend": ["B"],
+      "afwijkend": [
+        "B"
+      ],
       "onderzoek": {
-        "ausc": { "uitkomst": "Verlengd expirium, diffuus piepen en brommen beiderzijds. Geen crepitaties.", "belang": "kern" },
-        "sample": { "uitkomst": "COPD, gebruikt Spiriva en Symbicort, vanochtend al 4 keer salbutamol zonder effect. Geen thuiszuurstof. Nog geen prednisonkuur gestart.", "belang": "kern" },
-        "temp": { "uitkomst": "37,9 °C.", "belang": "nuttig" },
-        "ecg12": { "uitkomst": "Sinustachycardie 104/min, geen ischemie.", "belang": "nuttig" },
-        "glucose": { "uitkomst": "7,0 mmol/l.", "belang": "nuttig" }
+        "ausc": {
+          "uitkomst": "Verlengd expirium, diffuus piepen en brommen beiderzijds. Geen crepitaties.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "COPD, gebruikt Spiriva en Symbicort, vanochtend al 4 keer salbutamol zonder effect. Geen thuiszuurstof. Nog geen prednisonkuur gestart.",
+          "belang": "kern"
+        },
+        "temp": {
+          "uitkomst": "37,9 °C.",
+          "belang": "nuttig"
+        },
+        "ecg12": {
+          "uitkomst": "Sinustachycardie 104/min, geen ischemie.",
+          "belang": "nuttig"
+        },
+        "glucose": {
+          "uitkomst": "7,0 mmol/l.",
+          "belang": "nuttig"
+        }
       },
       "vragen": [
         {
           "soort": "kennis",
           "vraag": "Op welke saturatie titreer je de zuurstof bij deze patiënt?",
           "opties": [
-            { "tekst": "88 - 92%", "juist": true },
-            { "tekst": "96 - 98%", "juist": false, "feedback": "Dat is de streefsaturatie voor patiënten zonder COPD." },
-            { "tekst": "Geen zuurstof geven, dat remt de ademprikkel", "juist": false, "feedback": "Hypoxie is gevaarlijker. Je titreert op de streefsaturatie." },
-            { "tekst": "FiO2 1,0 tot hij opknapt", "juist": false }
+            {
+              "tekst": "88 - 92%",
+              "juist": true
+            },
+            {
+              "tekst": "96 - 98%",
+              "juist": false,
+              "feedback": "Dat is de streefsaturatie voor patiënten zonder COPD."
+            },
+            {
+              "tekst": "Geen zuurstof geven, dat remt de ademprikkel",
+              "juist": false,
+              "feedback": "Hypoxie is gevaarlijker. Je titreert op de streefsaturatie."
+            },
+            {
+              "tekst": "FiO2 1,0 tot hij opknapt",
+              "juist": false
+            }
           ],
           "uitleg": "Streefsaturatie bij COPD: 88 - 92%. Een saturatie > 87% geldt bij COPD als sufficiënt.",
           "pagina": "protocollen/003-abcde-breathing-ademhaling"
@@ -423,10 +928,24 @@
           "soort": "behandeling",
           "vraag": "Welke medicatie geef je volgens het protocol?",
           "opties": [
-            { "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen (herhalen op geleide van effect) en hydrocortison 200 mg i.v.", "juist": true },
-            { "tekst": "Salbutamol/ipratropium 5/1 mg vernevelen en hydrocortison 200 mg i.v.", "juist": false, "feedback": "5/1 mg is de dosering voor kinderen vanaf 4 jaar. Volwassenen krijgen 2,5/0,5 mg." },
-            { "tekst": "Furosemide 80 mg i.v. en nitroglycerine 0,4 mg s.l.", "juist": false, "feedback": "Dat is de behandeling van acuut hartfalen. Hier piept hij en heeft hij geen crepitaties." },
-            { "tekst": "Adrenaline 0,5 mg i.m.", "juist": false }
+            {
+              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen (herhalen op geleide van effect) en hydrocortison 200 mg i.v.",
+              "juist": true
+            },
+            {
+              "tekst": "Salbutamol/ipratropium 5/1 mg vernevelen en hydrocortison 200 mg i.v.",
+              "juist": false,
+              "feedback": "5/1 mg is de dosering voor kinderen vanaf 4 jaar. Volwassenen krijgen 2,5/0,5 mg."
+            },
+            {
+              "tekst": "Furosemide 80 mg i.v. en nitroglycerine 0,4 mg s.l.",
+              "juist": false,
+              "feedback": "Dat is de behandeling van acuut hartfalen. Hier piept hij en heeft hij geen crepitaties."
+            },
+            {
+              "tekst": "Adrenaline 0,5 mg i.m.",
+              "juist": false
+            }
           ],
           "uitleg": "Gebruik bij voorkeur eerst de inhalator van de patiënt zelf. Bij onvoldoende effect: salbutamol/ipratropium 2,5/0,5 mg vernevelen, herhalen op geleide van effect. Hydrocortison 200 mg i.v. (indien i.v. niet lukt: i.m.).",
           "pagina": "protocollen/027-exacerbatie-astma-copd"
@@ -435,10 +954,22 @@
           "soort": "kennis",
           "vraag": "Wanneer kun je de hydrocortison achterwege laten?",
           "opties": [
-            { "tekst": "Als de patiënt al gestart is met een (orale) stootkuur corticosteroïden die effect heeft", "juist": true },
-            { "tekst": "Als de patiënt koorts heeft", "juist": false },
-            { "tekst": "Als de saturatie boven de 88% komt", "juist": false },
-            { "tekst": "Bij patiënten ouder dan 65 jaar", "juist": false }
+            {
+              "tekst": "Als de patiënt al gestart is met een (orale) stootkuur corticosteroïden die effect heeft",
+              "juist": true
+            },
+            {
+              "tekst": "Als de patiënt koorts heeft",
+              "juist": false
+            },
+            {
+              "tekst": "Als de saturatie boven de 88% komt",
+              "juist": false
+            },
+            {
+              "tekst": "Bij patiënten ouder dan 65 jaar",
+              "juist": false
+            }
           ],
           "uitleg": "Uit de toelichting: is de patiënt al gestart met een (orale) stootkuur corticosteroïden met positief effect, overweeg dan de hydrocortison i.v. achterwege te laten.",
           "pagina": "protocollen/027-exacerbatie-astma-copd"
@@ -448,10 +979,22 @@
           "situatie": "Na twee vernevelingen is de AF 30/min, SpO2 85% en wordt hij moe.",
           "vraag": "Wat is je volgende stap?",
           "opties": [
-            { "tekst": "CPAP-masker plaatsen", "juist": true },
-            { "tekst": "Zuurstof verhogen naar FiO2 1,0 via non-rebreathing-masker", "juist": false },
-            { "tekst": "Adrenaline vernevelen", "juist": false },
-            { "tekst": "Nog een keer vernevelen en afwachten", "juist": false }
+            {
+              "tekst": "CPAP-masker plaatsen",
+              "juist": true
+            },
+            {
+              "tekst": "Zuurstof verhogen naar FiO2 1,0 via non-rebreathing-masker",
+              "juist": false
+            },
+            {
+              "tekst": "Adrenaline vernevelen",
+              "juist": false
+            },
+            {
+              "tekst": "Nog een keer vernevelen en afwachten",
+              "juist": false
+            }
           ],
           "uitleg": "Plaats een CPAP-masker bij ernstige respiratoire insufficiëntie of onvoldoende effect van zuurstoftherapie. Bij uitputting en dalend bewustzijn: denk aan beademingsondersteuning en de inzetcriteria van het MMT.",
           "pagina": "protocollen/027-exacerbatie-astma-copd"
