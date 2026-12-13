@@ -5,10 +5,8 @@ import { useProgress, levelInfo } from "@/lib/progress";
 
 const LINKS = [
   { href: "/", label: "Home", icon: "🏠" },
-  { href: "/leerpad", label: "Leerpad", icon: "🧭" },
-  { href: "/leren", label: "Herhalen", icon: "🃏" },
   { href: "/quiz", label: "Quiz", icon: "❓" },
-  { href: "/casussen", label: "Casussen", icon: "🚑" },
+  { href: "/casussen", label: "Inzetten", icon: "🚨" },
   { href: "/naslag", label: "Naslag", icon: "📖" },
   { href: "/rekenen", label: "Rekenen", icon: "🧮", desktop: true },
 ];

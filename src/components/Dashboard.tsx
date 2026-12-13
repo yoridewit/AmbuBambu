@@ -2,26 +2,23 @@
 import Link from "next/link";
 import { useMemo } from "react";
 import { useProgress, levelInfo, rang } from "@/lib/progress";
-import { CARDS, PROTOCOLS, THEMAS, pageHref } from "@/lib/data";
+import { PROTOCOLS, THEMA, THEMAS, pageHref } from "@/lib/data";
 import { pageMastery, themaMastery, totalMastery, masteryColor } from "@/lib/mastery";
-import { isDue } from "@/lib/srs";
-import { volgende } from "@/lib/leerpad";
+import { INZETTEN, inzetKey, volgendeInzet } from "@/lib/inzet";
 import { dayKey, addDays } from "@/lib/dates";
 import { Ring, Bar } from "./Ring";
 
 export function Dashboard() {
   const { progress, ready, user, firebaseEnabled } = useProgress();
-  const now = Date.now();
-  const due = useMemo(() => CARDS.filter((c) => isDue(progress.cards[c.id], now)).length, [progress.cards, now]);
-  const nieuw = CARDS.filter((c) => !progress.cards[c.id]).length;
   const lv = levelInfo(progress.xp);
-  const next = ready ? volgende(progress) : null;
+  const next = useMemo(() => (ready ? volgendeInzet(progress) : null), [progress, ready]);
+  const gedaan = INZETTEN.filter((i) => progress.casussen[inzetKey(i.id)] !== undefined).length;
   const today = dayKey();
   const vandaag = progress.days[today] ?? 0;
   const tot = totalMastery(progress);
 
   const protos = useMemo(
-    () => PROTOCOLS.map((p) => ({ p, m: pageMastery(p.id, progress) })).filter((x) => x.m.total > 0),
+    () => PROTOCOLS.map((p) => ({ p, m: pageMastery(p.id, progress), inzet: volgendeInzet(progress, p.id) })),
     [progress],
   );
   const zwakste = [...protos].filter((x) => x.m.seen > 0).sort((a, b) => a.m.pct - b.m.pct).slice(0, 5);
@@ -31,6 +28,28 @@ export function Dashboard() {
 
   return (
     <div className="space-y-6">
+      {next && (
+        <Link
+          href={`/inzet/${next.id}`}
+          className="group block overflow-hidden rounded-2xl bg-ambu-geel p-5 shadow-md transition hover:-translate-y-0.5 hover:shadow-lg sm:p-6"
+        >
+          <div className="flex items-center gap-4">
+            <span className="text-5xl transition group-hover:scale-110">🚨</span>
+            <div className="flex-1">
+              <div className="text-xs font-bold uppercase tracking-wide text-ambu-donker/70">Verder leren · volgende inzet</div>
+              <div className="mt-0.5 text-xl font-extrabold text-ambu-donker">{next.titel}</div>
+              <p className="mt-1 line-clamp-2 text-sm text-ambu-donker/80">
+                <b>{next.melding.urgentie}</b> · {next.melding.tekst}
+              </p>
+              <p className="mt-2 text-xs text-ambu-donker/60">
+                {THEMA[next.thema]?.label} · {next.niveau} · {gedaan} van {INZETTEN.length} inzetten gedaan
+              </p>
+            </div>
+            <span className="hidden rounded-xl bg-ambu-donker px-4 py-3 font-bold text-white sm:block">Start →</span>
+          </div>
+        </Link>
+      )}
+
       <section className="relative overflow-hidden rounded-2xl bg-ambu-donker p-5 text-white shadow-lg sm:p-7">
         <div className="battenburg absolute inset-x-0 bottom-0 h-2 opacity-90" />
         <div className="flex flex-wrap items-center gap-6">
@@ -61,13 +80,9 @@ export function Dashboard() {
       )}
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        {due > 0 ? (
-          <Action href="/leren" emoji="🃏" title="Herhalen" sub={`${due} kaarten klaar`} hot />
-        ) : (
-          <Action href={next ? `/leerpad/${next.cat}/${next.slug}` : "/leerpad"} emoji="🧭" title="Leerpad" sub={next ? `Verder: ${next.title}` : `${nieuw} kaarten te leren`} hot />
-        )}
+        <Action href="/casussen" emoji="🚑" title="Alle inzetten" sub="Kies zelf een casus" />
+        <Action href="/naslag" emoji="📖" title="Naslag" sub="Protocollen en theorie" />
         <Action href="/quiz?snel=1" emoji="⚡" title="Snelronde" sub="60 seconden doseringen" />
-        <Action href="/casussen" emoji="🚨" title="Inzet" sub="Casus met PAT/PAP" />
         <Action href="/rekenen" emoji="🧮" title="Rekentrainer" sub="mg/kg bij kinderen" />
       </section>
 
@@ -96,7 +111,7 @@ export function Dashboard() {
             const m = themaMastery(t.key, progress);
             if (!m.total) return null;
             return (
-              <Link key={t.key} href={`/leerpad`} className="flex flex-col items-center gap-1 rounded-xl p-2 text-center hover:bg-slate-50">
+              <Link key={t.key} href="/casussen" className="flex flex-col items-center gap-1 rounded-xl p-2 text-center hover:bg-slate-50">
                 <Ring pct={m.pct} />
                 <span className="text-xs font-medium leading-tight">{t.label}</span>
                 <span className="text-[10px] text-slate-400">
@@ -112,7 +127,7 @@ export function Dashboard() {
         <section className="rounded-2xl bg-white p-5 shadow-sm">
           <h2 className="mb-3 font-bold">Hier zitten je gaten 🎯</h2>
           <ul className="space-y-2">
-            {zwakste.map(({ p, m }) => (
+            {zwakste.map(({ p, m, inzet }) => (
               <li key={p.id} className="flex items-center gap-3">
                 <Link href={pageHref(p.id)} className="w-1/2 truncate text-sm hover:underline">
                   {p.title}
@@ -120,8 +135,11 @@ export function Dashboard() {
                 <div className="flex-1">
                   <Bar pct={m.pct} />
                 </div>
-                <Link href={`/leerpad/${p.cat}/${p.slug}`} className="rounded-lg bg-slate-100 px-2 py-1 text-xs font-medium hover:bg-slate-200">
-                  Oefen
+                <Link
+                  href={inzet ? `/inzet/${inzet.id}` : `/quiz?p=${encodeURIComponent(p.id)}`}
+                  className="rounded-lg bg-slate-100 px-2 py-1 text-xs font-medium hover:bg-slate-200"
+                >
+                  {inzet ? "Inzet" : "Quiz"}
                 </Link>
               </li>
             ))}

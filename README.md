@@ -2,12 +2,12 @@
 
 Een leerwebsite voor het **Landelijk Protocol Ambulancezorg (LPA)**, gemaakt voor de opleiding ambulanceverpleegkundige.
 
-- 🃏 **Flashcards met slimme herhaling**: honderden kaarten, automatisch gemaakt uit de LPA-export (doseringen per protocol en leeftijd, beslistakken, medicatie-eigenschappen, ziektescripts, redeneerhulpen, verrichtingen), plus eigen "waarom"-kaarten.
+- 🚨 **Inzetten (hoofdmoot)**: casussen van melding tot overdracht met PAT/PAP, primary survey, gericht onderzoek, besluiten en nabespreking. De homepagina stuurt je steeds naar de volgende inzet op basis van je zwakste protocollen.
 - ❓ **Quiz** met uitleg, en een ⚡ **snelronde doseringen** van 60 seconden met combo's.
-- 🚑 **Casussen** klinisch redeneren: stap voor stap van melding tot overdracht.
+- 🚑 **Korte casussen** klinisch redeneren: stap voor stap van melding tot overdracht.
 - 🧮 **Rekentrainer**: mg/kg-doseringen bij kinderen, inclusief maximale doses.
 - 📖 **Naslag**: alle protocollen met toelichting, VLPA-verantwoording, medicatie, verrichtingen en redeneerhulpen aan elkaar gekoppeld.
-- 📊 **Dashboard**: punten, levels, dagstreak, dagdoel en een beheersingspercentage per protocol en thema.
+- 📊 **Dashboard**: punten, levels, dagstreak, dagdoel en een beheersingspercentage per protocol en thema (op basis van je antwoorden in inzetten en quiz).
 - 👤 **Inloggen met Firebase** (Google of e-mail): je voortgang staat in Firestore en is op al je apparaten hetzelfde. Zonder inloggen wordt alles in de browser bewaard.
 
 > ⚠️ Dit is een leerhulpmiddel. Raadpleeg in de praktijk altijd de officiële Ambulancezorg-app. Casussen, quizvragen en waarom-kaarten zijn zelf samengesteld op basis van de export: controleer ze.
