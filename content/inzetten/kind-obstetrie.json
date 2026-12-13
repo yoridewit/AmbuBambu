@@ -196,7 +196,8 @@
       ],
       "nabespreking": "Bij een koortsconvulsie zijn je belangrijkste taken: meningitis uitsluiten, atypische kenmerken nagaan en de ouders goed informeren. Een kind dat niet volledig herstelt, of met petechiën, gaat naar het ziekenhuis.",
       "controleren": [
-        "'Transfer' zonder ziekenhuis: of je in jouw regio overlegt met de huisarts(enpost), staat niet in het LPA."
+        "'Transfer' zonder ziekenhuis: of je in jouw regio overlegt met de huisarts(enpost), staat niet in het LPA.",
+        "Leerboek H33 noemt een tweede dosis benzodiazepine na 10 minuten; het LPA zegt eenmalig herhalen na 5 minuten. De casus volgt het LPA."
       ],
       "bron": "LPA 11: Convulsie, ziektescript koortsconvulsie"
     },
@@ -365,7 +366,8 @@
       ],
       "nabespreking": "Rust is medicijn: laat het kind bij de ouder en vermijd onnodige handelingen (geen keelinspectie, zeker niet bij twijfel aan epiglottitis). Medicamenteuze behandeling is niet bij ieder kind nodig.",
       "controleren": [
-        "'Geen keelinspectie' bij twijfel aan epiglottitis is algemene kennis, niet letterlijk uit de LPA-export."
+        "Leerboek H33 bevestigt de adrenalineverneveling 5 mg (zo nodig iedere 30 minuten herhalen) en budesonide 2 mg. Het boek noemt ook dexamethason oraal 0,15 mg/kg; dat staat niet in het LPA.",
+        "'Geen keelinspectie' bij twijfel aan epiglottitis is algemene kennis, niet letterlijk uit LPA of leerboek."
       ],
       "bron": "LPA 11: Laryngitis subglottica, Epiglottitis"
     },
@@ -445,7 +447,7 @@
           "belang": "kern"
         },
         "sample": {
-          "uitkomst": "Verloskundige gaf 10 IE oxytocine i.m. na de geboorte. Placenta compleet volgens verloskundige. Niet geplast sinds de bevalling. Geen pre-eclampsie.",
+          "uitkomst": "Verloskundige gaf 5 IE oxytocine i.m. (profylactisch) na de geboorte. Placenta compleet volgens verloskundige. Niet geplast sinds de bevalling. Geen pre-eclampsie.",
           "belang": "kern"
         },
         "secundair": {
@@ -465,7 +467,7 @@
             {
               "tekst": "20 IE i.v. als bolus",
               "juist": false,
-              "feedback": "Het maximum is 20 IE in totaal, inclusief de 10 IE van de verloskundige. Snelle i.v.-toediening kan hypotensie met reflextachycardie geven."
+              "feedback": "Het maximum is 20 IE in totaal, inclusief de 5 IE van de verloskundige. Snelle i.v.-toediening kan hypotensie met reflextachycardie geven."
             },
             {
               "tekst": "Niets meer, de verloskundige heeft al oxytocine gegeven",
@@ -476,7 +478,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Oxytocine volwassene 10 IE i.v. in 5 - 10 minuten, maximaal 20 IE inclusief de gift van de verloskundige/huisarts. Lukt i.v. niet, dan i.m. Contra-indicatie: (pre-)eclampsie.",
+          "uitleg": "Oxytocine volwassene 10 IE i.v. in 5 - 10 minuten, maximaal 20 IE inclusief de gift van de verloskundige/huisarts. Lukt i.v. niet, dan i.m. Contra-indicatie: (pre-)eclampsie. Leerboek H31: profylactisch 5 IE i.m.; bij ruim of aanhoudend bloedverlies een tweede dosis van 10 IE i.m. of langzaam i.v.",
           "pagina": "protocollen/032-hemorraghia-post-partum"
         },
         {
@@ -550,13 +552,14 @@
               "juist": false
             }
           ],
-          "uitleg": "Onmiddellijk transfer ziekenhuis. Neem bij een instabiele patiënt de verloskundige mee in de ambulance, neem de placenta mee naar het ziekenhuis en meet het bloedverlies door te wegen.",
+          "uitleg": "Onmiddellijk transfer ziekenhuis. Neem bij een instabiele patiënt de verloskundige mee in de ambulance, neem de placenta mee naar het ziekenhuis en meet het bloedverlies door te wegen. Leerboek H31: vervoer in left lateral tilt (kussen of opgerolde handdoek onder de rechterbil): ook in het nageboortetijdperk drukt de uterus nog op de vena cava.",
           "pagina": "protocollen/032-hemorraghia-post-partum"
         }
       ],
-      "nabespreking": "Bij een ernstige HPP blijf je zo kort mogelijk ter plaatse. Horizontaal vervoeren, continu masseren, oxytocine aanvullen tot maximaal 20 IE en tranexaminezuur. Denk in de PAT/PAP al aan de trap.",
+      "nabespreking": "Bij een ernstige HPP blijf je zo kort mogelijk ter plaatse. Horizontaal vervoeren, continu masseren, oxytocine aanvullen tot maximaal 20 IE en tranexaminezuur. Denk in de PAT/PAP al aan de trap. Denk aan de 4 T's (tonus 70%, trauma 20%, tissue 10%, trombine 1%) en aan verborgen bloedverlies in de uterus.",
       "controleren": [
-        "Of je de baby meeneemt of bij de partner laat, verschilt per situatie en regio."
+        "Of je de baby meeneemt of bij de partner laat, verschilt per situatie en regio.",
+        "Leerboek H31: zuurstof, liefst twee infusen, vullen tot ongeveer het verloren volume, blaaskatheter, continue uterusmassage, placenta mee: dit sluit aan op het LPA."
       ],
       "bron": "LPA 11: Hemorraghia post partum, medicatie oxytocine"
     }
