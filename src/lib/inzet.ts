@@ -1,3 +1,5 @@
+import { pageMastery } from "./mastery";
+import type { Progress } from "./types";
 import cardio from "../../content/inzetten/cardio-respiratoir.json";
 import intern from "../../content/inzetten/intern-neuro.json";
 import trauma from "../../content/inzetten/trauma-omgeving.json";
@@ -152,4 +154,21 @@ export function scoreOnderzoek(inzet: Inzet, gekozen: string[]) {
 
 export function totaalScore(pat: number, onderzoek: number, vragen: number) {
   return Math.round((0.25 * pat + 0.2 * onderzoek + 0.55 * vragen) * 100);
+}
+
+/* ---------- wat oefen je hierna? ---------- */
+
+
+function prioriteit(i: Inzet, p: Progress) {
+  const best = p.casussen[inzetKey(i.id)];
+  const m = i.protocollen.map((id) => pageMastery(id, p).pct);
+  const beheersing = m.length ? m.reduce((a, b) => a + b, 0) / m.length : 0;
+  // nog niet gedaan gaat voor; daarna laagste score en zwakste protocollen
+  return (best === undefined ? -1 : best / 100) + beheersing;
+}
+
+/** aanbevolen volgende inzet; optioneel alleen inzetten met dit protocol/deze pagina */
+export function volgendeInzet(p: Progress, pagina?: string): Inzet | null {
+  const kandidaten = pagina ? INZETTEN.filter((i) => i.protocollen.includes(pagina) || i.vragen.some((v) => v.pagina === pagina)) : INZETTEN;
+  return [...kandidaten].sort((a, b) => prioriteit(a, p) - prioriteit(b, p))[0] ?? null;
 }

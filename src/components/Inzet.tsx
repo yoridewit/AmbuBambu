@@ -3,7 +3,6 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useProgress, XP } from "@/lib/progress";
 import { THEMA, PAGE, pageHref } from "@/lib/data";
-import { pageMastery } from "@/lib/mastery";
 import {
   EXTRA,
   EXTRA_LABEL,
@@ -17,10 +16,10 @@ import {
   scoreOnderzoek,
   scorePat,
   totaalScore,
+  volgendeInzet,
   type Inzet,
   type Letter,
 } from "@/lib/inzet";
-import type { Progress } from "@/lib/types";
 
 /* ---------- hulpjes ---------- */
 
@@ -77,18 +76,10 @@ function Balk({ label, pct }: { label: string; pct: number }) {
 
 /* ---------- lijst ---------- */
 
-function prioriteit(i: Inzet, p: Progress) {
-  const best = p.casussen[inzetKey(i.id)];
-  const m = i.protocollen.map((id) => pageMastery(id, p).pct);
-  const beheersing = m.length ? m.reduce((a, b) => a + b, 0) / m.length : 0;
-  // nog niet gedaan gaat voor; daarna laagste score en zwakste protocollen
-  return (best === undefined ? -1 : best / 100) + beheersing;
-}
-
 export function InzetLijst({ inzetten }: { inzetten: Inzet[] }) {
   const { progress, ready } = useProgress();
   const [thema, setThema] = useState<string | null>(null);
-  const aanbevolen = useMemo(() => (ready ? [...inzetten].sort((a, b) => prioriteit(a, progress) - prioriteit(b, progress))[0] : null), [inzetten, progress, ready]);
+  const aanbevolen = useMemo(() => (ready ? volgendeInzet(progress) : null), [progress, ready]);
   const themas = [...new Set(inzetten.map((i) => i.thema))];
   const zichtbaar = inzetten.filter((i) => !thema || i.thema === thema);
   const gedaan = inzetten.filter((i) => progress.casussen[inzetKey(i.id)] !== undefined).length;
