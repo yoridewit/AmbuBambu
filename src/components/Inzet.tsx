@@ -339,12 +339,32 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 {onderzoek.length === 0 && <li className="text-sm text-slate-500">Je hebt geen aanvullend onderzoek gedaan.</li>}
                 {onderzoek.map((id) => {
                   const r = inzet.onderzoek[id];
+                  const badge = !r
+                    ? { t: "⏱️ niet nodig", c: "bg-slate-200 text-slate-600", rand: "border-slate-200" }
+                    : r.belang === "kern"
+                      ? { t: "✅ essentieel", c: "bg-green-100 text-green-800", rand: "border-green-400" }
+                      : { t: "👍 nuttig", c: "bg-sky-100 text-sky-800", rand: "border-sky-300" };
                   return (
-                    <li key={id} className={`rounded-xl p-3 text-sm ${r ? "bg-slate-50" : "bg-slate-50 text-slate-400"}`}>
-                      <b className="text-slate-700">{ONDERZOEK_LABEL[id]}:</b> {r ? r.uitkomst : "geen bijzonderheden; draagt hier weinig bij."}
+                    <li key={id} className={`rounded-xl border-l-4 bg-slate-50 p-3 text-sm ${badge.rand} ${r ? "" : "text-slate-400"}`}>
+                      <div className="mb-1 flex items-center justify-between gap-2">
+                        <b className="text-slate-700">{ONDERZOEK_LABEL[id]}</b>
+                        <span className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-semibold ${badge.c}`}>{badge.t}</span>
+                      </div>
+                      {r ? r.uitkomst : "Geen bijzonderheden; verandert je beleid hier niet en kost wel tijd."}
                     </li>
                   );
                 })}
+                {ond.gemist.length > 0 ? (
+                  <li className="rounded-xl border-l-4 border-ambu-rood bg-red-50 p-3 text-sm text-red-900">
+                    <b>❌ Gemist (essentieel):</b> {ond.gemist.map((id) => ONDERZOEK_LABEL[id]).join(", ")}. De uitkomst zie je in de nabespreking.
+                  </li>
+                ) : (
+                  <li className="rounded-xl bg-green-50 p-3 text-sm text-green-900">✅ Je hebt al het essentiële onderzoek gedaan.</li>
+                )}
+                <li className="text-xs text-slate-500">
+                  Score onderzoek: <b>{Math.round(ond.score * 100)}%</b>. Essentieel = nodig voor je werkdiagnose of beleid. Nuttig = mag, kost geen punten. Niet nodig = kost tijd
+                  en een paar punten.
+                </li>
               </ul>
             )}
           </Blok>
