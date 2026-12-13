@@ -54,7 +54,7 @@ export type Inzet = {
 
 export const MATERIAAL: { id: string; label: string; emoji: string; standaard?: boolean }[] = [
   { id: "tas", label: "Spoedkoffer (medicatie, infuus, tubes, glucose)", emoji: "🧰", standaard: true },
-  { id: "monitor", label: "Monitor / defibrillator", emoji: "📈", standaard: true },
+  { id: "monitor", label: "Monitor / defibrillator", emoji: "📈" },
   { id: "o2", label: "Zuurstof (draagbaar)", emoji: "🫁" },
   { id: "afzuig", label: "Uitzuigunit", emoji: "🌀" },
   { id: "vernevel", label: "Vernevelset", emoji: "💨" },

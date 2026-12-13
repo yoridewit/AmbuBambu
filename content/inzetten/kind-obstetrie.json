@@ -43,12 +43,12 @@
         "materiaal": {
           "kern": [
             "tas",
-            "monitor",
             "kind"
           ],
           "nuttig": [
             "o2",
-            "afzuig"
+            "afzuig",
+            "monitor"
           ]
         },
         "extra": {
@@ -244,11 +244,12 @@
           "kern": [
             "tas",
             "o2",
-            "monitor",
             "kind",
             "vernevel"
           ],
-          "nuttig": []
+          "nuttig": [
+            "monitor"
+          ]
         },
         "extra": {
           "kern": []

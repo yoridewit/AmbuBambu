@@ -409,12 +409,12 @@
         ],
         "materiaal": {
           "kern": [
-            "tas",
-            "monitor"
+            "tas"
           ],
           "nuttig": [
             "o2",
-            "afzuig"
+            "afzuig",
+            "monitor"
           ]
         },
         "extra": {
