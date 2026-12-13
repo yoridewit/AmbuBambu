@@ -37,8 +37,8 @@ export type Inzet = {
   melding: { urgentie: "A0" | "A1" | "A2" | "B"; tekst: string };
   pat: {
     hypothesen: { tekst: string; past: boolean }[];
-    /** letters waar je op basis van de melding afwijkingen kunt verwachten */
-    verwacht: Letter[];
+    /** afwijkende bevindingen die je ter plaatse aantreft (kern) en die ook goed te verdedigen zijn (ok) */
+    bevindingen: { kern: string[]; ok?: string[] };
     materiaal: { kern: string[]; nuttig?: string[]; afgeraden?: Record<string, string> };
     extra: { kern: string[]; nuttig?: string[] };
     uitleg: string;
@@ -83,6 +83,50 @@ export const EXTRA: { id: string; label: string; emoji: string }[] = [
 ];
 export const EXTRA_LABEL = Object.fromEntries(EXTRA.map((m) => [m.id, m.label]));
 
+/** concrete ABCDE-bevindingen die je vooraf kunt verwachten */
+export const BEVINDINGEN: Record<Letter, { id: string; label: string }[]> = {
+  A: [
+    { id: "a_obstr", label: "Bedreigde luchtweg (snurken, tong)" },
+    { id: "a_stridor", label: "Stridor of zwelling" },
+    { id: "a_secreet", label: "Secreet, braaksel of bloed in de mond" },
+  ],
+  B: [
+    { id: "b_tachy", label: "Tachypneu" },
+    { id: "b_brady", label: "Te trage of oppervlakkige ademhaling" },
+    { id: "b_hypox", label: "Lage saturatie" },
+    { id: "b_arbeid", label: "Verhoogde ademarbeid / intrekkingen" },
+    { id: "b_geluid", label: "Piepen of reutelen" },
+    { id: "b_asym", label: "Asymmetrische ademhaling" },
+  ],
+  C: [
+    { id: "c_tachy", label: "Tachycardie" },
+    { id: "c_brady", label: "Bradycardie" },
+    { id: "c_irreg", label: "Irregulaire pols" },
+    { id: "c_hypo", label: "Hypotensie" },
+    { id: "c_hyper", label: "Hypertensie" },
+    { id: "c_perifeer", label: "Bleek, klam of verlengde CRT" },
+    { id: "c_bloed", label: "Uitwendige bloeding" },
+  ],
+  D: [
+    { id: "d_emv", label: "Verlaagd bewustzijn" },
+    { id: "d_verward", label: "Verward, angstig of onrustig" },
+    { id: "d_uitval", label: "Neurologische uitval" },
+    { id: "d_insult", label: "Insult" },
+  ],
+  E: [
+    { id: "e_koorts", label: "Koorts" },
+    { id: "e_koud", label: "Onderkoeld" },
+    { id: "e_letsel", label: "Letsel of wond" },
+    { id: "e_huid", label: "Huidafwijking of oedeem" },
+    { id: "e_pijn", label: "Pijn" },
+  ],
+};
+export const BEVINDING_LABEL: Record<string, string> = Object.fromEntries(LETTERS.flatMap((l) => BEVINDINGEN[l]).map((b) => [b.id, b.label]));
+export const bevindingLetter = (id: string) => id[0].toUpperCase() as Letter;
+
+/** laagdrempelig: snel gedaan, nooit fout om te doen */
+export const LAAGDREMPELIG = ["glucose", "temp", "pijn"];
+
 export const ONDERZOEK: { id: string; label: string; min: number }[] = [
   { id: "sample", label: "SAMPLE-anamnese / medicatie", min: 2 },
   { id: "ausc", label: "Ausculteren longen", min: 1 },
@@ -109,7 +153,7 @@ export const inzetKey = (id: string) => `inzet:${id}`;
 /** 0..1, met een minimum van 0 */
 const clamp = (x: number) => Math.max(0, Math.min(1, x));
 
-export type PatKeuze = { hypothesen: number[]; verwacht: Letter[]; materiaal: string[]; extra: string[] };
+export type PatKeuze = { hypothesen: number[]; bevindingen: string[]; materiaal: string[]; extra: string[] };
 
 export function scorePat(inzet: Inzet, k: PatKeuze) {
   const pastIdx = inzet.pat.hypothesen.map((h, i) => (h.past ? i : -1)).filter((i) => i >= 0);
@@ -117,7 +161,11 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
   const hypFout = k.hypothesen.length - hypGoed;
   const hyp = clamp(hypGoed / Math.max(1, pastIdx.length) - 0.15 * hypFout);
 
-  const abcde = LETTERS.filter((l) => k.verwacht.includes(l) === inzet.afwijkend.includes(l)).length / 5;
+  const bv = inzet.pat.bevindingen;
+  const bevGoed = k.bevindingen.filter((x) => bv.kern.includes(x));
+  const bevGemist = bv.kern.filter((x) => !k.bevindingen.includes(x));
+  const bevOnterecht = k.bevindingen.filter((x) => !bv.kern.includes(x) && !(bv.ok ?? []).includes(x));
+  const abcde = clamp(bevGoed.length / Math.max(1, bv.kern.length) - 0.1 * bevOnterecht.length);
 
   const m = inzet.pat.materiaal;
   const vergeten = m.kern.filter((x) => !k.materiaal.includes(x));
@@ -136,6 +184,8 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
     mat,
     extra,
     totaal: (hyp + abcde + mat + extra) / 4,
+    bevGemist,
+    bevOnterecht,
     vergeten,
     afgeraden,
     overbodigMat,
@@ -147,9 +197,10 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
 export function scoreOnderzoek(inzet: Inzet, gekozen: string[]) {
   const kern = Object.entries(inzet.onderzoek).filter(([, v]) => v.belang === "kern").map(([id]) => id);
   const gemist = kern.filter((id) => !gekozen.includes(id));
-  const overbodig = gekozen.filter((id) => !inzet.onderzoek[id]);
+  // laagdrempelig onderzoek (glucose, temperatuur, pijnscore) telt nooit als overbodig
+  const overbodig = gekozen.filter((id) => !inzet.onderzoek[id] && !LAAGDREMPELIG.includes(id));
   const minuten = gekozen.reduce((s, id) => s + (ONDERZOEK.find((o) => o.id === id)?.min ?? 1), 0);
-  return { score: clamp((kern.length - gemist.length) / Math.max(1, kern.length) - 0.1 * overbodig.length), gemist, overbodig, minuten };
+  return { score: clamp((kern.length - gemist.length) / Math.max(1, kern.length) - 0.05 * overbodig.length), gemist, overbodig, minuten };
 }
 
 export function totaalScore(pat: number, onderzoek: number, vragen: number) {

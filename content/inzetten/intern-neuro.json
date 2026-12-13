@@ -35,12 +35,21 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "A",
-          "B",
-          "C",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "a_stridor",
+            "b_tachy",
+            "b_hypox",
+            "b_geluid",
+            "c_tachy",
+            "c_hypo",
+            "e_huid"
+          ],
+          "ok": [
+            "d_verward",
+            "b_arbeid"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -229,11 +238,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B",
-          "C",
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "b_hypox",
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer",
+            "d_emv",
+            "d_verward",
+            "e_koorts"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -260,7 +276,8 @@
       "afwijkend": [
         "B",
         "C",
-        "D"
+        "D",
+        "E"
       ],
       "onderzoek": {
         "temp": {
@@ -408,9 +425,17 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_perifeer",
+            "d_emv",
+            "d_verward"
+          ],
+          "ok": [
+            "d_insult"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas"
@@ -435,6 +460,7 @@
         "E": "Geen letsel, geen injectieplaatsen anders dan insuline in de buik."
       },
       "afwijkend": [
+        "C",
         "D"
       ],
       "onderzoek": {
@@ -582,11 +608,19 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B",
-          "C",
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "c_tachy",
+            "c_perifeer",
+            "d_emv"
+          ],
+          "ok": [
+            "c_hypo",
+            "d_verward",
+            "e_pijn"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -782,9 +816,13 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_irreg",
+            "c_hyper",
+            "d_uitval"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -809,6 +847,7 @@
         "E": "Geen letsel."
       },
       "afwijkend": [
+        "C",
         "D"
       ],
       "onderzoek": {
@@ -976,11 +1015,23 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "A",
-          "B",
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "a_obstr",
+            "a_secreet",
+            "b_hypox",
+            "c_tachy",
+            "c_hyper",
+            "d_emv",
+            "d_insult",
+            "e_letsel"
+          ],
+          "ok": [
+            "b_brady",
+            "b_tachy",
+            "e_koorts"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -1012,7 +1063,9 @@
       "afwijkend": [
         "A",
         "B",
-        "D"
+        "C",
+        "D",
+        "E"
       ],
       "onderzoek": {
         "glucose": {

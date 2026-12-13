@@ -40,9 +40,16 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_perifeer",
+            "e_pijn"
+          ],
+          "ok": [
+            "c_tachy",
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -68,7 +75,8 @@
         "E": "Retrosternale drukkende pijn NRS 7, uitstralend naar de linkerarm. Verder geen bijzonderheden."
       },
       "afwijkend": [
-        "C"
+        "C",
+        "E"
       ],
       "onderzoek": {
         "ecg12": {
@@ -265,10 +273,21 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B",
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "b_hypox",
+            "b_geluid",
+            "b_arbeid",
+            "c_tachy",
+            "c_hyper",
+            "c_perifeer",
+            "e_huid"
+          ],
+          "ok": [
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -296,7 +315,8 @@
       },
       "afwijkend": [
         "B",
-        "C"
+        "C",
+        "E"
       ],
       "onderzoek": {
         "ausc": {
@@ -468,9 +488,17 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_brady",
+            "c_hypo",
+            "c_perifeer"
+          ],
+          "ok": [
+            "d_verward",
+            "d_emv"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -659,9 +687,17 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer"
+          ],
+          "ok": [
+            "b_tachy",
+            "c_irreg"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -844,9 +880,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "b_hypox",
+            "b_geluid",
+            "b_arbeid",
+            "c_tachy"
+          ],
+          "ok": [
+            "e_koorts"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -873,7 +918,8 @@
         "E": "Geen oedeem. Geen bijzonderheden."
       },
       "afwijkend": [
-        "B"
+        "B",
+        "C"
       ],
       "onderzoek": {
         "ausc": {

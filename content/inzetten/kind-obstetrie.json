@@ -36,10 +36,17 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "D",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "d_emv",
+            "e_koorts"
+          ],
+          "ok": [
+            "b_tachy",
+            "c_tachy",
+            "d_insult"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -237,10 +244,19 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "A",
-          "B"
-        ],
+        "bevindingen": {
+          "kern": [
+            "a_stridor",
+            "b_tachy",
+            "b_arbeid"
+          ],
+          "ok": [
+            "c_tachy",
+            "b_hypox",
+            "d_verward",
+            "e_koorts"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -407,9 +423,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_bloed",
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer"
+          ],
+          "ok": [
+            "b_tachy",
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -478,7 +503,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Oxytocine volwassene 10 IE i.v. in 5 - 10 minuten, maximaal 20 IE inclusief de gift van de verloskundige/huisarts. Lukt i.v. niet, dan i.m. Contra-indicatie: (pre-)eclampsie. Leerboek H31: profylactisch 5 IE i.m.; bij ruim of aanhoudend bloedverlies een tweede dosis van 10 IE i.m. of langzaam i.v.",
+          "uitleg": "Oxytocine volwassene 10 IE i.v. in 5 - 10 minuten, maximaal 20 IE inclusief de gift van de verloskundige/huisarts. Lukt i.v. niet, dan i.m. Contra-indicatie: (pre-)eclampsie. Achtergrond uit het leerboek (H31), handel volgens het LPA hierboven: profylactisch 5 IE i.m.; bij ruim of aanhoudend bloedverlies een tweede dosis van 10 IE i.m. of langzaam i.v.",
           "pagina": "protocollen/032-hemorraghia-post-partum"
         },
         {

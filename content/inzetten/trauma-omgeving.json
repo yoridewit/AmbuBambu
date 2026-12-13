@@ -32,10 +32,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "D",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "d_emv",
+            "d_verward",
+            "e_letsel"
+          ],
+          "ok": [
+            "c_hyper",
+            "c_bloed",
+            "e_pijn"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -218,10 +226,20 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_bloed",
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer",
+            "e_letsel"
+          ],
+          "ok": [
+            "b_tachy",
+            "e_pijn",
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -407,10 +425,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer",
+            "e_letsel",
+            "e_pijn"
+          ],
+          "ok": [
+            "b_tachy"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -597,10 +623,21 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B",
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "b_hypox",
+            "b_asym",
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer",
+            "e_letsel"
+          ],
+          "ok": [
+            "b_arbeid",
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -824,11 +861,19 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "A",
-          "B",
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "a_obstr",
+            "b_brady",
+            "b_hypox",
+            "d_emv"
+          ],
+          "ok": [
+            "c_brady",
+            "e_koud",
+            "e_letsel"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -1027,11 +1072,21 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C",
-          "D",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_brady",
+            "d_emv",
+            "e_koud",
+            "e_letsel"
+          ],
+          "ok": [
+            "c_hypo",
+            "d_verward",
+            "b_hypox",
+            "b_brady",
+            "e_pijn"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
