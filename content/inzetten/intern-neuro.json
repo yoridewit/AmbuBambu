@@ -1,0 +1,1113 @@
+{
+  "inzetten": [
+    {
+      "id": "anafylaxie-pinda",
+      "titel": "Dikke lippen op een verjaardag",
+      "thema": "intern",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/011-allergie-anafylaxie-distributieve-shock"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 24 jaar, op een verjaardag. Na het eten van saté jeuk over het hele lijf, dikke lippen en nu benauwd. Ze is bekend met een pinda-allergie."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Anafylaxie",
+            "past": true
+          },
+          {
+            "tekst": "Astma-aanval",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          },
+          {
+            "tekst": "Corpus alienum",
+            "past": false
+          },
+          {
+            "tekst": "Acuut coronair syndroom",
+            "past": false
+          }
+        ],
+        "verwacht": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "o2",
+            "monitor",
+            "vernevel"
+          ],
+          "nuttig": [
+            "afzuig",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Bekende allergie, contact met het allergeen en benauwdheid: anafylaxie tot het tegendeel bewezen is. Verwacht problemen in A (zwelling), B (bronchospasme), C (shock) en E (urticaria). Vernevelset mee voor bronchospasme."
+      },
+      "terPlaatse": "Een jonge vrouw zit rechtop op een stoel, rode vlekken in haar hals, opgezette lippen. Ze klinkt hees.",
+      "abcde": {
+        "A": "Hese stem, zwelling van lippen en tong. Nog geen stridor.",
+        "B": "AF 28/min, SpO2 92%, hoorbaar piepen.",
+        "C": "Pols 128/min, RR 85/50. Rood en warm, CRT 2 s.",
+        "D": "Alert, angstig, EMV 15.",
+        "E": "Urticaria op romp en armen, jeuk."
+      },
+      "afwijkend": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Pinda-allergie bekend. Epipen thuis vergeten. Geen medicatie, niet zwanger.",
+          "belang": "kern"
+        },
+        "ausc": {
+          "uitkomst": "Expiratoir piepen beiderzijds.",
+          "belang": "kern"
+        },
+        "secundair": {
+          "uitkomst": "Gegeneraliseerde urticaria, angio-oedeem van lippen en tong. Geen andere bevindingen.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Welke medicatie geef je als eerste?",
+          "opties": [
+            {
+              "tekst": "Adrenaline 0,5 mg i.m.",
+              "juist": true
+            },
+            {
+              "tekst": "Adrenaline 0,3 mg i.m.",
+              "juist": false,
+              "feedback": "0,3 mg is de dosering voor kinderen van 6 - 12 jaar."
+            },
+            {
+              "tekst": "Clemastine 2 mg i.v.",
+              "juist": false,
+              "feedback": "Clemastine is bij ernstige symptomen alleen voor de jeuk, niet de eerste stap."
+            },
+            {
+              "tekst": "Adrenaline 0,5 mg i.v.",
+              "juist": false,
+              "feedback": "I.m. is veiliger dan i.v. en werkt vrijwel even snel."
+            }
+          ],
+          "uitleg": "Ernstige symptomen (stridor, bronchospasme, shock, angio-oedeem): adrenaline is altijd het eerste medicament, laagdrempelig i.m. Volwassene 0,5 mg.",
+          "pagina": "protocollen/011-allergie-anafylaxie-distributieve-shock"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Vijf minuten na de adrenaline is de RR 88/50 en piept ze nog.",
+          "vraag": "Wat doe je nu?",
+          "opties": [
+            {
+              "tekst": "Adrenaline herhalen, ringerlactaat 500 ml i.v. en salbutamol/ipratropium 2,5/0,5 mg vernevelen",
+              "juist": true
+            },
+            {
+              "tekst": "Wachten: adrenaline mag pas na 30 minuten herhaald worden",
+              "juist": false,
+              "feedback": "Adrenaline herhaal je op geleide van effect iedere 5 - 15 minuten."
+            },
+            {
+              "tekst": "Ringerlactaat 10 ml/kg, maximaal 3 keer",
+              "juist": false,
+              "feedback": "Dat is de kinderdosering."
+            },
+            {
+              "tekst": "Hydrocortison 200 mg i.v. in plaats van adrenaline",
+              "juist": false
+            }
+          ],
+          "uitleg": "Adrenaline herhaal je op geleide van effect iedere 5 - 15 minuten. Bij shock: ringerlactaat 500 ml i.v., herhalen op geleide van effect. Bij bronchospasme: salbutamol/ipratropium 2,5/0,5 mg vernevelen.",
+          "pagina": "protocollen/011-allergie-anafylaxie-distributieve-shock"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Een kind van 4 jaar met dezelfde ernstige reactie: hoeveel adrenaline i.m.?",
+          "opties": [
+            {
+              "tekst": "0,15 mg in de dijbeenspier",
+              "juist": true
+            },
+            {
+              "tekst": "0,3 mg in de dijbeenspier",
+              "juist": false,
+              "feedback": "0,3 mg is voor 6 - 12 jaar."
+            },
+            {
+              "tekst": "0,01 mg/kg in de bovenarm",
+              "juist": false
+            },
+            {
+              "tekst": "0,5 mg in de dijbeenspier",
+              "juist": false
+            }
+          ],
+          "uitleg": "Kind < 6 jaar 0,15 mg, 6 - 12 jaar 0,3 mg, ≥ 12 jaar 0,5 mg, in de dijbeenspier (m. vastus lateralis) vanwege de snellere absorptie.",
+          "pagina": "protocollen/011-allergie-anafylaxie-distributieve-shock"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Waarom krijgen kinderen geen clemastine?",
+          "opties": [
+            {
+              "tekst": "Vanwege de bijwerkingen",
+              "juist": true
+            },
+            {
+              "tekst": "Omdat het bij kinderen niet werkt",
+              "juist": false
+            },
+            {
+              "tekst": "Omdat er geen kinderdosering bestaat",
+              "juist": false
+            },
+            {
+              "tekst": "Kinderen krijgen wel clemastine, maar i.m.",
+              "juist": false
+            }
+          ],
+          "uitleg": "Uit de toelichting: kinderen krijgen geen clemastine toegediend vanwege de bijwerkingen.",
+          "pagina": "protocollen/011-allergie-anafylaxie-distributieve-shock"
+        }
+      ],
+      "nabespreking": "Bij anafylaxie verlies je geen tijd: adrenaline i.m. zo snel mogelijk en herhalen waar nodig. Let op: adrenaline heeft geen effect op angio-oedeem door ACE-remmers, want dat is geen anafylaxie.",
+      "bron": "LPA 11: Allergie/anafylaxie, distributieve shock"
+    },
+    {
+      "id": "urosepsis",
+      "titel": "Oude dame met koorts en verward",
+      "thema": "intern",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/067-sepsis-septische-distributieve-shock"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 82 jaar, woont zelfstandig met thuiszorg. De thuiszorgmedewerker vindt haar sinds vanochtend verward, ze voelt heet aan en heeft vandaag nauwelijks geplast."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Sepsis (bijvoorbeeld urineweginfectie)",
+            "past": true
+          },
+          {
+            "tekst": "Beroerte",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          },
+          {
+            "tekst": "Acuut hartfalen",
+            "past": false
+          }
+        ],
+        "verwacht": [
+          "B",
+          "C",
+          "D"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "o2",
+            "monitor"
+          ],
+          "nuttig": [
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Acute verwardheid met koorts en weinig plassen bij een oudere: denk aan sepsis. Sluit een hypo en een beroerte uit. Verwacht tachypneu, circulatieproblemen en een veranderd bewustzijn."
+      },
+      "terPlaatse": "Een tengere vrouw ligt op bed, plukt aan de deken en weet niet waar ze is.",
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 26/min, SpO2 93% zonder zuurstof.",
+        "C": "Pols 118/min regulair, RR 82/45 (normaal rond 140 systolisch volgens thuiszorgmap). Gemarmerde knieën, CRT 4 s.",
+        "D": "Reageert op aanspreken (V), gedesoriënteerd, EMV 13 (E3M6V4).",
+        "E": "Huid voelt heet. Geen wonden of decubitus."
+      },
+      "afwijkend": [
+        "B",
+        "C",
+        "D"
+      ],
+      "onderzoek": {
+        "temp": {
+          "uitkomst": "38,9 °C.",
+          "belang": "kern"
+        },
+        "glucose": {
+          "uitkomst": "7,8 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Vorige maand een urineweginfectie. Normaal helder en zelfstandig. Gebruikt amlodipine. Geen immunosuppressiva.",
+          "belang": "kern"
+        },
+        "buik": {
+          "uitkomst": "Drukpijn suprapubisch, buik verder soepel.",
+          "belang": "nuttig"
+        },
+        "fast": {
+          "uitkomst": "Geen asymmetrie, geen krachtsverlies.",
+          "belang": "nuttig"
+        },
+        "ausc": {
+          "uitkomst": "Vesiculair ademgeruis beiderzijds.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "kennis",
+          "vraag": "Welke van deze bevindingen is volgens het LPA een ernstig sepsissymptoom?",
+          "opties": [
+            {
+              "tekst": "Systolische RR < 90 mmHg of een daling van > 40 mmHg",
+              "juist": true
+            },
+            {
+              "tekst": "Temperatuur > 38 °C",
+              "juist": false,
+              "feedback": "Koorts is niet altijd aanwezig bij sepsis en staat niet in de lijst met ernstige symptomen."
+            },
+            {
+              "tekst": "Pols > 90/min",
+              "juist": false
+            },
+            {
+              "tekst": "AF > 20/min",
+              "juist": false
+            }
+          ],
+          "uitleg": "Ernstige sepsissymptomen: klinisch zieke patiënt, systolische RR < 90 of afname > 40 mmHg, plotselinge verwardheid, SpO2 < 90%, gemarmerde huid, afname urineproductie, recent chemotherapie of immunosuppressiva. Deze patiënte heeft er meerdere.",
+          "pagina": "protocollen/067-sepsis-septische-distributieve-shock"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat is je behandeling?",
+          "opties": [
+            {
+              "tekst": "Zuurstof FiO2 1,0, ringerlactaat 500 ml i.v. (herhalen op geleide van effect) en transfer ziekenhuis",
+              "juist": true
+            },
+            {
+              "tekst": "Zuurstof op streefsaturatie 88 - 92% en ringerlactaat 10 ml/kg",
+              "juist": false,
+              "feedback": "Bij ernstige sepsis geef je FiO2 1,0. 10 ml/kg is de kinderdosering."
+            },
+            {
+              "tekst": "Geen vocht vanwege haar leeftijd, alleen zuurstof",
+              "juist": false,
+              "feedback": "Ze is in shock. Geef vocht op geleide van effect en evalueer na elke 500 ml (let op crepitaties)."
+            },
+            {
+              "tekst": "Paracetamol 1000 mg en een afspraak bij de huisarts",
+              "juist": false
+            }
+          ],
+          "uitleg": "Ernstige sepsissymptomen: zuurstof FiO2 1,0, ringerlactaat volwassene 500 ml i.v. herhalen op geleide van effect, transfer ziekenhuis.",
+          "pagina": "protocollen/067-sepsis-septische-distributieve-shock"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Waarom bepaal je bij haar zeker de bloedglucose?",
+          "opties": [
+            {
+              "tekst": "Bij een niet-adequaat bewustzijn sluit je hypo- en hyperglykemie uit; sepsis kan ook de glucoseregulatie verstoren",
+              "juist": true
+            },
+            {
+              "tekst": "Om te bepalen of ze antibiotica mag",
+              "juist": false
+            },
+            {
+              "tekst": "Dat hoeft niet, ze is geen diabetespatiënt",
+              "juist": false
+            },
+            {
+              "tekst": "Om de vochttoediening te berekenen",
+              "juist": false
+            }
+          ],
+          "uitleg": "ABCDE Disability: bewustzijn niet adequaat, denk aan hyper- en hypoglykemie. Volgens de toelichting bij sepsis kan in een later stadium een verstoorde glucoseregulatie optreden.",
+          "pagina": "protocollen/005-abcde-disability-bewustzijn"
+        }
+      ],
+      "nabespreking": "Sepsis bij ouderen is vaak atypisch: verwardheid kan het belangrijkste symptoom zijn. Vergelijk de bloeddruk met haar normale waarde: een daling van meer dan 40 mmHg telt ook als ernstig symptoom. Kondig de patiënte aan als septische shock.",
+      "bron": "LPA 11: Sepsis/septische, distributieve shock; ABCDE Disability"
+    },
+    {
+      "id": "hypo-langwerkend",
+      "titel": "Niet wakker te krijgen",
+      "thema": "intern",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/036-hypoglykemie",
+        "protocollen/005-abcde-disability-bewustzijn"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 45 jaar. Zijn partner krijgt hem 's avonds niet goed wakker. Hij is zweterig en onrustig. Hij heeft diabetes."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Intoxicatie",
+            "past": true
+          },
+          {
+            "tekst": "Postictale toestand na een insult",
+            "past": true
+          },
+          {
+            "tekst": "Beroerte",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          }
+        ],
+        "verwacht": [
+          "D"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas"
+          ],
+          "nuttig": [
+            "o2",
+            "afzuig",
+            "monitor"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Verminderd bewustzijn bij een diabeet: hypoglykemie tot het tegendeel bewezen is. Houd ook andere oorzaken van een verlaagd bewustzijn in je achterhoofd."
+      },
+      "terPlaatse": "Een man ligt op de bank, maait met zijn armen en is nat van het zweet.",
+      "abcde": {
+        "A": "Vrij, geen snurken.",
+        "B": "AF 18/min, SpO2 97%.",
+        "C": "Pols 108/min regulair, RR 140/85. Klam en zweterig.",
+        "D": "Reageert op aanspreken (V), onrustig, EMV 10 (E3M5V2).",
+        "E": "Geen letsel, geen injectieplaatsen anders dan insuline in de buik."
+      },
+      "afwijkend": [
+        "D"
+      ],
+      "onderzoek": {
+        "glucose": {
+          "uitkomst": "1,8 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Diabetes type 1. Insuline: Tresiba (langwerkend) en NovoRapid. Vanavond gesport en weinig gegeten.",
+          "belang": "kern"
+        },
+        "pupil": {
+          "uitkomst": "Isocoor, reageren normaal op licht.",
+          "belang": "nuttig"
+        },
+        "fast": {
+          "uitkomst": "Niet goed te beoordelen door onrust, geen duidelijke asymmetrie.",
+          "belang": "nuttig"
+        },
+        "ecg12": {
+          "uitkomst": "Sinustachycardie 108/min, geen ischemie.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Hij kan niet zelf eten of drinken. Wat geef je?",
+          "opties": [
+            {
+              "tekst": "Glucose 10% 50 ml i.v., herhalen op geleide van effect",
+              "juist": true
+            },
+            {
+              "tekst": "Glucose 10% 2 ml/kg i.v.",
+              "juist": false,
+              "feedback": "Dat is de kinderdosering."
+            },
+            {
+              "tekst": "Glucagon 1 mg i.m. als eerste keus",
+              "juist": false,
+              "feedback": "Glucagon is voor als glucose 10% i.v. niet mogelijk is."
+            },
+            {
+              "tekst": "Limonadesiroop in zijn wang smeren",
+              "juist": false,
+              "feedback": "Hij kan niet veilig slikken: verslikkingsgevaar."
+            }
+          ],
+          "uitleg": "Bloedglucose < 3,9 mmol/l en kan niet zelf eten/drinken: glucose 10% i.v., volwassene 50 ml, herhalen op geleide van effect.",
+          "pagina": "protocollen/036-hypoglykemie"
+        },
+        {
+          "soort": "kennis",
+          "situatie": "Stel: het infuus lukt niet en hij wordt steeds onrustiger.",
+          "vraag": "Wat geef je dan?",
+          "opties": [
+            {
+              "tekst": "Glucagon 1 mg i.m.",
+              "juist": true
+            },
+            {
+              "tekst": "Glucagon 0,5 mg i.m.",
+              "juist": false,
+              "feedback": "0,5 mg is voor kinderen < 25 kg of < 8 jaar."
+            },
+            {
+              "tekst": "Glucose 10% 50 ml i.m.",
+              "juist": false
+            },
+            {
+              "tekst": "Midazolam tegen de onrust",
+              "juist": false,
+              "feedback": "De onrust komt door de hypo. Behandel de oorzaak."
+            }
+          ],
+          "uitleg": "Glucagon i.m. als glucose 10% i.v. niet mogelijk is: volwassene 1 mg (≥ 25 kg of ≥ 8 jaar). Glucagon heeft de voorkeur bij ernstige onrust. Het kan tot 10 minuten duren voordat het werkt, en het werkt slecht bij een lage glycogeenvoorraad (cachexie).",
+          "pagina": "protocollen/036-hypoglykemie"
+        },
+        {
+          "soort": "beleid",
+          "situatie": "Na 50 ml glucose 10% is hij helder. Glucose 6,5 mmol/l. Hij eet een boterham en wil thuisblijven.",
+          "vraag": "Wat is je beleid?",
+          "opties": [
+            {
+              "tekst": "Transfer ziekenhuis: hij gebruikt langwerkende insuline, dus klinische observatie is nodig",
+              "juist": true
+            },
+            {
+              "tekst": "Thuis laten met de partner, controle bij de huisarts morgen",
+              "juist": false,
+              "feedback": "Bij langwerkende insuline of sulfonylureumderivaten kan de hypo terugkomen."
+            },
+            {
+              "tekst": "Thuis laten na 30 minuten observatie met een normale glucose",
+              "juist": false
+            },
+            {
+              "tekst": "Nog 50 ml glucose 10% geven voor de zekerheid en dan thuislaten",
+              "juist": false
+            }
+          ],
+          "uitleg": "Transfer ziekenhuis bij gebruik van orale bloedglucoseverlagende middelen (sulfonylureumderivaten) of langwerkende insulinepreparaten, vanwege de lange halfwaardetijd. Maak na correctie laagdrempelig een ECG: diabeten kunnen een stil infarct hebben.",
+          "pagina": "protocollen/036-hypoglykemie"
+        }
+      ],
+      "nabespreking": "Bewustzijnsverlies bij een diabeet is een hypo tot het tegendeel bewezen is. Na de correctie is de vraag of hij thuis kan blijven. Bij langwerkende middelen is het antwoord volgens het LPA: transfer ziekenhuis. Bespreek bij weigering de risico's en beoordeel de wilsbekwaamheid.",
+      "bron": "LPA 11: Hypoglykemie, ABCDE Disability"
+    },
+    {
+      "id": "dka-pomp",
+      "titel": "Braken, buikpijn en snel ademen",
+      "thema": "intern",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/033-hyperglykemie"
+      ],
+      "melding": {
+        "urgentie": "A2",
+        "tekst": "Vrouw, 19 jaar, studentenhuis op de 2e verdieping. Sinds twee dagen braken en buikpijn, nu suf. Huisgenoot zegt dat ze diabetes heeft."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Diabetische keto-acidose (hyperglykemie)",
+            "past": true
+          },
+          {
+            "tekst": "Gastro-enteritis met dehydratie",
+            "past": true
+          },
+          {
+            "tekst": "Sepsis",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          }
+        ],
+        "verwacht": [
+          "B",
+          "C",
+          "D"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Een jonge diabeet die braakt en suf wordt: denk aan DKA, maar sluit een hypo uit. Glucose meten kan met de spoedkoffer. Zuurstof is hier niet direct nodig: haar saturatie zal goed zijn, de snelle ademhaling is compensatie."
+      },
+      "terPlaatse": "Een jonge vrouw ligt in bed naast een emmer. Ze ademt diep en snel. Er hangt een zoete, fruitige geur in de kamer.",
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 30/min, diep (Kussmaul), SpO2 99%.",
+        "C": "Pols 124/min, RR 98/60. Droge slijmvliezen, CRT 3 s.",
+        "D": "Alert maar suf (A), EMV 14 (E3M6V5).",
+        "E": "Acetongeur. Geen huidafwijkingen."
+      },
+      "afwijkend": [
+        "B",
+        "C",
+        "D"
+      ],
+      "onderzoek": {
+        "glucose": {
+          "uitkomst": "29,4 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Diabetes type 1 met insulinepomp. Pomp gaf twee dagen geleden een foutmelding, ze heeft het 'laten lopen'.",
+          "belang": "kern"
+        },
+        "buik": {
+          "uitkomst": "Diffuus gevoelig, soepel, geen défense.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "37,2 °C.",
+          "belang": "nuttig"
+        },
+        "ecg12": {
+          "uitkomst": "Sinustachycardie 124/min, geen ischemie.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Diabetische keto-acidose (DKA)",
+              "juist": true
+            },
+            {
+              "tekst": "Hyperosmolair hyperglykemisch syndroom (HHS)",
+              "juist": false,
+              "feedback": "HHS past bij insuline-ongevoeligheid (type 2) met vooral ernstige dehydratie en glucose meestal > 30 mmol/l. Kussmaul en acetongeur wijzen op ketoacidose."
+            },
+            {
+              "tekst": "Gastro-enteritis",
+              "juist": false
+            },
+            {
+              "tekst": "Hyperventilatie bij paniek",
+              "juist": false
+            }
+          ],
+          "uitleg": "Type 1, insulinetekort door een pompstoring, braken, Kussmaul-ademhaling en acetongeur: DKA. De glucose hoeft bij DKA niet extreem hoog te zijn.",
+          "pagina": "protocollen/033-hyperglykemie"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat is je behandeling bij ernstige klinische verschijnselen?",
+          "opties": [
+            {
+              "tekst": "Ringerlactaat 500 ml i.v., eenmalig herhalen op geleide van effect",
+              "juist": true
+            },
+            {
+              "tekst": "Ringerlactaat 10 ml/kg, maximaal 3 keer",
+              "juist": false,
+              "feedback": "Dat is de kinderdosering."
+            },
+            {
+              "tekst": "Haar eigen snelwerkende insuline laten spuiten",
+              "juist": false,
+              "feedback": "Bij ernstige verschijnselen is vocht de kern. Extra glucoseverlagende middelen alleen bij geen/milde verschijnselen en in opdracht van de (huis)arts."
+            },
+            {
+              "tekst": "Geen behandeling, alleen vervoeren",
+              "juist": false
+            }
+          ],
+          "uitleg": "Hyperglykemie met ernstige klinische verschijnselen: ringerlactaat volwassene 500 ml i.v. (herhaal eenmalig). De kern van de behandeling van DKA en HHS is vochttoediening.",
+          "pagina": "protocollen/033-hyperglykemie"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Vanaf welke bloedglucose valt een patiënt in het protocol Hyperglykemie?",
+          "opties": [
+            {
+              "tekst": "> 14 mmol/l",
+              "juist": true
+            },
+            {
+              "tekst": "> 11 mmol/l",
+              "juist": false
+            },
+            {
+              "tekst": "> 20 mmol/l",
+              "juist": false
+            },
+            {
+              "tekst": "> 30 mmol/l",
+              "juist": false,
+              "feedback": "Boven 30 mmol/l past bij HHS, maar het protocol start al bij > 14."
+            }
+          ],
+          "uitleg": "Afkapwaarde: bloedglucose > 14 mmol/l. Bij HHS is de glucose meestal fors verhoogd, > 30 mmol/l.",
+          "pagina": "protocollen/033-hyperglykemie"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Waarom ademt ze zo diep en snel?",
+          "opties": [
+            {
+              "tekst": "Ze compenseert een metabole acidose door CO2 uit te blazen (Kussmaul)",
+              "juist": true
+            },
+            {
+              "tekst": "Ze is hypoxisch",
+              "juist": false,
+              "feedback": "Haar saturatie is 99%."
+            },
+            {
+              "tekst": "Ze heeft een paniekaanval",
+              "juist": false
+            },
+            {
+              "tekst": "Door de buikpijn",
+              "juist": false
+            }
+          ],
+          "uitleg": "Ketonen maken het bloed zuur. Het lichaam compenseert respiratoir met een diepe, snelle ademhaling. Geef deze patiënte dus geen 'zakje' of ademinstructie om rustiger te ademen.",
+          "pagina": "protocollen/033-hyperglykemie"
+        }
+      ],
+      "nabespreking": "Een jonge diabeet met 'buikgriep' kan een DKA hebben. De ademhaling is een compensatie, geen probleem op zich. Geef vocht en vervoer.",
+      "bron": "LPA 11: Hyperglykemie"
+    },
+    {
+      "id": "beroerte-apixaban",
+      "titel": "Hangende mondhoek aan het ontbijt",
+      "thema": "neuro",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/013-beroerte",
+        "protocollen/045-keuze-ziekenhuis-non-trauma"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 71 jaar. Zijn vrouw zag tijdens het ontbijt (40 minuten geleden) dat zijn mond scheef hing en hij niet goed uit zijn woorden kwam."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Postictale toestand",
+            "past": true
+          },
+          {
+            "tekst": "Migraine",
+            "past": false
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          }
+        ],
+        "verwacht": [
+          "D"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "monitor",
+            "brancard"
+          ],
+          "nuttig": [
+            "o2"
+          ]
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Plotselinge scheve mond en spraakproblemen: beroerte, en dat is tijdkritisch. Neem de brancard direct mee om ter plaatse tijd te besparen. Cave hypoglykemie."
+      },
+      "terPlaatse": "Een man zit aan de keukentafel. De rechtermondhoek hangt. Hij wil iets zeggen, maar het klinkt onduidelijk.",
+      "abcde": {
+        "A": "Vrij, kan slikken.",
+        "B": "AF 16/min, SpO2 96%.",
+        "C": "Pols 88/min irregulair, RR 178/96.",
+        "D": "Alert, EMV 15, maar spreekt onduidelijk en zoekt naar woorden.",
+        "E": "Geen letsel."
+      },
+      "afwijkend": [
+        "D"
+      ],
+      "onderzoek": {
+        "fast": {
+          "uitkomst": "Rechtermondhoek hangt, rechterarm zakt weg, spraak onduidelijk: FAST afwijkend.",
+          "belang": "kern"
+        },
+        "glucose": {
+          "uitkomst": "6,9 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Laatst normaal gezien om 07:50 uur (40 minuten geleden). Atriumfibrilleren, gebruikt apixaban. Woog 82 kg.",
+          "belang": "kern"
+        },
+        "ecg12": {
+          "uitkomst": "Atriumfibrilleren 88/min, geen ischemie.",
+          "belang": "nuttig"
+        },
+        "pupil": {
+          "uitkomst": "Isocoor, reageren op licht.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "kennis",
+          "vraag": "Welke cave noemt het protocol Beroerte?",
+          "opties": [
+            {
+              "tekst": "Hypoglykemie",
+              "juist": true
+            },
+            {
+              "tekst": "Hypertensie",
+              "juist": false
+            },
+            {
+              "tekst": "Atriumfibrilleren",
+              "juist": false
+            },
+            {
+              "tekst": "Hyperventilatie",
+              "juist": false
+            }
+          ],
+          "uitleg": "Cave hypoglykemie: een hypo kan zich presenteren met neurologische uitval. Bepaal altijd de glucose.",
+          "pagina": "protocollen/013-beroerte"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Welk tijdstip geef je door aan het ziekenhuis?",
+          "opties": [
+            {
+              "tekst": "Het tijdstip dat hij voor het laatst zonder klachten is gezien",
+              "juist": true
+            },
+            {
+              "tekst": "Het tijdstip van de melding",
+              "juist": false
+            },
+            {
+              "tekst": "Het tijdstip van jullie aankomst",
+              "juist": false
+            },
+            {
+              "tekst": "Het tijdstip waarop hij wakker werd",
+              "juist": false,
+              "feedback": "Alleen als hij bij het wakker worden al klachten had (wake-up stroke) is het laatst-goed-gezien-tijdstip het moment van in slaap vallen."
+            }
+          ],
+          "uitleg": "Het tijdvenster voor trombolyse en trombectomie rekent vanaf het moment dat de patiënt voor het laatst klachtenvrij is gezien. Een wake-up stroke valt in het LPA onder symptomen < 24 uur.",
+          "pagina": "protocollen/013-beroerte"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Wat is je beleid volgens het protocol?",
+          "opties": [
+            {
+              "tekst": "Symptomen < 24 uur: onmiddellijk transfer ziekenhuis",
+              "juist": true
+            },
+            {
+              "tekst": "Transfer ziekenhuis zonder spoed, hij is stabiel",
+              "juist": false,
+              "feedback": "Bij symptomen < 24 uur is het 'onmiddellijk transfer'."
+            },
+            {
+              "tekst": "Eerst de huisarts laten beoordelen",
+              "juist": false
+            },
+            {
+              "tekst": "Eerst 15 minuten afwachten of het een TIA is",
+              "juist": false
+            }
+          ],
+          "uitleg": "Neurologische symptomen < 24 uur: onmiddellijk transfer ziekenhuis. > 24 uur: transfer ziekenhuis. Volledig herstel / verdenking TIA: transfer huisarts/ziekenhuis.",
+          "pagina": "protocollen/013-beroerte"
+        },
+        {
+          "soort": "ziekenhuis",
+          "vraag": "Naar welk ziekenhuis ga je?",
+          "opties": [
+            {
+              "tekst": "Volgens de regionale afspraken: stroke unit of IAT-centrum",
+              "juist": true
+            },
+            {
+              "tekst": "PCI-centrum",
+              "juist": false
+            },
+            {
+              "tekst": "Altijd het dichtstbijzijnde ziekenhuis",
+              "juist": false
+            },
+            {
+              "tekst": "De TIA-poli",
+              "juist": false,
+              "feedback": "De TIA-poli is voor patiënten met volledig herstel."
+            }
+          ],
+          "uitleg": "Regionale afspraken bepalen bij dit protocol het ziekenhuis (Keuze ziekenhuis non-trauma: IAT-centrum, stroke unit, TIA-poli).",
+          "pagina": "protocollen/045-keuze-ziekenhuis-non-trauma"
+        }
+      ],
+      "nabespreking": "Time is brain: weinig tijd ter plaatse, glucose uitsluiten, tijdstip laatst goed gezien vastleggen, en het antistollingsgebruik doorgeven (dat is belangrijk voor de keuze trombolyse). Neem bij voorkeur een familielid mee voor de anamnese.",
+      "controleren": [
+        "Of apixaban-gebruik regionaal invloed heeft op de ziekenhuiskeuze, staat niet in het LPA."
+      ],
+      "bron": "LPA 11: Beroerte, Keuze ziekenhuis non-trauma"
+    },
+    {
+      "id": "status-epilepticus",
+      "titel": "Schokkende man op straat",
+      "thema": "neuro",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/022-convulsie",
+        "protocollen/043-inzet-mmt"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, ongeveer 35 jaar, ligt te schokken op de stoep bij een bushalte. Omstanders zeggen dat het 'al heel lang' duurt."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Epileptisch insult",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Intoxicatie of onttrekking",
+            "past": true
+          },
+          {
+            "tekst": "Hoofdletsel",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          }
+        ],
+        "verwacht": [
+          "A",
+          "B",
+          "D"
+        ],
+        "materiaal": {
+          "kern": [
+            "tas",
+            "o2",
+            "monitor",
+            "afzuig"
+          ],
+          "nuttig": [
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "nuttig": [
+            "mmt",
+            "politie"
+          ]
+        },
+        "uitleg": "Een langdurig insult bedreigt de ademweg en de ademhaling. Neem de uitzuigunit los mee. Denk ook aan oorzaken: hypo, intox, hoofdletsel. Een MMT vroeg in je achterhoofd houden is verstandig als couperen niet lukt."
+      },
+      "terPlaatse": "Een man ligt op zijn zij op de stoep, gegeneraliseerd schokkend, speeksel en wat bloed rond de mond.",
+      "abcde": {
+        "A": "Snurkende ademhaling, schuim en speeksel in de mond.",
+        "B": "AF onregelmatig, SpO2 89%.",
+        "C": "Pols 130/min, RR 160/95.",
+        "D": "Niet aanspreekbaar (U), gegeneraliseerd tonisch-klonisch insult.",
+        "E": "Kleine schaafwond op het voorhoofd, tongbeet."
+      },
+      "afwijkend": [
+        "A",
+        "B",
+        "D"
+      ],
+      "onderzoek": {
+        "glucose": {
+          "uitkomst": "5,8 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "SOS-kaart in de portemonnee: epilepsie, gebruikt levetiracetam. Omstander: het schokken duurt al minstens 8 minuten.",
+          "belang": "kern"
+        },
+        "pupil": {
+          "uitkomst": "Isocoor, beiderzijds wijd, traag reagerend.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "37,6 °C.",
+          "belang": "nuttig"
+        },
+        "secundair": {
+          "uitkomst": "Schaafwond voorhoofd, tongbeet, verder geen letsel.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Er is (nog) geen i.v.-toegang. Wat geef je?",
+          "opties": [
+            {
+              "tekst": "Midazolam 10 mg intranasaal of i.m.",
+              "juist": true
+            },
+            {
+              "tekst": "Midazolam 5 mg intranasaal",
+              "juist": false,
+              "feedback": "5 mg is de i.v.-dosering voor volwassenen."
+            },
+            {
+              "tekst": "Eerst een infuus prikken, dan midazolam 5 mg i.v.",
+              "juist": false,
+              "feedback": "Prikken bij een schokkende patiënt kost tijd. Intranasaal of i.m. is hier de snelste weg."
+            },
+            {
+              "tekst": "Nog 5 minuten afwachten, de meeste insulten stoppen vanzelf",
+              "juist": false,
+              "feedback": "Het insult duurt al meer dan 5 minuten: direct couperen."
+            }
+          ],
+          "uitleg": "(Persisterende) convulsie: midazolam volwassene intranasaal of i.m. 10 mg (indien i.v. niet beschikbaar), i.v. 5 mg. Couperen is een van de beste manieren om de ademhaling veilig te stellen.",
+          "pagina": "protocollen/022-convulsie"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Hoeveel ml midazolam (5 mg/ml) dien je maximaal per neusgat toe?",
+          "opties": [
+            {
+              "tekst": "1 ml",
+              "juist": true
+            },
+            {
+              "tekst": "0,5 ml",
+              "juist": false
+            },
+            {
+              "tekst": "2 ml",
+              "juist": false,
+              "feedback": "10 mg = 2 ml, dus verdeel over beide neusgaten."
+            },
+            {
+              "tekst": "Er is geen maximum",
+              "juist": false
+            }
+          ],
+          "uitleg": "Ampul 5 mg/ml, maximaal 1 ml per neusgat. 10 mg = 2 ml, dus 1 ml in elk neusgat.",
+          "pagina": "protocollen/022-convulsie"
+        },
+        {
+          "soort": "beleid",
+          "situatie": "Vijf minuten na de eerste gift schokt hij nog steeds.",
+          "vraag": "Wat doe je?",
+          "opties": [
+            {
+              "tekst": "Midazolam eenmalig herhalen en MMT inzetten als het insult niet reageert",
+              "juist": true
+            },
+            {
+              "tekst": "Midazolam blijven herhalen tot het insult stopt",
+              "juist": false,
+              "feedback": "Midazolam mag volgens het protocol eenmalig herhaald worden."
+            },
+            {
+              "tekst": "Overgaan op diazepam rectaal",
+              "juist": false
+            },
+            {
+              "tekst": "Niets meer geven, direct vervoeren",
+              "juist": false
+            }
+          ],
+          "uitleg": "Midazolam herhaal je eenmalig na 5 minuten op geleide van effect. Status epilepticus die niet reageert op medicatie volgens protocol is een D-criterium voor inzet van het MMT.",
+          "pagina": "protocollen/043-inzet-mmt"
+        }
+      ],
+      "nabespreking": "Bij een langdurig insult is couperen de belangrijkste A- en B-interventie. Tijd telt: intranasaal of i.m. is vaak sneller dan eerst een infuus. Denk vooruit aan het MMT als de tweede gift niet werkt.",
+      "bron": "LPA 11: Convulsie, Inzet MMT"
+    }
+  ]
+}
