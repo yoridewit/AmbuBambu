@@ -1,11 +1,14 @@
 "use client";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useProgress, XP } from "@/lib/progress";
 import { THEMA, PAGE, pageHref } from "@/lib/data";
 import {
+  BEVINDINGEN,
+  BEVINDING_LABEL,
   EXTRA,
   EXTRA_LABEL,
+  LAAGDREMPELIG,
   LETTERS,
   LETTER_NAAM,
   MATERIAAL,
@@ -18,7 +21,6 @@ import {
   totaalScore,
   volgendeInzet,
   type Inzet,
-  type Letter,
 } from "@/lib/inzet";
 
 /* ---------- hulpjes ---------- */
@@ -83,6 +85,11 @@ export function InzetLijst({ inzetten }: { inzetten: Inzet[] }) {
   const themas = [...new Set(inzetten.map((i) => i.thema))];
   const zichtbaar = inzetten.filter((i) => !thema || i.thema === thema);
   const gedaan = inzetten.filter((i) => progress.casussen[inzetKey(i.id)] !== undefined).length;
+  const [lopend, setLopend] = useState<string[]>([]);
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- localStorage is pas na hydratatie beschikbaar
+    setLopend(inzetten.filter((i) => leesLopend(i.id)).map((i) => i.id));
+  }, [inzetten]);
 
   return (
     <div className="space-y-5">
@@ -131,6 +138,7 @@ export function InzetLijst({ inzetten }: { inzetten: Inzet[] }) {
                 )}
                 <span className="rounded-full bg-slate-100 px-2 py-0.5">{i.niveau}</span>
                 <span className="rounded-full bg-red-50 px-2 py-0.5 font-semibold text-ambu-rood">{i.melding.urgentie}</span>
+                {lopend.includes(i.id) && <span className="rounded-full bg-ambu-geel px-2 py-0.5 font-semibold">▶ bezig</span>}
                 {best !== undefined && <span className="ml-auto font-bold text-ambu-groen">{best}% {best >= 90 ? "🏅" : ""}</span>}
               </div>
               <h2 className="font-bold group-hover:underline">{i.titel}</h2>
@@ -147,11 +155,34 @@ export function InzetLijst({ inzetten }: { inzetten: Inzet[] }) {
 
 type Fase = "melding" | "pat" | "terplaatse" | "vragen" | "klaar";
 
+/** een lopende inzet wordt lokaal bewaard, zodat je verder kunt na wegklikken of herladen */
+const lopendKey = (id: string) => `ambu-inzet-lopend:${id}`;
+type Lopend = {
+  fase: Fase;
+  hyp: number[];
+  verwacht: string[];
+  mat: string[];
+  extra: string[];
+  onderzoek: string[];
+  onderzocht: boolean;
+  vraag: number;
+  gekozen: number | null;
+  antwoorden: boolean[];
+};
+function leesLopend(id: string): Lopend | null {
+  try {
+    const raw = localStorage.getItem(lopendKey(id));
+    return raw ? (JSON.parse(raw) as Lopend) : null;
+  } catch {
+    return null;
+  }
+}
+
 export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   const { recordCasus, recordQuiz } = useProgress();
   const [fase, setFase] = useState<Fase>("melding");
   const [hyp, setHyp] = useState<number[]>([]);
-  const [verwacht, setVerwacht] = useState<Letter[]>([]);
+  const [verwacht, setVerwacht] = useState<string[]>([]);
   const [mat, setMat] = useState<string[]>(MATERIAAL.filter((m) => m.standaard).map((m) => m.id));
   const [extra, setExtra] = useState<string[]>([]);
   const [onderzoek, setOnderzoek] = useState<string[]>([]);
@@ -159,10 +190,46 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   const [vraag, setVraag] = useState(0);
   const [gekozen, setGekozen] = useState<number | null>(null);
   const [antwoorden, setAntwoorden] = useState<boolean[]>([]);
+  const [geladen, setGeladen] = useState(false);
 
-  const pat = useMemo(() => scorePat(inzet, { hypothesen: hyp, verwacht, materiaal: mat, extra }), [inzet, hyp, verwacht, mat, extra]);
+  // eenmalig een bewaarde, nog lopende inzet herstellen
+  useEffect(() => {
+    const l = leesLopend(inzet.id);
+    /* eslint-disable react-hooks/set-state-in-effect -- herstellen uit localStorage kan pas na hydratatie */
+    if (l) {
+      setFase(l.fase);
+      setHyp(l.hyp);
+      setVerwacht(l.verwacht);
+      setMat(l.mat);
+      setExtra(l.extra);
+      setOnderzoek(l.onderzoek);
+      setOnderzocht(l.onderzocht);
+      setVraag(l.vraag);
+      setGekozen(l.gekozen);
+      setAntwoorden(l.antwoorden);
+    }
+    setGeladen(true);
+    /* eslint-enable react-hooks/set-state-in-effect */
+  }, [inzet.id]);
+
+  useEffect(() => {
+    if (!geladen) return;
+    try {
+      if (fase === "melding" || fase === "klaar") localStorage.removeItem(lopendKey(inzet.id));
+      else {
+        const l: Lopend = { fase, hyp, verwacht, mat, extra, onderzoek, onderzocht, vraag, gekozen, antwoorden };
+        localStorage.setItem(lopendKey(inzet.id), JSON.stringify(l));
+      }
+    } catch {
+      /* opslag vol of geblokkeerd: dan maar niet bewaren */
+    }
+  }, [geladen, inzet.id, fase, hyp, verwacht, mat, extra, onderzoek, onderzocht, vraag, gekozen, antwoorden]);
+
+  const pat = useMemo(() => scorePat(inzet, { hypothesen: hyp, bevindingen: verwacht, materiaal: mat, extra }), [inzet, hyp, verwacht, mat, extra]);
   const ond = useMemo(() => scoreOnderzoek(inzet, onderzoek), [inzet, onderzoek]);
   const th = THEMA[inzet.thema];
+  // hypothesen in vaste, gehusselde volgorde: de passende staan niet meer bovenaan
+  const hypVolgorde = useMemo(() => husselVolgorde(inzet.pat.hypothesen.length, "hyp" + inzet.id), [inzet]);
   const stappen: Fase[] = ["melding", "pat", "terplaatse", "vragen", "klaar"];
 
   function opnieuw() {
@@ -235,24 +302,28 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
         <div className="pop space-y-3">
           <Blok titel="1. Wat verwacht je?" sub="Kies je werkhypothesen (meerdere mogelijk).">
             <div className="flex flex-wrap gap-2">
-              {inzet.pat.hypothesen.map((h, i) => (
+              {hypVolgorde.map((i) => (
                 <Chip key={i} aan={hyp.includes(i)} onClick={() => setHyp(toggle(hyp, i))}>
-                  {h.tekst}
+                  {inzet.pat.hypothesen[i].tekst}
                 </Chip>
               ))}
             </div>
           </Blok>
-          <Blok titel="2. Waar verwacht je afwijkingen?" sub="Tik de ABCDE-letters aan waar je op basis van de melding iets afwijkends verwacht.">
-            <div className="flex gap-2">
+          <Blok titel="2. Welke afwijkingen verwacht je?" sub="Tik per letter aan wat je denkt aan te treffen. Laat een letter leeg als je daar niets afwijkends verwacht.">
+            <div className="space-y-2">
               {LETTERS.map((l) => (
-                <button
-                  key={l}
-                  onClick={() => setVerwacht(toggle(verwacht, l))}
-                  className={`flex-1 rounded-xl border-2 py-2 text-center transition ${verwacht.includes(l) ? "border-ambu-rood bg-red-50" : "border-slate-200 bg-white"}`}
-                >
-                  <div className="text-xl font-extrabold">{l}</div>
-                  <div className="text-[10px] text-slate-500">{LETTER_NAAM[l]}</div>
-                </button>
+                <div key={l} className="flex gap-2">
+                  <div className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-slate-100 font-extrabold" title={LETTER_NAAM[l]}>
+                    {l}
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {BEVINDINGEN[l].map((bv) => (
+                      <Chip key={bv.id} aan={verwacht.includes(bv.id)} onClick={() => setVerwacht(toggle(verwacht, bv.id))}>
+                        {bv.label}
+                      </Chip>
+                    ))}
+                  </div>
+                </div>
               ))}
             </div>
           </Blok>
@@ -294,21 +365,44 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
             <p className="rounded-xl bg-slate-50 p-3 text-sm">{inzet.terPlaatse}</p>
           </Blok>
 
-          <Blok titel="Primary survey" sub="Standaard uitgevoerd. Rood = afwijkend. Rechts zie je hoe dat zich verhoudt tot je verwachting.">
+          <Blok titel="Primary survey" sub="Standaard uitgevoerd. Rood = afwijkend. Onder elke letter zie je hoe dat zich verhoudt tot je verwachting.">
             <div className="divide-y divide-slate-100">
               {LETTERS.map((l) => {
                 const af = inzet.afwijkend.includes(l);
-                const vw = verwacht.includes(l);
-                const label = af && vw ? "✓ verwacht" : af ? "⚠️ niet verwacht" : vw ? "verwacht, maar normaal" : "";
+                const lk = l.toLowerCase();
+                const kern = inzet.pat.bevindingen.kern.filter((x) => x[0] === lk);
+                const ok = inzet.pat.bevindingen.ok ?? [];
+                const mijn = verwacht.filter((x) => x[0] === lk);
+                const chips = [
+                  ...kern.map((x) => (mijn.includes(x) ? { x, t: " ✓", c: "bg-green-100 text-green-800" } : { x, t: " · niet verwacht", c: "bg-red-100 text-red-800" })),
+                  ...mijn
+                    .filter((x) => !kern.includes(x))
+                    .map((x) => (ok.includes(x) ? { x, t: " · niet aanwezig, wel logisch", c: "bg-sky-100 text-sky-800" } : { x, t: " · niet aanwezig", c: "bg-slate-100 text-slate-500" })),
+                ];
                 return (
                   <div key={l} className="flex gap-3 py-2">
                     <div className={`grid h-9 w-9 shrink-0 place-items-center rounded-lg font-extrabold ${af ? "bg-red-100 text-ambu-rood" : "bg-green-50 text-green-700"}`}>{l}</div>
-                    <p className="flex-1 text-sm">{inzet.abcde[l]}</p>
-                    {label && <span className={`shrink-0 self-start text-xs font-semibold ${af && vw ? "text-green-700" : af ? "text-ambu-rood" : "text-slate-400"}`}>{label}</span>}
+                    <div className="flex-1">
+                      <p className="text-sm">{inzet.abcde[l]}</p>
+                      {chips.length > 0 && (
+                        <div className="mt-1 flex flex-wrap gap-1">
+                          {chips.map((c) => (
+                            <span key={c.x} className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${c.c}`}>
+                              {BEVINDING_LABEL[c.x]}
+                              <span className="font-normal">{c.t}</span>
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </div>
                   </div>
                 );
               })}
             </div>
+            <p className="pt-1 text-xs text-slate-500">
+              Je verwachtingen: <b>{Math.round(pat.abcde * 100)}%</b>. Groen = goed verwacht, rood = aanwezig maar niet verwacht, blauw = niet aanwezig maar wel een logische
+              gedachte, grijs = niet aanwezig.
+            </p>
           </Blok>
 
           <Blok titel="🔎 Gericht aanvullend onderzoek" sub={onderzocht ? `Ongeveer ${ond.minuten} minuten extra ter plaatse.` : "Kies alleen wat je besluitvorming verandert."}>
@@ -331,7 +425,9 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 {onderzoek.map((id) => {
                   const r = inzet.onderzoek[id];
                   const badge = !r
-                    ? { t: "⏱️ niet nodig", c: "bg-slate-200 text-slate-600", rand: "border-slate-200" }
+                    ? LAAGDREMPELIG.includes(id)
+                      ? { t: "👌 laagdrempelig", c: "bg-slate-200 text-slate-700", rand: "border-slate-300" }
+                      : { t: "➖ weinig toegevoegd", c: "bg-slate-200 text-slate-600", rand: "border-slate-200" }
                     : r.belang === "kern"
                       ? { t: "✅ essentieel", c: "bg-green-100 text-green-800", rand: "border-green-400" }
                       : { t: "👍 nuttig", c: "bg-sky-100 text-sky-800", rand: "border-sky-300" };
@@ -341,7 +437,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                         <b className="text-slate-700">{ONDERZOEK_LABEL[id]}</b>
                         <span className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-semibold ${badge.c}`}>{badge.t}</span>
                       </div>
-                      {r ? r.uitkomst : "Geen bijzonderheden; verandert je beleid hier niet en kost wel tijd."}
+                      {r ? r.uitkomst : "Geen bijzonderheden."}
                     </li>
                   );
                 })}
@@ -353,8 +449,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                   <li className="rounded-xl bg-green-50 p-3 text-sm text-green-900">✅ Je hebt al het essentiële onderzoek gedaan.</li>
                 )}
                 <li className="text-xs text-slate-500">
-                  Score onderzoek: <b>{Math.round(ond.score * 100)}%</b>. Essentieel = nodig voor je werkdiagnose of beleid. Nuttig = mag, kost geen punten. Niet nodig = kost tijd
-                  en een paar punten.
+                  Score onderzoek: <b>{Math.round(ond.score * 100)}%</b>. Essentieel = nodig voor je werkdiagnose of beleid. Nuttig en laagdrempelig (glucose, temperatuur,
+                  pijnscore) kosten nooit punten. Weinig toegevoegd = hier geen extra informatie voor je beleid.
                 </li>
               </ul>
             )}
@@ -438,7 +534,7 @@ function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: 
             <p className="mb-1 font-bold">{v.opties[gekozen].juist ? "✅ Goed!" : "❌ Niet de beste keuze"}</p>
             <p>{v.uitleg}</p>
             {PAGE[v.pagina] && (
-              <Link href={pageHref(v.pagina)} className="mt-2 inline-block text-xs text-ambu-blauw underline">
+              <Link href={pageHref(v.pagina)} target="_blank" className="mt-2 inline-block text-xs text-ambu-blauw underline">
                 📖 {PAGE[v.pagina].title}
               </Link>
             )}
@@ -466,14 +562,14 @@ function Nabespreking({
   ond: ReturnType<typeof scoreOnderzoek>;
   antwoorden: boolean[];
   hyp: number[];
-  verwacht: Letter[];
+  verwacht: string[];
   opnieuw: () => void;
 }) {
   const goed = antwoorden.filter(Boolean).length;
   const score = totaalScore(pat.totaal, ond.score, goed / inzet.vragen.length);
   const gemisteHyp = inzet.pat.hypothesen.filter((h, i) => h.past && !hyp.includes(i)).map((h) => h.tekst);
-  const nietVerwacht = inzet.afwijkend.filter((l) => !verwacht.includes(l));
-  const teVeelVerwacht = verwacht.filter((l) => !inzet.afwijkend.includes(l));
+  const nietVerwacht = pat.bevGemist;
+  const teVeelVerwacht = pat.bevOnterecht.filter((x) => verwacht.includes(x));
   const fouteVragen = inzet.vragen.filter((_, i) => antwoorden[i] === false);
   const zwak = [...new Set(fouteVragen.map((v) => v.pagina))];
 
@@ -490,7 +586,7 @@ function Nabespreking({
       <Blok titel="📊 Per onderdeel">
         <div className="space-y-2">
           <Balk label="PAT/PAP: hypothesen" pct={pat.hyp} />
-          <Balk label="PAT/PAP: verwachte ABCDE-afwijkingen" pct={pat.abcde} />
+          <Balk label="PAT/PAP: verwachte bevindingen" pct={pat.abcde} />
           <Balk label="PAT/PAP: materiaal" pct={pat.mat} />
           <Balk label="PAT/PAP: extra inzet" pct={pat.extra} />
           <Balk label="Gericht onderzoek" pct={ond.score} />
@@ -501,8 +597,8 @@ function Nabespreking({
       <Blok titel="🔁 Wat je verwachtte en wat er was">
         <ul className="space-y-1.5 text-sm">
           {gemisteHyp.length > 0 && <li>🧠 Niet overwogen: {gemisteHyp.join(", ")}.</li>}
-          {nietVerwacht.length > 0 && <li>⚠️ Afwijkend maar niet verwacht: {nietVerwacht.join(", ")}.</li>}
-          {teVeelVerwacht.length > 0 && <li>Verwacht, maar normaal: {teVeelVerwacht.join(", ")}.</li>}
+          {nietVerwacht.length > 0 && <li>⚠️ Aanwezig maar niet verwacht: {nietVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
+          {teVeelVerwacht.length > 0 && <li>Verwacht, maar niet aanwezig: {teVeelVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
           {pat.vergeten.length > 0 && <li>🧳 Vergeten mee te nemen: {pat.vergeten.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
           {pat.afgeraden.length > 0 && <li>🧳 Minder geschikt materiaal: {pat.afgeraden.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
           {pat.overbodigMat.length > 0 && <li>🎒 Extra gesjouwd: {pat.overbodigMat.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
@@ -519,7 +615,7 @@ function Nabespreking({
               </ul>
             </li>
           )}
-          {ond.overbodig.length > 0 && <li>⏱️ Niet nodig voor je besluitvorming: {ond.overbodig.map((x) => ONDERZOEK_LABEL[x]).join(", ")}.</li>}
+          {ond.overbodig.length > 0 && <li>➖ Voegde hier weinig toe: {ond.overbodig.map((x) => ONDERZOEK_LABEL[x]).join(", ")}.</li>}
           {gemisteHyp.length + nietVerwacht.length + pat.vergeten.length + ond.gemist.length === 0 && <li>✅ Je inschatting vooraf klopte goed met wat je aantrof.</li>}
         </ul>
         <p className="mt-2 rounded-xl bg-slate-50 p-3 text-sm text-slate-700">{inzet.pat.uitleg}</p>
@@ -533,7 +629,7 @@ function Nabespreking({
             <div className="mt-1 flex flex-wrap gap-2">
               {zwak.map((p) =>
                 PAGE[p] ? (
-                  <Link key={p} href={pageHref(p)} className="rounded-lg bg-slate-100 px-3 py-1.5 hover:bg-slate-200">
+                  <Link key={p} href={pageHref(p)} target="_blank" className="rounded-lg bg-slate-100 px-3 py-1.5 hover:bg-slate-200">
                     📖 {PAGE[p].title}
                   </Link>
                 ) : null,
@@ -545,7 +641,7 @@ function Nabespreking({
 
       {inzet.controleren && inzet.controleren.length > 0 && (
         <div className="rounded-xl bg-orange-50 p-3 text-xs text-orange-900">
-          <b>⚠️ Nog te controleren:</b>
+          <b>⚠️ Nog te controleren</b> (bij verschillen tussen boek en LPA is het LPA leidend voor handelen en doseringen):
           <ul className="ml-4 mt-1 list-disc">
             {inzet.controleren.map((c, i) => (
               <li key={i}>{c}</li>
@@ -557,7 +653,7 @@ function Nabespreking({
       <div className="flex flex-wrap justify-center gap-2 text-sm">
         {inzet.protocollen.map((p) =>
           PAGE[p] ? (
-            <Link key={p} href={pageHref(p)} className="rounded-lg bg-white px-3 py-1.5 shadow-sm hover:bg-slate-50">
+            <Link key={p} href={pageHref(p)} target="_blank" className="rounded-lg bg-white px-3 py-1.5 shadow-sm hover:bg-slate-50">
               📖 {PAGE[p].title}
             </Link>
           ) : null,

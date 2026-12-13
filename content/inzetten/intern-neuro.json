@@ -35,12 +35,21 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "A",
-          "B",
-          "C",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "a_stridor",
+            "b_tachy",
+            "b_hypox",
+            "b_geluid",
+            "c_tachy",
+            "c_hypo",
+            "e_huid"
+          ],
+          "ok": [
+            "d_verward",
+            "b_arbeid"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -191,7 +200,7 @@
           "pagina": "protocollen/011-allergie-anafylaxie-distributieve-shock"
         }
       ],
-      "nabespreking": "Bij anafylaxie verlies je geen tijd: adrenaline i.m. zo snel mogelijk en herhalen waar nodig. Let op: adrenaline heeft geen effect op angio-oedeem door ACE-remmers, want dat is geen anafylaxie.",
+      "nabespreking": "Bij anafylaxie verlies je geen tijd: adrenaline i.m. zo snel mogelijk en herhalen waar nodig. Let op: adrenaline heeft geen effect op angio-oedeem door ACE-remmers, want dat is geen anafylaxie. Leerboek H37: positioneer naar het klinisch beeld: rechtop bij luchtwegklachten, liggend met de benen omhoog bij hypotensie. Vraag naar risicofactoren voor een ernstiger beloop: astma, ACE-remmers, bètablokkers, salicylaten, alcohol en inspanning.",
       "bron": "LPA 11: Allergie/anafylaxie, distributieve shock"
     },
     {
@@ -229,11 +238,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B",
-          "C",
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "b_hypox",
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer",
+            "d_emv",
+            "d_verward",
+            "e_koorts"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -260,7 +276,8 @@
       "afwijkend": [
         "B",
         "C",
-        "D"
+        "D",
+        "E"
       ],
       "onderzoek": {
         "temp": {
@@ -366,7 +383,11 @@
         }
       ],
       "nabespreking": "Sepsis bij ouderen is vaak atypisch: verwardheid kan het belangrijkste symptoom zijn. Vergelijk de bloeddruk met haar normale waarde: een daling van meer dan 40 mmHg telt ook als ernstig symptoom. Kondig de patiënte aan als septische shock.",
-      "bron": "LPA 11: Sepsis/septische, distributieve shock; ABCDE Disability"
+      "bron": "LPA 11: Sepsis/septische, distributieve shock; ABCDE Disability",
+      "controleren": [
+        "Leerboek H36 noemt prehospitaal een streefsaturatie ≥ 96%; het LPA geeft bij ernstige sepsissymptomen FiO2 1,0. De casus volgt het LPA.",
+        "Leerboek H36: hydrocortison alleen bij chronisch prednisongebruik (> 3 maanden > 7,5 mg/dag) of bekende bijnierschorsinsufficiëntie; niet van toepassing in deze casus."
+      ]
     },
     {
       "id": "hypo-langwerkend",
@@ -404,9 +425,17 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_perifeer",
+            "d_emv",
+            "d_verward"
+          ],
+          "ok": [
+            "d_insult"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas"
@@ -431,6 +460,7 @@
         "E": "Geen letsel, geen injectieplaatsen anders dan insuline in de buik."
       },
       "afwijkend": [
+        "C",
         "D"
       ],
       "onderzoek": {
@@ -538,7 +568,10 @@
         }
       ],
       "nabespreking": "Bewustzijnsverlies bij een diabeet is een hypo tot het tegendeel bewezen is. Na de correctie is de vraag of hij thuis kan blijven. Bij langwerkende middelen is het antwoord volgens het LPA: transfer ziekenhuis. Bespreek bij weigering de risico's en beoordeel de wilsbekwaamheid.",
-      "bron": "LPA 11: Hypoglykemie, ABCDE Disability"
+      "bron": "LPA 11: Hypoglykemie, ABCDE Disability",
+      "controleren": [
+        "Leerboek H35 noemt glucose 10% 100 ml en een afkapwaarde van 3,5 mmol/l 'in het LPA'; de huidige LPA-export zegt 50 ml (herhalen op geleide van effect) en < 3,9 mmol/l. De casus volgt het LPA."
+      ]
     },
     {
       "id": "dka-pomp",
@@ -575,11 +608,19 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B",
-          "C",
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "c_tachy",
+            "c_perifeer",
+            "d_emv"
+          ],
+          "ok": [
+            "c_hypo",
+            "d_verward",
+            "e_pijn"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -734,7 +775,10 @@
         }
       ],
       "nabespreking": "Een jonge diabeet met 'buikgriep' kan een DKA hebben. De ademhaling is een compensatie, geen probleem op zich. Geef vocht en vervoer.",
-      "bron": "LPA 11: Hyperglykemie"
+      "bron": "LPA 11: Hyperglykemie",
+      "controleren": [
+        "Leerboek H35 noemt prehospitaal NaCl 0,9%; het LPA geeft ringerlactaat. De casus volgt het LPA."
+      ]
     },
     {
       "id": "beroerte-apixaban",
@@ -772,9 +816,13 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_irreg",
+            "c_hyper",
+            "d_uitval"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -799,6 +847,7 @@
         "E": "Geen letsel."
       },
       "afwijkend": [
+        "C",
         "D"
       ],
       "onderzoek": {
@@ -924,9 +973,9 @@
           "pagina": "protocollen/045-keuze-ziekenhuis-non-trauma"
         }
       ],
-      "nabespreking": "Time is brain: weinig tijd ter plaatse, glucose uitsluiten, tijdstip laatst goed gezien vastleggen, en het antistollingsgebruik doorgeven (dat is belangrijk voor de keuze trombolyse). Neem bij voorkeur een familielid mee voor de anamnese.",
+      "nabespreking": "Time is brain: weinig tijd ter plaatse, glucose uitsluiten, tijdstip laatst goed gezien vastleggen, en het antistollingsgebruik doorgeven (dat is belangrijk voor de keuze trombolyse). Neem bij voorkeur een familielid mee voor de anamnese. Leerboek H49: een zeer hoge bloeddruk behandel je in deze fase niet; reperfusie is ook na 4,5 - 6 uur soms nog mogelijk, dus ook een onbekend begintijdstip is geen reden tot uitstel.",
       "controleren": [
-        "Of apixaban-gebruik regionaal invloed heeft op de ziekenhuiskeuze, staat niet in het LPA."
+        "Leerboek H49 bevestigt: antistollingsgebruik is belangrijk om een bloeding van een infarct te onderscheiden; vervoer naar het (dichtstbijzijnde) ziekenhuis met reperfusiemogelijkheden volgens regionale afspraken."
       ],
       "bron": "LPA 11: Beroerte, Keuze ziekenhuis non-trauma"
     },
@@ -966,11 +1015,23 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "A",
-          "B",
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "a_obstr",
+            "a_secreet",
+            "b_hypox",
+            "c_tachy",
+            "c_hyper",
+            "d_emv",
+            "d_insult",
+            "e_letsel"
+          ],
+          "ok": [
+            "b_brady",
+            "b_tachy",
+            "e_koorts"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -1002,7 +1063,9 @@
       "afwijkend": [
         "A",
         "B",
-        "D"
+        "C",
+        "D",
+        "E"
       ],
       "onderzoek": {
         "glucose": {

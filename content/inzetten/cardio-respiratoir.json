@@ -40,9 +40,16 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_perifeer",
+            "e_pijn"
+          ],
+          "ok": [
+            "c_tachy",
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -68,7 +75,8 @@
         "E": "Retrosternale drukkende pijn NRS 7, uitstralend naar de linkerarm. Verder geen bijzonderheden."
       },
       "afwijkend": [
-        "C"
+        "C",
+        "E"
       ],
       "onderzoek": {
         "ecg12": {
@@ -194,7 +202,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Nitroglycerine heeft als contra-indicatie hypotensie. Bij onvoldoende resultaat op de pijn kun je volgens het protocol paracetamol 1000 mg en fentanyl 1 - 4 microgram/kg (0,001 - 0,004 mg/kg) intranasaal/i.v. geven.",
+          "uitleg": "Nitroglycerine heeft als contra-indicatie hypotensie. Bij onvoldoende resultaat op de pijn kun je volgens het protocol paracetamol 1000 mg en fentanyl 1 - 4 microgram/kg (0,001 - 0,004 mg/kg) intranasaal/i.v. geven. Het leerboek (H42) noemt opioïden bij aanhoudende pijn controversieel, omdat ze de werking van de trombocytenaggregatieremmers verminderen en braken geven; paracetamol i.v. is een goed alternatief.",
           "pagina": "medicatie/022-nitroglycerine"
         },
         {
@@ -223,7 +231,7 @@
           "pagina": "protocollen/045-keuze-ziekenhuis-non-trauma"
         }
       ],
-      "nabespreking": "De kern van deze inzet: snel een 12-afleidingen-ECG (binnen 10 minuten na aankomst), STEMI herkennen, antistolling starten en zonder omweg naar het PCI-centrum. Laat de aortadissectie niet uit beeld verdwijnen (RR links en rechts, scheurende pijn naar de rug).",
+      "nabespreking": "De kern van deze inzet: snel een 12-afleidingen-ECG (binnen 10 minuten na aankomst), STEMI herkennen, antistolling starten en zonder omweg naar het PCI-centrum. Laat de aortadissectie niet uit beeld verdwijnen (RR links en rechts, scheurende pijn naar de rug). Leerboek H42: wees voorzichtig met nitroglycerine bij een (onbekende) aortaklepstenose; de daling van de preload kan dan een collaps geven.",
       "controleren": [
         "Keuze P2Y12-remmer (prasugrel of ticagrelor) verschilt per regio; jouw regio (IJsselland) gebruikt ticagrelor."
       ],
@@ -265,10 +273,21 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B",
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "b_hypox",
+            "b_geluid",
+            "b_arbeid",
+            "c_tachy",
+            "c_hyper",
+            "c_perifeer",
+            "e_huid"
+          ],
+          "ok": [
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -296,7 +315,8 @@
       },
       "afwijkend": [
         "B",
-        "C"
+        "C",
+        "E"
       ],
       "onderzoek": {
         "ausc": {
@@ -468,9 +488,17 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_brady",
+            "c_hypo",
+            "c_perifeer"
+          ],
+          "ok": [
+            "d_verward",
+            "d_emv"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -620,7 +648,7 @@
           "pagina": "protocollen/017-bradycardie-volwassene"
         }
       ],
-      "nabespreking": "Leg bij een bradycardie altijd vast of de circulatie instabiel is: dat bepaalt of je behandelt. Bij een derdegraads AV-blok met breed escaperitme is de kans klein dat atropine werkt; heb de pacepads dus al klaar.",
+      "nabespreking": "Leg bij een bradycardie altijd vast of de circulatie instabiel is: dat bepaalt of je behandelt. Bij een derdegraads AV-blok met breed escaperitme is de kans klein dat atropine werkt; heb de pacepads dus al klaar. Leerboek H28: bij een alerte patiënt met een pols van 40/min zonder instabiliteit hoeft niet altijd atropine; behandel de instabiliteit, niet het getal.",
       "bron": "LPA 11: Bradycardie volwassene, ABCDE Circulation, medicatie adenosine"
     },
     {
@@ -659,9 +687,17 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer"
+          ],
+          "ok": [
+            "b_tachy",
+            "c_irreg"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -844,9 +880,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "b_hypox",
+            "b_geluid",
+            "b_arbeid",
+            "c_tachy"
+          ],
+          "ok": [
+            "e_koorts"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -873,7 +918,8 @@
         "E": "Geen oedeem. Geen bijzonderheden."
       },
       "afwijkend": [
-        "B"
+        "B",
+        "C"
       ],
       "onderzoek": {
         "ausc": {

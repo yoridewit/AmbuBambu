@@ -32,10 +32,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "D",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "d_emv",
+            "d_verward",
+            "e_letsel"
+          ],
+          "ok": [
+            "c_hyper",
+            "c_bloed",
+            "e_pijn"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -123,7 +131,7 @@
               "juist": false
             }
           ],
-          "uitleg": "(P)GCS < 15 = aanwijzing sterk verhoogd risico op hersenletsel. Gebruik van anti-coagulantia en retrograde amnesie zijn aanwijzingen voor verhoogd risico. Beleid: transfer ziekenhuis.",
+          "uitleg": "(P)GCS < 15 = aanwijzing sterk verhoogd risico op hersenletsel. Gebruik van anti-coagulantia en retrograde amnesie zijn aanwijzingen voor verhoogd risico. Beleid: transfer ziekenhuis. In de indeling van het leerboek (H39, EMV-score) is EMV 9 - 13 een matig schedel-hersenletsel; EMV ≤ 12 met verdenking intracraniële problematiek presenteer je bij een neurochirurgisch centrum.",
           "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
         },
         {
@@ -218,10 +226,20 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_bloed",
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer",
+            "e_letsel"
+          ],
+          "ok": [
+            "b_tachy",
+            "e_pijn",
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -363,7 +381,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Niet te stelpen bloeding: tranexaminezuur volwassene 1000 mg i.v. (kind 20 mg/kg), in 1 - 2 minuten, eenmalig herhalen op geleide van effect na 30 minuten.",
+          "uitleg": "Niet te stelpen bloeding: tranexaminezuur volwassene 1000 mg i.v. (kind 20 mg/kg), in 1 - 2 minuten, eenmalig herhalen op geleide van effect na 30 minuten. Leerboek H39: geef tranexaminezuur zo snel mogelijk en binnen 3 uur na het ontstaan van de bloeding.",
           "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
         }
       ],
@@ -407,10 +425,18 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer",
+            "e_letsel",
+            "e_pijn"
+          ],
+          "ok": [
+            "b_tachy"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -528,7 +554,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Verbloeding/hypovolemische shock: ringerlactaat 500 ml tot alert of systolisch > 80 mmHg; indien alert accepteer hypotensie. Bij een niet te stelpen (inwendige) bloeding: tranexaminezuur 1000 mg i.v.",
+          "uitleg": "Verbloeding/hypovolemische shock: ringerlactaat 500 ml tot alert of systolisch > 80 mmHg; indien alert accepteer hypotensie. Bij een niet te stelpen (inwendige) bloeding: tranexaminezuur 1000 mg i.v. Leerboek H39: bij helder bewustzijn volstaat een palpabele radialispols en een systolische RR van 80 - 90 mmHg; grote volumes verdunnen, koelen af en breken stolsels af. Tranexaminezuur bij grote, niet te stelpen bloedingen, binnen 3 uur.",
           "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
         },
         {
@@ -558,9 +584,6 @@
         }
       ],
       "nabespreking": "Bij een hoogenergetisch trauma denk je in de PAT/PAP al aan bekken, wervelkolom en het MMT. Het bekken veer je niet: verdenking is genoeg om te stabiliseren. Beperk de tijd ter plaatse.",
-      "controleren": [
-        "Inzet tranexaminezuur bij inwendige bloeding door bekkenletsel: het LPA zegt 'niet te stelpen bloeding'; check hoe jouw RAV dit toepast."
-      ],
       "bron": "LPA 11: Bekkenletsel, Verbloeding, Keuze ziekenhuis trauma, Inzet MMT"
     },
     {
@@ -600,10 +623,21 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "B",
-          "C"
-        ],
+        "bevindingen": {
+          "kern": [
+            "b_tachy",
+            "b_hypox",
+            "b_asym",
+            "c_tachy",
+            "c_hypo",
+            "c_perifeer",
+            "e_letsel"
+          ],
+          "ok": [
+            "b_arbeid",
+            "d_verward"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -682,7 +716,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Eenzijdig afwezig ademgeruis, hypoxie, hypotensie en gestuwde halsvenen na een steekwond: spanningspneumothorax (obstructieve shock).",
+          "uitleg": "Eenzijdig afwezig ademgeruis, hypoxie, hypotensie en gestuwde halsvenen na een steekwond: spanningspneumothorax (obstructieve shock). Leerboek H39: bij een harttamponnade (gestuwde halsvenen, hypotensie, zachte harttonen) heeft de patiënt juist baat bij vulling.",
           "pagina": "protocollen/052-obstructieve-shock"
         },
         {
@@ -708,7 +742,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Obstructieve shock: zuurstof FiO2 1,0. Spanningspneumothorax: draineren/thoracocentese en onmiddellijk transfer ziekenhuis. Breathing, levensbedreigend: plak (zuigende) borstwond af.",
+          "uitleg": "Obstructieve shock: zuurstof FiO2 1,0. Spanningspneumothorax: draineren/thoracocentese en onmiddellijk transfer ziekenhuis. Breathing, levensbedreigend: plak (zuigende) borstwond af. Een zuigende borstwond plak je volgens het leerboek aan drie zijden af (of met een chest seal met ventiel), zodat er geen spanningspneumothorax ontstaat.",
           "pagina": "protocollen/052-obstructieve-shock"
         },
         {
@@ -787,7 +821,7 @@
       ],
       "nabespreking": "Veiligheid, dan B en C. Een steekwond in de borst vraagt om korte tijd ter plaatse en een level 1-centrum. Combineer altijd hypovolemische en obstructieve shock in je denken.",
       "controleren": [
-        "De verrichting thoracocentese staat in de LPA-export als 'niet actueel, wordt herzien'. Check wat jouw RAV nu hanteert."
+        "De verrichting thoracocentese staat in de LPA-export als 'niet actueel, wordt herzien'. Leerboek H39: naald in de 4e of 5e intercostaalruimte vóór de midaxillairlijn (alternatief: 2e ICR midclaviculair, naald minimaal 8 cm). Check wat jouw RAV nu hanteert."
       ],
       "bron": "LPA 11: Obstructieve shock, Penetrerend letsel, Traumatisch letsel wervelkolom, Keuze ziekenhuis trauma"
     },
@@ -827,11 +861,19 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "A",
-          "B",
-          "D"
-        ],
+        "bevindingen": {
+          "kern": [
+            "a_obstr",
+            "b_brady",
+            "b_hypox",
+            "d_emv"
+          ],
+          "ok": [
+            "c_brady",
+            "e_koud",
+            "e_letsel"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -961,7 +1003,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Naloxon heeft een kortere halfwaardetijd dan opioïden in het algemeen. Bij verslaafden is er kans op een acuut ontwenningssyndroom (onrust, agressie, braken).",
+          "uitleg": "Naloxon heeft een kortere halfwaardetijd dan opioïden in het algemeen. Bij verslaafden is er kans op een acuut ontwenningssyndroom (onrust, agressie, braken). Leerboek H33: vaak treden na ongeveer 20 minuten opnieuw intoxicatieverschijnselen op.",
           "pagina": "medicatie/021-naloxon"
         },
         {
@@ -1030,11 +1072,21 @@
             "past": false
           }
         ],
-        "verwacht": [
-          "C",
-          "D",
-          "E"
-        ],
+        "bevindingen": {
+          "kern": [
+            "c_brady",
+            "d_emv",
+            "e_koud",
+            "e_letsel"
+          ],
+          "ok": [
+            "c_hypo",
+            "d_verward",
+            "b_hypox",
+            "b_brady",
+            "e_pijn"
+          ]
+        },
         "materiaal": {
           "kern": [
             "tas",
@@ -1193,8 +1245,11 @@
           "pagina": "protocollen/037-hypothermie"
         }
       ],
-      "nabespreking": "Hypothermie is hier het gevolg, niet de oorzaak. Zoek de reden waarom ze buiten lag (heupfractuur). Beweeg haar voorzichtig en horizontaal, en voorkom verdere afkoeling.",
-      "bron": "LPA 11: Hypothermie, Extremiteitenletsel"
+      "nabespreking": "Hypothermie is hier het gevolg, niet de oorzaak. Zoek de reden waarom ze buiten lag (heupfractuur). Beweeg haar voorzichtig en horizontaal, en voorkom verdere afkoeling. Leerboek H51: 31,2 °C is een matige hypothermie (28 - 32 °C). Dek ook het hoofd af en leg dekens niet direct op de blote huid. Hypothermie kan ook ontstaan door een CVA, hypoglykemie, sepsis of medicatie.",
+      "bron": "LPA 11: Hypothermie, Extremiteitenletsel",
+      "controleren": [
+        "Leerboek H51 noemt bij opwarmen 1 liter ringerlactaat i.v. per graad temperatuurstijging; het LPA zegt dat een stabiele hypotherme patiënt geen warme infusievloeistof krijgt als behandeling van de hypothermie. De casus volgt het LPA."
+      ]
     }
   ]
 }
