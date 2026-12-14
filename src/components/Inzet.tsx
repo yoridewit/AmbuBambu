@@ -352,7 +352,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
             }}
             className="w-full rounded-xl bg-ambu-geel py-4 text-lg font-extrabold shadow hover:brightness-105"
           >
-            🚨 Vertrekken
+            🚑 Aankomst patiënt
           </button>
         </div>
       )}
