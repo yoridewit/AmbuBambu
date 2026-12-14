@@ -41,7 +41,15 @@
           "ok": [
             "c_hyper",
             "c_bloed",
-            "e_pijn"
+            "e_pijn",
+            "a_obstr",
+            "a_secreet",
+            "b_brady",
+            "c_brady",
+            "c_irreg",
+            "d_uitval",
+            "d_insult",
+            "b_hypox"
           ]
         },
         "materiaal": {
@@ -237,7 +245,8 @@
           "ok": [
             "b_tachy",
             "e_pijn",
-            "d_verward"
+            "d_verward",
+            "d_emv"
           ]
         },
         "materiaal": {
@@ -434,7 +443,15 @@
             "e_pijn"
           ],
           "ok": [
-            "b_tachy"
+            "b_tachy",
+            "b_hypox",
+            "b_asym",
+            "b_arbeid",
+            "d_emv",
+            "d_verward",
+            "c_bloed",
+            "a_secreet",
+            "a_obstr"
           ]
         },
         "materiaal": {
@@ -635,7 +652,11 @@
           ],
           "ok": [
             "b_arbeid",
-            "d_verward"
+            "d_verward",
+            "d_emv",
+            "c_bloed",
+            "a_secreet",
+            "e_pijn"
           ]
         },
         "materiaal": {
@@ -871,7 +892,10 @@
           "ok": [
             "c_brady",
             "e_koud",
-            "e_letsel"
+            "e_letsel",
+            "a_secreet",
+            "c_hypo",
+            "d_insult"
           ]
         },
         "materiaal": {
@@ -1084,7 +1108,9 @@
             "d_verward",
             "b_hypox",
             "b_brady",
-            "e_pijn"
+            "e_pijn",
+            "c_irreg",
+            "c_perifeer"
           ]
         },
         "materiaal": {

@@ -44,7 +44,13 @@
           "ok": [
             "b_tachy",
             "c_tachy",
-            "d_insult"
+            "d_insult",
+            "d_verward",
+            "a_secreet",
+            "a_obstr",
+            "b_hypox",
+            "e_huid",
+            "c_perifeer"
           ]
         },
         "materiaal": {
@@ -254,7 +260,8 @@
             "c_tachy",
             "b_hypox",
             "d_verward",
-            "e_koorts"
+            "e_koorts",
+            "a_secreet"
           ]
         },
         "materiaal": {
@@ -432,7 +439,9 @@
           ],
           "ok": [
             "b_tachy",
-            "d_verward"
+            "d_verward",
+            "d_emv",
+            "e_pijn"
           ]
         },
         "materiaal": {

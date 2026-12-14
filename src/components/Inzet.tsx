@@ -377,7 +377,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                   ...kern.map((x) => (mijn.includes(x) ? { x, t: " ✓", c: "bg-green-100 text-green-800" } : { x, t: " · niet verwacht", c: "bg-red-100 text-red-800" })),
                   ...mijn
                     .filter((x) => !kern.includes(x))
-                    .map((x) => (ok.includes(x) ? { x, t: " · niet aanwezig, wel logisch", c: "bg-sky-100 text-sky-800" } : { x, t: " · niet aanwezig", c: "bg-slate-100 text-slate-500" })),
+                    .map((x) => (ok.includes(x) ? { x, t: " · kan, nu niet", c: "bg-sky-100 text-sky-800" } : { x, t: " · past niet bij dit beeld", c: "bg-slate-100 text-slate-500" })),
                 ];
                 return (
                   <div key={l} className="flex gap-3 py-2">
@@ -400,8 +400,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               })}
             </div>
             <p className="pt-1 text-xs text-slate-500">
-              Je verwachtingen: <b>{Math.round(pat.abcde * 100)}%</b>. Groen = goed verwacht, rood = aanwezig maar niet verwacht, blauw = niet aanwezig maar wel een logische
-              gedachte, grijs = niet aanwezig.
+              Groen = verwacht en gevonden. Rood = gevonden, maar niet verwacht. Blauw = kun je bij dit beeld verwachten, maar is er nu niet. Grijs = past in principe niet bij
+              zo&apos;n casus.
             </p>
           </Blok>
 
@@ -692,7 +692,6 @@ function Nabespreking({
       <Blok titel="📊 Per onderdeel">
         <div className="space-y-2">
           <Balk label="PAT/PAP: hypothesen" pct={pat.hyp} />
-          <Balk label="PAT/PAP: verwachte bevindingen" pct={pat.abcde} />
           <Balk label="PAT/PAP: materiaal" pct={pat.mat} />
           <Balk label="PAT/PAP: extra inzet" pct={pat.extra} />
           <Balk label="Gericht onderzoek" pct={ond.score} />
@@ -706,7 +705,7 @@ function Nabespreking({
           {fouteHyp.length > 0 && <li>🧠 Minder passend: {fouteHyp.join(", ")}.</li>}
           {vrij.length > 0 && <li>💭 Ook overwogen (past hier niet direct): {vrij.join(", ")}.</li>}
           {nietVerwacht.length > 0 && <li>⚠️ Aanwezig maar niet verwacht: {nietVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
-          {teVeelVerwacht.length > 0 && <li>Verwacht, maar niet aanwezig: {teVeelVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
+          {teVeelVerwacht.length > 0 && <li>Verwacht, maar past niet bij dit beeld: {teVeelVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
           {pat.vergeten.length > 0 && <li>🧳 Vergeten mee te nemen: {pat.vergeten.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
           {pat.afgeraden.length > 0 && <li>🧳 Minder geschikt materiaal: {pat.afgeraden.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
           {pat.overbodigMat.length > 0 && <li>🎒 Extra gesjouwd: {pat.overbodigMat.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
