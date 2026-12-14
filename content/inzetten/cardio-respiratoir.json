@@ -47,7 +47,16 @@
           ],
           "ok": [
             "c_tachy",
-            "d_verward"
+            "c_brady",
+            "c_irreg",
+            "c_hypo",
+            "c_hyper",
+            "b_tachy",
+            "b_hypox",
+            "b_geluid",
+            "b_arbeid",
+            "d_verward",
+            "d_emv"
           ]
         },
         "materiaal": {
@@ -285,7 +294,12 @@
             "e_huid"
           ],
           "ok": [
-            "d_verward"
+            "d_verward",
+            "d_emv",
+            "c_irreg",
+            "c_hypo",
+            "a_secreet",
+            "e_pijn"
           ]
         },
         "materiaal": {
@@ -496,7 +510,11 @@
           ],
           "ok": [
             "d_verward",
-            "d_emv"
+            "d_emv",
+            "c_irreg",
+            "e_letsel",
+            "e_pijn",
+            "b_tachy"
           ]
         },
         "materiaal": {
@@ -695,7 +713,10 @@
           ],
           "ok": [
             "b_tachy",
-            "c_irreg"
+            "c_irreg",
+            "d_verward",
+            "d_emv",
+            "e_pijn"
           ]
         },
         "materiaal": {
@@ -889,7 +910,15 @@
             "c_tachy"
           ],
           "ok": [
-            "e_koorts"
+            "e_koorts",
+            "b_brady",
+            "d_verward",
+            "d_emv",
+            "c_irreg",
+            "c_hyper",
+            "e_huid",
+            "a_secreet",
+            "c_perifeer"
           ]
         },
         "materiaal": {

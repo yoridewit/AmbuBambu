@@ -162,10 +162,9 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
   const hyp = clamp(hypGoed / Math.max(1, pastIdx.length) - 0.15 * hypFout - 0.05 * (k.vrij ?? 0));
 
   const bv = inzet.pat.bevindingen;
-  const bevGoed = k.bevindingen.filter((x) => bv.kern.includes(x));
   const bevGemist = bv.kern.filter((x) => !k.bevindingen.includes(x));
   const bevOnterecht = k.bevindingen.filter((x) => !bv.kern.includes(x) && !(bv.ok ?? []).includes(x));
-  const abcde = clamp(bevGoed.length / Math.max(1, bv.kern.length) - 0.1 * bevOnterecht.length);
+  // verwachte bevindingen zijn een leermoment en tellen niet mee in de score
 
   const m = inzet.pat.materiaal;
   const vergeten = m.kern.filter((x) => !k.materiaal.includes(x));
@@ -180,10 +179,9 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
 
   return {
     hyp,
-    abcde,
     mat,
     extra,
-    totaal: (hyp + abcde + mat + extra) / 4,
+    totaal: (hyp + mat + extra) / 3,
     bevGemist,
     bevOnterecht,
     vergeten,
