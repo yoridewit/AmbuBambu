@@ -137,6 +137,7 @@ export const ONDERZOEK: { id: string; label: string; min: number }[] = [
   { id: "fast", label: "FAST-test / neurologisch onderzoek", min: 2 },
   { id: "meningeaal", label: "Meningeale prikkeling / petechiën", min: 1 },
   { id: "buik", label: "Buik palperen", min: 1 },
+  { id: "vierb", label: "4 B's: borst, buik, bekken, bovenbenen", min: 1 },
   { id: "extremiteit", label: "Extremiteitenonderzoek (PMS)", min: 2 },
   { id: "wervel", label: "Wervelkolom beoordelen", min: 1 },
   { id: "secundair", label: "Secondary survey (head-to-toe)", min: 4 },
