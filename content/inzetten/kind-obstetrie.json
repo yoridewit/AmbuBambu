@@ -70,6 +70,22 @@
         "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem de kinderkoffer mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert."
       },
       "terPlaatse": "Het meisje ligt slap in de armen van haar moeder, ogen dicht. Ze schokt niet meer.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Slap in de armen van moeder, ogen dicht, reageert niet op jou.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustige, wat snelle ademhaling, geen intrekkingen.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Rood en warm.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "Een slap kind dat niet reageert is zorgelijk, ook al lijken ademhaling en huid in orde."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 32/min, SpO2 96%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
@@ -277,6 +293,22 @@
         "uitleg": "Blafhoest met inspiratoir piepen ('s nachts, peuter) is klassiek voor laryngitis subglottica. Neem de vernevelset mee (adrenaline en budesonide). Epiglottitis en corpus alienum zijn de gevaarlijke alternatieven."
       },
       "terPlaatse": "Een jongetje zit rechtop op schoot bij zijn vader. Je hoort bij elke inademing een hoog, gierend geluid. Hij hoest blaffend.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit rechtop op schoot, angstig, wel alert en volgt je met zijn ogen.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Hoorbare inspiratoire stridor, intrekkingen.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Goede kleur.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "De ademarbeid is afwijkend: zorgelijk. Een alert kind met goede kleur geeft wel wat rust om het kind niet van streek te maken."
+      },
       "abcde": {
         "A": "Inspiratoire stridor in rust.",
         "B": "AF 40/min, intrekkingen jugulair en intercostaal, SpO2 94%. Auscultatie: Voortgeleide stridor, ademgeruis beiderzijds gelijk.",
@@ -457,6 +489,22 @@
         "uitleg": "Meer dan 1000 ml na de bevalling is een HPP. Verwacht een C-probleem. Ze moet horizontaal naar beneden: denk vooraf na over de smalle trap (schepbrancard). De verloskundige is al ter plaatse."
       },
       "terPlaatse": "De vrouw ligt bleek in bed, de verloskundige masseert de baarmoeder. Op de vloer liggen doorweekte matjes. De baby ligt bij de partner.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt in bed, suf en duizelig.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Iets versneld.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek, klam.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Suf, bleek en klam na fors bloedverlies: zeer zorgelijk, denk aan shock."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 24/min, SpO2 96%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",

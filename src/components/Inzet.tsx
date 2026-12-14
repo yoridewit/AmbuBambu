@@ -15,6 +15,7 @@ import {
   MATERIAAL_LABEL,
   ONDERZOEK,
   ONDERZOEK_LABEL,
+  ZIJDEN,
   hypotheseSuggesties,
   inzetKey,
   matchHypothese,
@@ -23,6 +24,7 @@ import {
   totaalScore,
   volgendeInzet,
   type Inzet,
+  type Zijde,
 } from "@/lib/inzet";
 
 /* ---------- hulpjes ---------- */
@@ -98,7 +100,7 @@ export function InzetLijst({ inzetten }: { inzetten: Inzet[] }) {
       <div>
         <h1 className="text-2xl font-extrabold">🚨 Inzetten</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Van melding tot overdracht. Je doet eerst je <b>PAT/PAP</b>: wat verwacht je, welke spullen neem je mee en wat vraag je extra aan? Ter plaatse krijg je de
+          Van melding tot overdracht. Onderweg doe je je <b>PAP</b> met je chauffeur: wat verwacht je, welke spullen neem je mee en wat vraag je extra aan? Bij aankomst doe je je <b>PAT</b>: zorgelijk of niet? Daarna krijg je de
           primary survey in één keer, kies je gericht aanvullend onderzoek en neem je je besluiten. Je antwoorden tellen mee in je LPA-beheersing.
         </p>
         <p className="mt-1 text-xs text-slate-400">
@@ -168,6 +170,8 @@ type Lopend = {
   extra: string[];
   onderzoek: string[];
   onderzocht: boolean;
+  zijden?: Partial<Record<Zijde, boolean>>;
+  zorg?: boolean | null;
   vraag: number;
   gekozen: number | null;
   antwoorden: boolean[];
@@ -191,6 +195,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   const [extra, setExtra] = useState<string[]>([]);
   const [onderzoek, setOnderzoek] = useState<string[]>([]);
   const [onderzocht, setOnderzocht] = useState(false);
+  const [zijden, setZijden] = useState<Partial<Record<Zijde, boolean>>>({});
+  const [zorg, setZorg] = useState<boolean | null>(null);
   const [vraag, setVraag] = useState(0);
   const [gekozen, setGekozen] = useState<number | null>(null);
   const [antwoorden, setAntwoorden] = useState<boolean[]>([]);
@@ -209,6 +215,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       setExtra(l.extra);
       setOnderzoek(l.onderzoek.filter((id) => ONDERZOEK_LABEL[id]));
       setOnderzocht(l.onderzocht);
+      setZijden(l.zijden ?? {});
+      setZorg(l.zorg ?? null);
       setVraag(l.vraag);
       setGekozen(l.gekozen);
       setAntwoorden(l.antwoorden);
@@ -222,13 +230,13 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     try {
       if (fase === "melding" || fase === "klaar") localStorage.removeItem(lopendKey(inzet.id));
       else {
-        const l: Lopend = { fase, hyp, vrij, verwacht, mat, extra, onderzoek, onderzocht, vraag, gekozen, antwoorden };
+        const l: Lopend = { fase, hyp, vrij, verwacht, mat, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden };
         localStorage.setItem(lopendKey(inzet.id), JSON.stringify(l));
       }
     } catch {
       /* opslag vol of geblokkeerd: dan maar niet bewaren */
     }
-  }, [geladen, inzet.id, fase, hyp, vrij, verwacht, mat, extra, onderzoek, onderzocht, vraag, gekozen, antwoorden]);
+  }, [geladen, inzet.id, fase, hyp, vrij, verwacht, mat, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden]);
 
   const pat = useMemo(() => scorePat(inzet, { hypothesen: hyp, vrij: vrij.length, bevindingen: verwacht, materiaal: mat, extra }), [inzet, hyp, vrij, verwacht, mat, extra]);
   const ond = useMemo(() => scoreOnderzoek(inzet, onderzoek), [inzet, onderzoek]);
@@ -246,6 +254,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     setExtra([]);
     setOnderzoek([]);
     setOnderzocht(false);
+    setZijden({});
+    setZorg(null);
     setVraag(0);
     setGekozen(null);
     setAntwoorden([]);
@@ -300,12 +310,15 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
 
       {fase === "melding" && (
         <button onClick={() => setFase("pat")} className="w-full rounded-xl bg-ambu-geel py-4 text-lg font-extrabold shadow hover:brightness-105">
-          📋 PAT/PAP: voorbereiden
+          🚑 Onderweg: PAP
         </button>
       )}
 
       {fase === "pat" && (
         <div className="pop space-y-3">
+          <div className="rounded-2xl bg-ambu-geel/30 p-3 text-sm">
+            <b>📋 PAP: patiënt-assessment-plan.</b> Dit bespreek je onderweg met je chauffeur: wat verwacht je, wat neem je mee en wat vraag je extra aan?
+          </div>
           <Blok titel="1. Wat verwacht je?" sub="Typ je werkhypothesen. Enter kiest de bovenste suggestie.">
             <HypotheseInvoer inzet={inzet} volgorde={hypVolgorde} hyp={hyp} setHyp={setHyp} vrij={vrij} setVrij={setVrij} />
           </Blok>
@@ -361,9 +374,13 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
         <div className="pop space-y-3">
           <PatTerugkoppeling inzet={inzet} pat={pat} />
 
-          <Blok titel="👀 Ter plaatse" sub="Je eerste indruk op afstand: houding, ademarbeid en huidskleur. Ziek of niet ziek?">
+          <Blok titel="🔺 Aankomst: PAT" sub="Patiënt-assessment-triangle: je eerste indruk op afstand. Is elke zijde normaal of afwijkend, en is de patiënt zorgelijk?">
             <p className="rounded-xl bg-slate-50 p-3 text-sm">{inzet.terPlaatse}</p>
+            <PatDriehoek inzet={inzet} zijden={zijden} setZijden={setZijden} zorg={zorg} setZorg={setZorg} />
           </Blok>
+
+          {zorg !== null && (
+          <>
 
           <Blok titel="Primary survey" sub="Standaard uitgevoerd volgens de handreiking ABCDE: inclusief auscultatie, saturatie, ritme, RR, AVPU/EMV en pupillen. Rood = afwijkend. Onder elke letter zie je hoe dat zich verhoudt tot je verwachting.">
             <div className="divide-y divide-slate-100">
@@ -473,12 +490,87 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               Naar je besluiten →
             </button>
           )}
+          </>
+          )}
         </div>
       )}
 
       {fase === "vragen" && <VraagKaart inzet={inzet} idx={vraag} gekozen={gekozen} kies={kies} verder={volgendeVraag} />}
 
       {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} ond={ond} antwoorden={antwoorden} hyp={hyp} vrij={vrij} verwacht={verwacht} opnieuw={opnieuw} />}
+    </div>
+  );
+}
+
+function PatDriehoek({
+  inzet,
+  zijden,
+  setZijden,
+  zorg,
+  setZorg,
+}: {
+  inzet: Inzet;
+  zijden: Partial<Record<Zijde, boolean>>;
+  setZijden: (z: Partial<Record<Zijde, boolean>>) => void;
+  zorg: boolean | null;
+  setZorg: (z: boolean) => void;
+}) {
+  const klaar = zorg !== null;
+  const d = inzet.driehoek;
+  return (
+    <div className="space-y-2">
+      {ZIJDEN.map((z) => {
+        const keuze = zijden[z.id];
+        const juist = d[z.id].afwijkend;
+        return (
+          <div key={z.id} className="rounded-xl border border-slate-200 p-3">
+            <div className="flex items-baseline justify-between gap-2">
+              <b className="text-sm">
+                {z.emoji} {z.label} <span className="font-normal text-slate-500">({z.sub})</span>
+              </b>
+              {klaar && keuze !== undefined && (
+                <span className={`text-xs font-semibold ${keuze === juist ? "text-green-700" : "text-ambu-rood"}`}>{keuze === juist ? "✓" : "✗"} {juist ? "afwijkend" : "normaal"}</span>
+              )}
+            </div>
+            <p className="mt-1 text-sm text-slate-700">{d[z.id].tekst}</p>
+            {!klaar && (
+              <div className="mt-2 flex gap-2">
+                <Chip aan={keuze === false} onClick={() => setZijden({ ...zijden, [z.id]: false })}>
+                  Normaal
+                </Chip>
+                <Chip kleur="geel" aan={keuze === true} onClick={() => setZijden({ ...zijden, [z.id]: true })}>
+                  Afwijkend
+                </Chip>
+              </div>
+            )}
+          </div>
+        );
+      })}
+      {!klaar ? (
+        <div className="grid grid-cols-2 gap-2 pt-1">
+          <button
+            disabled={ZIJDEN.some((z) => zijden[z.id] === undefined)}
+            onClick={() => setZorg(true)}
+            className="rounded-xl bg-ambu-rood py-3 font-bold text-white disabled:opacity-40"
+          >
+            Zorgelijk
+          </button>
+          <button
+            disabled={ZIJDEN.some((z) => zijden[z.id] === undefined)}
+            onClick={() => setZorg(false)}
+            className="rounded-xl bg-ambu-groen py-3 font-bold text-white disabled:opacity-40"
+          >
+            Niet zorgelijk
+          </button>
+        </div>
+      ) : (
+        <div className={`rounded-xl p-3 text-sm ${zorg === d.zorgelijk ? "bg-green-50 text-green-900" : "bg-red-50 text-red-900"}`}>
+          <b>
+            {zorg === d.zorgelijk ? "✅" : "❌"} {d.zorgelijk ? "Zorgelijk" : "Niet zorgelijk"}.
+          </b>{" "}
+          {d.uitleg} Geef je SITRAP door (in ieder geval de S en de R).
+        </div>
+      )}
     </div>
   );
 }
@@ -697,9 +789,9 @@ function Nabespreking({
 
       <Blok titel="📊 Per onderdeel">
         <div className="space-y-2">
-          <Balk label="PAT/PAP: hypothesen" pct={pat.hyp} />
-          <Balk label="PAT/PAP: materiaal" pct={pat.mat} />
-          <Balk label="PAT/PAP: extra inzet" pct={pat.extra} />
+          <Balk label="PAP: hypothesen" pct={pat.hyp} />
+          <Balk label="PAP: materiaal" pct={pat.mat} />
+          <Balk label="PAP: extra inzet" pct={pat.extra} />
           <Balk label="Gericht onderzoek" pct={ond.score} />
           <Balk label="Besluiten en kennis" pct={goed / inzet.vragen.length} />
         </div>
@@ -707,6 +799,9 @@ function Nabespreking({
 
       <Blok titel="🔁 Wat je verwachtte en wat er was">
         <ul className="space-y-1.5 text-sm">
+          <li>
+            🔺 PAT: {inzet.driehoek.zorgelijk ? "zorgelijk" : "niet zorgelijk"}. {inzet.driehoek.uitleg}
+          </li>
           {gemisteHyp.length > 0 && <li>🧠 Niet overwogen: {gemisteHyp.join(", ")}.</li>}
           {fouteHyp.length > 0 && <li>🧠 Minder passend: {fouteHyp.join(", ")}.</li>}
           {vrij.length > 0 && <li>💭 Ook overwogen (past hier niet direct): {vrij.join(", ")}.</li>}

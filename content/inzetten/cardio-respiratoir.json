@@ -76,6 +76,22 @@
         "uitleg": "Pijn op de borst met zweten en misselijkheid: denk aan de 'killers' (ACS, aortadissectie, longembolie). De monitor gaat mee voor het 12-afleidingen-ECG en omdat ritmestoornissen kunnen optreden. Begane grond: de brancard kan direct mee naar binnen. Zuurstof is alleen nodig bij een SpO2 < 96%, dus niet standaard. Troponine-POCT is hier niet bepalend: het ECG beslist."
       },
       "terPlaatse": "Een bleke man zit op de bank, hand op de borst. Hij praat in hele zinnen.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit rechtop op de bank, hand op de borst, praat in hele zinnen, kijkt je aan.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Rustige ademhaling, geen hulpademhalingsspieren.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek en klam.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Eén afwijkende zijde (huid) is genoeg: bleek en klam bij pijn op de borst is zorgelijk."
+      },
       "abcde": {
         "A": "Vrij, praat in hele zinnen.",
         "B": "AF 18/min, SpO2 97% zonder zuurstof, geen hulpademhalingsspieren. Auscultatie: Vesiculair ademgeruis beiderzijds, geen crepitaties.",
@@ -316,6 +332,22 @@
         "uitleg": "Nachtelijke benauwdheid en niet plat kunnen liggen (orthopneu) wijst richting hartfalen. Zuurstof en CPAP gaan mee: je wilt niet drie trappen op en af om ze alsnog te halen. Troponine-POCT kan helpen bij een cardiale oorzaak, en een vernevelset is handig als het toch COPD blijkt."
       },
       "terPlaatse": "Een angstige vrouw zit rechtop op de rand van het bed, handen op de knieën. Je hoort haar reutelen vanaf de deur.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Angstig, zit rechtop op de bedrand, kan niet plat liggen.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Snel, steunt op haar knieën, reutelen hoorbaar vanaf de deur.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Klam, grauw.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Alle drie de zijden afwijkend: zeer zorgelijk, direct handelen."
+      },
       "abcde": {
         "A": "Vrij, praat in korte zinnen.",
         "B": "AF 32/min, SpO2 84% zonder zuurstof. Gebruik van hulpademhalingsspieren, hoorbaar reutelende ademhaling. Auscultatie: Fijne crepitaties beiderzijds tot halverwege de longvelden. Geen piepen.",
@@ -525,6 +557,22 @@
         "uitleg": "(Bijna) wegraking bij een oudere: denk aan een cardiale oorzaak (ritmestoornis, ACS) en sluit een hypo uit. De monitor is hier extra belangrijk: je hebt hem nodig voor ritme, ECG en eventueel pacen."
       },
       "terPlaatse": "Een grauwe man zit op de badkamervloer tegen de muur. Hij reageert, maar wat traag.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit tegen de muur op de vloer, reageert traag.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustige ademhaling.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Grauw, klam, koude handen.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Trage reactie en een grauwe, klamme huid: dit is een circulatieprobleem tot het tegendeel bewezen is."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 18/min, SpO2 95% zonder zuurstof. Auscultatie: Vesiculair ademgeruis, geen crepitaties.",
@@ -723,6 +771,22 @@
         "uitleg": "Plotseling ontstane hartkloppingen: een ritmestoornis ligt voor de hand. Je wilt het ritme registreren, dus de monitor gaat mee."
       },
       "terPlaatse": "Een jonge vrouw ligt op de bank in de kantine, bleek, hand op de borst.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt op de bank, hand op de borst, reageert adequaat maar voelt zich licht in het hoofd.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Iets versneld, geen hulpademhalingsspieren.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek en zweterig.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Bleek, zweterig en licht in het hoofd: een slechte perfusie maakt haar zorgelijk, ook al praat ze normaal."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 22/min, SpO2 97%. Auscultatie: Vesiculair, geen crepitaties.",
@@ -923,6 +987,22 @@
         "uitleg": "Een bekende COPD-patiënt met toenemende benauwdheid en gekleurd sputum: exacerbatie, mogelijk door een infectie. Neem de vernevelset mee. Hartfalen blijft een differentiaaldiagnose."
       },
       "terPlaatse": "Een magere man zit voorovergebogen aan tafel, steunend op zijn armen, en ademt met getuite lippen.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit voorovergebogen, steunt op zijn armen (tripodhouding), praat in korte zinnen.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Getuite lippen, hulpademhalingsspieren, hoorbaar piepen.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Normale kleur, wat warm.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "Tripodhouding en zichtbare ademarbeid: zorgelijk, ook al is de huidskleur nog goed."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 28/min, SpO2 84% zonder zuurstof. Verlengd expirium, hoorbaar piepen, gebruik hulpademhalingsspieren, tripodhouding. Auscultatie: Verlengd expirium, diffuus piepen en brommen beiderzijds. Geen crepitaties.",
