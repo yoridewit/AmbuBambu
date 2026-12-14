@@ -207,7 +207,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       setVerwacht(l.verwacht);
       setMat(l.mat);
       setExtra(l.extra);
-      setOnderzoek(l.onderzoek);
+      setOnderzoek(l.onderzoek.filter((id) => ONDERZOEK_LABEL[id]));
       setOnderzocht(l.onderzocht);
       setVraag(l.vraag);
       setGekozen(l.gekozen);
@@ -361,11 +361,11 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
         <div className="pop space-y-3">
           <PatTerugkoppeling inzet={inzet} pat={pat} />
 
-          <Blok titel="👀 Ter plaatse">
+          <Blok titel="👀 Ter plaatse" sub="Je eerste indruk op afstand: houding, ademarbeid en huidskleur. Ziek of niet ziek?">
             <p className="rounded-xl bg-slate-50 p-3 text-sm">{inzet.terPlaatse}</p>
           </Blok>
 
-          <Blok titel="Primary survey" sub="Standaard uitgevoerd. Rood = afwijkend. Onder elke letter zie je hoe dat zich verhoudt tot je verwachting.">
+          <Blok titel="Primary survey" sub="Standaard uitgevoerd volgens de handreiking ABCDE: inclusief auscultatie, saturatie, ritme, RR, AVPU/EMV en pupillen. Rood = afwijkend. Onder elke letter zie je hoe dat zich verhoudt tot je verwachting.">
             <div className="divide-y divide-slate-100">
               {LETTERS.map((l) => {
                 const af = inzet.afwijkend.includes(l);
@@ -408,13 +408,19 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
           <Blok titel="🔎 Gericht aanvullend onderzoek" sub={onderzocht ? `Ongeveer ${ond.minuten} minuten extra ter plaatse.` : "Kies alleen wat je besluitvorming verandert."}>
             {!onderzocht ? (
               <>
-                <div className="flex flex-wrap gap-2">
-                  {ONDERZOEK.map((o) => (
-                    <Chip key={o.id} aan={onderzoek.includes(o.id)} onClick={() => setOnderzoek(toggle(onderzoek, o.id))}>
-                      {o.label}
-                    </Chip>
-                  ))}
-                </div>
+                {(["abcde", "na"] as const).map((g) => (
+                  <div key={g} className="space-y-1.5">
+                    <p className="text-xs font-semibold text-slate-500">{g === "abcde" ? "Op indicatie binnen je ABCDE" : "Na je ABCDE"}</p>
+                    <div className="flex flex-wrap gap-2">
+                      {ONDERZOEK.filter((o) => o.groep === g).map((o) => (
+                        <Chip key={o.id} aan={onderzoek.includes(o.id)} onClick={() => setOnderzoek(toggle(onderzoek, o.id))}>
+                          {o.letter && <span className="mr-1 opacity-60">{o.letter}</span>}
+                          {o.label}
+                        </Chip>
+                      ))}
+                    </div>
+                  </div>
+                ))}
                 <button onClick={() => setOnderzocht(true)} className="mt-2 w-full rounded-xl bg-ambu-donker py-3 font-bold text-white">
                   {onderzoek.length ? `Uitvoeren (${onderzoek.length})` : "Geen aanvullend onderzoek"}
                 </button>

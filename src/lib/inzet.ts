@@ -127,21 +127,25 @@ export const bevindingLetter = (id: string) => id[0].toUpperCase() as Letter;
 /** laagdrempelig: snel gedaan, nooit fout om te doen */
 export const LAAGDREMPELIG = ["glucose", "temp", "pijn"];
 
-export const ONDERZOEK: { id: string; label: string; min: number }[] = [
-  { id: "sample", label: "SAMPLE-anamnese / medicatie", min: 2 },
-  { id: "ausc", label: "Ausculteren longen", min: 1 },
-  { id: "ecg12", label: "12-afleidingen-ECG", min: 3 },
-  { id: "glucose", label: "Bloedglucose", min: 1 },
-  { id: "temp", label: "Temperatuur", min: 1 },
-  { id: "pupil", label: "Pupillen", min: 1 },
-  { id: "fast", label: "FAST-test / neurologisch onderzoek", min: 2 },
-  { id: "meningeaal", label: "Meningeale prikkeling / petechiën", min: 1 },
-  { id: "buik", label: "Buik palperen", min: 1 },
-  { id: "extremiteit", label: "Extremiteitenonderzoek (PMS)", min: 2 },
-  { id: "wervel", label: "Wervelkolom beoordelen", min: 1 },
-  { id: "secundair", label: "Secondary survey (head-to-toe)", min: 4 },
-  { id: "pijn", label: "Pijnscore (NRS) en OPQRST", min: 1 },
-  { id: "etco2", label: "Capnografie (EtCO2)", min: 1 },
+/**
+ * Gericht onderzoek. Volgens de Handreiking ABCDE-methodiek (Academie voor Ambulancezorg, 2023) horen auscultatie,
+ * saturatie, ritme, RR, AVPU/EMV en pupillen standaard bij de primary survey; die staan daarom niet in deze lijst.
+ * groep "abcde" = op indicatie binnen je ABCDE, groep "na" = aanvullend na je ABCDE.
+ */
+export const ONDERZOEK: { id: string; label: string; min: number; groep: "abcde" | "na"; letter?: Letter }[] = [
+  { id: "ecg12", label: "12-afleidingen-ECG", min: 3, groep: "abcde", letter: "C" },
+  { id: "buik", label: "Buik beoordelen", min: 1, groep: "abcde", letter: "C" },
+  { id: "vierb", label: "4 B's: borst, buik, bekken, bovenbenen (trauma)", min: 1, groep: "abcde", letter: "C" },
+  { id: "fast", label: "(BE)FAST-test", min: 2, groep: "abcde", letter: "D" },
+  { id: "glucose", label: "Bloedglucose", min: 1, groep: "abcde", letter: "D" },
+  { id: "temp", label: "Temperatuur", min: 1, groep: "abcde", letter: "E" },
+  { id: "sample", label: "SAMPLE-anamnese / medicatie", min: 2, groep: "na" },
+  { id: "pijn", label: "Pijnscore (NRS) en OPQRST", min: 1, groep: "na" },
+  { id: "etco2", label: "Capnografie (EtCO2)", min: 1, groep: "na" },
+  { id: "meningeaal", label: "Meningeale prikkeling / petechiën", min: 1, groep: "na" },
+  { id: "wervel", label: "Wervelkolom beoordelen", min: 1, groep: "na" },
+  { id: "extremiteit", label: "Extremiteitenonderzoek (PMS)", min: 2, groep: "na" },
+  { id: "secundair", label: "Secondary survey (top-teen)", min: 4, groep: "na" },
 ];
 export const ONDERZOEK_LABEL = Object.fromEntries(ONDERZOEK.map((m) => [m.id, m.label]));
 

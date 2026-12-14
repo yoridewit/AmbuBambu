@@ -72,14 +72,14 @@
             "politie"
           ]
         },
-        "uitleg": "Hoofdletsel bij een oudere zonder helm, verward: verwacht een afwijkende D en letsel in de E. De wervelkolom is mogelijk onbeoordeelbaar, dus neem immobilisatiemateriaal mee. Vraag je ook af waarom hij tegen die paal reed."
+        "uitleg": "Hoofdletsel bij een oudere zonder helm, verward: verwacht een afwijkende D en letsel in de E. De wervelkolom is mogelijk onbeoordeelbaar, dus neem immobilisatiemateriaal mee. Vraag je ook af waarom hij tegen die paal reed. Bij elk trauma hoort in de C ook de zoektocht naar inwendig bloedverlies: de 4 B's (borst, buik, bekken, bovenbenen)."
       },
       "terPlaatse": "Een man ligt op zijn rug op het fietspad, bloed in het haar. Hij vraagt steeds wat er gebeurd is.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 16/min, SpO2 96%.",
+        "B": "AF 16/min, SpO2 96%. Auscultatie: Beiderzijds vesiculair ademgeruis.",
         "C": "Pols 76/min, RR 158/88. Geen uitwendige bloeding behalve hoofdwond.",
-        "D": "Verward, herhaalt vragen. EMV 13 (E3M6V4). Weet niets meer van de val.",
+        "D": "Verward, herhaalt vragen. EMV 13 (E3M6V4). Weet niets meer van de val. Pupillen: Isocoor, reageren op licht.",
         "E": "Hoofdwond 3 cm pariëtaal rechts met hematoom. Verder geen zichtbaar letsel."
       },
       "afwijkend": [
@@ -87,10 +87,6 @@
         "E"
       ],
       "onderzoek": {
-        "pupil": {
-          "uitkomst": "Isocoor, reageren op licht.",
-          "belang": "kern"
-        },
         "glucose": {
           "uitkomst": "6,2 mmol/l.",
           "belang": "kern"
@@ -105,7 +101,7 @@
         },
         "secundair": {
           "uitkomst": "Hoofdwond, geen tekenen van schedelbasisfractuur, thorax en buik zonder afwijkingen, extremiteiten intact.",
-          "belang": "kern"
+          "belang": "nuttig"
         },
         "fast": {
           "uitkomst": "Geen lateralisatie, beweegt alle ledematen.",
@@ -113,6 +109,18 @@
         },
         "ecg12": {
           "uitkomst": "Sinusritme 76/min.",
+          "belang": "nuttig"
+        },
+        "vierb": {
+          "uitkomst": "Borst: symmetrisch, geen drukpijn. Buik: soepel, niet pijnlijk. Bekken: stabiel, geen pijn. Bovenbenen: geen zwelling of deformiteit. Geen aanwijzing voor inwendig bloedverlies; het bloed komt van de hoofdwond.",
+          "belang": "kern"
+        },
+        "buik": {
+          "uitkomst": "Soepel, niet pijnlijk.",
+          "belang": "nuttig"
+        },
+        "extremiteit": {
+          "uitkomst": "Alle ledematen: PMS intact, geen deformiteit.",
           "belang": "nuttig"
         }
       },
@@ -197,9 +205,10 @@
           "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
         }
       ],
-      "nabespreking": "Ouderen met antistolling en hoofdletsel zijn een risicogroep: zelfs met 'maar' een GCS van 13 ga je naar het ziekenhuis, met immobilisatie. Zoek ook naar een medische oorzaak van de val.",
+      "nabespreking": "Ouderen met antistolling en hoofdletsel zijn een risicogroep: zelfs met 'maar' een GCS van 13 ga je naar het ziekenhuis, met immobilisatie. Zoek ook naar een medische oorzaak van de val. Check bij trauma in de C altijd de 4 B's (borst, buik, bekken, bovenbenen), ook als de circulatie nu stabiel lijkt. Leerboek H39: scalpwonden kunnen flink bloeden, dus stelp de hoofdwond.",
       "controleren": [
-        "Ziekenhuiskeuze (traumalevel) is bewust weggelaten: RTS 12 met antistolling en leeftijd vraagt om regionale afspraken."
+        "Ziekenhuiskeuze (traumalevel) is bewust weggelaten: RTS 12 met antistolling en leeftijd vraagt om regionale afspraken.",
+        "De 4 B's (borst, buik, bekken, benen) komen uit het leerboek (H39). Het LPA noemt ze niet letterlijk; het LPA-protocol Verbloeding - hypovolemische shock is leidend voor de behandeling."
       ],
       "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Traumatisch letsel wervelkolom"
     },
@@ -269,9 +278,9 @@
       "terPlaatse": "In de schuur zit een bleke man op een kruk, zijn partner drukt een doordrenkte handdoek op zijn onderarm. Er ligt een plas bloed.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 22/min, SpO2 97%.",
+        "B": "AF 22/min, SpO2 97%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pulserende bloeding onderarm. Pols 124/min, RR 98/60. Bleek, klam, CRT 3 s.",
-        "D": "Alert, angstig, EMV 15.",
+        "D": "Alert, angstig, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Diepe snijwond volaire zijde linkeronderarm. Geschat bloedverlies 1 liter."
       },
       "afwijkend": [
@@ -289,6 +298,10 @@
         },
         "pijn": {
           "uitkomst": "NRS 8.",
+          "belang": "nuttig"
+        },
+        "vierb": {
+          "uitkomst": "Borst, buik, bekken en bovenbenen zonder afwijkingen. Het bloedverlies is uitwendig.",
           "belang": "nuttig"
         }
       },
@@ -485,9 +498,9 @@
       "terPlaatse": "Een man van rond de 40 ligt op zijn rug in de berm, helm nog op. Hij kreunt en zegt dat hij zijn benen voelt maar dat zijn heup 'kapot' is.",
       "abcde": {
         "A": "Vrij, praat (helm afgenomen met twee hulpverleners, CWK manueel gefixeerd).",
-        "B": "AF 24/min, SpO2 96%, symmetrische thoraxexcursies.",
+        "B": "AF 24/min, SpO2 96%, symmetrische thoraxexcursies. Auscultatie: Beiderzijds gelijk ademgeruis.",
         "C": "Pols 128/min, RR 88/55. Bleek, klam, CRT 3 s. Geen uitwendige bloeding.",
-        "D": "Alert, EMV 15.",
+        "D": "Alert, EMV 15. Pupillen: Isocoor, reageren.",
         "E": "Pijn in het bekken bij aanraken, rechterbeen geëxoroteerd. Schaafwonden."
       },
       "afwijkend": [
@@ -497,7 +510,7 @@
       "onderzoek": {
         "secundair": {
           "uitkomst": "Thorax stabiel, buik soepel, pijn over het bekken bij lichte palpatie (niet veren). Rechterbeen geëxoroteerd. Geen andere letsels.",
-          "belang": "kern"
+          "belang": "nuttig"
         },
         "wervel": {
           "uitkomst": "Geen drukpijn wervelkolom, maar het mechanisme is relevant en er is afleidend letsel.",
@@ -505,10 +518,6 @@
         },
         "extremiteit": {
           "uitkomst": "Beide benen: PMS intact. Geen open fracturen.",
-          "belang": "nuttig"
-        },
-        "ausc": {
-          "uitkomst": "Beiderzijds gelijk ademgeruis.",
           "belang": "nuttig"
         },
         "sample": {
@@ -519,8 +528,12 @@
           "uitkomst": "NRS 9.",
           "belang": "nuttig"
         },
-        "pupil": {
-          "uitkomst": "Isocoor, reageren.",
+        "vierb": {
+          "uitkomst": "Borst: stabiel, symmetrisch, schaafwonden. Buik: soepel, wat pijnlijk in de onderbuik. Bekken: pijn bij lichte palpatie (niet veren). Bovenbenen: rechterbeen geëxoroteerd, geen zwelling van het bovenbeen. Meest waarschijnlijke bloedingsbron: het bekken.",
+          "belang": "kern"
+        },
+        "buik": {
+          "uitkomst": "Soepel, wat pijnlijk in de onderbuik.",
           "belang": "nuttig"
         }
       },
@@ -549,6 +562,32 @@
           ],
           "uitleg": "(Verdenking) bekkenletsel: endoroteer en bodysplint de onderste extremiteiten, stabiliseer met de bekkenstabilisator.",
           "pagina": "protocollen/012-bekkenletsel"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Hij is in shock zonder uitwendige bloeding. Waar zoek je de bloedingsbron?",
+          "opties": [
+            {
+              "tekst": "Borst, buik, bekken en bovenbenen (de 4 B's)",
+              "juist": true
+            },
+            {
+              "tekst": "Hoofd, borst, buik en bekken",
+              "juist": false,
+              "feedback": "Een schedel heeft geen ruimte voor zo veel bloed dat je in shock raakt (bij volwassenen). De bovenbenen wel: een femurfractuur kan 1 - 1,5 liter kosten."
+            },
+            {
+              "tekst": "Alleen buik en bekken",
+              "juist": false,
+              "feedback": "Te smal: ook de borstholte en de bovenbenen kunnen liters bloed bevatten."
+            },
+            {
+              "tekst": "Nek, rug, bekken en onderbenen",
+              "juist": false
+            }
+          ],
+          "uitleg": "Inwendig bloedverlies bij trauma zit in de borst, de buik (en retroperitoneum), het bekken of de grote pijpbeenderen (bovenbenen): de 4 B's (leerboek H39). Bij hem wijst alles naar het bekken: stabiliseer met de bekkenband en endoroteer de benen.",
+          "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
         },
         {
           "soort": "behandeling",
@@ -601,8 +640,11 @@
           "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
         }
       ],
-      "nabespreking": "Bij een hoogenergetisch trauma denk je in de PAT/PAP al aan bekken, wervelkolom en het MMT. Het bekken veer je niet: verdenking is genoeg om te stabiliseren. Beperk de tijd ter plaatse.",
-      "bron": "LPA 11: Bekkenletsel, Verbloeding, Keuze ziekenhuis trauma, Inzet MMT"
+      "nabespreking": "Bij een hoogenergetisch trauma denk je in de PAT/PAP al aan bekken, wervelkolom en het MMT. Het bekken veer je niet: verdenking is genoeg om te stabiliseren. Beperk de tijd ter plaatse. Shock zonder uitwendige bloeding bij trauma: zoek de bron met de 4 B's (borst, buik, bekken, bovenbenen). Een femurfractuur kan bij een volwassene 1 - 1,5 liter bloedverlies geven (leerboek H39).",
+      "bron": "LPA 11: Bekkenletsel, Verbloeding, Keuze ziekenhuis trauma, Inzet MMT",
+      "controleren": [
+        "De 4 B's komen uit het leerboek (H39), niet letterlijk uit het LPA."
+      ]
     },
     {
       "id": "steekwond-thorax",
@@ -686,9 +728,9 @@
       "terPlaatse": "De politie heeft de omgeving veiliggesteld. Een man zit tegen een gevel, grijpt naar zijn borst en is erg benauwd.",
       "abcde": {
         "A": "Vrij, praat in woorden.",
-        "B": "AF 36/min, SpO2 85%. Links nauwelijks thoraxexcursie. Steekwond links op de borst.",
+        "B": "AF 36/min, SpO2 85%. Links nauwelijks thoraxexcursie. Steekwond links op de borst. Auscultatie: Links geen ademgeruis, rechts normaal vesiculair.",
         "C": "Pols 136/min, RR 80/50. Gestuwde halsvenen. Bleek, klam.",
-        "D": "Alert maar onrustig, EMV 15.",
+        "D": "Alert maar onrustig, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Steekwond 2 cm, 4e intercostaalruimte links midclaviculair. Geen mes in situ."
       },
       "afwijkend": [
@@ -697,10 +739,6 @@
         "E"
       ],
       "onderzoek": {
-        "ausc": {
-          "uitkomst": "Links geen ademgeruis, rechts normaal vesiculair.",
-          "belang": "kern"
-        },
         "secundair": {
           "uitkomst": "Eén steekwond links op de borst. Rug, buik en flanken gecontroleerd: geen andere wonden.",
           "belang": "kern"
@@ -711,6 +749,10 @@
         },
         "sample": {
           "uitkomst": "Paar biertjes gedronken. Geen medicatie.",
+          "belang": "nuttig"
+        },
+        "vierb": {
+          "uitkomst": "Borst: steekwond links, links nauwelijks thoraxexcursie. Buik: soepel. Bekken: stabiel. Bovenbenen: intact. De bron zit in de borst.",
           "belang": "nuttig"
         }
       },
@@ -921,9 +963,9 @@
       "terPlaatse": "Een magere man ligt op zijn rug, grauw, met blauwe lippen. Hij snurkt zacht.",
       "abcde": {
         "A": "Snurkende ademhaling, tong zakt naar achteren.",
-        "B": "AF 5/min, oppervlakkig. SpO2 82%, cyanotisch.",
+        "B": "AF 5/min, oppervlakkig. SpO2 82%, cyanotisch. Auscultatie: Zacht ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 58/min, RR 105/65.",
-        "D": "Reageert alleen op pijn (P), EMV 7 (E2M4V1).",
+        "D": "Reageert alleen op pijn (P), EMV 7 (E2M4V1). Pupillen: Speldenknoppupillen beiderzijds.",
         "E": "Injectieplaatsen in beide elleboogplooien. Temperatuur voelt koud."
       },
       "afwijkend": [
@@ -932,10 +974,6 @@
         "D"
       ],
       "onderzoek": {
-        "pupil": {
-          "uitkomst": "Speldenknoppupillen beiderzijds.",
-          "belang": "kern"
-        },
         "glucose": {
           "uitkomst": "5,4 mmol/l.",
           "belang": "kern"
@@ -1135,9 +1173,9 @@
       "terPlaatse": "Een kleine vrouw ligt op het gras naast het terras, nachtjapon nat van de dauw. Ze mompelt.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 12/min, SpO2 niet goed meetbaar (koude vingers), op het oor 94%.",
+        "B": "AF 12/min, SpO2 niet goed meetbaar (koude vingers), op het oor 94%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 48/min, regulair. RR 100/60. Bleek, koud.",
-        "D": "Reageert op aanspreken (V), suf, EMV 12 (E3M6V3).",
+        "D": "Reageert op aanspreken (V), suf, EMV 12 (E3M6V3). Pupillen: Isocoor, traag reagerend op licht.",
         "E": "Natte kleding, ijskoude huid. Rechterbeen verkort en naar buiten gedraaid."
       },
       "afwijkend": [
@@ -1168,6 +1206,10 @@
         },
         "sample": {
           "uitkomst": "Dementie, hypertensie. Gebruikt donepezil en metoprolol.",
+          "belang": "nuttig"
+        },
+        "vierb": {
+          "uitkomst": "Borst en buik zonder afwijkingen. Bekken: stabiel, pijn in de rechterlies. Rechterbovenbeen: verkort en naar buiten gedraaid, geen grote zwelling. Past bij een heupfractuur.",
           "belang": "nuttig"
         }
       },

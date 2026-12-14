@@ -72,9 +72,9 @@
       "terPlaatse": "Het meisje ligt slap in de armen van haar moeder, ogen dicht. Ze schokt niet meer.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 32/min, SpO2 96%.",
+        "B": "AF 32/min, SpO2 96%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 150/min, CRT 2 s, warme huid.",
-        "D": "Reageert op pijn (P), postictaal. Wordt na 10 minuten geleidelijk wakkerder.",
+        "D": "Reageert op pijn (P), postictaal. Wordt na 10 minuten geleidelijk wakkerder. Pupillen: Isocoor, reageren.",
         "E": "Voelt heet. Geen huidafwijkingen gezien."
       },
       "afwijkend": [
@@ -96,10 +96,6 @@
         },
         "glucose": {
           "uitkomst": "5,6 mmol/l.",
-          "belang": "nuttig"
-        },
-        "pupil": {
-          "uitkomst": "Isocoor, reageren.",
           "belang": "nuttig"
         }
       },
@@ -283,9 +279,9 @@
       "terPlaatse": "Een jongetje zit rechtop op schoot bij zijn vader. Je hoort bij elke inademing een hoog, gierend geluid. Hij hoest blaffend.",
       "abcde": {
         "A": "Inspiratoire stridor in rust.",
-        "B": "AF 40/min, intrekkingen jugulair en intercostaal, SpO2 94%.",
+        "B": "AF 40/min, intrekkingen jugulair en intercostaal, SpO2 94%. Auscultatie: Voortgeleide stridor, ademgeruis beiderzijds gelijk.",
         "C": "Pols 140/min, CRT 2 s, goede kleur.",
-        "D": "Alert, angstig, huilt hees.",
+        "D": "Alert, angstig, huilt hees. Pupillen: Isocoor, reageren op licht.",
         "E": "Geen huidafwijkingen."
       },
       "afwijkend": [
@@ -299,10 +295,6 @@
         },
         "temp": {
           "uitkomst": "38,1 °C.",
-          "belang": "nuttig"
-        },
-        "ausc": {
-          "uitkomst": "Voortgeleide stridor, ademgeruis beiderzijds gelijk.",
           "belang": "nuttig"
         }
       },
@@ -467,9 +459,9 @@
       "terPlaatse": "De vrouw ligt bleek in bed, de verloskundige masseert de baarmoeder. Op de vloer liggen doorweekte matjes. De baby ligt bij de partner.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 24/min, SpO2 96%.",
+        "B": "AF 24/min, SpO2 96%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 128/min, RR 85/50. Bleek, klam, CRT 4 s. Aanhoudend vaginaal bloedverlies.",
-        "D": "Alert, maar suf en duizelig. EMV 15.",
+        "D": "Alert, maar suf en duizelig. EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Geschat bloedverlies 1500 ml (gewogen door de verloskundige)."
       },
       "afwijkend": [

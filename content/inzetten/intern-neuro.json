@@ -73,9 +73,9 @@
       "terPlaatse": "Een jonge vrouw zit rechtop op een stoel, rode vlekken in haar hals, opgezette lippen. Ze klinkt hees.",
       "abcde": {
         "A": "Hese stem, zwelling van lippen en tong. Nog geen stridor.",
-        "B": "AF 28/min, SpO2 92%, hoorbaar piepen.",
+        "B": "AF 28/min, SpO2 92%, hoorbaar piepen. Auscultatie: Expiratoir piepen beiderzijds.",
         "C": "Pols 128/min, RR 85/50. Rood en warm, CRT 2 s.",
-        "D": "Alert, angstig, EMV 15.",
+        "D": "Alert, angstig, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Urticaria op romp en armen, jeuk."
       },
       "afwijkend": [
@@ -87,10 +87,6 @@
       "onderzoek": {
         "sample": {
           "uitkomst": "Pinda-allergie bekend. Epipen thuis vergeten. Geen medicatie, niet zwanger.",
-          "belang": "kern"
-        },
-        "ausc": {
-          "uitkomst": "Expiratoir piepen beiderzijds.",
           "belang": "kern"
         },
         "secundair": {
@@ -277,9 +273,9 @@
       "terPlaatse": "Een tengere vrouw ligt op bed, plukt aan de deken en weet niet waar ze is.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 26/min, SpO2 93% zonder zuurstof.",
+        "B": "AF 26/min, SpO2 93% zonder zuurstof. Auscultatie: Vesiculair ademgeruis beiderzijds.",
         "C": "Pols 118/min regulair, RR 82/45 (normaal rond 140 systolisch volgens thuiszorgmap). Gemarmerde knieën, CRT 4 s.",
-        "D": "Reageert op aanspreken (V), gedesoriënteerd, EMV 13 (E3M6V4).",
+        "D": "Reageert op aanspreken (V), gedesoriënteerd, EMV 13 (E3M6V4). Pupillen: Isocoor, reageren op licht.",
         "E": "Huid voelt heet. Geen wonden of decubitus."
       },
       "afwijkend": [
@@ -307,10 +303,6 @@
         },
         "fast": {
           "uitkomst": "Geen asymmetrie, geen krachtsverlies.",
-          "belang": "nuttig"
-        },
-        "ausc": {
-          "uitkomst": "Vesiculair ademgeruis beiderzijds.",
           "belang": "nuttig"
         }
       },
@@ -467,9 +459,9 @@
       "terPlaatse": "Een man ligt op de bank, maait met zijn armen en is nat van het zweet.",
       "abcde": {
         "A": "Vrij, geen snurken.",
-        "B": "AF 18/min, SpO2 97%.",
+        "B": "AF 18/min, SpO2 97%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 108/min regulair, RR 140/85. Klam en zweterig.",
-        "D": "Reageert op aanspreken (V), onrustig, EMV 10 (E3M5V2).",
+        "D": "Reageert op aanspreken (V), onrustig, EMV 10 (E3M5V2). Pupillen: Isocoor, reageren normaal op licht.",
         "E": "Geen letsel, geen injectieplaatsen anders dan insuline in de buik."
       },
       "afwijkend": [
@@ -484,10 +476,6 @@
         "sample": {
           "uitkomst": "Diabetes type 1. Insuline: Tresiba (langwerkend) en NovoRapid. Vanavond gesport en weinig gegeten.",
           "belang": "kern"
-        },
-        "pupil": {
-          "uitkomst": "Isocoor, reageren normaal op licht.",
-          "belang": "nuttig"
         },
         "fast": {
           "uitkomst": "Niet goed te beoordelen door onrust, geen duidelijke asymmetrie.",
@@ -655,9 +643,9 @@
       "terPlaatse": "Een jonge vrouw ligt in bed naast een emmer. Ze ademt diep en snel. Er hangt een zoete, fruitige geur in de kamer.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 30/min, diep (Kussmaul), SpO2 99%.",
+        "B": "AF 30/min, diep (Kussmaul), SpO2 99%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 124/min, RR 98/60. Droge slijmvliezen, CRT 3 s.",
-        "D": "Alert maar suf (A), EMV 14 (E3M6V5).",
+        "D": "Alert maar suf (A), EMV 14 (E3M6V5). Pupillen: Isocoor, reageren op licht.",
         "E": "Acetongeur. Geen huidafwijkingen."
       },
       "afwijkend": [
@@ -870,9 +858,9 @@
       "terPlaatse": "Een man zit aan de keukentafel. De rechtermondhoek hangt. Hij wil iets zeggen, maar het klinkt onduidelijk.",
       "abcde": {
         "A": "Vrij, kan slikken.",
-        "B": "AF 16/min, SpO2 96%.",
+        "B": "AF 16/min, SpO2 96%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 88/min irregulair, RR 178/96.",
-        "D": "Alert, EMV 15, maar spreekt onduidelijk en zoekt naar woorden.",
+        "D": "Alert, EMV 15, maar spreekt onduidelijk en zoekt naar woorden. Pupillen: Isocoor, reageren op licht.",
         "E": "Geen letsel."
       },
       "afwijkend": [
@@ -894,10 +882,6 @@
         },
         "ecg12": {
           "uitkomst": "Atriumfibrilleren 88/min, geen ischemie.",
-          "belang": "nuttig"
-        },
-        "pupil": {
-          "uitkomst": "Isocoor, reageren op licht.",
           "belang": "nuttig"
         }
       },
@@ -1087,9 +1071,9 @@
       "terPlaatse": "Een man ligt op zijn zij op de stoep, gegeneraliseerd schokkend, speeksel en wat bloed rond de mond.",
       "abcde": {
         "A": "Snurkende ademhaling, schuim en speeksel in de mond.",
-        "B": "AF onregelmatig, SpO2 89%.",
+        "B": "AF onregelmatig, SpO2 89%. Auscultatie: Reutelend door speeksel, verder beiderzijds ademgeruis.",
         "C": "Pols 130/min, RR 160/95.",
-        "D": "Niet aanspreekbaar (U), gegeneraliseerd tonisch-klonisch insult.",
+        "D": "Niet aanspreekbaar (U), gegeneraliseerd tonisch-klonisch insult. Pupillen: Isocoor, beiderzijds wijd, traag reagerend.",
         "E": "Kleine schaafwond op het voorhoofd, tongbeet."
       },
       "afwijkend": [
@@ -1107,10 +1091,6 @@
         "sample": {
           "uitkomst": "SOS-kaart in de portemonnee: epilepsie, gebruikt levetiracetam. Omstander: het schokken duurt al minstens 8 minuten.",
           "belang": "kern"
-        },
-        "pupil": {
-          "uitkomst": "Isocoor, beiderzijds wijd, traag reagerend.",
-          "belang": "nuttig"
         },
         "temp": {
           "uitkomst": "37,6 °C.",
