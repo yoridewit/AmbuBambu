@@ -845,7 +845,11 @@
             "d_verward",
             "d_insult",
             "c_tachy",
-            "e_letsel"
+            "e_letsel",
+            "c_brady",
+            "c_hypo",
+            "b_brady",
+            "c_perifeer"
           ]
         },
         "materiaal": {
