@@ -236,7 +236,7 @@
             "past": true
           },
           {
-            "tekst": "Astma",
+            "tekst": "Astma-aanval",
             "past": false
           },
           {
@@ -403,7 +403,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Hemorraghia post partum door uterusatonie",
+            "tekst": "Haemorrhagia post partum (HPP) door uterusatonie",
             "past": true
           },
           {

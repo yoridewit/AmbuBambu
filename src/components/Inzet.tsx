@@ -15,7 +15,9 @@ import {
   MATERIAAL_LABEL,
   ONDERZOEK,
   ONDERZOEK_LABEL,
+  hypotheseSuggesties,
   inzetKey,
+  matchHypothese,
   scoreOnderzoek,
   scorePat,
   totaalScore,
@@ -160,6 +162,7 @@ const lopendKey = (id: string) => `ambu-inzet-lopend:${id}`;
 type Lopend = {
   fase: Fase;
   hyp: number[];
+  vrij?: string[];
   verwacht: string[];
   mat: string[];
   extra: string[];
@@ -182,6 +185,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   const { recordCasus, recordQuiz } = useProgress();
   const [fase, setFase] = useState<Fase>("melding");
   const [hyp, setHyp] = useState<number[]>([]);
+  const [vrij, setVrij] = useState<string[]>([]);
   const [verwacht, setVerwacht] = useState<string[]>([]);
   const [mat, setMat] = useState<string[]>(MATERIAAL.filter((m) => m.standaard).map((m) => m.id));
   const [extra, setExtra] = useState<string[]>([]);
@@ -199,6 +203,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     if (l) {
       setFase(l.fase);
       setHyp(l.hyp);
+      setVrij(l.vrij ?? []);
       setVerwacht(l.verwacht);
       setMat(l.mat);
       setExtra(l.extra);
@@ -217,15 +222,15 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     try {
       if (fase === "melding" || fase === "klaar") localStorage.removeItem(lopendKey(inzet.id));
       else {
-        const l: Lopend = { fase, hyp, verwacht, mat, extra, onderzoek, onderzocht, vraag, gekozen, antwoorden };
+        const l: Lopend = { fase, hyp, vrij, verwacht, mat, extra, onderzoek, onderzocht, vraag, gekozen, antwoorden };
         localStorage.setItem(lopendKey(inzet.id), JSON.stringify(l));
       }
     } catch {
       /* opslag vol of geblokkeerd: dan maar niet bewaren */
     }
-  }, [geladen, inzet.id, fase, hyp, verwacht, mat, extra, onderzoek, onderzocht, vraag, gekozen, antwoorden]);
+  }, [geladen, inzet.id, fase, hyp, vrij, verwacht, mat, extra, onderzoek, onderzocht, vraag, gekozen, antwoorden]);
 
-  const pat = useMemo(() => scorePat(inzet, { hypothesen: hyp, bevindingen: verwacht, materiaal: mat, extra }), [inzet, hyp, verwacht, mat, extra]);
+  const pat = useMemo(() => scorePat(inzet, { hypothesen: hyp, vrij: vrij.length, bevindingen: verwacht, materiaal: mat, extra }), [inzet, hyp, vrij, verwacht, mat, extra]);
   const ond = useMemo(() => scoreOnderzoek(inzet, onderzoek), [inzet, onderzoek]);
   const th = THEMA[inzet.thema];
   // hypothesen in vaste, gehusselde volgorde: de passende staan niet meer bovenaan
@@ -235,6 +240,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   function opnieuw() {
     setFase("melding");
     setHyp([]);
+    setVrij([]);
     setVerwacht([]);
     setMat(MATERIAAL.filter((m) => m.standaard).map((m) => m.id));
     setExtra([]);
@@ -300,14 +306,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
 
       {fase === "pat" && (
         <div className="pop space-y-3">
-          <Blok titel="1. Wat verwacht je?" sub="Kies je werkhypothesen (meerdere mogelijk).">
-            <div className="flex flex-wrap gap-2">
-              {hypVolgorde.map((i) => (
-                <Chip key={i} aan={hyp.includes(i)} onClick={() => setHyp(toggle(hyp, i))}>
-                  {inzet.pat.hypothesen[i].tekst}
-                </Chip>
-              ))}
-            </div>
+          <Blok titel="1. Wat verwacht je?" sub="Typ je werkhypothesen. Enter kiest de bovenste suggestie.">
+            <HypotheseInvoer inzet={inzet} volgorde={hypVolgorde} hyp={hyp} setHyp={setHyp} vrij={vrij} setVrij={setVrij} />
           </Blok>
           <Blok titel="2. Welke afwijkingen verwacht je?" sub="Tik per letter aan wat je denkt aan te treffen. Laat een letter leeg als je daar niets afwijkends verwacht.">
             <div className="space-y-2">
@@ -472,7 +472,110 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
 
       {fase === "vragen" && <VraagKaart inzet={inzet} idx={vraag} gekozen={gekozen} kies={kies} verder={volgendeVraag} />}
 
-      {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} ond={ond} antwoorden={antwoorden} hyp={hyp} verwacht={verwacht} opnieuw={opnieuw} />}
+      {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} ond={ond} antwoorden={antwoorden} hyp={hyp} vrij={vrij} verwacht={verwacht} opnieuw={opnieuw} />}
+    </div>
+  );
+}
+
+function HypotheseInvoer({
+  inzet,
+  volgorde,
+  hyp,
+  setHyp,
+  vrij,
+  setVrij,
+}: {
+  inzet: Inzet;
+  volgorde: number[];
+  hyp: number[];
+  setHyp: (h: number[]) => void;
+  vrij: string[];
+  setVrij: (v: string[]) => void;
+}) {
+  const [tekst, setTekst] = useState("");
+  const [actief, setActief] = useState(0);
+  const [hints, setHints] = useState(false);
+  const sugg = useMemo(() => hypotheseSuggesties(tekst), [tekst]);
+
+  function voegToe(t: string) {
+    const schoon = t.trim();
+    if (!schoon) return;
+    const i = matchHypothese(inzet, schoon);
+    if (i >= 0) {
+      if (!hyp.includes(i)) setHyp([...hyp, i]);
+    } else if (!vrij.some((v) => v.toLowerCase() === schoon.toLowerCase())) setVrij([...vrij, schoon]);
+    setTekst("");
+    setActief(0);
+  }
+
+  return (
+    <div className="space-y-2">
+      {(hyp.length > 0 || vrij.length > 0) && (
+        <div className="flex flex-wrap gap-1.5">
+          {hyp.map((i) => (
+            <button key={i} onClick={() => setHyp(hyp.filter((x) => x !== i))} className="rounded-full bg-ambu-groen px-3 py-1 text-sm font-semibold text-white">
+              {inzet.pat.hypothesen[i].tekst} ✕
+            </button>
+          ))}
+          {vrij.map((v) => (
+            <button key={v} onClick={() => setVrij(vrij.filter((x) => x !== v))} className="rounded-full bg-ambu-groen px-3 py-1 text-sm font-semibold text-white">
+              {v} ✕
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="relative">
+        <input
+          value={tekst}
+          onChange={(e) => {
+            setTekst(e.target.value);
+            setActief(0);
+          }}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              voegToe(sugg[actief] ?? tekst);
+            } else if (e.key === "ArrowDown") {
+              e.preventDefault();
+              setActief(Math.min(actief + 1, sugg.length - 1));
+            } else if (e.key === "ArrowUp") {
+              e.preventDefault();
+              setActief(Math.max(actief - 1, 0));
+            } else if (e.key === "Escape") setTekst("");
+          }}
+          placeholder="Bijv. acuut coronair syndroom"
+          autoComplete="off"
+          enterKeyHint="done"
+          className="w-full rounded-xl border-2 border-slate-200 px-3 py-2 outline-none focus:border-ambu-groen"
+        />
+        {sugg.length > 0 && (
+          <ul className="absolute z-10 mt-1 w-full overflow-hidden rounded-xl border border-slate-200 bg-white shadow-lg">
+            {sugg.map((t, i) => (
+              <li key={t}>
+                <button
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => voegToe(t)}
+                  className={`block w-full px-3 py-2 text-left text-sm ${i === actief ? "bg-ambu-geel/40" : "hover:bg-slate-50"}`}
+                >
+                  {t}
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <button onClick={() => setHints(!hints)} className="text-sm font-semibold text-ambu-blauw underline">
+        💡 {hints ? "Hints verbergen" : "Hints"}
+      </button>
+      {hints && (
+        <div className="flex flex-wrap gap-2">
+          {volgorde.map((i) => (
+            <Chip key={i} aan={hyp.includes(i)} onClick={() => setHyp(toggle(hyp, i))}>
+              {inzet.pat.hypothesen[i].tekst}
+            </Chip>
+          ))}
+        </div>
+      )}
     </div>
   );
 }
@@ -554,6 +657,7 @@ function Nabespreking({
   ond,
   antwoorden,
   hyp,
+  vrij = [],
   verwacht,
   opnieuw,
 }: {
@@ -562,12 +666,14 @@ function Nabespreking({
   ond: ReturnType<typeof scoreOnderzoek>;
   antwoorden: boolean[];
   hyp: number[];
+  vrij?: string[];
   verwacht: string[];
   opnieuw: () => void;
 }) {
   const goed = antwoorden.filter(Boolean).length;
   const score = totaalScore(pat.totaal, ond.score, goed / inzet.vragen.length);
   const gemisteHyp = inzet.pat.hypothesen.filter((h, i) => h.past && !hyp.includes(i)).map((h) => h.tekst);
+  const fouteHyp = inzet.pat.hypothesen.filter((h, i) => !h.past && hyp.includes(i)).map((h) => h.tekst);
   const nietVerwacht = pat.bevGemist;
   const teVeelVerwacht = pat.bevOnterecht.filter((x) => verwacht.includes(x));
   const fouteVragen = inzet.vragen.filter((_, i) => antwoorden[i] === false);
@@ -597,6 +703,8 @@ function Nabespreking({
       <Blok titel="🔁 Wat je verwachtte en wat er was">
         <ul className="space-y-1.5 text-sm">
           {gemisteHyp.length > 0 && <li>🧠 Niet overwogen: {gemisteHyp.join(", ")}.</li>}
+          {fouteHyp.length > 0 && <li>🧠 Minder passend: {fouteHyp.join(", ")}.</li>}
+          {vrij.length > 0 && <li>💭 Ook overwogen (past hier niet direct): {vrij.join(", ")}.</li>}
           {nietVerwacht.length > 0 && <li>⚠️ Aanwezig maar niet verwacht: {nietVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
           {teVeelVerwacht.length > 0 && <li>Verwacht, maar niet aanwezig: {teVeelVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
           {pat.vergeten.length > 0 && <li>🧳 Vergeten mee te nemen: {pat.vergeten.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}

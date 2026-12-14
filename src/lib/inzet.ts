@@ -153,13 +153,13 @@ export const inzetKey = (id: string) => `inzet:${id}`;
 /** 0..1, met een minimum van 0 */
 const clamp = (x: number) => Math.max(0, Math.min(1, x));
 
-export type PatKeuze = { hypothesen: number[]; bevindingen: string[]; materiaal: string[]; extra: string[] };
+export type PatKeuze = { hypothesen: number[]; /** overwogen, maar staat niet in deze inzet */ vrij?: number; bevindingen: string[]; materiaal: string[]; extra: string[] };
 
 export function scorePat(inzet: Inzet, k: PatKeuze) {
   const pastIdx = inzet.pat.hypothesen.map((h, i) => (h.past ? i : -1)).filter((i) => i >= 0);
   const hypGoed = k.hypothesen.filter((i) => inzet.pat.hypothesen[i]?.past).length;
   const hypFout = k.hypothesen.length - hypGoed;
-  const hyp = clamp(hypGoed / Math.max(1, pastIdx.length) - 0.15 * hypFout);
+  const hyp = clamp(hypGoed / Math.max(1, pastIdx.length) - 0.15 * hypFout - 0.05 * (k.vrij ?? 0));
 
   const bv = inzet.pat.bevindingen;
   const bevGoed = k.bevindingen.filter((x) => bv.kern.includes(x));
@@ -222,4 +222,101 @@ function prioriteit(i: Inzet, p: Progress) {
 export function volgendeInzet(p: Progress, pagina?: string): Inzet | null {
   const kandidaten = pagina ? INZETTEN.filter((i) => i.protocollen.includes(pagina) || i.vragen.some((v) => v.pagina === pagina)) : INZETTEN;
   return [...kandidaten].sort((a, b) => prioriteit(a, p) - prioriteit(b, p))[0] ?? null;
+}
+
+/* ---------- hypothesen: vrij typen met suggesties ---------- */
+
+const EXTRA_HYPOTHESEN = [
+  "Pneumothorax",
+  "Hyperventilatie",
+  "Vasovagale collaps / syncope",
+  "Hyperglykemie",
+  "Delier",
+  "Dehydratie",
+  "Urineweginfectie",
+  "Abdominaal aorta-aneurysma (AAA)",
+  "Ileus",
+  "Nierkoliek",
+  "Pericarditis",
+  "Bronchiolitis",
+  "Kinkhoest",
+  "CO-intoxicatie",
+  "Hyperthermie / hitteberoerte",
+  "Verdrinking",
+  "Brandwonden",
+  "Schedelbasisfractuur",
+  "Ectopische zwangerschap (EUG)",
+  "Abruptio placentae",
+  "Psychose",
+  "Suïcidepoging",
+  "Alcoholintoxicatie",
+  "Myocarditis",
+  "Hypovolemische shock",
+];
+
+/** alle hypothesen uit alle inzetten plus veelvoorkomende differentiaaldiagnosen: zo verraden de suggesties niets */
+export const ALLE_HYPOTHESEN: string[] = [...new Set([...INZETTEN.flatMap((i) => i.pat.hypothesen.map((h) => h.tekst)), ...EXTRA_HYPOTHESEN])].sort((a, b) =>
+  a.localeCompare(b, "nl"),
+);
+
+const ALIAS: Record<string, string[]> = {
+  acs: ["coronair"],
+  stemi: ["coronair"],
+  nstemi: ["coronair"],
+  hartinfarct: ["coronair"],
+  infarct: ["coronair", "beroerte"],
+  cva: ["beroerte"],
+  tia: ["beroerte"],
+  le: ["longembolie"],
+  svt: ["ritmestoornis"],
+  hpp: ["post partum"],
+  dka: ["keto-acidose"],
+  hypo: ["hypoglykemie"],
+  pneu: ["pneumo"],
+  shock: ["shock", "verbloeding", "bloeding"],
+  epilepsie: ["insult"],
+  pseudokroep: ["laryngitis"],
+  allergie: ["anafylaxie"],
+};
+
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9 ]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+/** suggesties bij getypte tekst: eerst woorden die ermee beginnen, dan tekst die het bevat, dan afkortingen */
+export function hypotheseSuggesties(q: string, max = 6): string[] {
+  const n = norm(q);
+  if (!n) return [];
+  const score = (t: string) => {
+    const x = norm(t);
+    if (x.startsWith(n)) return 0;
+    if (x.split(" ").some((w) => w.startsWith(n))) return 1;
+    if (x.includes(n)) return 2;
+    if ((ALIAS[n] ?? []).some((a) => x.includes(a))) return 3;
+    return 9;
+  };
+  return ALLE_HYPOTHESEN.map((t) => ({ t, s: score(t) }))
+    .filter((x) => x.s < 9)
+    .sort((a, b) => a.s - b.s || a.t.length - b.t.length)
+    .slice(0, max)
+    .map((x) => x.t);
+}
+
+const STOP = new Set(["acuut", "toestand", "exacerbatie", "inwendige", "hypovolemische", "bijvoorbeeld"]);
+const woorden = (s: string) => norm(s).split(" ").filter((w) => w.length >= 8 && !STOP.has(w));
+
+/** welke hypothese van deze inzet bedoel je met deze tekst? (index, of -1) */
+export function matchHypothese(inzet: Inzet, tekst: string): number {
+  const n = norm(tekst);
+  if (!n) return -1;
+  const kandidaten = inzet.pat.hypothesen
+    .map((h, i) => ({ i, past: h.past, x: norm(h.tekst) }))
+    .filter(({ x }) => x === n || x.includes(n) || n.includes(x) || woorden(x).some((w) => woorden(n).includes(w)));
+  // bij twijfel kiezen we de passende
+  return (kandidaten.find((k) => k.past) ?? kandidaten[0])?.i ?? -1;
 }

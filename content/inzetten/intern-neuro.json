@@ -218,11 +218,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Sepsis (bijvoorbeeld urineweginfectie)",
+            "tekst": "Sepsis",
             "past": true
           },
           {
-            "tekst": "Beroerte",
+            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
             "past": true
           },
           {
@@ -417,7 +417,7 @@
             "past": true
           },
           {
-            "tekst": "Beroerte",
+            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
             "past": true
           },
           {
@@ -804,7 +804,7 @@
             "past": true
           },
           {
-            "tekst": "Postictale toestand",
+            "tekst": "Postictale toestand na een insult",
             "past": true
           },
           {
