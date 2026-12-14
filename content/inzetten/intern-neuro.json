@@ -71,6 +71,22 @@
         "uitleg": "Bekende allergie, contact met het allergeen en benauwdheid: anafylaxie tot het tegendeel bewezen is. Verwacht problemen in A (zwelling), B (bronchospasme), C (shock) en E (urticaria). Vernevelset mee voor bronchospasme."
       },
       "terPlaatse": "Een jonge vrouw zit rechtop op een stoel, rode vlekken in haar hals, opgezette lippen. Ze klinkt hees.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit rechtop, angstig, klinkt hees.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Versneld, hoorbaar piepen.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Rode vlekken, opgezette lippen.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Alle drie de zijden afwijkend bij bekende allergie: zeer zorgelijk, A-probleem dreigt."
+      },
       "abcde": {
         "A": "Hese stem, zwelling van lippen en tong. Nog geen stridor.",
         "B": "AF 28/min, SpO2 92%, hoorbaar piepen. Auscultatie: Expiratoir piepen beiderzijds.",
@@ -271,6 +287,22 @@
         "uitleg": "Acute verwardheid met koorts en weinig plassen bij een oudere: denk aan sepsis. Sluit een hypo en een beroerte uit. Verwacht tachypneu, circulatieproblemen en een veranderd bewustzijn."
       },
       "terPlaatse": "Een tengere vrouw ligt op bed, plukt aan de deken en weet niet waar ze is.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt op bed, plukt aan de deken, gedesoriënteerd.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Wat snel, geen duidelijke hulpademhalingsspieren.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Bleek, gemarmerde knieën.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Verward plukken en een gemarmerde huid bij een oudere met koorts: zorgelijk."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 26/min, SpO2 93% zonder zuurstof. Auscultatie: Vesiculair ademgeruis beiderzijds.",
@@ -457,6 +489,22 @@
         "uitleg": "Verminderd bewustzijn bij een diabeet: hypoglykemie tot het tegendeel bewezen is. Houd ook andere oorzaken van een verlaagd bewustzijn in je achterhoofd."
       },
       "terPlaatse": "Een man ligt op de bank, maait met zijn armen en is nat van het zweet.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt op de bank, maait met zijn armen, geen gericht contact.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustige ademhaling.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Nat van het zweet.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Afwijkend bewustzijn en zweten: zorgelijk."
+      },
       "abcde": {
         "A": "Vrij, geen snurken.",
         "B": "AF 18/min, SpO2 97%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
@@ -641,6 +689,22 @@
         "uitleg": "Een jonge diabeet die braakt en suf wordt: denk aan DKA, maar sluit een hypo uit. Glucose meten kan met de spoedkoffer. Zuurstof is hier niet direct nodig: haar saturatie zal goed zijn, de snelle ademhaling is compensatie."
       },
       "terPlaatse": "Een jonge vrouw ligt in bed naast een emmer. Ze ademt diep en snel. Er hangt een zoete, fruitige geur in de kamer.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt in bed, suf, reageert traag.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Diep en snel ademen (Kussmaul).",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Bleek, droge lippen.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Suf, diepe snelle ademhaling en tekenen van uitdroging: zorgelijk."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 30/min, diep (Kussmaul), SpO2 99%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
@@ -856,6 +920,22 @@
         "uitleg": "Plotselinge scheve mond en spraakproblemen: beroerte, en dat is tijdkritisch. Neem de brancard direct mee om ter plaatse tijd te besparen. Cave hypoglykemie."
       },
       "terPlaatse": "Een man zit aan de keukentafel. De rechtermondhoek hangt. Hij wil iets zeggen, maar het klinkt onduidelijk.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit aan tafel, hangende mondhoek, onduidelijke spraak.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustige ademhaling.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Normale kleur.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "Alleen de houding/indruk is afwijkend (spraak, mondhoek), maar dat is genoeg: een beroerte is tijdkritisch en dus zorgelijk."
+      },
       "abcde": {
         "A": "Vrij, kan slikken.",
         "B": "AF 16/min, SpO2 96%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
@@ -1069,6 +1149,22 @@
         "uitleg": "Een langdurig insult bedreigt de ademweg en de ademhaling. Neem de uitzuigunit los mee. Denk ook aan oorzaken: hypo, intox, hoofdletsel. Een MMT vroeg in je achterhoofd houden is verstandig als couperen niet lukt."
       },
       "terPlaatse": "Een man ligt op zijn zij op de stoep, gegeneraliseerd schokkend, speeksel en wat bloed rond de mond.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt op de stoep, gegeneraliseerd schokkend, niet aanspreekbaar.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Onregelmatig, snurkend, speeksel in de mond.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Grauw rond de lippen.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Alle drie de zijden afwijkend: zeer zorgelijk."
+      },
       "abcde": {
         "A": "Snurkende ademhaling, schuim en speeksel in de mond.",
         "B": "AF onregelmatig, SpO2 89%. Auscultatie: Reutelend door speeksel, verder beiderzijds ademgeruis.",

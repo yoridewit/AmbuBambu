@@ -75,6 +75,22 @@
         "uitleg": "Hoofdletsel bij een oudere zonder helm, verward: verwacht een afwijkende D en letsel in de E. De wervelkolom is mogelijk onbeoordeelbaar, dus neem immobilisatiemateriaal mee. Vraag je ook af waarom hij tegen die paal reed. Bij elk trauma hoort in de C ook de zoektocht naar inwendig bloedverlies: de 4 B's (borst, buik, bekken, bovenbenen)."
       },
       "terPlaatse": "Een man ligt op zijn rug op het fietspad, bloed in het haar. Hij vraagt steeds wat er gebeurd is.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt op zijn rug, verward, vraagt steeds wat er gebeurd is.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustige ademhaling.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Normale kleur, bloed in het haar.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "Verwardheid na een hoofdtrauma is zorgelijk, ook al zijn ademhaling en huid normaal."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 16/min, SpO2 96%. Auscultatie: Beiderzijds vesiculair ademgeruis.",
@@ -276,6 +292,22 @@
         "uitleg": "Spuitende bloeding: de C staat voorop en je wilt drukverband en tourniquet direct bij de hand. De verbandkoffer gaat dus mee, en zuurstof (FiO2 1,0 bij verbloeding)."
       },
       "terPlaatse": "In de schuur zit een bleke man op een kruk, zijn partner drukt een doordrenkte handdoek op zijn onderarm. Er ligt een plas bloed.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit op een kruk, angstig maar alert.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Iets versneld.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek, klam, grote plas bloed.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Catastrofaal bloedverlies gaat vóór alles: eerst de bloeding stoppen. Zorgelijk."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 22/min, SpO2 97%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
@@ -496,6 +528,22 @@
         "uitleg": "Hoge snelheid motor tegen vangrail: denk aan bekken, femur, wervelkolom, thorax en buik. Neem bekkenband, schepbrancard en vacuümmatras mee. Het event (ongeval met hoge snelheid) en het verwachte letsel (fracturen bekken/bovenbeen bij ernstig mechanisme) zijn inzetcriteria voor het MMT."
       },
       "terPlaatse": "Een man van rond de 40 ligt op zijn rug in de berm, helm nog op. Hij kreunt en zegt dat hij zijn benen voelt maar dat zijn heup 'kapot' is.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt in de berm, kreunt van de pijn, alert.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Iets versneld, geen hulpademhalingsspieren.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek en klam.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Bleek en klam na een hoogenergetisch trauma: zorgelijk, denk aan inwendig bloedverlies."
+      },
       "abcde": {
         "A": "Vrij, praat (helm afgenomen met twee hulpverleners, CWK manueel gefixeerd).",
         "B": "AF 24/min, SpO2 96%, symmetrische thoraxexcursies. Auscultatie: Beiderzijds gelijk ademgeruis.",
@@ -726,6 +774,22 @@
         "uitleg": "Eigen veiligheid eerst: de dader is mogelijk in de buurt, dus politie. Een steekwond in de borst is een inzetcriterium voor het MMT. Verwacht problemen in B (pneumothorax) en C (bloeding, tamponade)."
       },
       "terPlaatse": "De politie heeft de omgeving veiliggesteld. Een man zit tegen een gevel, grijpt naar zijn borst en is erg benauwd.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit tegen een gevel, onrustig, grijpt naar zijn borst.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Erg benauwd, snel.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Bleek, klam.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Alle drie de zijden afwijkend na een steekwond: zeer zorgelijk, scoop and run."
+      },
       "abcde": {
         "A": "Vrij, praat in woorden.",
         "B": "AF 36/min, SpO2 85%. Links nauwelijks thoraxexcursie. Steekwond links op de borst. Auscultatie: Links geen ademgeruis, rechts normaal vesiculair.",
@@ -961,6 +1025,22 @@
         "uitleg": "Bewusteloos met een spuit erbij: verwacht een opiaatintoxicatie met ademdepressie, dus A- en B-problemen. Neem afzuiging mee. Let op naaldaccidenten."
       },
       "terPlaatse": "Een magere man ligt op zijn rug, grauw, met blauwe lippen. Hij snurkt zacht.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt op zijn rug, reageert niet.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Zeer traag, snurkend.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Grauw, blauwe lippen.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Alle drie de zijden afwijkend: zeer zorgelijk, direct A en B."
+      },
       "abcde": {
         "A": "Snurkende ademhaling, tong zakt naar achteren.",
         "B": "AF 5/min, oppervlakkig. SpO2 82%, cyanotisch. Auscultatie: Zacht ademgeruis beiderzijds, geen bijgeluiden.",
@@ -1171,6 +1251,22 @@
         "uitleg": "Een nacht buiten bij vorst: hypothermie. Maar waarom lag ze daar? Denk aan een val met heupfractuur, een beroerte of een hypo. Neem isolatiemateriaal mee en een schepbrancard of vacuümmatras voor als ze niet kan staan."
       },
       "terPlaatse": "Een kleine vrouw ligt op het gras naast het terras, nachtjapon nat van de dauw. Ze mompelt.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt op het gras, mompelt, suf.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Traag en oppervlakkig.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek, ijskoud, natte kleding.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Suf en ijskoud: zorgelijk."
+      },
       "abcde": {
         "A": "Vrij.",
         "B": "AF 12/min, SpO2 niet goed meetbaar (koude vingers), op het oor 94%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",

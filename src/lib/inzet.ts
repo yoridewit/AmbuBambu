@@ -44,6 +44,14 @@ export type Inzet = {
     uitleg: string;
   };
   terPlaatse: string;
+  /** PAT: patiënt-assessment-driehoek op afstand */
+  driehoek: {
+    houding: { tekst: string; afwijkend: boolean };
+    ademarbeid: { tekst: string; afwijkend: boolean };
+    huid: { tekst: string; afwijkend: boolean };
+    zorgelijk: boolean;
+    uitleg: string;
+  };
   abcde: Record<Letter, string>;
   afwijkend: Letter[];
   onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig" }>;
@@ -322,3 +330,10 @@ export function matchHypothese(inzet: Inzet, tekst: string): number {
   // bij twijfel kiezen we de passende
   return (kandidaten.find((k) => k.past) ?? kandidaten[0])?.i ?? -1;
 }
+
+export type Zijde = "houding" | "ademarbeid" | "huid";
+export const ZIJDEN: { id: Zijde; label: string; sub: string; emoji: string }[] = [
+  { id: "houding", label: "Appearance", sub: "houding en indruk", emoji: "🧍" },
+  { id: "ademarbeid", label: "Work of breathing", sub: "ademarbeid", emoji: "🫁" },
+  { id: "huid", label: "Circulation to skin", sub: "huidskleur", emoji: "🖐️" },
+];
