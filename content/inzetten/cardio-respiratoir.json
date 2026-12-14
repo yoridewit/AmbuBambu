@@ -78,9 +78,9 @@
       "terPlaatse": "Een bleke man zit op de bank, hand op de borst. Hij praat in hele zinnen.",
       "abcde": {
         "A": "Vrij, praat in hele zinnen.",
-        "B": "AF 18/min, SpO2 97% zonder zuurstof, geen hulpademhalingsspieren.",
+        "B": "AF 18/min, SpO2 97% zonder zuurstof, geen hulpademhalingsspieren. Auscultatie: Vesiculair ademgeruis beiderzijds, geen crepitaties.",
         "C": "Pols 88/min regulair, RR 135/85 (links en rechts gelijk). Bleek en klam, CRT 2 s. Pijn op de borst: verdenking myocardischemie.",
-        "D": "Alert (A), EMV 15, georiënteerd.",
+        "D": "Alert (A), EMV 15, georiënteerd. Pupillen: Isocoor, reageren op licht.",
         "E": "Retrosternale drukkende pijn NRS 7, uitstralend naar de linkerarm. Verder geen bijzonderheden."
       },
       "afwijkend": [
@@ -95,10 +95,6 @@
         "sample": {
           "uitkomst": "Hypertensie, rookt 20 per dag. Geen antistolling, geen allergieën. Pijn begon in rust, 30 minuten geleden.",
           "belang": "kern"
-        },
-        "ausc": {
-          "uitkomst": "Vesiculair ademgeruis beiderzijds, geen crepitaties.",
-          "belang": "nuttig"
         },
         "pijn": {
           "uitkomst": "NRS 7, drukkend, in rust ontstaan, uitstraling linkerarm, niet afhankelijk van houding of ademhaling.",
@@ -322,9 +318,9 @@
       "terPlaatse": "Een angstige vrouw zit rechtop op de rand van het bed, handen op de knieën. Je hoort haar reutelen vanaf de deur.",
       "abcde": {
         "A": "Vrij, praat in korte zinnen.",
-        "B": "AF 32/min, SpO2 84% zonder zuurstof. Gebruik van hulpademhalingsspieren, hoorbaar reutelende ademhaling.",
+        "B": "AF 32/min, SpO2 84% zonder zuurstof. Gebruik van hulpademhalingsspieren, hoorbaar reutelende ademhaling. Auscultatie: Fijne crepitaties beiderzijds tot halverwege de longvelden. Geen piepen.",
         "C": "Pols 112/min regulair, RR 185/105. Klam, koude extremiteiten, CRT 3 s. Gestuwde halsvenen.",
-        "D": "Alert (A), angstig, EMV 15.",
+        "D": "Alert (A), angstig, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Pitting oedeem aan beide enkels. Verder geen bijzonderheden."
       },
       "afwijkend": [
@@ -333,10 +329,6 @@
         "E"
       ],
       "onderzoek": {
-        "ausc": {
-          "uitkomst": "Fijne crepitaties beiderzijds tot halverwege de longvelden. Geen piepen.",
-          "belang": "kern"
-        },
         "ecg12": {
           "uitkomst": "Sinustachycardie 112/min, linkerventrikelhypertrofie, geen ST-elevatie.",
           "belang": "kern"
@@ -535,9 +527,9 @@
       "terPlaatse": "Een grauwe man zit op de badkamervloer tegen de muur. Hij reageert, maar wat traag.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 18/min, SpO2 95% zonder zuurstof.",
+        "B": "AF 18/min, SpO2 95% zonder zuurstof. Auscultatie: Vesiculair ademgeruis, geen crepitaties.",
         "C": "Pols 34/min, regulair, zwak. RR 80/45. Bleek, klam, koude handen, CRT 4 s.",
-        "D": "Alert, iets traag maar georiënteerd, EMV 15.",
+        "D": "Alert, iets traag maar georiënteerd, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Geen letsel na de bijna-val. Geen bijzonderheden."
       },
       "afwijkend": [
@@ -554,10 +546,6 @@
         },
         "glucose": {
           "uitkomst": "6,4 mmol/l.",
-          "belang": "nuttig"
-        },
-        "ausc": {
-          "uitkomst": "Vesiculair ademgeruis, geen crepitaties.",
           "belang": "nuttig"
         }
       },
@@ -737,9 +725,9 @@
       "terPlaatse": "Een jonge vrouw ligt op de bank in de kantine, bleek, hand op de borst.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 22/min, SpO2 97%.",
+        "B": "AF 22/min, SpO2 97%. Auscultatie: Vesiculair, geen crepitaties.",
         "C": "Pols 196/min, regulair. RR 85/55. Bleek, zweterig, licht in het hoofd.",
-        "D": "Alert, EMV 15.",
+        "D": "Alert, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Geen bijzonderheden."
       },
       "afwijkend": [
@@ -753,10 +741,6 @@
         "sample": {
           "uitkomst": "Eerder korte episodes die vanzelf stopten. Geen medicatie, geen astma, niet zwanger, geen harttransplantatie.",
           "belang": "kern"
-        },
-        "ausc": {
-          "uitkomst": "Vesiculair, geen crepitaties.",
-          "belang": "nuttig"
         }
       },
       "vragen": [
@@ -941,9 +925,9 @@
       "terPlaatse": "Een magere man zit voorovergebogen aan tafel, steunend op zijn armen, en ademt met getuite lippen.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 28/min, SpO2 84% zonder zuurstof. Verlengd expirium, hoorbaar piepen, gebruik hulpademhalingsspieren, tripodhouding.",
+        "B": "AF 28/min, SpO2 84% zonder zuurstof. Verlengd expirium, hoorbaar piepen, gebruik hulpademhalingsspieren, tripodhouding. Auscultatie: Verlengd expirium, diffuus piepen en brommen beiderzijds. Geen crepitaties.",
         "C": "Pols 104/min regulair, RR 150/90, warme huid.",
-        "D": "Alert, EMV 15, kan korte zinnen spreken.",
+        "D": "Alert, EMV 15, kan korte zinnen spreken. Pupillen: Isocoor, reageren op licht.",
         "E": "Geen oedeem. Geen bijzonderheden."
       },
       "afwijkend": [
@@ -951,10 +935,6 @@
         "C"
       ],
       "onderzoek": {
-        "ausc": {
-          "uitkomst": "Verlengd expirium, diffuus piepen en brommen beiderzijds. Geen crepitaties.",
-          "belang": "kern"
-        },
         "sample": {
           "uitkomst": "COPD, gebruikt Spiriva en Symbicort, vanochtend al 4 keer salbutamol zonder effect. Geen thuiszuurstof. Nog geen prednisonkuur gestart.",
           "belang": "kern"

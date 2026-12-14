@@ -77,9 +77,9 @@
       "terPlaatse": "Een man ligt op zijn rug op het fietspad, bloed in het haar. Hij vraagt steeds wat er gebeurd is.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 16/min, SpO2 96%.",
+        "B": "AF 16/min, SpO2 96%. Auscultatie: Beiderzijds vesiculair ademgeruis.",
         "C": "Pols 76/min, RR 158/88. Geen uitwendige bloeding behalve hoofdwond.",
-        "D": "Verward, herhaalt vragen. EMV 13 (E3M6V4). Weet niets meer van de val.",
+        "D": "Verward, herhaalt vragen. EMV 13 (E3M6V4). Weet niets meer van de val. Pupillen: Isocoor, reageren op licht.",
         "E": "Hoofdwond 3 cm pariëtaal rechts met hematoom. Verder geen zichtbaar letsel."
       },
       "afwijkend": [
@@ -87,10 +87,6 @@
         "E"
       ],
       "onderzoek": {
-        "pupil": {
-          "uitkomst": "Isocoor, reageren op licht.",
-          "belang": "kern"
-        },
         "glucose": {
           "uitkomst": "6,2 mmol/l.",
           "belang": "kern"
@@ -125,10 +121,6 @@
         },
         "extremiteit": {
           "uitkomst": "Alle ledematen: PMS intact, geen deformiteit.",
-          "belang": "nuttig"
-        },
-        "ausc": {
-          "uitkomst": "Beiderzijds vesiculair ademgeruis.",
           "belang": "nuttig"
         }
       },
@@ -286,9 +278,9 @@
       "terPlaatse": "In de schuur zit een bleke man op een kruk, zijn partner drukt een doordrenkte handdoek op zijn onderarm. Er ligt een plas bloed.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 22/min, SpO2 97%.",
+        "B": "AF 22/min, SpO2 97%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pulserende bloeding onderarm. Pols 124/min, RR 98/60. Bleek, klam, CRT 3 s.",
-        "D": "Alert, angstig, EMV 15.",
+        "D": "Alert, angstig, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Diepe snijwond volaire zijde linkeronderarm. Geschat bloedverlies 1 liter."
       },
       "afwijkend": [
@@ -506,9 +498,9 @@
       "terPlaatse": "Een man van rond de 40 ligt op zijn rug in de berm, helm nog op. Hij kreunt en zegt dat hij zijn benen voelt maar dat zijn heup 'kapot' is.",
       "abcde": {
         "A": "Vrij, praat (helm afgenomen met twee hulpverleners, CWK manueel gefixeerd).",
-        "B": "AF 24/min, SpO2 96%, symmetrische thoraxexcursies.",
+        "B": "AF 24/min, SpO2 96%, symmetrische thoraxexcursies. Auscultatie: Beiderzijds gelijk ademgeruis.",
         "C": "Pols 128/min, RR 88/55. Bleek, klam, CRT 3 s. Geen uitwendige bloeding.",
-        "D": "Alert, EMV 15.",
+        "D": "Alert, EMV 15. Pupillen: Isocoor, reageren.",
         "E": "Pijn in het bekken bij aanraken, rechterbeen geëxoroteerd. Schaafwonden."
       },
       "afwijkend": [
@@ -528,20 +520,12 @@
           "uitkomst": "Beide benen: PMS intact. Geen open fracturen.",
           "belang": "nuttig"
         },
-        "ausc": {
-          "uitkomst": "Beiderzijds gelijk ademgeruis.",
-          "belang": "nuttig"
-        },
         "sample": {
           "uitkomst": "Gezond, geen medicatie, geen allergieën.",
           "belang": "nuttig"
         },
         "pijn": {
           "uitkomst": "NRS 9.",
-          "belang": "nuttig"
-        },
-        "pupil": {
-          "uitkomst": "Isocoor, reageren.",
           "belang": "nuttig"
         },
         "vierb": {
@@ -744,9 +728,9 @@
       "terPlaatse": "De politie heeft de omgeving veiliggesteld. Een man zit tegen een gevel, grijpt naar zijn borst en is erg benauwd.",
       "abcde": {
         "A": "Vrij, praat in woorden.",
-        "B": "AF 36/min, SpO2 85%. Links nauwelijks thoraxexcursie. Steekwond links op de borst.",
+        "B": "AF 36/min, SpO2 85%. Links nauwelijks thoraxexcursie. Steekwond links op de borst. Auscultatie: Links geen ademgeruis, rechts normaal vesiculair.",
         "C": "Pols 136/min, RR 80/50. Gestuwde halsvenen. Bleek, klam.",
-        "D": "Alert maar onrustig, EMV 15.",
+        "D": "Alert maar onrustig, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Steekwond 2 cm, 4e intercostaalruimte links midclaviculair. Geen mes in situ."
       },
       "afwijkend": [
@@ -755,10 +739,6 @@
         "E"
       ],
       "onderzoek": {
-        "ausc": {
-          "uitkomst": "Links geen ademgeruis, rechts normaal vesiculair.",
-          "belang": "kern"
-        },
         "secundair": {
           "uitkomst": "Eén steekwond links op de borst. Rug, buik en flanken gecontroleerd: geen andere wonden.",
           "belang": "kern"
@@ -983,9 +963,9 @@
       "terPlaatse": "Een magere man ligt op zijn rug, grauw, met blauwe lippen. Hij snurkt zacht.",
       "abcde": {
         "A": "Snurkende ademhaling, tong zakt naar achteren.",
-        "B": "AF 5/min, oppervlakkig. SpO2 82%, cyanotisch.",
+        "B": "AF 5/min, oppervlakkig. SpO2 82%, cyanotisch. Auscultatie: Zacht ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 58/min, RR 105/65.",
-        "D": "Reageert alleen op pijn (P), EMV 7 (E2M4V1).",
+        "D": "Reageert alleen op pijn (P), EMV 7 (E2M4V1). Pupillen: Speldenknoppupillen beiderzijds.",
         "E": "Injectieplaatsen in beide elleboogplooien. Temperatuur voelt koud."
       },
       "afwijkend": [
@@ -994,10 +974,6 @@
         "D"
       ],
       "onderzoek": {
-        "pupil": {
-          "uitkomst": "Speldenknoppupillen beiderzijds.",
-          "belang": "kern"
-        },
         "glucose": {
           "uitkomst": "5,4 mmol/l.",
           "belang": "kern"
@@ -1197,9 +1173,9 @@
       "terPlaatse": "Een kleine vrouw ligt op het gras naast het terras, nachtjapon nat van de dauw. Ze mompelt.",
       "abcde": {
         "A": "Vrij.",
-        "B": "AF 12/min, SpO2 niet goed meetbaar (koude vingers), op het oor 94%.",
+        "B": "AF 12/min, SpO2 niet goed meetbaar (koude vingers), op het oor 94%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 48/min, regulair. RR 100/60. Bleek, koud.",
-        "D": "Reageert op aanspreken (V), suf, EMV 12 (E3M6V3).",
+        "D": "Reageert op aanspreken (V), suf, EMV 12 (E3M6V3). Pupillen: Isocoor, traag reagerend op licht.",
         "E": "Natte kleding, ijskoude huid. Rechterbeen verkort en naar buiten gedraaid."
       },
       "afwijkend": [
