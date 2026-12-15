@@ -687,7 +687,10 @@
           ]
         },
         "extra": {
-          "kern": []
+          "kern": [],
+          "redenen": {
+            "brandweer": "Niet nodig: ze kan in de trapstoel naar beneden."
+          }
         },
         "uitleg": "Een jonge diabeet die braakt en suf wordt: denk aan DKA, maar sluit een hypo uit. Glucose meten kan met de spoedkoffer. Zuurstof is hier niet direct nodig: haar saturatie zal goed zijn, de snelle ademhaling is compensatie."
       },
@@ -1149,7 +1152,11 @@
           "nuttig": [
             "mmt",
             "politie"
-          ]
+          ],
+          "redenen": {
+            "mmt": "Goed te verdedigen: lukt couperen met midazolam niet of blijft de ademweg bedreigd, dan kan het MMT sederen en intuberen. Vroeg alarmeren mag.",
+            "politie": "Goed te verdedigen: op straat bij een bushalte helpt de politie met omstanders en verkeer, en bij twijfel over intoxicatie of geweld."
+          }
         },
         "uitleg": "Een langdurig insult bedreigt de ademweg en de ademhaling. Neem de uitzuigunit los mee. Denk ook aan oorzaken: hypo, intox, hoofdletsel. Een MMT vroeg in je achterhoofd houden is verstandig als couperen niet lukt."
       },

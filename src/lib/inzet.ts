@@ -40,7 +40,8 @@ export type Inzet = {
     /** afwijkende bevindingen die je ter plaatse aantreft (kern) en die ook goed te verdedigen zijn (ok) */
     bevindingen: { kern: string[]; ok?: string[] };
     materiaal: { kern: string[]; nuttig?: string[]; afgeraden?: Record<string, string> };
-    extra: { kern: string[]; nuttig?: string[] };
+    /** kern = hoort erbij, nuttig = goed te verdedigen; redenen per extra inzet voor de terugkoppeling */
+    extra: { kern: string[]; nuttig?: string[]; redenen?: Record<string, string> };
     uitleg: string;
   };
   terPlaatse: string;
@@ -90,6 +91,23 @@ export const EXTRA: { id: string; label: string; emoji: string }[] = [
   { id: "tweede", label: "Tweede ambulance", emoji: "🚑" },
 ];
 export const EXTRA_LABEL = Object.fromEntries(EXTRA.map((m) => [m.id, m.label]));
+
+/** waarom een extra inzet hier niet nodig is, als de casus zelf geen reden geeft */
+const EXTRA_NIET_NODIG: Record<string, string> = {
+  mmt: "Geen MMT-criterium: jullie kunnen deze patiënt zelf behandelen en vervoeren.",
+  politie: "Geen aanwijzing voor gevaar, geweld of een verkeersongeval.",
+  brandweer: "Geen beknelling, gevaarlijke omgeving of tilprobleem.",
+  tweede: "Eén ambulance kan deze patiënt aan.",
+};
+
+/** korte reden bij een extra inzet in deze casus (gekozen of niet) */
+export function extraReden(inzet: Inzet, id: string): string {
+  const e = inzet.pat.extra;
+  const r = e.redenen?.[id];
+  if (r) return r;
+  if (e.kern.includes(id) || (e.nuttig ?? []).includes(id)) return "";
+  return EXTRA_NIET_NODIG[id] ?? "";
+}
 
 /** concrete ABCDE-bevindingen die je vooraf kunt verwachten */
 export const BEVINDINGEN: Record<Letter, { id: string; label: string }[]> = {
@@ -187,6 +205,9 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
   const e = inzet.pat.extra;
   const extraGemist = e.kern.filter((x) => !k.extra.includes(x));
   const extraOverbodig = k.extra.filter((x) => !e.kern.includes(x) && !(e.nuttig ?? []).includes(x));
+  const extraGoed = k.extra.filter((x) => e.kern.includes(x));
+  const extraNuttig = k.extra.filter((x) => (e.nuttig ?? []).includes(x));
+  const extraKon = (e.nuttig ?? []).filter((x) => !k.extra.includes(x));
   const extra = clamp(1 - (e.kern.length ? extraGemist.length / e.kern.length : 0) - 0.25 * extraOverbodig.length);
 
   return {
@@ -201,6 +222,9 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
     overbodigMat,
     extraGemist,
     extraOverbodig,
+    extraGoed,
+    extraNuttig,
+    extraKon,
   };
 }
 
