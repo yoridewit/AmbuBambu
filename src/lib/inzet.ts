@@ -320,15 +320,25 @@ export function hypotheseSuggesties(q: string, max = 6): string[] {
 const STOP = new Set(["acuut", "toestand", "exacerbatie", "inwendige", "hypovolemische", "bijvoorbeeld"]);
 const woorden = (s: string) => norm(s).split(" ").filter((w) => w.length >= 8 && !STOP.has(w));
 
-/** welke hypothese van deze inzet bedoel je met deze tekst? (index, of -1) */
+const zonderHaakjes = (s: string) => norm(s.replace(/\([^)]*\)/g, " "));
+const BEKEND = new Set(ALLE_HYPOTHESEN.map(norm));
+
+/**
+ * welke hypothese van deze inzet bedoel je met deze tekst? (index, of -1)
+ * - exact dezelfde tekst (eventueel zonder toelichting tussen haakjes) telt altijd;
+ * - koos je een bestaande suggestie, dan alleen die: "Intoxicatie" wordt geen "Opiaatintoxicatie";
+ * - vrij getypte tekst mag losser matchen, maar alleen als er precies één kandidaat is,
+ *   zodat we bij twijfel nooit stilletjes de passende hypothese kiezen (dat verraadt het antwoord).
+ */
 export function matchHypothese(inzet: Inzet, tekst: string): number {
   const n = norm(tekst);
   if (!n) return -1;
-  const kandidaten = inzet.pat.hypothesen
-    .map((h, i) => ({ i, past: h.past, x: norm(h.tekst) }))
-    .filter(({ x }) => x === n || x.includes(n) || n.includes(x) || woorden(x).some((w) => woorden(n).includes(w)));
-  // bij twijfel kiezen we de passende
-  return (kandidaten.find((k) => k.past) ?? kandidaten[0])?.i ?? -1;
+  const hyps = inzet.pat.hypothesen.map((h, i) => ({ i, x: norm(h.tekst), kort: zonderHaakjes(h.tekst) }));
+  const exact = hyps.find((h) => h.x === n) ?? hyps.find((h) => h.kort === n || h.kort === zonderHaakjes(tekst));
+  if (exact) return exact.i;
+  if (BEKEND.has(n)) return -1;
+  const kandidaten = hyps.filter(({ x }) => x.includes(n) || n.includes(x) || woorden(x).some((w) => woorden(n).includes(w)));
+  return kandidaten.length === 1 ? kandidaten[0].i : -1;
 }
 
 export type Zijde = "houding" | "ademarbeid" | "huid";
