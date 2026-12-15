@@ -6,10 +6,11 @@
     "content": "node scripts/build-content.mjs",
     "predev": "node scripts/build-content.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/build-content.mjs",
+    "prebuild": "node scripts/build-content.mjs && node scripts/check-opties.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:opties": "node scripts/check-opties.mjs"
   },
   "dependencies": {
     "firebase": "^13.5.0",

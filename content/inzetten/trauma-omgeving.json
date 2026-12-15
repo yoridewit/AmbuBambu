@@ -176,17 +176,17 @@
               "juist": true
             },
             {
-              "tekst": "Nee: hij geeft geen nekpijn aan",
+              "tekst": "Nee: hij geeft geen nekpijn aan en beweegt alle ledematen",
               "juist": false,
               "feedback": "Bij een verlaagde GCS is zijn pijnaangifte niet betrouwbaar."
             },
             {
-              "tekst": "Ja, met een nekkraag tijdens de hele rit",
+              "tekst": "Ja, met alleen een nekkraag tijdens de hele rit",
               "juist": false,
               "feedback": "Hoofd-/hersenletsel is een contra-indicatie voor de nekspalk (behalve kort bij extricatie of verplaatsen)."
             },
             {
-              "tekst": "Alleen als hij het hoofd niet 45° kan draaien",
+              "tekst": "Alleen als hij zijn hoofd niet 45° naar links en rechts kan draaien",
               "juist": false,
               "feedback": "Die rotatietest geldt alleen als er geen risicofactoren zijn."
             }
@@ -347,17 +347,17 @@
               "juist": true
             },
             {
-              "tekst": "Direct een tourniquet plaatsen",
+              "tekst": "Direct een tourniquet plaatsen; afdrukken kost bij deze bloeding te veel tijd",
               "juist": false,
               "feedback": "Volgens het LPA is de tourniquet het laatste redmiddel (of bij grote aantallen slachtoffers)."
             },
             {
-              "tekst": "Eerst een infuus prikken",
+              "tekst": "Eerst een infuus prikken en ringerlactaat geven, dan pas de wond",
               "juist": false,
               "feedback": "Eerst stelpen, dan pas vullen."
             },
             {
-              "tekst": "Arm omhoog houden en afwachten",
+              "tekst": "Arm omhoog houden en afwachten tot de bloeding vanzelf stopt",
               "juist": false
             }
           ],
@@ -369,22 +369,23 @@
           "vraag": "Hoe ga je om met vocht?",
           "opties": [
             {
-              "tekst": "Ringerlactaat 500 ml i.v., herhalen tot alert of systolisch > 80 mmHg; is hij alert, accepteer dan hypotensie",
+              "tekst": "Ringerlactaat 500 ml i.v. tot alert of systolisch > 80 mmHg; is hij alert, accepteer hypotensie",
               "juist": true
             },
             {
-              "tekst": "Ringerlactaat tot systolisch > 110 mmHg",
+              "tekst": "Ringerlactaat 500 ml i.v., herhalen tot systolisch > 110 mmHg, ook als hij alert is",
               "juist": false,
               "feedback": "Dat is het doel bij ernstig hersenletsel."
             },
             {
-              "tekst": "Zo veel mogelijk vocht om de bloeddruk normaal te krijgen",
+              "tekst": "Zo veel mogelijk ringerlactaat i.v. geven om de bloeddruk weer volledig normaal te krijgen",
               "juist": false,
               "feedback": "Agressief vullen verdunt stollingsfactoren en kan de bloeding verergeren."
             },
             {
-              "tekst": "Geen vocht bij een geïsoleerde armwond",
-              "juist": false
+              "tekst": "Geen vocht bij een geïsoleerde armwond, ook niet als hij suf wordt",
+              "juist": false,
+              "feedback": "Ook bij een armwond kun je verbloeden. Vul tot alert of systolisch > 80 mmHg."
             }
           ],
           "uitleg": "Verbloeding: zuurstof FiO2 1,0, ringerlactaat 500 ml i.v. tot alert of systolische RR > 80 mmHg. Indien alert: accepteer hypotensie (permissieve hypotensie).",
@@ -423,16 +424,16 @@
               "juist": true
             },
             {
-              "tekst": "500 mg i.v., herhalen iedere 5 minuten",
+              "tekst": "500 mg i.v. in 1 - 2 minuten, herhalen iedere 5 minuten",
               "juist": false
             },
             {
-              "tekst": "20 mg/kg i.v.",
+              "tekst": "20 mg/kg i.v. in 1 - 2 minuten, eenmalig herhalen",
               "juist": false,
               "feedback": "20 mg/kg is de kinderdosering."
             },
             {
-              "tekst": "2000 mg i.v. in één keer",
+              "tekst": "2000 mg i.v. in 10 minuten, niet herhalen",
               "juist": false
             }
           ],
@@ -604,7 +605,7 @@
               "juist": false
             },
             {
-              "tekst": "Benen in exorotatie laten liggen voor comfort",
+              "tekst": "Benen in exorotatie laten liggen en een bekkenstabilisator aanleggen",
               "juist": false
             }
           ],
@@ -616,7 +617,7 @@
           "vraag": "Hij is in shock zonder uitwendige bloeding. Waar zoek je de bloedingsbron?",
           "opties": [
             {
-              "tekst": "Borst, buik, bekken en bovenbenen (de 4 B's)",
+              "tekst": "Borst, buik, bekken en bovenbenen",
               "juist": true
             },
             {
@@ -625,7 +626,7 @@
               "feedback": "Een schedel heeft geen ruimte voor zo veel bloed dat je in shock raakt (bij volwassenen). De bovenbenen wel: een femurfractuur kan 1 - 1,5 liter kosten."
             },
             {
-              "tekst": "Alleen buik en bekken",
+              "tekst": "Alleen buik, bekken en retroperitoneum",
               "juist": false,
               "feedback": "Te smal: ook de borstholte en de bovenbenen kunnen liters bloed bevatten."
             },
@@ -642,20 +643,20 @@
           "vraag": "Hij heeft een RR van 88/55 en is alert. Wat doe je met vocht?",
           "opties": [
             {
-              "tekst": "Ringerlactaat 500 ml i.v. tot alert of systolisch > 80 mmHg; hij is alert, dus accepteer de hypotensie",
+              "tekst": "Ringerlactaat 500 ml tot alert of systolisch > 80 mmHg; hij is alert, dus accepteer de hypotensie",
               "juist": true
             },
             {
-              "tekst": "Ringerlactaat tot een systolische RR van 120 mmHg",
+              "tekst": "Ringerlactaat 500 ml i.v. herhalen tot een systolische RR van 120 mmHg, ook al is hij alert",
               "juist": false
             },
             {
-              "tekst": "Geen vocht, hij is alert",
+              "tekst": "Geen infuus en geen vocht: hij is alert, dus vullen is pas nodig in het ziekenhuis",
               "juist": false,
               "feedback": "Je accepteert hypotensie, maar volgt de patiënt nauwkeurig en vult als hij suf wordt of de RR < 80 daalt."
             },
             {
-              "tekst": "Ringerlactaat 2 liter snel",
+              "tekst": "Ringerlactaat 2 liter snel i.v. om de bloeddruk vóór vertrek te normaliseren",
               "juist": false
             }
           ],
@@ -830,18 +831,19 @@
               "juist": true
             },
             {
-              "tekst": "Harttamponade",
+              "tekst": "Harttamponade met obstructieve shock",
               "juist": false,
               "feedback": "Een tamponade geeft ook gestuwde halsvenen en hypotensie, maar geen eenzijdig afwezig ademgeruis."
             },
             {
-              "tekst": "Hypovolemische shock door bloeding",
+              "tekst": "Hypovolemische shock door een hematothorax links",
               "juist": false,
               "feedback": "Bij een hypovolemische shock zijn de halsvenen juist plat."
             },
             {
-              "tekst": "Hyperventilatie door de stress",
-              "juist": false
+              "tekst": "Pneumothorax links zonder hemodynamische gevolgen",
+              "juist": false,
+              "feedback": "Hij is hypotensief met gestuwde halsvenen: de pneumothorax heeft wel degelijk hemodynamische gevolgen."
             }
           ],
           "uitleg": "Eenzijdig afwezig ademgeruis, hypoxie, hypotensie en gestuwde halsvenen na een steekwond: spanningspneumothorax (obstructieve shock). Leerboek H39: bij een harttamponnade (gestuwde halsvenen, hypotensie, zachte harttonen) heeft de patiënt juist baat bij vulling.",
@@ -852,21 +854,21 @@
           "vraag": "Wat is je behandeling?",
           "opties": [
             {
-              "tekst": "Zuurstof FiO2 1,0, spanningspneumothorax draineren (thoracocentese), borstwond afdekken en onmiddellijk transfer ziekenhuis",
+              "tekst": "Zuurstof FiO2 1,0, thoracocentese, borstwond afdekken en onmiddellijk transfer ziekenhuis",
               "juist": true
             },
             {
-              "tekst": "Eerst 1 liter ringerlactaat voor de bloeddruk",
+              "tekst": "Zuurstof FiO2 1,0, eerst 1 liter ringerlactaat voor de bloeddruk, dan transfer ziekenhuis",
               "juist": false,
               "feedback": "Vocht lost de obstructie niet op. Ontlast eerst de spanning."
             },
             {
-              "tekst": "Zuurstof op 96 - 98% en uitgebreid stabiliseren ter plaatse",
+              "tekst": "Zuurstof op 96 - 98%, thoracocentese en uitgebreid stabiliseren ter plaatse vóór vertrek",
               "juist": false,
               "feedback": "Bij een levensbedreigende aandoening is het FiO2 1,0, en bij obstructieve shock geldt onmiddellijk transfer."
             },
             {
-              "tekst": "Wond volledig luchtdicht dichtplakken en afwachten",
+              "tekst": "Zuurstof FiO2 1,0, wond luchtdicht dichtplakken en afwachten op het MMT",
               "juist": false
             }
           ],
@@ -882,15 +884,15 @@
               "juist": true
             },
             {
-              "tekst": "Ja, bij elk trauma aan de romp",
+              "tekst": "Ja, bij elk trauma aan de romp is immobilisatie verplicht",
               "juist": false
             },
             {
-              "tekst": "Alleen een nekkraag",
+              "tekst": "Alleen een nekkraag, de rest van de wervelkolom niet",
               "juist": false
             },
             {
-              "tekst": "Ja, omdat hij gedronken heeft",
+              "tekst": "Ja, bij elk penetrerend letsel van de thorax met shock",
               "juist": false
             }
           ],
@@ -1081,17 +1083,17 @@
               "juist": true
             },
             {
-              "tekst": "Direct naloxon geven",
+              "tekst": "Direct naloxon 0,4 mg i.v. geven, daarna pas de ademweg",
               "juist": false,
               "feedback": "Naloxon werkt pas na enige tijd. Zorg eerst voor oxygenatie en ventilatie."
             },
             {
-              "tekst": "Eerst de glucose bepalen",
+              "tekst": "Eerst de bloedglucose bepalen om een hypo uit te sluiten",
               "juist": false,
               "feedback": "Belangrijk, maar A en B gaan voor D."
             },
             {
-              "tekst": "Stabiele zijligging en afwachten",
+              "tekst": "Stabiele zijligging en afwachten tot hij zelf weer ademt",
               "juist": false
             }
           ],
@@ -1103,20 +1105,20 @@
           "vraag": "Welke dosering naloxon geef je?",
           "opties": [
             {
-              "tekst": "0,1 mg intranasaal/i.v., iedere 2 - 4 minuten herhalen op geleide van effect tot maximaal 0,4 mg",
+              "tekst": "0,1 mg intranasaal/i.v., iedere 2 - 4 minuten herhalen tot max. 0,4 mg",
               "juist": true
             },
             {
-              "tekst": "0,4 mg i.v. in één keer",
+              "tekst": "0,4 mg i.v. in één keer, zo nodig na 15 minuten herhalen",
               "juist": false,
               "feedback": "Titreren in stappen van 0,1 mg voorkomt een acuut onttrekkingssyndroom."
             },
             {
-              "tekst": "2 mg i.m.",
+              "tekst": "2 mg i.m., iedere 2 - 4 minuten herhalen tot max. 10 mg",
               "juist": false
             },
             {
-              "tekst": "0,01 mg/kg",
+              "tekst": "0,01 mg/kg intranasaal/i.v., iedere 2 - 4 minuten herhalen",
               "juist": false,
               "feedback": "Dat is de kinderdosering (maximaal 0,1 mg per dosis)."
             }
@@ -1129,20 +1131,20 @@
           "vraag": "Waarom geef je naloxon alleen bij een bedreigde A/B en titreer je voorzichtig?",
           "opties": [
             {
-              "tekst": "Naloxon werkt korter dan de meeste opiaten (de ademdepressie kan terugkomen) en kan een acuut onttrekkingssyndroom geven",
+              "tekst": "Naloxon werkt korter dan de meeste opiaten en kan een acuut onttrekkingssyndroom geven",
               "juist": true
             },
             {
-              "tekst": "Naloxon is erg duur",
+              "tekst": "Naloxon is duur en daarom alleen bedoeld voor als beademen met masker-ballon niet lukt",
               "juist": false
             },
             {
-              "tekst": "Naloxon heeft veel contra-indicaties",
+              "tekst": "Naloxon heeft veel contra-indicaties, zoals hartfalen en epilepsie",
               "juist": false,
               "feedback": "Naloxon heeft volgens het LPA geen contra-indicaties."
             },
             {
-              "tekst": "Naloxon werkt alleen intranasaal goed",
+              "tekst": "Naloxon werkt langer dan heroïne, waardoor de patiënt nog urenlang suf blijft",
               "juist": false
             }
           ],
@@ -1155,20 +1157,20 @@
           "vraag": "Wat doe je?",
           "opties": [
             {
-              "tekst": "Uitleggen dat de naloxon korter werkt dan de heroïne, wilsbekwaamheid beoordelen en proberen hem mee te nemen",
+              "tekst": "Uitleggen dat naloxon korter werkt, wilsbekwaamheid beoordelen en proberen hem mee te nemen",
               "juist": true
             },
             {
-              "tekst": "Laten gaan, hij is wakker en ademt goed",
+              "tekst": "Laten gaan: hij is wakker, ademt goed en heeft het recht om te weigeren",
               "juist": false,
               "feedback": "De ademdepressie kan binnen een uur terugkomen."
             },
             {
-              "tekst": "Midazolam geven zodat hij meegaat",
+              "tekst": "Midazolam geven zodat hij rustig wordt en alsnog meegaat naar het ziekenhuis",
               "juist": false
             },
             {
-              "tekst": "Nog 0,4 mg naloxon geven voor de zekerheid",
+              "tekst": "Nog 0,4 mg naloxon i.m. geven, zodat het langer werkt en hij thuis kan blijven",
               "juist": false
             }
           ],
@@ -1315,21 +1317,21 @@
           "vraag": "Wat is je eerste maatregel tegen de hypothermie?",
           "opties": [
             {
-              "tekst": "Verdere afkoeling voorkomen: natte kleding verwijderen, naar de warme ambulance, isolatiepakket",
+              "tekst": "Verdere afkoeling voorkomen: natte kleding uit, warme ambulance, isolatiepakket",
               "juist": true
             },
             {
-              "tekst": "Opwarmen met verwarmde infuusvloeistof",
+              "tekst": "Opwarmen met verwarmde infuusvloeistof: ringerlactaat 500 ml i.v.",
               "juist": false,
               "feedback": "Een hemodynamisch stabiele hypotherme patiënt krijgt geen warme infusievloeistof als behandeling: dat warmt niet op."
             },
             {
-              "tekst": "Warme, zoete drank laten drinken",
+              "tekst": "Direct warme, zoete drank laten drinken, nog vóór het verplaatsen",
               "juist": false,
               "feedback": "Ze is suf: verslikkingsgevaar. Warme drank alleen als de patiënt veilig kan drinken."
             },
             {
-              "tekst": "Actief wrijven over armen en benen",
+              "tekst": "Actief wrijven over armen en benen om de doorbloeding op gang te brengen",
               "juist": false
             }
           ],
@@ -1345,16 +1347,16 @@
               "juist": true
             },
             {
-              "tekst": "Nee, onder 35 °C geen medicatie",
+              "tekst": "Nee, onder 35 °C geef je geen medicatie meer",
               "juist": false,
               "feedback": "Geen medicatie geldt bij < 30 °C."
             },
             {
-              "tekst": "Ja, in de normale dosering en intervallen",
+              "tekst": "Ja, in de normale dosering en met de normale intervallen",
               "juist": false
             },
             {
-              "tekst": "Ja, maar alleen de halve dosis",
+              "tekst": "Ja, maar halveer de dosis en houd de normale intervallen aan",
               "juist": false
             }
           ],
@@ -1366,19 +1368,19 @@
           "vraag": "Wanneer overweeg je overleg met een ECLS-centrum?",
           "opties": [
             {
-              "tekst": "Bij verminderd bewustzijn met cardiale instabiliteit, hypotensie, ventriculaire aritmieën of temperatuur < 28 °C",
+              "tekst": "Bij verminderd bewustzijn met cardiale instabiliteit, hypotensie, ventriculaire aritmieën of < 28 °C",
               "juist": true
             },
             {
-              "tekst": "Bij elke temperatuur onder 32 °C",
+              "tekst": "Bij elke temperatuur onder 32 °C, ook als ze alert en hemodynamisch stabiel is",
               "juist": false
             },
             {
-              "tekst": "Alleen bij een circulatiestilstand",
+              "tekst": "Alleen bij een circulatiestilstand; zolang er output is, warm je op in het eigen ziekenhuis",
               "juist": false
             },
             {
-              "tekst": "Bij rillen dat niet stopt",
+              "tekst": "Bij rillen dat niet stopt, een temperatuur onder 35 °C of als opwarmen met dekens niet lukt",
               "juist": false
             }
           ],

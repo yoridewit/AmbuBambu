@@ -154,21 +154,21 @@
           "vraag": "Welke medicatie geef je volgens het landelijke protocol ACS bij een STEMI?",
           "opties": [
             {
-              "tekst": "Acetylsalicylzuur 500 mg i.v., een P2Y12-remmer (ticagrelor 180 mg of prasugrel 60 mg oraal, regioafhankelijk), heparine 5000 IE i.v. en nitroglycerine 0,4 mg s.l.",
+              "tekst": "Acetylsalicylzuur 500 mg i.v., ticagrelor 180 mg of prasugrel 60 mg oraal, heparine 5000 IE i.v. en nitroglycerine 0,4 mg s.l.",
               "juist": true
             },
             {
-              "tekst": "Acetylsalicylzuur 160 - 320 mg oraal als eerste keus, heparine 5000 IE i.v.",
+              "tekst": "Acetylsalicylzuur 160 - 320 mg oraal als eerste keus, ticagrelor 180 mg oraal, heparine 5000 IE i.v. en nitroglycerine 0,4 mg s.l.",
               "juist": false,
               "feedback": "Oraal is bij een STEMI alleen de uitwijk als i.v. niet mogelijk is. Bij non-STEMI is oraal juist de eerste keus."
             },
             {
-              "tekst": "Acetylsalicylzuur 500 mg i.v. en heparine 10.000 IE i.v.",
+              "tekst": "Acetylsalicylzuur 500 mg i.v., clopidogrel 600 mg oraal, heparine 10.000 IE i.v. en nitroglycerine 0,4 mg s.l.",
               "juist": false,
-              "feedback": "Heparine is 5000 IE i.v."
+              "feedback": "Clopidogrel staat niet in het protocol (ticagrelor of prasugrel), en heparine is 5000 IE i.v."
             },
             {
-              "tekst": "Alleen nitroglycerine en fentanyl, de rest doet het PCI-centrum",
+              "tekst": "Nitroglycerine 0,4 mg s.l. en fentanyl; acetylsalicylzuur, P2Y12-remmer en heparine geeft het PCI-centrum",
               "juist": false,
               "feedback": "De antistolling start al in de ambulance om stenttrombose te voorkomen."
             }
@@ -181,19 +181,19 @@
           "vraag": "Waarom heeft acetylsalicylzuur i.v. bij een STEMI de voorkeur boven oraal?",
           "opties": [
             {
-              "tekst": "Matige absorptie van orale medicatie bij STEMI en korte tijd tot de PCI: oraal werkt dan nog niet optimaal, met risico op stenttrombose",
+              "tekst": "Matige opname van orale medicatie bij STEMI, terwijl de tijd tot de PCI kort is",
               "juist": true
             },
             {
-              "tekst": "Oraal acetylsalicylzuur geeft bij STEMI meer maagbloedingen",
+              "tekst": "Oraal acetylsalicylzuur geeft bij een STEMI meer kans op een maagbloeding",
               "juist": false
             },
             {
-              "tekst": "Patiënten met een STEMI moeten nuchter blijven voor de PCI",
+              "tekst": "Een STEMI-patiënt moet nuchter blijven voor de PCI in het interventiecentrum",
               "juist": false
             },
             {
-              "tekst": "I.v. werkt langer dan oraal",
+              "tekst": "I.v. werkt langer door, waardoor herhalen in het ziekenhuis niet nodig is",
               "juist": false
             }
           ],
@@ -215,11 +215,11 @@
               "feedback": "Herhalen gaat op geleide van pijn én bloeddruk."
             },
             {
-              "tekst": "Ja, maar dan in een halve dosis",
+              "tekst": "Ja, maar in een halve dosis (0,2 mg) vanwege de lage bloeddruk",
               "juist": false
             },
             {
-              "tekst": "Ja, samen met 500 ml ringerlactaat",
+              "tekst": "Ja, samen met ringerlactaat 500 ml i.v. om de bloeddruk te steunen",
               "juist": false
             }
           ],
@@ -240,11 +240,11 @@
               "feedback": "Bij een STEMI ga je direct naar een PCI-centrum, tenzij stabilisatie dichterbij noodzakelijk is."
             },
             {
-              "tekst": "Huisartsenpost",
+              "tekst": "Dichtstbijzijnde ziekenhuis met een CCU, met vooraankondiging",
               "juist": false
             },
             {
-              "tekst": "Het ziekenhuis waar de patiënt bekend is",
+              "tekst": "Het ziekenhuis waar hij onder behandeling is bij de cardioloog",
               "juist": false
             }
           ],
@@ -388,17 +388,17 @@
               "juist": true
             },
             {
-              "tekst": "Exacerbatie COPD",
+              "tekst": "Exacerbatie COPD met een luchtweginfectie",
               "juist": false,
               "feedback": "Geen COPD in de voorgeschiedenis en je hoort crepitaties in plaats van piepen."
             },
             {
-              "tekst": "Pneumonie",
+              "tekst": "Pneumonie met beginnende sepsis",
               "juist": false,
               "feedback": "Geen koorts, beiderzijds crepitaties, hypertensie en oedeem passen beter bij hartfalen."
             },
             {
-              "tekst": "Cardiogene shock",
+              "tekst": "Cardiogene shock met longoedeem",
               "juist": false,
               "feedback": "De bloeddruk is juist hoog."
             }
@@ -415,17 +415,17 @@
               "juist": true
             },
             {
-              "tekst": "Furosemide 40 mg i.v. en zuurstof via non-rebreathing-masker",
+              "tekst": "Nitroglycerine 0,4 mg s.l. (eenmalig), furosemide 40 mg i.v. en zuurstof via non-rebreathing-masker",
               "juist": false,
-              "feedback": "Furosemide is 80 mg i.v. Bij ernstig acuut hartfalen plaats je een CPAP-masker."
+              "feedback": "Nitroglycerine herhaal je iedere 5 minuten op geleide van effect en RR. Furosemide is 80 mg i.v. Bij ernstig acuut hartfalen plaats je een CPAP-masker."
             },
             {
-              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen en hydrocortison 200 mg i.v.",
+              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen, hydrocortison 200 mg i.v. en CPAP",
               "juist": false,
               "feedback": "Dat is de behandeling van een exacerbatie astma/COPD."
             },
             {
-              "tekst": "Ringerlactaat 500 ml voor een betere cardiac output",
+              "tekst": "Ringerlactaat 500 ml i.v. voor een betere cardiac output, furosemide 80 mg i.v. en CPAP",
               "juist": false,
               "feedback": "Vocht maakt het longoedeem erger."
             }
@@ -468,15 +468,15 @@
               "juist": true
             },
             {
-              "tekst": "Alleen als de saturatie onder 80% komt",
+              "tekst": "Alleen als de saturatie onder 80% blijft ondanks een non-rebreathing-masker",
               "juist": false
             },
             {
-              "tekst": "Pas als furosemide na 15 minuten niet werkt",
+              "tekst": "Pas als furosemide 80 mg i.v. na 15 minuten onvoldoende effect heeft",
               "juist": false
             },
             {
-              "tekst": "Nooit, CPAP is alleen voor COPD",
+              "tekst": "Alleen bij een ademfrequentie boven 30/min, ongeacht het effect van zuurstof",
               "juist": false
             }
           ],
@@ -607,18 +607,19 @@
               "juist": true
             },
             {
-              "tekst": "Reflexsyncope",
+              "tekst": "Reflexsyncope (vasovagaal) met een kortdurende sinusbradycardie",
               "juist": false,
               "feedback": "Een reflexsyncope herstelt snel. Deze man heeft een aanhoudende bradycardie met shockverschijnselen."
             },
             {
-              "tekst": "Cardiogene shock door een STEMI",
+              "tekst": "Cardiogene shock door een STEMI inferior met rechterventrikeluitbreiding",
               "juist": false,
               "feedback": "Het ECG toont geen ST-elevatie."
             },
             {
-              "tekst": "Hypovolemische shock",
-              "juist": false
+              "tekst": "Hypovolemische shock met een bradycardie door zijn metoprolol",
+              "juist": false,
+              "feedback": "Er zijn geen aanwijzingen voor vochtverlies, en het ECG toont AV-dissociatie: een derdegraads AV-blok."
             }
           ],
           "uitleg": "Pols 34, hypotensie en tekenen van verminderde cardiac output: instabiele circulatie door een bradycardie. Op het ECG een AV-dissociatie: derdegraads AV-blok.",
@@ -629,21 +630,21 @@
           "vraag": "Wat is je eerste medicamenteuze stap?",
           "opties": [
             {
-              "tekst": "Atropine 0,5 mg i.v., iedere 2 - 4 minuten herhalen op geleide van effect tot maximaal 3 mg",
+              "tekst": "Atropine 0,5 mg i.v., iedere 2 - 4 minuten herhalen tot maximaal 3 mg",
               "juist": true
             },
             {
-              "tekst": "Atropine 1 mg i.v., herhalen tot maximaal 3 mg",
+              "tekst": "Atropine 1 mg i.v., iedere 3 - 5 minuten herhalen tot maximaal 3 mg",
               "juist": false,
               "feedback": "De dosering is 0,5 mg per gift."
             },
             {
-              "tekst": "Adenosine 6 mg snel i.v.",
+              "tekst": "Adenosine 6 mg snel i.v., flushen met minimaal 10 ml",
               "juist": false,
               "feedback": "Adenosine is voor smal-complex regulaire tachycardie. Bij een AV-blok is het juist gecontra-indiceerd."
             },
             {
-              "tekst": "Ringerlactaat 500 ml en afwachten",
+              "tekst": "Ringerlactaat 500 ml i.v. en afwachten of de frequentie stijgt",
               "juist": false
             }
           ],
@@ -660,18 +661,19 @@
               "juist": true
             },
             {
-              "tekst": "Eerst nog vijf keer atropine 0,5 mg",
+              "tekst": "Doorgaan met atropine 0,5 mg i.v. iedere 2 - 4 minuten tot de frequentie stijgt",
               "juist": false,
               "feedback": "Bij een breedcomplex escaperitme werkt atropine vaak niet. Wacht niet: bij onvoldoende resultaat na de eerste gift overweeg je pacen."
             },
             {
-              "tekst": "Een pacemakermagneet plaatsen",
+              "tekst": "Een magneet op de borst plaatsen om een pacemakerfunctie te testen",
               "juist": false,
               "feedback": "Hij heeft geen pacemaker."
             },
             {
-              "tekst": "Elektrisch cardioverteren",
-              "juist": false
+              "tekst": "Synchroon cardioverteren met 150 joule onder sedatie met midazolam",
+              "juist": false,
+              "feedback": "Cardioversie is voor een tachycardie, niet voor een bradycardie."
             }
           ],
           "uitleg": "Bij transcutaan pacen: fentanyl 1 - 4 microgram/kg (titreer) en midazolam 2,5 mg i.v. (maximaal 15 mg) of 5 - 10 mg intranasaal.",
@@ -817,16 +819,17 @@
               "juist": true
             },
             {
-              "tekst": "Instabiele circulatie, unresponsive",
+              "tekst": "Instabiele circulatie, unresponsive, smal complex regulair",
               "juist": false,
               "feedback": "Ze is aanspreekbaar en alert."
             },
             {
-              "tekst": "Breed complex regulair",
-              "juist": false
+              "tekst": "Instabiele circulatie, responsive, breed complex regulair",
+              "juist": false,
+              "feedback": "Het QRS-complex is smal."
             },
             {
-              "tekst": "Geen interventie: stabiele sinustachycardie",
+              "tekst": "Geen interventie: sinustachycardie of atriumflutter",
               "juist": false,
               "feedback": "196/min zonder P-toppen is geen sinustachycardie, en ze is hypotensief."
             }
@@ -839,21 +842,21 @@
           "vraag": "Wat is de volgorde van behandelen?",
           "opties": [
             {
-              "tekst": "Gemodificeerde Valsalva, daarna adenosine 6 - 12 - 18 mg i.v., snel toedienen en flushen met minimaal 10 ml",
+              "tekst": "Gemodificeerde Valsalva, daarna adenosine 6 - 12 - 18 mg snel i.v. met flush",
               "juist": true
             },
             {
-              "tekst": "Adenosine 6 - 12 - 18 mg, langzaam i.v. in 2 minuten",
+              "tekst": "Adenosine 6 - 12 - 18 mg langzaam i.v. in 2 minuten, daarna Valsalva",
               "juist": false,
               "feedback": "Adenosine heeft een halfwaardetijd van 10 seconden: snel toedienen en direct flushen."
             },
             {
-              "tekst": "Amiodaron 300 mg in 15 minuten",
+              "tekst": "Gemodificeerde Valsalva, daarna amiodaron 300 mg i.v. in 15 minuten",
               "juist": false,
               "feedback": "Amiodaron is voor breed-complex regulaire tachycardie, of na mislukte cardioversie bij een unresponsive patiënt."
             },
             {
-              "tekst": "Direct cardioverteren met 150 joule",
+              "tekst": "Direct synchroon cardioverteren met 150 - 200 joule, daarna Valsalva",
               "juist": false,
               "feedback": "Cardioversie is voor de unresponsive patiënt."
             }
@@ -894,15 +897,15 @@
               "juist": true
             },
             {
-              "tekst": "Dat is verplicht voor de declaratie",
+              "tekst": "Dat is verplicht voor de registratie en declaratie van de rit",
               "juist": false
             },
             {
-              "tekst": "Zodat je de adenosine-dosis kunt berekenen",
+              "tekst": "Zodat je de volgende adenosinedosis op het juiste moment kunt geven",
               "juist": false
             },
             {
-              "tekst": "Het is niet nodig als het ECG vooraf is gemaakt",
+              "tekst": "Om vast te leggen dat de adenosine gegeven is, voor het medicatiedossier",
               "juist": false
             }
           ],
@@ -1068,18 +1071,19 @@
               "juist": true
             },
             {
-              "tekst": "Salbutamol/ipratropium 5/1 mg vernevelen en hydrocortison 200 mg i.v.",
+              "tekst": "Salbutamol/ipratropium 5/1 mg vernevelen (herhalen op geleide van effect) en hydrocortison 200 mg i.v.",
               "juist": false,
               "feedback": "5/1 mg is de dosering voor kinderen vanaf 4 jaar. Volwassenen krijgen 2,5/0,5 mg."
             },
             {
-              "tekst": "Furosemide 80 mg i.v. en nitroglycerine 0,4 mg s.l.",
+              "tekst": "Furosemide 80 mg i.v. en nitroglycerine 0,4 mg s.l. (iedere 5 minuten herhalen)",
               "juist": false,
               "feedback": "Dat is de behandeling van acuut hartfalen. Hier piept hij en heeft hij geen crepitaties."
             },
             {
-              "tekst": "Adrenaline 0,5 mg i.m.",
-              "juist": false
+              "tekst": "Adrenaline 0,5 mg i.m. en salbutamol/ipratropium 2,5/0,5 mg vernevelen",
+              "juist": false,
+              "feedback": "Adrenaline i.m. hoort bij anafylaxie, niet bij een exacerbatie COPD."
             }
           ],
           "uitleg": "Gebruik bij voorkeur eerst de inhalator van de patiënt zelf. Bij onvoldoende effect: salbutamol/ipratropium 2,5/0,5 mg vernevelen, herhalen op geleide van effect. Hydrocortison 200 mg i.v. (indien i.v. niet lukt: i.m.).",
@@ -1090,19 +1094,19 @@
           "vraag": "Wanneer kun je de hydrocortison achterwege laten?",
           "opties": [
             {
-              "tekst": "Als de patiënt al gestart is met een (orale) stootkuur corticosteroïden die effect heeft",
+              "tekst": "Als hij al een (orale) stootkuur corticosteroïden met effect gebruikt",
               "juist": true
             },
             {
-              "tekst": "Als de patiënt koorts heeft",
+              "tekst": "Als de patiënt koorts heeft, omdat corticosteroïden een infectie verergeren",
               "juist": false
             },
             {
-              "tekst": "Als de saturatie boven de 88% komt",
+              "tekst": "Als de saturatie na de eerste verneveling boven de 88% komt",
               "juist": false
             },
             {
-              "tekst": "Bij patiënten ouder dan 65 jaar",
+              "tekst": "Bij patiënten ouder dan 65 jaar vanwege het risico op een delier",
               "juist": false
             }
           ],
