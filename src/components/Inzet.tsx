@@ -8,6 +8,7 @@ import {
   BEVINDING_LABEL,
   EXTRA,
   EXTRA_LABEL,
+  extraReden,
   LAAGDREMPELIG,
   LETTERS,
   LETTER_NAAM,
@@ -682,8 +683,9 @@ function PatTerugkoppeling({ inzet, pat }: { inzet: Inzet; pat: ReturnType<typeo
   const items: { kleur: string; tekst: string }[] = [];
   for (const id of pat.vergeten) items.push({ kleur: "bg-red-50 text-red-900", tekst: `🧳 ${MATERIAAL_LABEL[id]} ligt nog in de wagen. Je loopt terug.` });
   for (const id of pat.afgeraden) items.push({ kleur: "bg-orange-50 text-orange-900", tekst: `⚠️ ${MATERIAAL_LABEL[id]}: ${inzet.pat.materiaal.afgeraden?.[id]}` });
-  for (const id of pat.extraGemist) items.push({ kleur: "bg-red-50 text-red-900", tekst: `📞 Je had ${EXTRA_LABEL[id]} moeten aanvragen.` });
-  for (const id of pat.extraOverbodig) items.push({ kleur: "bg-slate-100 text-slate-700", tekst: `${EXTRA_LABEL[id]} is hier niet nodig; je kunt cancelen.` });
+  const reden = (id: string) => (extraReden(inzet, id) ? ` ${extraReden(inzet, id)}` : "");
+  for (const id of pat.extraGemist) items.push({ kleur: "bg-red-50 text-red-900", tekst: `📞 Je had ${EXTRA_LABEL[id]} moeten aanvragen.${reden(id)}` });
+  for (const id of pat.extraOverbodig) items.push({ kleur: "bg-slate-100 text-slate-700", tekst: `${EXTRA_LABEL[id]} is hier niet nodig; je kunt cancelen.${reden(id)}` });
   if (!items.length) items.push({ kleur: "bg-green-50 text-green-900", tekst: "✅ Je hebt alles wat je nodig hebt bij je." });
   return (
     <div className="space-y-1.5">
@@ -693,6 +695,29 @@ function PatTerugkoppeling({ inzet, pat }: { inzet: Inzet; pat: ReturnType<typeo
         </p>
       ))}
     </div>
+  );
+}
+
+function ExtraInzetTerugkoppeling({ inzet, pat }: { inzet: Inzet; pat: ReturnType<typeof scorePat> }) {
+  const regels: { id: string; icoon: string; kop: string }[] = [
+    ...pat.extraGoed.map((id) => ({ id, icoon: "✅", kop: "goed aangevraagd" })),
+    ...pat.extraNuttig.map((id) => ({ id, icoon: "👍", kop: "goed te verdedigen" })),
+    ...pat.extraOverbodig.map((id) => ({ id, icoon: "➖", kop: "hier niet nodig" })),
+    ...pat.extraGemist.map((id) => ({ id, icoon: "❌", kop: "niet aangevraagd, maar hoort erbij" })),
+    ...pat.extraKon.map((id) => ({ id, icoon: "💡", kop: "had ook gekund" })),
+  ];
+  if (!regels.length) return <li>📞 Extra inzet: niet nodig, en je vroeg ook niets extra aan.</li>;
+  return (
+    <li>
+      📞 Extra inzet:
+      <ul className="ml-5 mt-1 space-y-1">
+        {regels.map(({ id, icoon, kop }) => (
+          <li key={id}>
+            {icoon} <b>{EXTRA_LABEL[id]}</b>: {kop}.{extraReden(inzet, id) && <> {extraReden(inzet, id)}</>}
+          </li>
+        ))}
+      </ul>
+    </li>
   );
 }
 
@@ -810,7 +835,7 @@ function Nabespreking({
           {pat.vergeten.length > 0 && <li>🧳 Vergeten mee te nemen: {pat.vergeten.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
           {pat.afgeraden.length > 0 && <li>🧳 Minder geschikt materiaal: {pat.afgeraden.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
           {pat.overbodigMat.length > 0 && <li>🎒 Extra gesjouwd: {pat.overbodigMat.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
-          {pat.extraGemist.length > 0 && <li>📞 Niet aangevraagd: {pat.extraGemist.map((x) => EXTRA_LABEL[x]).join(", ")}.</li>}
+          <ExtraInzetTerugkoppeling inzet={inzet} pat={pat} />
           {ond.gemist.length > 0 && (
             <li>
               🔎 Gemist onderzoek:

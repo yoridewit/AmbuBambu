@@ -70,7 +70,11 @@
           "kern": [],
           "nuttig": [
             "politie"
-          ]
+          ],
+          "redenen": {
+            "politie": "Goed te verdedigen: bij een verkeersongeval op het fietspad regelt de politie het verkeer en de afhandeling.",
+            "mmt": "Nu geen MMT-criterium: hij is aanspreekbaar. Schaal op als zijn bewustzijn verder daalt."
+          }
         },
         "uitleg": "Hoofdletsel bij een oudere zonder helm, verward: verwacht een afwijkende D en letsel in de E. De wervelkolom is mogelijk onbeoordeelbaar, dus neem immobilisatiemateriaal mee. Vraag je ook af waarom hij tegen die paal reed. Bij elk trauma hoort in de C ook de zoektocht naar inwendig bloedverlies: de 4 B's (borst, buik, bekken, bovenbenen)."
       },
@@ -524,7 +528,13 @@
             "politie",
             "brandweer",
             "tweede"
-          ]
+          ],
+          "redenen": {
+            "mmt": "Hoog-energetisch ongeval met verwacht letsel van bekken of bovenbeen: dat is een inzetcriterium voor het MMT.",
+            "politie": "Goed te verdedigen: verkeersongeval op een provinciale weg, dus verkeer regelen en afhandeling.",
+            "brandweer": "Goed te verdedigen: afzetten en een veilige werkplek op een provinciale weg, en helpen tillen uit de berm.",
+            "tweede": "Goed te verdedigen: extra handen voor schepbrancard en vacuümmatras, en mogelijk meer slachtoffers."
+          }
         },
         "uitleg": "Hoge snelheid motor tegen vangrail: denk aan bekken, femur, wervelkolom, thorax en buik. Neem bekkenband, schepbrancard en vacuümmatras mee. Het event (ongeval met hoge snelheid) en het verwachte letsel (fracturen bekken/bovenbeen bij ernstig mechanisme) zijn inzetcriteria voor het MMT."
       },
@@ -770,7 +780,12 @@
           ],
           "nuttig": [
             "tweede"
-          ]
+          ],
+          "redenen": {
+            "politie": "Eigen veiligheid eerst: de dader is mogelijk nog in de buurt.",
+            "mmt": "Penetrerend letsel van de thorax is een inzetcriterium voor het MMT.",
+            "tweede": "Goed te verdedigen: na een vechtpartij kunnen er meer gewonden zijn."
+          }
         },
         "uitleg": "Eigen veiligheid eerst: de dader is mogelijk in de buurt, dus politie. Een steekwond in de borst is een inzetcriterium voor het MMT. Verwacht problemen in B (pneumothorax) en C (bloeding, tamponade)."
       },
@@ -1022,7 +1037,10 @@
           "kern": [],
           "nuttig": [
             "politie"
-          ]
+          ],
+          "redenen": {
+            "politie": "Goed te verdedigen: een onvoorspelbare situatie in het centrum, en na naloxon kan hij onrustig of agressief wakker worden."
+          }
         },
         "uitleg": "Bewusteloos met een spuit erbij: verwacht een opiaatintoxicatie met ademdepressie, dus A- en B-problemen. Neem afzuiging mee. Let op naaldaccidenten."
       },

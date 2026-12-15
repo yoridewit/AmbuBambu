@@ -483,10 +483,17 @@
         "extra": {
           "kern": [],
           "nuttig": [
+            "brandweer",
             "tweede"
-          ]
+          ],
+          "redenen": {
+            "brandweer": "Goed te verdedigen: ze moet horizontaal over een smalle trap en de brandweer kan helpen tillen (tilassistentie). Vraag het vroeg aan, maar wacht er niet op: lukt het met de schepbrancard en extra handen, dan vertrek je en cancel je de brandweer.",
+            "tweede": "Extra handen voor de trap en voor de zorg: twee infusen, continu masseren, catheteriseren. In sommige regio's ook voor de baby.",
+            "mmt": "Geen MMT-criterium: wat ze nodig heeft (bloed, OK) is in het ziekenhuis. Zo kort mogelijk ter plaatse en snel vervoeren.",
+            "politie": "Geen aanwijzing voor gevaar of geweld."
+          }
         },
-        "uitleg": "Meer dan 1000 ml na de bevalling is een HPP. Verwacht een C-probleem. Ze moet horizontaal naar beneden: denk vooraf na over de smalle trap (schepbrancard). De verloskundige is al ter plaatse."
+        "uitleg": "Meer dan 1000 ml na de bevalling is een HPP. Verwacht een C-probleem. Ze moet horizontaal naar beneden: denk vooraf na over de smalle trap (schepbrancard, extra handen, eventueel tilassistentie van de brandweer). De verloskundige is al ter plaatse."
       },
       "terPlaatse": "De vrouw ligt bleek in bed, de verloskundige masseert de baarmoeder. Op de vloer liggen doorweekte matjes. De baby ligt bij de partner.",
       "driehoek": {
@@ -637,7 +644,8 @@
       "nabespreking": "Bij een ernstige HPP blijf je zo kort mogelijk ter plaatse. Horizontaal vervoeren, continu masseren, oxytocine aanvullen tot maximaal 20 IE en tranexaminezuur. Denk in de PAT/PAP al aan de trap. Denk aan de 4 T's (tonus 70%, trauma 20%, tissue 10%, trombine 1%) en aan verborgen bloedverlies in de uterus.",
       "controleren": [
         "Of je de baby meeneemt of bij de partner laat, verschilt per situatie en regio.",
-        "Leerboek H31: zuurstof, liefst twee infusen, vullen tot ongeveer het verloren volume, blaaskatheter, continue uterusmassage, placenta mee: dit sluit aan op het LPA."
+        "Leerboek H31: zuurstof, liefst twee infusen, vullen tot ongeveer het verloren volume, blaaskatheter, continue uterusmassage, placenta mee: dit sluit aan op het LPA.",
+        "Of en hoe snel de brandweer tilassistentie geeft bij een smalle trap, verschilt per regio."
       ],
       "bron": "LPA 11: Hemorraghia post partum, medicatie oxytocine"
     }

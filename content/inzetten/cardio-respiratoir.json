@@ -327,7 +327,10 @@
           ]
         },
         "extra": {
-          "kern": []
+          "kern": [],
+          "redenen": {
+            "brandweer": "Niet nodig: ze kan zittend naar beneden in de trapstoel (zitten is voor haar zelfs beter), en een flat heeft vaak een lift."
+          }
         },
         "uitleg": "Nachtelijke benauwdheid en niet plat kunnen liggen (orthopneu) wijst richting hartfalen. Zuurstof en CPAP gaan mee: je wilt niet drie trappen op en af om ze alsnog te halen. Troponine-POCT kan helpen bij een cardiale oorzaak, en een vernevelset is handig als het toch COPD blijkt."
       },
