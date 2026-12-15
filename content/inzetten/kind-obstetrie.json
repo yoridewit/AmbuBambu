@@ -150,16 +150,16 @@
               "juist": true
             },
             {
-              "tekst": "1,2 mg = 0,24 ml",
+              "tekst": "1,2 mg = 0,24 ml (5 mg/ml)",
               "juist": false,
               "feedback": "Dat is 0,1 mg/kg, de i.v.-dosering."
             },
             {
-              "tekst": "5 mg = 1 ml",
+              "tekst": "5,0 mg = 1,0 ml (5 mg/ml)",
               "juist": false
             },
             {
-              "tekst": "10 mg = 2 ml",
+              "tekst": "10,0 mg = 2,0 ml (5 mg/ml)",
               "juist": false,
               "feedback": "Dat is de volwassen dosering."
             }
@@ -176,16 +176,16 @@
               "juist": true
             },
             {
-              "tekst": "Koorts boven 39 °C",
+              "tekst": "Koorts hoger dan 39 °C",
               "juist": false
             },
             {
-              "tekst": "Leeftijd 18 maanden",
+              "tekst": "Leeftijd jonger dan 2 jaar",
               "juist": false,
               "feedback": "Atypisch is bij kinderen < 6 maanden of ≥ 6 jaar."
             },
             {
-              "tekst": "Gegeneraliseerd schokken",
+              "tekst": "Gegeneraliseerd tonisch-klonisch",
               "juist": false,
               "feedback": "Juist focale aspecten maken het atypisch."
             }
@@ -199,19 +199,19 @@
           "vraag": "Wat is het beleid volgens het protocol?",
           "opties": [
             {
-              "tekst": "Geen atypische koortsconvulsie en geen meningitis: 'transfer' (geen ziekenhuis nodig), met goede uitleg en vangnet",
+              "tekst": "'Transfer' (geen ziekenhuis), met goede uitleg en een vangnet",
               "juist": true
             },
             {
-              "tekst": "Altijd naar het ziekenhuis bij een eerste koortsconvulsie",
+              "tekst": "Transfer ziekenhuis, want een eerste koortsconvulsie moet altijd gezien worden",
               "juist": false
             },
             {
-              "tekst": "Transfer ziekenhuis omdat de koorts boven 39 °C is",
+              "tekst": "Transfer ziekenhuis, omdat de koorts boven 39 °C was",
               "juist": false
             },
             {
-              "tekst": "Midazolam meegeven aan de ouders",
+              "tekst": "'Transfer', en midazolam achterlaten bij de ouders voor een volgende keer",
               "juist": false
             }
           ],
@@ -340,17 +340,17 @@
               "juist": true
             },
             {
-              "tekst": "Epiglottitis",
+              "tekst": "Epiglottitis met dreigende obstructie van de bovenste luchtweg",
               "juist": false,
               "feedback": "Epiglottitis geeft eerder een ziek, toxisch kind met kwijlen, slikklachten en hoge koorts, zonder blafhoest."
             },
             {
-              "tekst": "Corpus alienum",
+              "tekst": "Corpus alienum in de bovenste luchtweg met partiële obstructie",
               "juist": false,
               "feedback": "Geen verslikincident, en er is een geleidelijk begin met verkoudheid."
             },
             {
-              "tekst": "Laryngitis subglottica, mild",
+              "tekst": "Laryngitis subglottica, mild: alleen blafhoest zonder respiratoire nood",
               "juist": false,
               "feedback": "Stridor in rust met intrekkingen is geen milde vorm."
             }
@@ -367,17 +367,17 @@
               "juist": true
             },
             {
-              "tekst": "Alleen budesonide 2 mg vernevelen",
+              "tekst": "Alleen budesonide 2 mg vernevelen, adrenaline is niet nodig",
               "juist": false,
               "feedback": "Budesonide alleen is voor blafhoest zonder (dreigende) respiratoire insufficiëntie."
             },
             {
-              "tekst": "Adrenaline 0,15 mg i.m.",
+              "tekst": "Adrenaline 0,15 mg i.m., daarna budesonide 2 mg vernevelen",
               "juist": false,
               "feedback": "Dat is de behandeling van anafylaxie bij een kind < 6 jaar."
             },
             {
-              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen",
+              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen en budesonide 2 mg",
               "juist": false,
               "feedback": "Dat werkt op de lagere luchtwegen, niet op zwelling subglottisch."
             }
@@ -535,21 +535,23 @@
           "vraag": "Hoeveel oxytocine mag ze nog krijgen?",
           "opties": [
             {
-              "tekst": "10 IE i.v. in 5 - 10 minuten (maximaal 20 IE inclusief de gift van de verloskundige)",
+              "tekst": "10 IE i.v. in 5 - 10 minuten (maximaal 20 IE inclusief de 5 IE van de verloskundige)",
               "juist": true
             },
             {
-              "tekst": "20 IE i.v. als bolus",
+              "tekst": "20 IE i.v. in 5 - 10 minuten (de i.m.-gift van de verloskundige telt niet mee)",
               "juist": false,
               "feedback": "Het maximum is 20 IE in totaal, inclusief de 5 IE van de verloskundige. Snelle i.v.-toediening kan hypotensie met reflextachycardie geven."
             },
             {
-              "tekst": "Niets meer, de verloskundige heeft al oxytocine gegeven",
-              "juist": false
+              "tekst": "Niets meer: na een gift van de verloskundige mag de ambulance geen oxytocine geven",
+              "juist": false,
+              "feedback": "Het maximum is 20 IE inclusief de gift van de verloskundige: er is nog ruimte."
             },
             {
-              "tekst": "10 IE i.v. snel, herhalen iedere 5 minuten",
-              "juist": false
+              "tekst": "10 IE i.v. als snelle bolus, iedere 5 minuten herhalen tot de bloeding stopt",
+              "juist": false,
+              "feedback": "Oxytocine dien je toe in 5 - 10 minuten, tot maximaal 20 IE in totaal. Snelle i.v.-toediening kan hypotensie met reflextachycardie geven."
             }
           ],
           "uitleg": "Oxytocine volwassene 10 IE i.v. in 5 - 10 minuten, maximaal 20 IE inclusief de gift van de verloskundige/huisarts. Lukt i.v. niet, dan i.m. Contra-indicatie: (pre-)eclampsie. Achtergrond uit het leerboek (H31), handel volgens het LPA hierboven: profylactisch 5 IE i.m.; bij ruim of aanhoudend bloedverlies een tweede dosis van 10 IE i.m. of langzaam i.v.",
@@ -560,21 +562,22 @@
           "vraag": "De blaas is gevuld. Wat doe je daarmee?",
           "opties": [
             {
-              "tekst": "(Laten) catheteriseren vóór de transfer, want een volle blaas belemmert het samentrekken van de uterus",
+              "tekst": "(Laten) catheteriseren vóór de transfer, zodat de uterus beter samentrekt",
               "juist": true
             },
             {
-              "tekst": "Niets, dat doet het ziekenhuis",
+              "tekst": "Niets, catheteriseren gebeurt in het ziekenhuis na de overdracht",
               "juist": false
             },
             {
-              "tekst": "Haar laten plassen op de wc",
+              "tekst": "Haar laten plassen op de wc, zodat jullie daarna kunnen vertrekken",
               "juist": false,
               "feedback": "Ze is in shock: niet laten opstaan."
             },
             {
-              "tekst": "Furosemide geven",
-              "juist": false
+              "tekst": "De uterusmassage staken tot de blaas vanzelf geleegd is",
+              "juist": false,
+              "feedback": "Uterusmassage voer je continu uit."
             }
           ],
           "uitleg": "Bij een volle blaas trekt de uterus minder goed samen. Catheteriseer (of laat catheteriseren) voor de transfer, en voer continu uterusmassage uit.",
@@ -585,20 +588,21 @@
           "vraag": "Welke andere medicatie geef je?",
           "opties": [
             {
-              "tekst": "Zuurstof FiO2 1,0, tranexaminezuur 1000 mg i.v. in 1 - 2 minuten en ringerlactaat 500 ml herhalen tot maximaal het geschatte bloedverlies",
+              "tekst": "Zuurstof FiO2 1,0, tranexaminezuur 1000 mg i.v. en ringerlactaat 500 ml herhalen tot het geschatte bloedverlies",
               "juist": true
             },
             {
-              "tekst": "Ringerlactaat tot alert of systolisch > 80 mmHg (permissieve hypotensie)",
+              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml tot alert of systolisch > 80 mmHg (permissieve hypotensie)",
               "juist": false,
               "feedback": "Permissieve hypotensie geldt niet bij zwangeren, en bij HPP is het doel vullen tot maximaal het geschatte bloedverlies."
             },
             {
-              "tekst": "Tranexaminezuur 20 mg/kg",
-              "juist": false
+              "tekst": "Zuurstof FiO2 1,0, tranexaminezuur 20 mg/kg i.v. en ringerlactaat 10 ml/kg (max. 3 keer)",
+              "juist": false,
+              "feedback": "20 mg/kg en 10 ml/kg zijn kinderdoseringen."
             },
             {
-              "tekst": "Alleen zuurstof, vocht verdunt de stolling",
+              "tekst": "Alleen zuurstof FiO2 1,0: vocht verdunt de stolling en tranexaminezuur is post partum gecontra-indiceerd",
               "juist": false
             }
           ],
@@ -614,15 +618,15 @@
               "juist": true
             },
             {
-              "tekst": "Alleen de patiënt, de verloskundige blijft bij de baby",
+              "tekst": "Alleen de patiënt; de verloskundige blijft thuis bij de pasgeborene",
               "juist": false
             },
             {
-              "tekst": "De baby, zodat er borstvoeding gegeven kan worden",
+              "tekst": "De baby en de partner; de placenta blijft thuis bij de verloskundige",
               "juist": false
             },
             {
-              "tekst": "Niets bijzonders",
+              "tekst": "Het gewogen verband en de geboortepapieren van de baby",
               "juist": false
             }
           ],

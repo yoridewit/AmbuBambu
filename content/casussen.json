@@ -25,8 +25,8 @@
           "vraag": "Wat geef je volgens het protocol?",
           "opties": [
             { "tekst": "Glucose 10% i.v. 50 ml, herhalen op geleide van effect", "juist": true },
-            { "tekst": "Glucagon 1 mg i.m. als eerste keus", "juist": false, "feedback": "Glucagon i.m. is voor als glucose 10% i.v. niet mogelijk is. Het kan tot 10 minuten duren voordat het werkt." },
-            { "tekst": "Glucose 10% i.v. 2 ml/kg", "juist": false, "feedback": "Dat is de kinderdosering." },
+            { "tekst": "Glucagon 1 mg i.m. als eerste keus, daarna laten eten", "juist": false, "feedback": "Glucagon i.m. is voor als glucose 10% i.v. niet mogelijk is. Het kan tot 10 minuten duren voordat het werkt." },
+            { "tekst": "Glucose 10% i.v. 2 ml/kg, herhalen op geleide van effect", "juist": false, "feedback": "Dat is de kinderdosering." },
             { "tekst": "Laten eten en drinken: 20 - 40 g koolhydraten", "juist": false, "feedback": "Alleen als de patiënt zelf veilig kan eten en drinken." }
           ],
           "uitleg": "Kan niet zelf eten/drinken: glucose 10% i.v. (volwassene 50 ml, kind 2 ml/kg). Glucagon i.m. (volwassene 1 mg, kind 0,5 mg bij < 25 kg of < 8 jaar) als i.v. niet mogelijk is."
@@ -35,9 +35,9 @@
           "situatie": "Na 50 ml glucose 10% knapt de man op: hij is helder en zegt dat hij type 2 diabetes heeft. Hij gebruikt naast insuline ook gliclazide. Hij wil graag thuis blijven.",
           "vraag": "Wat is de beste vervolgstap?",
           "opties": [
-            { "tekst": "Laten eten (langwerkende koolhydraten) en transfer ziekenhuis vanwege het gebruik van een sulfonylureumderivaat", "juist": true },
-            { "tekst": "Thuis laten, glucose is nu immers goed", "juist": false, "feedback": "Sulfonylureumderivaten (zoals gliclazide) hebben een lange werkingsduur, waardoor de hypo kan terugkeren." },
-            { "tekst": "Nogmaals 50 ml glucose 10% preventief geven", "juist": false, "feedback": "Herhalen gebeurt op geleide van effect, niet preventief." }
+            { "tekst": "Laten eten en transfer ziekenhuis, want hij gebruikt een sulfonylureumderivaat", "juist": true },
+            { "tekst": "Laten eten en thuis laten, de glucose is nu immers weer normaal", "juist": false, "feedback": "Sulfonylureumderivaten (zoals gliclazide) hebben een lange werkingsduur, waardoor de hypo kan terugkeren." },
+            { "tekst": "Nogmaals 50 ml glucose 10% preventief geven en daarna thuis laten", "juist": false, "feedback": "Herhalen gebeurt op geleide van effect, niet preventief." }
           ],
           "uitleg": "Transfer ziekenhuis bij gebruik van orale bloedglucoseverlagende middelen (sulfonylureumderivaten) of langwerkende insuline vanwege het risico op een recidief hypo. Denk ook aan een laagdrempelig ECG: bij DM kan een ACS zonder typische klachten voorkomen."
         }
@@ -68,8 +68,8 @@
           "vraag": "Hoe geef je acetylsalicylzuur bij STEMI bij voorkeur, en waarom?",
           "opties": [
             { "tekst": "500 mg i.v., vanwege de matige opname van orale medicatie bij STEMI-patiënten", "juist": true },
-            { "tekst": "160 - 320 mg oraal, dat werkt net zo snel", "juist": false, "feedback": "Oraal is de keuze bij non-STEMI. Bij STEMI is oraal alleen het alternatief als i.v. niet mogelijk is." },
-            { "tekst": "Geen acetylsalicylzuur, alleen heparine", "juist": false, "feedback": "Acetylsalicylzuur is onderdeel van de STEMI-behandeling." }
+            { "tekst": "160 - 320 mg oraal (dispergeerbaar), dat werkt bij STEMI net zo snel", "juist": false, "feedback": "Oraal is de keuze bij non-STEMI. Bij STEMI is oraal alleen het alternatief als i.v. niet mogelijk is." },
+            { "tekst": "Geen acetylsalicylzuur: heparine 5000 IE i.v. volstaat tot aan de PCI", "juist": false, "feedback": "Acetylsalicylzuur is onderdeel van de STEMI-behandeling." }
           ],
           "uitleg": "Volgens de toelichting heeft i.v. acetylsalicylzuur bij STEMI de voorkeur vanwege de matige absorptie en biologische beschikbaarheid van orale medicatie in de korte tijd tot de PCI."
         },
@@ -78,8 +78,8 @@
           "vraag": "Welke combinatie hoort bij de STEMI-tak (landelijk)?",
           "opties": [
             { "tekst": "Ticagrelor 180 mg oraal of prasugrel 60 mg oraal (regio-afhankelijk), heparine 5000 IE i.v.", "juist": true },
-            { "tekst": "Clopidogrel 600 mg en heparine 10.000 IE", "juist": false },
-            { "tekst": "Ticagrelor 90 mg oraal en heparine 2500 IE i.v.", "juist": false }
+            { "tekst": "Clopidogrel 600 mg oraal (regio-afhankelijk) en heparine 10.000 IE i.v.", "juist": false },
+            { "tekst": "Ticagrelor 90 mg oraal of prasugrel 10 mg oraal (regio-afhankelijk), heparine 2500 IE i.v.", "juist": false }
           ],
           "uitleg": "Landelijk: keuze prasugrel 60 mg of ticagrelor 180 mg is regio-afhankelijk; IJsselland noemt ticagrelor 180 mg. Heparine 5000 IE i.v. Daarna transfer PCI-centrum."
         },
@@ -87,9 +87,9 @@
           "situatie": "Ondanks nitroglycerine (0,4 mg s.l., herhaald op geleide van pijn en bloeddruk) heeft ze nog veel pijn. Ze weegt 70 kg.",
           "vraag": "Wat kun je volgens de tak 'onvoldoende resultaat nitroglycerine' geven?",
           "opties": [
-            { "tekst": "Paracetamol 1000 mg en/of fentanyl 0,001 - 0,004 mg/kg (hier 0,07 - 0,28 mg) intranasaal of i.v.", "juist": true },
-            { "tekst": "Diclofenac 75 mg i.m.", "juist": false, "feedback": "Een NSAID hoort niet in het protocol ACS." },
-            { "tekst": "Morfine 10 mg i.v.", "juist": false, "feedback": "Staat niet in deze versie van het protocol ACS." }
+            { "tekst": "Paracetamol 1000 mg en/of fentanyl 0,001 - 0,004 mg/kg intranasaal of i.v.", "juist": true },
+            { "tekst": "Diclofenac 75 mg i.m. en/of paracetamol 1000 mg oraal of i.v.", "juist": false, "feedback": "Een NSAID hoort niet in het protocol ACS." },
+            { "tekst": "Morfine 10 mg i.v. en/of metoclopramide 10 mg i.v. tegen de misselijkheid", "juist": false, "feedback": "Staat niet in deze versie van het protocol ACS." }
           ],
           "uitleg": "Fentanyl: 0,001 - 0,004 mg/kg. Bij 70 kg is dat 0,07 - 0,28 mg (70 - 280 microgram), getitreerd."
         },
@@ -98,7 +98,7 @@
           "vraag": "Welke onderdelen vermeld je volgens het protocol Communicatie minimaal bij een vooraankondiging?",
           "opties": [
             { "tekst": "Situation, recommendation en geschatte aankomsttijd", "juist": true },
-            { "tekst": "Alleen naam, leeftijd en aankomsttijd", "juist": false },
+            { "tekst": "Identificatie, situation en geschatte aankomsttijd", "juist": false, "feedback": "De recommendation hoort er minimaal bij." },
             { "tekst": "De volledige (I)SBAR(R) inclusief alle medicatie", "juist": false, "feedback": "Mag, maar minimaal zijn situation, recommendation en aankomsttijd vereist." }
           ],
           "uitleg": "Communiceer volgens (I)SBAR(R). Vooraankondiging: tenminste situation, recommendation en geschatte aankomsttijd."
@@ -120,8 +120,8 @@
           "vraag": "Hoe ernstig is deze reactie volgens het protocol?",
           "opties": [
             { "tekst": "Ernstige symptomen: stridor, bronchospasme en tekenen van shock", "juist": true },
-            { "tekst": "Milde symptomen in 2 of meer tracti", "juist": false, "feedback": "Stridor, bronchospasme, shock en angio-oedeem zijn ernstige symptomen." },
-            { "tekst": "Milde symptomen in 1 tractus", "juist": false }
+            { "tekst": "Milde symptomen in 2 of meer tracti (huid en maag-darm)", "juist": false, "feedback": "Stridor, bronchospasme, shock en angio-oedeem zijn ernstige symptomen." },
+            { "tekst": "Milde symptomen in 1 tractus: alleen huidverschijnselen", "juist": false }
           ],
           "uitleg": "Ernstige symptomen: stridor, bronchospasme, shock, angio-oedeem. Milde symptomen: jeuk, erytheem, urticaria, defecatiedrang, buikpijn, braken."
         },
@@ -129,10 +129,10 @@
           "situatie": "De epipen heeft onvoldoende effect gehad.",
           "vraag": "Wat doe je als eerste?",
           "opties": [
-            { "tekst": "Adrenaline 0,3 mg i.m. in de dijbeenspier (6 - 12 jaar), ook na een epipen herhalen", "juist": true },
-            { "tekst": "Adrenaline 0,15 mg i.m.", "juist": false, "feedback": "0,15 mg is voor kinderen < 6 jaar." },
-            { "tekst": "Eerst clemastine 2 mg i.v.", "juist": false, "feedback": "Kinderen krijgen geen clemastine vanwege de bijwerkingen, en adrenaline gaat altijd voor." },
-            { "tekst": "Adrenaline 0,5 mg i.v.", "juist": false, "feedback": "I.m. is veiliger dan i.v. en werkt nagenoeg even snel." }
+            { "tekst": "Adrenaline 0,3 mg i.m. in de dijbeenspier (6 - 12 jaar), ook na een epipen", "juist": true },
+            { "tekst": "Adrenaline 0,15 mg i.m. in de dijbeenspier, ook na een epipen", "juist": false, "feedback": "0,15 mg is voor kinderen < 6 jaar." },
+            { "tekst": "Eerst clemastine 2 mg i.v., daarna adrenaline als dat onvoldoende helpt", "juist": false, "feedback": "Kinderen krijgen geen clemastine vanwege de bijwerkingen, en adrenaline gaat altijd voor." },
+            { "tekst": "Adrenaline 0,5 mg i.v., omdat de epipen i.m. al onvoldoende werkte", "juist": false, "feedback": "I.m. is veiliger dan i.v. en werkt nagenoeg even snel." }
           ],
           "uitleg": "Adrenaline is altijd het eerste medicament bij een ernstige reactie, laagdrempelig i.m. Herhaal op geleide van effect iedere 5 - 15 minuten, ook na een epipen. Bij kinderen in de m. vastus lateralis vanwege de hogere absorptiesnelheid."
         },
@@ -141,8 +141,8 @@
           "vraag": "Welke vernevelingsdosering salbutamol/ipratropiumbromide past bij hem?",
           "opties": [
             { "tekst": "5 mg / 1 mg (≥ 4 jaar)", "juist": true },
-            { "tekst": "2,5 mg / 0,5 mg", "juist": false, "feedback": "Bij kinderen is dat de dosering voor < 4 jaar (en het is de volwassenendosering)." },
-            { "tekst": "10 mg / 2 mg", "juist": false }
+            { "tekst": "2,5 mg / 0,5 mg (< 4 jaar)", "juist": false, "feedback": "Bij kinderen is dat de dosering voor < 4 jaar (en het is de volwassenendosering)." },
+            { "tekst": "10 mg / 2 mg (≥ 12 jaar)", "juist": false, "feedback": "Die dosering staat niet in het LPA. Vanaf 4 jaar is het 5 mg / 1 mg." }
           ],
           "uitleg": "Kind: 2,5 / 0,5 mg (< 4 jaar), 5 / 1 mg (≥ 4 jaar). Volwassene: 2,5 / 0,5 mg."
         },
@@ -151,8 +151,8 @@
           "vraag": "Welke vochttoediening hoort bij de tak 'shock' voor een kind van 26 kg?",
           "opties": [
             { "tekst": "Ringerlactaat 10 ml/kg = 260 ml i.v., op geleide van effect herhalen (max. 3 keer)", "juist": true },
-            { "tekst": "Ringerlactaat 500 ml i.v.", "juist": false, "feedback": "Dat is de volwassenendosering." },
-            { "tekst": "Ringerlactaat 20 ml/kg = 520 ml", "juist": false }
+            { "tekst": "Ringerlactaat 500 ml i.v., op geleide van effect herhalen (max. 2 keer)", "juist": false, "feedback": "Dat is de volwassenendosering." },
+            { "tekst": "Ringerlactaat 20 ml/kg = 520 ml i.v., op geleide van effect herhalen (max. 3 keer)", "juist": false, "feedback": "Volgens het LPA is het 10 ml/kg per gift." }
           ],
           "uitleg": "Kind: 10 ml/kg (herhaal maximaal 3 keer). Bij kinderen is hypotensie een laat teken: let op hartfrequentie en capillaire refill."
         }
@@ -173,8 +173,9 @@
           "vraag": "Wat doe je?",
           "opties": [
             { "tekst": "Couperen met midazolam intranasaal 0,2 mg/kg (hier 3 mg), tegelijk met de ABCDE-benadering", "juist": true },
-            { "tekst": "Eerst een infuus inbrengen en dan midazolam i.v. 0,1 mg/kg", "juist": false, "feedback": "I.v. heeft de voorkeur als er al een toegang ligt. Ga niet eerst prikken bij een convulsie die al > 5 minuten duurt." },
-            { "tekst": "Afwachten tot 15 minuten; een koortsconvulsie stopt meestal vanzelf", "juist": false, "feedback": "Couperen gebeurt bij persisterende convulsies langer dan 5 minuten." }
+            { "tekst": "Eerst een infuus inbrengen en dan midazolam i.v. 0,1 mg/kg (hier 1,5 mg)", "juist": false, "feedback": "I.v. heeft de voorkeur als er al een toegang ligt. Ga niet eerst prikken bij een convulsie die al > 5 minuten duurt." },
+            { "tekst": "Afwachten tot 15 minuten met ABCDE; een koortsconvulsie stopt meestal vanzelf", "juist": false, "feedback": "Couperen gebeurt bij persisterende convulsies langer dan 5 minuten." },
+            { "tekst": "Couperen met midazolam intranasaal 0,1 mg/kg (hier 1,5 mg), tegelijk met ABCDE", "juist": false, "feedback": "0,1 mg/kg is de i.v.-dosering. Intranasaal is het 0,2 mg/kg." }
           ],
           "uitleg": "Couperen na > 5 minuten persisterende convulsie. Kind: intranasaal of i.m. 0,2 mg/kg (indien i.v. niet beschikbaar), i.v. 0,1 mg/kg. Couperen is ook een van de beste manieren om de ademhaling veilig te stellen."
         },
@@ -183,8 +184,8 @@
           "vraag": "Hoeveel ml midazolam dien je intranasaal toe bij 15 kg?",
           "opties": [
             { "tekst": "0,6 ml (3 mg), verdeeld over beide neusgaten", "juist": true },
-            { "tekst": "0,3 ml (1,5 mg)", "juist": false },
-            { "tekst": "3 ml", "juist": false, "feedback": "Maximaal 1 ml per neusgat, en 3 ml zou 15 mg zijn." }
+            { "tekst": "0,3 ml (1,5 mg), verdeeld over beide neusgaten", "juist": false },
+            { "tekst": "3 ml (15 mg), verdeeld over beide neusgaten", "juist": false, "feedback": "Maximaal 1 ml per neusgat, en 3 ml zou 15 mg zijn." }
           ],
           "uitleg": "In de uitwerkingstabel: 12,5 - 15 kg = 3,0 mg = 0,6 ml. Maximaal 1 ml per neusgat. Herhaal éénmalig op geleide van effect na 5 minuten."
         },
@@ -192,9 +193,9 @@
           "situatie": "Na 3 minuten stopt de aanval. Ze is postictaal en suf. Je bepaalt ook de glucose: 5,4 mmol/l. Het was een gegeneraliseerde aanval, de eerste ooit, en de ouders zagen geen focale verschijnselen. Je ziet geen petechiën en er is geen nekstijfheid.",
           "vraag": "Welke informatie heb je nog nodig om te beslissen tussen 'transfer ziekenhuis' en 'transfer'?",
           "opties": [
-            { "tekst": "Of ze binnen 60 minuten volledig herstelt en of er geen postictale neurologische uitval is (kenmerken van een atypische koortsconvulsie)", "juist": true },
-            { "tekst": "Alleen de hoogte van de koorts", "juist": false },
-            { "tekst": "Niets meer, een koortsconvulsie hoeft nooit naar het ziekenhuis", "juist": false }
+            { "tekst": "Of ze binnen 60 minuten volledig herstelt en geen postictale uitval heeft", "juist": true },
+            { "tekst": "Of de koorts boven 39 °C is en of ze al paracetamol heeft gehad", "juist": false, "feedback": "De hoogte van de koorts maakt een koortsconvulsie niet atypisch." },
+            { "tekst": "Niets meer: een koortsconvulsie hoeft nooit naar het ziekenhuis", "juist": false, "feedback": "Een atypische koortsconvulsie of tekenen van meningitis betekenen wel transfer ziekenhuis." }
           ],
           "uitleg": "Atypisch zijn onder andere: focale aspecten, een recidief in dezelfde koortsperiode, geen volledig herstel < 60 minuten, leeftijd < 6 maanden of ≥ 6 jaar, duur > 15 minuten, neurologische voorgeschiedenis en postictale uitval. Ook tekenen van meningitis betekenen transfer ziekenhuis."
         }
@@ -215,8 +216,8 @@
           "vraag": "Wat komt volgens de ABCDE-methodiek als allereerste?",
           "opties": [
             { "tekst": "Stelp de grote bloeding(en): drukken, drukverband of tourniquet", "juist": true },
-            { "tekst": "Ademweg vrijmaken met chin lift", "juist": false, "feedback": "De patiënt praat, dus zijn ademweg is vrij. Massaal bloedverlies gaat vóór de A." },
-            { "tekst": "Eerst een infuus inbrengen", "juist": false }
+            { "tekst": "Ademweg vrijmaken met chin lift en zuurstof FiO2 1,0 geven", "juist": false, "feedback": "De patiënt praat, dus zijn ademweg is vrij. Massaal bloedverlies gaat vóór de A." },
+            { "tekst": "Eerst een infuus inbrengen en ringerlactaat 500 ml geven", "juist": false, "feedback": "Eerst stelpen, dan pas vullen." }
           ],
           "uitleg": "ABCDE-methodiek: bij een mogelijk vitaal bedreigde patiënt eerst grote bloedingen stelpen, daarna A, B, C, D en E."
         },
@@ -224,9 +225,9 @@
           "situatie": "Met een tourniquet staat de bloeding. Pols 128, RR 85/50, hij is alert maar bleek. Je hebt twee infusen en geeft zuurstof met een FiO2 van 1,0.",
           "vraag": "Wat is het doel van je vochtbeleid met ringerlactaat?",
           "opties": [
-            { "tekst": "500 ml op geleide van effect, tot alert of systolisch > 80 mmHg. Bij een alerte patiënt accepteer je hypotensie.", "juist": true },
+            { "tekst": "500 ml op geleide van effect, tot alert of systolisch > 80 mmHg", "juist": true },
             { "tekst": "Zoveel vocht geven als nodig is om de bloeddruk normaal te krijgen", "juist": false, "feedback": "Agressief vocht kan stolsels wegspoelen en verdunt de stollingsfactoren." },
-            { "tekst": "Geen vocht, alleen snel rijden", "juist": false }
+            { "tekst": "500 ml op geleide van effect, tot een systolische RR > 110 mmHg", "juist": false, "feedback": "Systolisch > 110 mmHg is het doel bij ernstig hersenletsel. Bij een verbloeding is het doel alert of systolisch > 80 mmHg." }
           ],
           "uitleg": "Permissieve hypotensie bij volwassenen. Let op: dat geldt niet voor kinderen en niet voor zwangeren."
         },
@@ -234,9 +235,9 @@
           "situatie": "Je vermoedt ook een bekkenletsel: hij heeft pijn in de lies en zijn benen liggen in exorotatie.",
           "vraag": "Wat doe je?",
           "opties": [
-            { "tekst": "Benen endoroteren en een bodysplint onderste extremiteiten aanleggen, en stabiliseren met een bekkenstabilisator", "juist": true },
+            { "tekst": "Benen endoroteren, bodysplint onderste extremiteiten en bekkenstabilisator", "juist": true },
             { "tekst": "Het bekken met beide handen veren om instabiliteit te testen", "juist": false, "feedback": "Herhaald testen kan een bloeding verergeren." },
-            { "tekst": "Niets, het bekken is niet bloedingsgevoelig", "juist": false }
+            { "tekst": "Benen in exorotatie laten liggen en alleen een vacuümmatras gebruiken", "juist": false, "feedback": "Bij (verdenking) bekkenletsel endoroteer en bodysplint je de benen en stabiliseer je met de bekkenstabilisator." }
           ],
           "uitleg": "Bekkenletsel: endoroteren, bodysplint onderste extremiteiten, bekkenstabilisator. Een bekkenfractuur kan een grote bron van bloedverlies zijn."
         },
@@ -244,9 +245,9 @@
           "situatie": "Er is vermoedelijk een inwendige bloeding die je niet kunt stelpen.",
           "vraag": "Welke medicatie overweeg je bij een niet te stelpen bloeding?",
           "opties": [
-            { "tekst": "Tranexaminezuur 1000 mg i.v. in 1 - 2 minuten, éénmalig herhalen na 30 minuten op geleide van effect", "juist": true },
-            { "tekst": "Tranexaminezuur 20 mg/kg i.m.", "juist": false, "feedback": "20 mg/kg is de kinderdosering, en die is ook i.v." },
-            { "tekst": "Heparine 5000 IE i.v.", "juist": false, "feedback": "Heparine is een antistollingsmiddel." }
+            { "tekst": "Tranexaminezuur 1000 mg i.v. in 1 - 2 minuten, eenmalig herhalen na 30 minuten", "juist": true },
+            { "tekst": "Tranexaminezuur 20 mg/kg i.m., eenmalig herhalen na 30 minuten", "juist": false, "feedback": "20 mg/kg is de kinderdosering, en die is ook i.v." },
+            { "tekst": "Tranexaminezuur 2000 mg i.v. als snelle bolus in één keer, niet herhalen", "juist": false, "feedback": "De dosering is 1000 mg in 1 - 2 minuten, eenmalig te herhalen na 30 minuten." }
           ],
           "uitleg": "Niet te stelpen bloeding: tranexaminezuur i.v. (volwassene 1000 mg, kind 20 mg/kg)."
         }
@@ -267,8 +268,8 @@
           "vraag": "Welke bevindingen passen bij 'ernstige sepsis symptomen' uit het protocol?",
           "opties": [
             { "tekst": "Systolisch < 90 mmHg, plotselinge verwardheid en een gemarmerde huid", "juist": true },
-            { "tekst": "Alleen de koorts", "juist": false, "feedback": "Koorts alleen is geen criterium voor ernstige sepsis." },
-            { "tekst": "Geen; daarvoor is een saturatie < 85% nodig", "juist": false }
+            { "tekst": "Temperatuur > 38 °C, een pols > 90/min en een ademfrequentie > 20/min", "juist": false, "feedback": "Dat zijn SIRS-criteria. Koorts en tachycardie staan niet in de LPA-lijst met ernstige sepsissymptomen." },
+            { "tekst": "Geen: daarvoor moet ook de saturatie onder de 85% zijn", "juist": false, "feedback": "Eén ernstig symptoom is genoeg, en de saturatiegrens in het LPA is < 90%." }
           ],
           "uitleg": "Ernstige sepsis symptomen: klinisch ziek, systolisch < 90 mmHg of een daling > 40 mmHg, plotselinge verwardheid of bewustzijnsverandering, saturatie < 90%, gemarmerde huid, minder urineproductie, recente chemo of immuunsuppressiva."
         },
@@ -277,8 +278,8 @@
           "vraag": "Wat is de behandeling?",
           "opties": [
             { "tekst": "Zuurstof FiO2 1,0, ringerlactaat 500 ml i.v. op geleide van effect, transfer ziekenhuis", "juist": true },
-            { "tekst": "Paracetamol en transfer naar de huisartsenpost", "juist": false },
-            { "tekst": "Ringerlactaat 10 ml/kg en thuis laten", "juist": false }
+            { "tekst": "Paracetamol 1000 mg en transfer naar de huisartsenpost voor antibiotica", "juist": false },
+            { "tekst": "Zuurstof FiO2 1,0, ringerlactaat 10 ml/kg i.v. (max. 3 keer) en transfer", "juist": false, "feedback": "10 ml/kg is de kinderdosering, en bij ernstige sepsissymptomen is het transfer ziekenhuis." }
           ],
           "uitleg": "Ernstige sepsis: zuurstof FiO2 1,0, ringerlactaat (volwassene 500 ml, kind 10 ml/kg, maximaal 3 keer) en transfer ziekenhuis. Vroege tekenen zijn tachycardie, tachypneu en een veranderde mentale status."
         }

@@ -148,18 +148,19 @@
               "juist": true
             },
             {
-              "tekst": "Wachten: adrenaline mag pas na 30 minuten herhaald worden",
+              "tekst": "Ringerlactaat 500 ml i.v. en vernevelen; adrenaline mag pas na 30 minuten herhaald worden",
               "juist": false,
               "feedback": "Adrenaline herhaal je op geleide van effect iedere 5 - 15 minuten."
             },
             {
-              "tekst": "Ringerlactaat 10 ml/kg, maximaal 3 keer",
+              "tekst": "Adrenaline herhalen, ringerlactaat 10 ml/kg i.v. (maximaal 3 keer) en vernevelen",
               "juist": false,
               "feedback": "Dat is de kinderdosering."
             },
             {
-              "tekst": "Hydrocortison 200 mg i.v. in plaats van adrenaline",
-              "juist": false
+              "tekst": "Clemastine 2 mg i.v. en hydrocortison 200 mg i.v. in plaats van nog een keer adrenaline",
+              "juist": false,
+              "feedback": "Adrenaline is altijd het eerste middel en herhaal je iedere 5 - 15 minuten op geleide van effect."
             }
           ],
           "uitleg": "Adrenaline herhaal je op geleide van effect iedere 5 - 15 minuten. Bij shock: ringerlactaat 500 ml i.v., herhalen op geleide van effect. Bij bronchospasme: salbutamol/ipratropium 2,5/0,5 mg vernevelen.",
@@ -348,17 +349,19 @@
               "juist": true
             },
             {
-              "tekst": "Temperatuur > 38 °C",
+              "tekst": "Temperatuur > 38 °C met koude rillingen",
               "juist": false,
               "feedback": "Koorts is niet altijd aanwezig bij sepsis en staat niet in de lijst met ernstige symptomen."
             },
             {
-              "tekst": "Pols > 90/min",
-              "juist": false
+              "tekst": "Pols > 90/min en een ademfrequentie > 20/min",
+              "juist": false,
+              "feedback": "Tachycardie en tachypneu zijn vroege symptomen, maar staan niet in de lijst met ernstige sepsissymptomen."
             },
             {
-              "tekst": "AF > 20/min",
-              "juist": false
+              "tekst": "Saturatie < 94% bij ademen van kamerlucht",
+              "juist": false,
+              "feedback": "De grens in het LPA is een saturatie < 90%."
             }
           ],
           "uitleg": "Ernstige sepsissymptomen: klinisch zieke patiënt, systolische RR < 90 of afname > 40 mmHg, plotselinge verwardheid, SpO2 < 90%, gemarmerde huid, afname urineproductie, recent chemotherapie of immunosuppressiva. Deze patiënte heeft er meerdere.",
@@ -373,17 +376,17 @@
               "juist": true
             },
             {
-              "tekst": "Zuurstof op streefsaturatie 88 - 92% en ringerlactaat 10 ml/kg",
+              "tekst": "Zuurstof op streefsaturatie 88 - 92%, ringerlactaat 10 ml/kg i.v. en transfer ziekenhuis",
               "juist": false,
               "feedback": "Bij ernstige sepsis geef je FiO2 1,0. 10 ml/kg is de kinderdosering."
             },
             {
-              "tekst": "Geen vocht vanwege haar leeftijd, alleen zuurstof",
+              "tekst": "Zuurstof FiO2 1,0, geen vocht vanwege haar leeftijd, en transfer ziekenhuis",
               "juist": false,
               "feedback": "Ze is in shock. Geef vocht op geleide van effect en evalueer na elke 500 ml (let op crepitaties)."
             },
             {
-              "tekst": "Paracetamol 1000 mg en een afspraak bij de huisarts",
+              "tekst": "Paracetamol 1000 mg, zuurstof op 96 - 98% en een afspraak bij de huisarts",
               "juist": false
             }
           ],
@@ -395,19 +398,19 @@
           "vraag": "Waarom bepaal je bij haar zeker de bloedglucose?",
           "opties": [
             {
-              "tekst": "Bij een niet-adequaat bewustzijn sluit je hypo- en hyperglykemie uit; sepsis kan ook de glucoseregulatie verstoren",
+              "tekst": "Bij een niet-adequaat bewustzijn sluit je altijd hypo- en hyperglykemie uit",
               "juist": true
             },
             {
-              "tekst": "Om te bepalen of ze antibiotica mag",
+              "tekst": "Om te bepalen of ze in de ambulance al antibiotica mag krijgen",
               "juist": false
             },
             {
-              "tekst": "Dat hoeft niet, ze is geen diabetespatiënt",
+              "tekst": "Dat is alleen nodig bij bekende diabetes in de voorgeschiedenis",
               "juist": false
             },
             {
-              "tekst": "Om de vochttoediening te berekenen",
+              "tekst": "Om de hoeveelheid ringerlactaat op haar glucosewaarde af te stemmen",
               "juist": false
             }
           ],
@@ -544,17 +547,17 @@
               "juist": true
             },
             {
-              "tekst": "Glucose 10% 2 ml/kg i.v.",
+              "tekst": "Glucose 10% 2 ml/kg i.v., herhalen op geleide van effect",
               "juist": false,
               "feedback": "Dat is de kinderdosering."
             },
             {
-              "tekst": "Glucagon 1 mg i.m. als eerste keus",
+              "tekst": "Glucagon 1 mg i.m. als eerste keus, daarna laten eten",
               "juist": false,
               "feedback": "Glucagon is voor als glucose 10% i.v. niet mogelijk is."
             },
             {
-              "tekst": "Limonadesiroop in zijn wang smeren",
+              "tekst": "Dextrosegel of limonadesiroop in zijn wangzak smeren",
               "juist": false,
               "feedback": "Hij kan niet veilig slikken: verslikkingsgevaar."
             }
@@ -595,11 +598,11 @@
           "vraag": "Wat is je beleid?",
           "opties": [
             {
-              "tekst": "Transfer ziekenhuis: hij gebruikt langwerkende insuline, dus klinische observatie is nodig",
+              "tekst": "Transfer ziekenhuis, want hij gebruikt langwerkende insuline",
               "juist": true
             },
             {
-              "tekst": "Thuis laten met de partner, controle bij de huisarts morgen",
+              "tekst": "Thuis laten met de partner, morgen controle bij de huisarts",
               "juist": false,
               "feedback": "Bij langwerkende insuline of sulfonylureumderivaten kan de hypo terugkomen."
             },
@@ -774,18 +777,19 @@
               "juist": true
             },
             {
-              "tekst": "Ringerlactaat 10 ml/kg, maximaal 3 keer",
+              "tekst": "Ringerlactaat 10 ml/kg i.v., maximaal 3 keer herhalen",
               "juist": false,
               "feedback": "Dat is de kinderdosering."
             },
             {
-              "tekst": "Haar eigen snelwerkende insuline laten spuiten",
+              "tekst": "Haar eigen snelwerkende insuline laten bolussen via de pomp",
               "juist": false,
               "feedback": "Bij ernstige verschijnselen is vocht de kern. Extra glucoseverlagende middelen alleen bij geen/milde verschijnselen en in opdracht van de (huis)arts."
             },
             {
-              "tekst": "Geen behandeling, alleen vervoeren",
-              "juist": false
+              "tekst": "Ringerlactaat 500 ml i.v., herhalen tot de glucose < 14 mmol/l is",
+              "juist": false,
+              "feedback": "Ringerlactaat herhaal je eenmalig op geleide van effect, niet op geleide van de glucose."
             }
           ],
           "uitleg": "Hyperglykemie met ernstige klinische verschijnselen: ringerlactaat volwassene 500 ml i.v. (herhaal eenmalig). De kern van de behandeling van DKA en HHS is vochttoediening.",
@@ -825,17 +829,18 @@
               "juist": true
             },
             {
-              "tekst": "Ze is hypoxisch",
+              "tekst": "Ze is hypoxisch door een longontsteking en ademt daarom sneller",
               "juist": false,
               "feedback": "Haar saturatie is 99%."
             },
             {
-              "tekst": "Ze heeft een paniekaanval",
+              "tekst": "Ze heeft een paniekaanval en hyperventileert door de buikpijn",
               "juist": false
             },
             {
-              "tekst": "Door de buikpijn",
-              "juist": false
+              "tekst": "De hoge glucose prikkelt direct haar ademhalingscentrum",
+              "juist": false,
+              "feedback": "De ademhaling wordt gedreven door de zuurgraad (ketonen), niet door de glucose zelf."
             }
           ],
           "uitleg": "Ketonen maken het bloed zuur. Het lichaam compenseert respiratoir met een diepe, snelle ademhaling. Geef deze patiënte dus geen 'zakje' of ademinstructie om rustiger te ademen.",
@@ -999,15 +1004,15 @@
               "juist": true
             },
             {
-              "tekst": "Het tijdstip van de melding",
+              "tekst": "Het tijdstip waarop de meldkamer de melding binnenkreeg",
               "juist": false
             },
             {
-              "tekst": "Het tijdstip van jullie aankomst",
+              "tekst": "Het tijdstip waarop jullie de afwijkende FAST-test vaststelden",
               "juist": false
             },
             {
-              "tekst": "Het tijdstip waarop hij wakker werd",
+              "tekst": "Het tijdstip waarop hij vanochtend wakker werd en opstond",
               "juist": false,
               "feedback": "Alleen als hij bij het wakker worden al klachten had (wake-up stroke) is het laatst-goed-gezien-tijdstip het moment van in slaap vallen."
             }
@@ -1029,7 +1034,7 @@
               "feedback": "Bij symptomen < 24 uur is het 'onmiddellijk transfer'."
             },
             {
-              "tekst": "Eerst de huisarts laten beoordelen",
+              "tekst": "Eerst de huisarts laten beoordelen, hij is alert",
               "juist": false
             },
             {
@@ -1049,15 +1054,15 @@
               "juist": true
             },
             {
-              "tekst": "PCI-centrum",
+              "tekst": "PCI-centrum, omdat daar 24/7 een interventieteam is",
               "juist": false
             },
             {
-              "tekst": "Altijd het dichtstbijzijnde ziekenhuis",
+              "tekst": "Altijd het dichtstbijzijnde ziekenhuis met een SEH",
               "juist": false
             },
             {
-              "tekst": "De TIA-poli",
+              "tekst": "De TIA-poli van het dichtstbijzijnde ziekenhuis",
               "juist": false,
               "feedback": "De TIA-poli is voor patiënten met volledig herstel."
             }
@@ -1260,16 +1265,16 @@
               "juist": true
             },
             {
-              "tekst": "Midazolam blijven herhalen tot het insult stopt",
+              "tekst": "Midazolam iedere 5 minuten blijven herhalen tot het insult stopt",
               "juist": false,
               "feedback": "Midazolam mag volgens het protocol eenmalig herhaald worden."
             },
             {
-              "tekst": "Overgaan op diazepam rectaal",
+              "tekst": "Overgaan op diazepam rectaal 10 mg en daarna MMT overwegen",
               "juist": false
             },
             {
-              "tekst": "Niets meer geven, direct vervoeren",
+              "tekst": "Niets meer geven en direct vervoeren; MMT is niet nodig",
               "juist": false
             }
           ],
