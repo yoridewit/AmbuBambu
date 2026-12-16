@@ -371,3 +371,29 @@ export const ZIJDEN: { id: Zijde; label: string; sub: string; emoji: string }[] 
   { id: "ademarbeid", label: "Work of breathing", sub: "ademarbeid", emoji: "🫁" },
   { id: "huid", label: "Circulation to skin", sub: "huidskleur", emoji: "🖐️" },
 ];
+
+/* ---------- samenvatting van de bevindingen tot dusver ---------- */
+
+/** kerngetallen uit de primary survey en het gedane aanvullend onderzoek, voor een compacte samenvatting */
+export function vitaleWaarden(inzet: Inzet, onderzoek: string[]): { label: string; waarde: string }[] {
+  const t = LETTERS.map((l) => inzet.abcde[l]).join(" ");
+  const uit: { label: string; waarde: string }[] = [];
+  const zoek = (label: string, re: RegExp, fmt: (m: RegExpMatchArray) => string = (m) => m[1]) => {
+    const m = t.match(re);
+    if (m) uit.push({ label, waarde: fmt(m) });
+  };
+  zoek("AF", /\bAF (\d+)\/min/, (m) => `${m[1]}/min`);
+  zoek("SpO2", /SpO2\D{0,60}?(\d+)%/, (m) => `${m[1]}%`);
+  zoek("Pols", /\bPols (\d+)\/min(,? (ir)?regulair)?/i, (m) => `${m[1]}/min${m[3] ? " irr." : ""}`);
+  zoek("RR", /\bRR (\d+\/\d+)/);
+  zoek("CRT", /\bCRT (\d+) s/, (m) => `${m[1]} s`);
+  zoek("EMV", /\bEMV (\d+)(?: \((E\dM\dV\d)\))?/, (m) => m[1] + (m[2] ? ` (${m[2]})` : ""));
+  const meting = (id: string, label: string, re: RegExp) => {
+    const r = onderzoek.includes(id) ? inzet.onderzoek[id]?.uitkomst : undefined;
+    const m = r?.match(re);
+    if (m) uit.push({ label, waarde: m[0] });
+  };
+  meting("glucose", "Glucose", /\d+(,\d+)? mmol\/l/);
+  meting("temp", "Temp", /\d+(,\d+)? °C/);
+  return uit;
+}
