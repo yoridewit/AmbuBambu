@@ -501,7 +501,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
 
       {fase === "vragen" && <VraagKaart inzet={inzet} idx={vraag} gekozen={gekozen} kies={kies} verder={volgendeVraag} />}
 
-      {fase === "klaar" && <BevindingenTotDusver inzet={inzet} hyp={hyp} vrij={vrij} onderzoek={onderzoek} totVraag={inzet.vragen.length} dicht />}
+      {fase === "klaar" && <BevindingenTotDusver inzet={inzet} hyp={hyp} vrij={vrij} onderzoek={onderzoek} totVraag={inzet.vragen.length} />}
 
       {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} ond={ond} antwoorden={antwoorden} hyp={hyp} vrij={vrij} verwacht={verwacht} opnieuw={opnieuw} />}
     </div>
@@ -520,7 +520,7 @@ function BevindingenTotDusver({
   vrij,
   onderzoek,
   totVraag,
-  dicht = false,
+  dicht = true,
 }: {
   inzet: Inzet;
   hyp: number[];
