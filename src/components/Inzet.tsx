@@ -23,6 +23,7 @@ import {
   scoreOnderzoek,
   scorePat,
   totaalScore,
+  vitaleWaarden,
   volgendeInzet,
   type Inzet,
   type Zijde,
@@ -496,10 +497,132 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
         </div>
       )}
 
+      {fase === "vragen" && <BevindingenTotDusver inzet={inzet} hyp={hyp} vrij={vrij} onderzoek={onderzoek} totVraag={vraag} />}
+
       {fase === "vragen" && <VraagKaart inzet={inzet} idx={vraag} gekozen={gekozen} kies={kies} verder={volgendeVraag} />}
+
+      {fase === "klaar" && <BevindingenTotDusver inzet={inzet} hyp={hyp} vrij={vrij} onderzoek={onderzoek} totVraag={inzet.vragen.length} />}
 
       {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} ond={ond} antwoorden={antwoorden} hyp={hyp} vrij={vrij} verwacht={verwacht} opnieuw={opnieuw} />}
     </div>
+  );
+}
+
+const SOORT_LABEL: Record<string, string> = { diagnose: "🩺 Werkdiagnose", behandeling: "💉 Behandeling", kennis: "📚 Kennis", ziekenhuis: "🏥 Ziekenhuis", beleid: "🧭 Beleid" };
+
+/**
+ * compact overzicht van alles wat je tot nu toe weet: PAP, PAT, vitale waarden, ABCDE, aanvullend onderzoek
+ * en het verloop (nieuwe situaties en genomen besluiten uit de vragen vóór `totVraag`)
+ */
+function BevindingenTotDusver({
+  inzet,
+  hyp,
+  vrij,
+  onderzoek,
+  totVraag,
+  dicht = true,
+}: {
+  inzet: Inzet;
+  hyp: number[];
+  vrij: string[];
+  onderzoek: string[];
+  totVraag: number;
+  dicht?: boolean;
+}) {
+  const vitaal = vitaleWaarden(inzet, onderzoek);
+  const d = inzet.driehoek;
+  const afwijkendeZijden = ZIJDEN.filter((z) => d[z.id].afwijkend);
+  const normaal = LETTERS.filter((l) => !inzet.afwijkend.includes(l));
+  const metUitkomst = onderzoek.filter((id) => inzet.onderzoek[id]);
+  const zonderUitkomst = onderzoek.filter((id) => !inzet.onderzoek[id]);
+  const hypothesen = [...hyp.map((i) => inzet.pat.hypothesen[i]?.tekst).filter(Boolean), ...vrij];
+  // "Stel: ..." is een gedachte-experiment bij één vraag, geen bevinding die blijft gelden
+  const verloop = inzet.vragen.slice(0, totVraag).flatMap((v) => {
+    const regels: { icoon: string; tekst: string }[] = [];
+    if (v.situatie && !/^stel\b/i.test(v.situatie.trim())) regels.push({ icoon: "⏱️ Daarna", tekst: v.situatie });
+    const juist = v.opties.find((o) => o.juist);
+    if (juist && v.soort !== "kennis") regels.push({ icoon: SOORT_LABEL[v.soort], tekst: juist.tekst });
+    return regels;
+  });
+
+  return (
+    <details open={!dicht} className="group rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-4 py-3 font-bold">
+        <span>📋 Bevindingen tot dusver</span>
+        <span className="text-xs font-normal text-slate-400 group-open:hidden">tonen ▾</span>
+        <span className="hidden text-xs font-normal text-slate-400 group-open:inline">verbergen ▴</span>
+      </summary>
+      <div className="space-y-3 px-4 pb-4 text-sm">
+        {vitaal.length > 0 && (
+          <div className="flex flex-wrap gap-1.5">
+            {vitaal.map((v) => (
+              <span key={v.label} className="rounded-lg bg-slate-100 px-2 py-1 text-xs">
+                <span className="text-slate-500">{v.label}</span> <b>{v.waarde}</b>
+              </span>
+            ))}
+          </div>
+        )}
+
+        <ul className="space-y-1 text-slate-700">
+          <li>📍 {inzet.terPlaatse}</li>
+          <li>
+            🔺 <b>PAT: {d.zorgelijk ? "zorgelijk" : "niet zorgelijk"}</b>
+            {afwijkendeZijden.length > 0 && (
+              <>
+                {" "}
+                · afwijkend: {afwijkendeZijden.map((z) => `${z.sub} (${d[z.id].tekst.replace(/\.$/, "").toLowerCase()})`).join("; ")}
+              </>
+            )}
+          </li>
+          {hypothesen.length > 0 && <li>🧠 Jouw werkhypothesen onderweg: {hypothesen.join(", ")}</li>}
+        </ul>
+
+        <div>
+          <p className="mb-1 text-xs font-semibold text-slate-500">PRIMARY SURVEY</p>
+          <div className="space-y-1">
+            {inzet.afwijkend.map((l) => (
+              <div key={l} className="flex gap-2">
+                <span className="grid h-6 w-6 shrink-0 place-items-center rounded-md bg-red-100 text-xs font-extrabold text-ambu-rood">{l}</span>
+                <span>{inzet.abcde[l]}</span>
+              </div>
+            ))}
+            {normaal.length > 0 && (
+              <div className="flex gap-2 text-slate-500">
+                <span className="grid h-6 shrink-0 place-items-center rounded-md bg-green-50 px-1.5 text-xs font-extrabold text-green-700">{normaal.join(" ")}</span>
+                <span>geen afwijkingen</span>
+              </div>
+            )}
+          </div>
+        </div>
+
+        {onderzoek.length > 0 && (
+          <div>
+            <p className="mb-1 text-xs font-semibold text-slate-500">AANVULLEND ONDERZOEK</p>
+            <ul className="space-y-1">
+              {metUitkomst.map((id) => (
+                <li key={id}>
+                  <b>{ONDERZOEK_LABEL[id]}:</b> {inzet.onderzoek[id].uitkomst}
+                </li>
+              ))}
+              {zonderUitkomst.length > 0 && <li className="text-slate-500">Geen bijzonderheden: {zonderUitkomst.map((id) => ONDERZOEK_LABEL[id]).join(", ")}.</li>}
+            </ul>
+          </div>
+        )}
+
+        {verloop.length > 0 && (
+          <div>
+            <p className="mb-1 text-xs font-semibold text-slate-500">VERLOOP</p>
+            <ul className="space-y-1">
+              {verloop.map((r, i) => (
+                <li key={i}>
+                  <span className="text-slate-500">{r.icoon}:</span> {r.tekst}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+    </details>
   );
 }
 
@@ -724,11 +847,10 @@ function ExtraInzetTerugkoppeling({ inzet, pat }: { inzet: Inzet; pat: ReturnTyp
 function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: number; gekozen: number | null; kies: (i: number) => void; verder: () => void }) {
   const v = inzet.vragen[idx];
   const volgorde = useMemo(() => husselVolgorde(v.opties.length, inzet.id + idx), [v, inzet.id, idx]);
-  const soortLabel: Record<string, string> = { diagnose: "🩺 Werkdiagnose", behandeling: "💉 Behandeling", kennis: "📚 Kennis", ziekenhuis: "🏥 Ziekenhuis", beleid: "🧭 Beleid" };
   return (
     <div key={idx} className="pop space-y-4 rounded-2xl bg-white p-5 shadow-md">
       <div className="flex justify-between text-xs font-semibold text-slate-400">
-        <span>{soortLabel[v.soort]}</span>
+        <span>{SOORT_LABEL[v.soort]}</span>
         <span>
           {idx + 1} / {inzet.vragen.length}
         </span>
