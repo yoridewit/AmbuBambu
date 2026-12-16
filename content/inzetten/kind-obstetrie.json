@@ -610,7 +610,8 @@
             },
             {
               "tekst": "Alleen zuurstof FiO2 1,0: vocht verdunt de stolling en tranexaminezuur is post partum gecontra-indiceerd",
-              "juist": false
+              "juist": false,
+              "feedback": "Zuurstof klopt, maar tranexaminezuur 1000 mg i.v. hoort juist bij de behandeling van HPP, en vocht geef je tot (maximaal) het geschatte bloedverlies."
             }
           ],
           "uitleg": "HPP: zuurstof FiO2 1,0; tranexaminezuur 1000 mg i.v. in 1 - 2 minuten (eenmalig herhalen na 30 minuten); ringerlactaat 500 ml, herhalen tot (maximaal) het geschatte bloedverlies.",

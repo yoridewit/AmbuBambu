@@ -362,7 +362,8 @@
             },
             {
               "tekst": "Arm omhoog houden en afwachten tot de bloeding vanzelf stopt",
-              "juist": false
+              "juist": false,
+              "feedback": "Afwachten stelpt geen bloeding. Druk direct af en leg een wonddrukverband aan."
             }
           ],
           "uitleg": "Stelp de bloeding: druk af, leg een wonddrukverband aan, plaats een tourniquet. De tourniquet is alleen het laatste redmiddel of bij grote aantallen patiënten. Geef adequate pijnbestrijding na aanbrengen.",
@@ -612,11 +613,13 @@
             },
             {
               "tekst": "Alleen vacuümmatras, de bekkenband is pas nodig bij een open fractuur",
-              "juist": false
+              "juist": false,
+              "feedback": "Bij (verdenking) bekkenletsel stabiliseer je altijd met de bekkenstabilisator, ook zonder open fractuur. Endoroteer en bodysplint ook de benen."
             },
             {
               "tekst": "Benen in exorotatie laten liggen en een bekkenstabilisator aanleggen",
-              "juist": false
+              "juist": false,
+              "feedback": "De bekkenstabilisator klopt, maar volgens het protocol endoroteer en bodysplint je de benen."
             }
           ],
           "uitleg": "(Verdenking) bekkenletsel: endoroteer en bodysplint de onderste extremiteiten, stabiliseer met de bekkenstabilisator.",
@@ -658,7 +661,8 @@
             },
             {
               "tekst": "Ringerlactaat 500 ml i.v. herhalen tot een systolische RR van 120 mmHg, ook al is hij alert",
-              "juist": false
+              "juist": false,
+              "feedback": "Hij is alert: accepteer de hypotensie. Je vult tot alert of systolisch > 80 mmHg, niet naar een normale bloeddruk."
             },
             {
               "tekst": "Geen infuus en geen vocht: hij is alert, dus vullen is pas nodig in het ziekenhuis",
@@ -667,7 +671,8 @@
             },
             {
               "tekst": "Ringerlactaat 2 liter snel i.v. om de bloeddruk vóór vertrek te normaliseren",
-              "juist": false
+              "juist": false,
+              "feedback": "Grote volumes verdunnen, koelen af en breken stolsels af. Geef ringerlactaat per 500 ml tot alert of systolisch > 80 mmHg."
             }
           ],
           "uitleg": "Verbloeding/hypovolemische shock: ringerlactaat 500 ml tot alert of systolisch > 80 mmHg; indien alert accepteer hypotensie. Bij een niet te stelpen (inwendige) bloeding: tranexaminezuur 1000 mg i.v. Leerboek H39: bij helder bewustzijn volstaat een palpabele radialispols en een systolische RR van 80 - 90 mmHg; grote volumes verdunnen, koelen af en breken stolsels af. Tranexaminezuur bij grote, niet te stelpen bloedingen, binnen 3 uur.",
@@ -884,7 +889,8 @@
             },
             {
               "tekst": "Zuurstof FiO2 1,0, wond luchtdicht dichtplakken en afwachten op het MMT",
-              "juist": false
+              "juist": false,
+              "feedback": "De zuurstof klopt, maar een spanningspneumothorax ontlast je zelf (thoracocentese) met onmiddellijk transfer. Een zuigende borstwond plak je aan drie zijden af, niet luchtdicht."
             }
           ],
           "uitleg": "Obstructieve shock: zuurstof FiO2 1,0. Spanningspneumothorax: draineren/thoracocentese en onmiddellijk transfer ziekenhuis. Breathing, levensbedreigend: plak (zuigende) borstwond af. Een zuigende borstwond plak je volgens het leerboek aan drie zijden af (of met een chest seal met ventiel), zodat er geen spanningspneumothorax ontstaat.",
@@ -1133,7 +1139,8 @@
             },
             {
               "tekst": "2 mg i.m., iedere 2 - 4 minuten herhalen tot max. 10 mg",
-              "juist": false
+              "juist": false,
+              "feedback": "Die dosering staat niet in het LPA. Je titreert met 0,1 mg intranasaal/i.v. tot maximaal 0,4 mg."
             },
             {
               "tekst": "0,01 mg/kg intranasaal/i.v., iedere 2 - 4 minuten herhalen",
@@ -1350,7 +1357,8 @@
             },
             {
               "tekst": "Actief wrijven over armen en benen om de doorbloeding op gang te brengen",
-              "juist": false
+              "juist": false,
+              "feedback": "Wrijven staat niet in het protocol en warmt niet op. Voorkom eerst verdere afkoeling: natte kleding uit, warme omgeving, isolatiepakket."
             }
           ],
           "uitleg": "Temperatuur < 35 °C: voorkom verdere afkoeling, verwijder natte kleding, verwarm (warme omgeving/kleding), gebruik het isolatiepakket.",
