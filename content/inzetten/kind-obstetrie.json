@@ -55,7 +55,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "kind"
           ],
           "nuttig": [
@@ -67,7 +67,7 @@
         "extra": {
           "kern": []
         },
-        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem de kinderkoffer mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert."
+        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem kindermaterialen mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert."
       },
       "terPlaatse": "Het meisje ligt slap in de armen van haar moeder, ogen dicht. Ze schokt niet meer.",
       "driehoek": {
@@ -278,7 +278,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "kind",
             "vernevel"
@@ -470,14 +470,14 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "monitor"
           ],
           "nuttig": [
             "schep",
             "brancard",
-            "verlos"
+            "bevalling"
           ]
         },
         "extra": {
