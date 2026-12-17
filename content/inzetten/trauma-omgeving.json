@@ -887,7 +887,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Obstructieve shock: zuurstof FiO2 1,0. Spanningspneumothorax: draineren/thoracocentese en onmiddellijk transfer ziekenhuis. Breathing, levensbedreigend: plak (zuigende) borstwond af. Een zuigende borstwond plak je volgens het leerboek aan drie zijden af (of met een chest seal met ventiel), zodat er geen spanningspneumothorax ontstaat.",
+          "uitleg": "Obstructieve shock: zuurstof FiO2 1,0. Spanningspneumothorax: draineren/thoracocentese en onmiddellijk transfer ziekenhuis. Breathing, levensbedreigend: plak (zuigende) borstwond af. Een zuigende borstwond plak je volgens het leerboek aan drie zijden af (of met een chest seal met ventiel), zodat er geen spanningspneumothorax ontstaat. Let op: de LPA-verrichting Spanningspneumothorax draineren/thoracocentese staat op 'niet actueel, wordt herzien'. Wie de naald plaatst, waar en met welk materiaal kan per regio verschillen: volg het protocol van je eigen RAV.",
           "pagina": "protocollen/052-obstructieve-shock"
         },
         {
@@ -964,9 +964,9 @@
           "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
         }
       ],
-      "nabespreking": "Veiligheid, dan B en C. Een steekwond in de borst vraagt om korte tijd ter plaatse en een level 1-centrum. Combineer altijd hypovolemische en obstructieve shock in je denken.",
+      "nabespreking": "Veiligheid, dan B en C. Een steekwond in de borst vraagt om korte tijd ter plaatse en een level 1-centrum. Combineer altijd hypovolemische en obstructieve shock in je denken. De LPA-verrichting thoracocentese wordt herzien en regionale protocollen verschillen hierin, dus check wat jouw RAV hanteert.",
       "controleren": [
-        "De verrichting thoracocentese staat in de LPA-export als 'niet actueel, wordt herzien'. Leerboek H39: naald in de 4e of 5e intercostaalruimte vóór de midaxillairlijn (alternatief: 2e ICR midclaviculair, naald minimaal 8 cm). Check wat jouw RAV nu hanteert."
+        "De verrichting thoracocentese staat in de LPA-export als 'niet actueel, wordt herzien'. Leerboek H39: naald in de 4e of 5e intercostaalruimte vóór de midaxillairlijn (alternatief: 2e ICR midclaviculair, naald minimaal 8 cm). Regionale protocollen kunnen hierin verschillen (wie draineert, welke plek, welke naald). Check wat jouw RAV nu hanteert."
       ],
       "bron": "LPA 11: Obstructieve shock, Penetrerend letsel, Traumatisch letsel wervelkolom, Keuze ziekenhuis trauma"
     },
