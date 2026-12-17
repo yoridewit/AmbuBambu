@@ -2385,7 +2385,8 @@
       "protocollen": [
         "protocollen/018-brandwonden",
         "protocollen/041-intoxicatie",
-        "protocollen/060-pijnbestrijding"
+        "protocollen/060-pijnbestrijding",
+        "protocollen/046-keuze-ziekenhuis-trauma"
       ],
       "melding": {
         "urgentie": "A1",
@@ -2613,11 +2614,37 @@
           ],
           "uitleg": "Start gelijktijdig met koelen adequate pijnbestrijding. Afdekken werkt ook pijnverlagend. Fentanyl 0,001 - 0,004 mg/kg (intranasaal/i.v.) of esketamine 0,10 - 0,25 mg/kg i.v., titreren. Bij onvoldoende resultaat combineer je beide, tot maximaal fentanyl 0,008 mg/kg en esketamine 0,50 mg/kg.",
           "pagina": "protocollen/060-pijnbestrijding"
+        },
+        {
+          "soort": "ziekenhuis",
+          "vraag": "Hij voldoet aan de criteria voor een brandwondencentrum. Waar breng je hem heen?",
+          "opties": [
+            {
+              "tekst": "Regionaal ziekenhuis voor ABCD-stabilisatie, daarna overleg met een brandwondencentrum",
+              "juist": true
+            },
+            {
+              "tekst": "Direct naar het dichtstbijzijnde brandwondencentrum, ook als dat een uur rijden is",
+              "juist": false,
+              "feedback": "Het VLPA vindt direct vervoer naar een brandwondencentrum ongewenst. Eerst ABCD-stabilisatie in een regionaal ziekenhuis, zeker met een mogelijk bedreigde luchtweg."
+            },
+            {
+              "tekst": "Huisartsenpost: hij is alert en de wonden zijn afgedekt",
+              "juist": false,
+              "feedback": "Met inhalatieletsel en 18% TVLO hoort hij in een ziekenhuis met voldoende opvangcapaciteit."
+            },
+            {
+              "tekst": "Level 1 traumacentrum, omdat elke brandwond > 15% TVLO daar hoort",
+              "juist": false,
+              "feedback": "Brandwonden alleen zijn geen level 1-indicatie. Een traumacentrum gaat alleen voor bij ernstig gecombineerd mechanisch letsel."
+            }
+          ],
+          "uitleg": "VLPA Brandwonden: patiënten met > 10% TVLO niet in alle gevallen direct naar een brandwondencentrum, maar eerst ABCD-stabilisatie in een regionaal ziekenhuis met voldoende opvangcapaciteit, daarna overleg met een brandwondencentrum (Beverwijk, Groningen, Rotterdam). Criteria voor verwijzing (richtlijn Brandwondenzorg Nederland): TVLO > 10% bij volwassenen of > 5% bij kinderen en ouderen; 3e-graads brandwonden > 2 - 5%; gelaat, handen, voeten, genitalia, grote gewrichten of hals; inhalatieletsel; elektrisch of chemisch letsel; circulaire brandwonden; ernstige comorbiditeit of zwangerschap. Bij ernstig gecombineerd mechanisch trauma gaat een level 1-traumacentrum voor.",
+          "pagina": "protocollen/018-brandwonden"
         }
       ],
       "nabespreking": "Brandwonden zelf zijn zelden direct levensbedreigend, inhalatieletsel wel. Kijk bij elke brand in een dichte ruimte naar heesheid, roet, verschroeide neusharen en het bewustzijn. Tel alleen 2e- en 3e-graads brandwonden voor het TVLO. Koel tot 20 minuten met lauw water, dek af, leg een waakinfuus aan (≥ 15% TVLO bij een volwassene) en geef ruim pijnstilling.",
       "controleren": [
-        "Of je hem naar een brandwondencentrum of eerst naar een (trauma)ziekenhuis brengt: het LPA noemt brandwondencentra, maar geen criteria. Bij een bedreigde luchtweg gaat stabilisatie voor. Overleg volgens je regionale afspraken.",
         "Het TVLO is geschat met de regel van negen. In de praktijk is de handpalmmethode (1%) een alternatief."
       ],
       "bron": "LPA: Brandwonden, Intoxicatie (rookinhalatie, CO), Inzet MMT, Pijnbestrijding"

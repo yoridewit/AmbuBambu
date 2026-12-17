@@ -1471,7 +1471,7 @@
           "vraag": "Welke behandeling start je?",
           "opties": [
             {
-              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml i.v. op geleide van effect",
+              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml i.v. tot alert of systolisch > 80 mmHg",
               "juist": true
             },
             {
@@ -1485,18 +1485,17 @@
               "feedback": "Ze is in shock. Het protocol Verbloeding geeft ringerlactaat 500 ml, herhalen op geleide van effect."
             },
             {
-              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 2000 ml snel, ongeacht de bloeddruk",
+              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml herhalen tot systolisch > 110 mmHg",
               "juist": false,
-              "feedback": "Je herhaalt 500 ml op geleide van effect, niet een vaste grote hoeveelheid."
+              "feedback": "Vullen tot normotensie verhoogt de druk op de bloeding, spoelt stolsels weg en verdunt de stolling. Bij een EUG accepteer je hypotensie zolang ze alert is."
             }
           ],
-          "uitleg": "Verbloeding / hypovolemische shock: zuurstof FiO2 1,0 en ringerlactaat 500 ml, herhalen op geleide van effect. Bij een niet te stelpen bloeding staat ook tranexaminezuur 1000 mg i.v. in het protocol. Plat leggen; left lateral tilt is pas zinvol als de fundus boven de navel staat.",
+          "uitleg": "Verbloeding / hypovolemische shock: zuurstof FiO2 1,0 en ringerlactaat 500 ml, herhalen tot alert of systolisch > 80 mmHg (permissieve hypotensie). Het LPA sluit permissieve hypotensie uit bij zwangeren, omdat de moeder haar bloedverlies compenseert ten koste van de foetale circulatie. Bij een EUG is er geen levensvatbare foetus, dus die reden vervalt: dit is een niet te stelpen inwendige bloeding bij een volwassene. Bij een niet te stelpen bloeding staat ook tranexaminezuur 1000 mg i.v. in het protocol. Plat leggen; left lateral tilt is pas zinvol als de fundus boven de navel staat.",
           "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
         }
       ],
-      "nabespreking": "Bij elke vrouw in de vruchtbare leeftijd met buikpijn en een collaps vraag je naar een (mogelijke) zwangerschap. Een geruptureerde EUG bloedt in de buik: je kunt het niet stelpen, dus zo kort mogelijk ter plaatse en snel naar een ziekenhuis met gynaecologie en OK. Kondig haar vooraf aan.",
+      "nabespreking": "Bij elke vrouw in de vruchtbare leeftijd met buikpijn en een collaps vraag je naar een (mogelijke) zwangerschap. Een geruptureerde EUG bloedt in de buik: je kunt het niet stelpen. Vul tot alert of systolisch > 80 mmHg: de uitzondering voor zwangeren beschermt het ongeboren kind, en dat is er bij een EUG niet. Zo kort mogelijk ter plaatse en snel naar een ziekenhuis met gynaecologie en OK. Kondig haar vooraf aan.",
       "controleren": [
-        "Het protocol Verbloeding zegt dat permissieve hypotensie niet geldt voor zwangeren. De reden is het ongeboren kind; bij een EUG is de zwangerschap niet levensvatbaar. Bespreek met je praktijkbegeleider welke streefbloeddruk je hier aanhoudt.",
         "Of je tranexaminezuur geeft bij een (vermoedelijke) EUG: het LPA noemt het bij een niet te stelpen bloeding, maar niet specifiek bij een EUG."
       ],
       "bron": "LPA: Bloedverlies / buikpijn in zwangerschap; Verbloeding - hypovolemische shock"
