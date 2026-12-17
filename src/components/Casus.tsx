@@ -82,7 +82,6 @@ export function CasusSpeler({ casus }: { casus: Casus }) {
     setGekozen(null);
   }
 
-  const th = THEMA[casus.thema];
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="flex items-center gap-3 text-sm text-slate-500">
@@ -94,7 +93,7 @@ export function CasusSpeler({ casus }: { casus: Casus }) {
 
       <div className="rounded-2xl bg-ambu-donker p-5 text-white shadow">
         <div className="mb-1 flex items-center gap-2 text-xs text-white/60">
-          📟 MELDING {th && <span className="rounded-full px-2 text-white" style={{ background: th.kleur }}>{th.label}</span>}
+          📟 MELDING
         </div>
         <h1 className="text-xl font-extrabold">{casus.titel}</h1>
         <p className="mt-2 text-white/90">{casus.melding}</p>
