@@ -387,7 +387,8 @@
             },
             {
               "tekst": "Paracetamol 1000 mg, zuurstof op 96 - 98% en een afspraak bij de huisarts",
-              "juist": false
+              "juist": false,
+              "feedback": "Dit is ernstige sepsis met shock: zuurstof FiO2 1,0, ringerlactaat 500 ml i.v. op geleide van effect en transfer naar het ziekenhuis."
             }
           ],
           "uitleg": "Ernstige sepsissymptomen: zuurstof FiO2 1,0, ringerlactaat volwassene 500 ml i.v. herhalen op geleide van effect, transfer ziekenhuis.",

@@ -414,26 +414,26 @@
           "vraag": "Wat is de behandeling volgens het protocol Acuut hartfalen?",
           "opties": [
             {
-              "tekst": "Nitroglycerine 0,4 mg s.l. (iedere 5 min herhalen op geleide van effect en RR), furosemide 80 mg i.v. en CPAP",
+              "tekst": "Nitroglycerine 0,4 mg s.l. (iedere 5 min herhalen op geleide van effect en RR), furosemide 80 mg i.v., zuurstof en CPAP bij ernstig hartfalen of onvoldoende effect",
               "juist": true
             },
             {
-              "tekst": "Nitroglycerine 0,4 mg s.l. (eenmalig), furosemide 40 mg i.v. en zuurstof via non-rebreathing-masker",
+              "tekst": "Nitroglycerine 0,4 mg s.l. (eenmalig), furosemide 40 mg i.v., zuurstof via non-rebreathing-masker en CPAP bij onvoldoende effect",
               "juist": false,
-              "feedback": "Nitroglycerine herhaal je iedere 5 minuten op geleide van effect en RR. Furosemide is 80 mg i.v. Bij ernstig acuut hartfalen plaats je een CPAP-masker."
+              "feedback": "De zuurstof klopt: starten met een non-rebreathing-masker en CPAP bij onvoldoende effect mag volgens het protocol. Fout zijn de medicijnen: nitroglycerine geef je niet eenmalig maar herhaal je iedere 5 minuten op geleide van effect en RR, en furosemide is 80 mg i.v., niet 40 mg."
             },
             {
-              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen, hydrocortison 200 mg i.v. en CPAP",
+              "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen (herhalen op geleide van effect), hydrocortison 200 mg i.v. en zuurstof op 88 - 92%",
               "juist": false,
-              "feedback": "Dat is de behandeling van een exacerbatie astma/COPD."
+              "feedback": "Dat is de behandeling van een exacerbatie COPD. Bij acuut hartfalen (crepitaties, geen piepen, geen COPD) geef je nitroglycerine en furosemide, en is de streefsaturatie 96 - 98%."
             },
             {
-              "tekst": "Ringerlactaat 500 ml i.v. voor een betere cardiac output, furosemide 80 mg i.v. en CPAP",
+              "tekst": "Ringerlactaat 500 ml i.v. voor een betere cardiac output, furosemide 80 mg i.v., zuurstof en CPAP bij ernstig hartfalen of onvoldoende effect",
               "juist": false,
-              "feedback": "Vocht maakt het longoedeem erger."
+              "feedback": "Furosemide 80 mg, zuurstof en CPAP kloppen, maar vocht maakt het longoedeem erger. Ook ontbreekt nitroglycerine, samen met furosemide de primaire behandeling."
             }
           ],
-          "uitleg": "De primaire behandeling is nitroglycerine en furosemide 80 mg i.v. Plaats een CPAP-masker bij ernstig acuut hartfalen of onvoldoende effect van zuurstoftherapie. Ook na plaatsen van de CPAP kun je om de 5 minuten nitroglycerine geven als de bloeddruk het toelaat.",
+          "uitleg": "De primaire behandeling is nitroglycerine 0,4 mg s.l. (iedere 5 minuten herhalen op geleide van effect en bloeddruk) en furosemide 80 mg i.v. Zuurstof geef je op streefsaturatie; beginnen met een non-rebreathing-masker is prima. Plaats een CPAP-masker bij ernstig acuut hartfalen of onvoldoende effect van zuurstoftherapie. Bij deze patiënte (SpO2 84%, AF 32, hoorbaar reutelen) is het beeld ernstig, dus vroeg CPAP ligt voor de hand. Ook na plaatsen van de CPAP kun je om de 5 minuten nitroglycerine geven als de bloeddruk het toelaat.",
           "pagina": "protocollen/009-acuut-hartfalen"
         },
         {
@@ -472,15 +472,18 @@
             },
             {
               "tekst": "Alleen als de saturatie onder 80% blijft ondanks een non-rebreathing-masker",
-              "juist": false
+              "juist": false,
+              "feedback": "Het protocol noemt geen saturatiegrens. Je plaatst CPAP bij ernstig acuut hartfalen of zodra zuurstoftherapie onvoldoende effect heeft."
             },
             {
               "tekst": "Pas als furosemide 80 mg i.v. na 15 minuten onvoldoende effect heeft",
-              "juist": false
+              "juist": false,
+              "feedback": "CPAP hangt niet af van het effect van furosemide, maar van de ernst van het beeld en het effect van zuurstof."
             },
             {
               "tekst": "Alleen bij een ademfrequentie boven 30/min, ongeacht het effect van zuurstof",
-              "juist": false
+              "juist": false,
+              "feedback": "Het protocol noemt geen ademfrequentiegrens, en het effect van zuurstof telt juist wel mee."
             }
           ],
           "uitleg": "\"Plaats CPAP-masker bij ernstig acuut hartfalen of onvoldoende effect zuurstoftherapie.\"",
@@ -648,7 +651,8 @@
             },
             {
               "tekst": "Ringerlactaat 500 ml i.v. en afwachten of de frequentie stijgt",
-              "juist": false
+              "juist": false,
+              "feedback": "Vocht verhoogt de hartfrequentie niet. Bij een bradycardie met instabiele circulatie is atropine 0,5 mg i.v. de eerste stap."
             }
           ],
           "uitleg": "Bradycardie met instabiele circulatie: atropine 0,5 mg i.v., herhaal iedere 2 - 4 minuten tot maximaal 3 mg (inclusief de eerste gift). Overweeg transcutaan pacen bij onvoldoende resultaat na de eerste gift of bij een ernstig/unresponsive toestandsbeeld.",
