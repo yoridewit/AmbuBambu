@@ -1,0 +1,18 @@
+{
+  "_uitleg": "Optionele RAV-profielen voor de stap 'Wat neem je mee?'. Elke tas noemt de functies die erin zitten (id's uit src/lib/materiaal.ts: basis, monitor, o2, afzuig, vernevel, cpap, perfusor, poct, kind, bevalling, wond, bekken, spalk, schep, wervelkolom, brancard, warmte). Functies die in geen enkele tas zitten, blijven als losse keuze staan. 'standaard: true' = staat bij elke inzet al aan. Het profiel hieronder is fictief: vervang of verwijder het zodra een echte RAV zijn indeling aanlevert.",
+  "profielen": [
+    {
+      "id": "voorbeeld",
+      "naam": "Voorbeeld-RAV (fictief)",
+      "voorbeeld": true,
+      "tassen": [
+        { "id": "spoedkoffer", "naam": "Spoedkoffer", "emoji": "🧰", "functies": ["basis"], "standaard": true },
+        { "id": "ademwegtas", "naam": "Ademwegtas met zuurstof en uitzuigunit", "emoji": "🫁", "functies": ["o2", "afzuig", "vernevel"] },
+        { "id": "monitor", "naam": "Monitor / defibrillator", "emoji": "📈", "functies": ["monitor"] },
+        { "id": "kindertas", "naam": "Kindertas", "emoji": "🧸", "functies": ["kind"] },
+        { "id": "verlostas", "naam": "Verlostas", "emoji": "👶", "functies": ["bevalling"] },
+        { "id": "traumatas", "naam": "Traumatas", "emoji": "🩹", "functies": ["wond", "bekken", "spalk"] }
+      ]
+    }
+  ]
+}

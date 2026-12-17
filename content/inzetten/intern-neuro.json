@@ -55,7 +55,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "monitor",
             "vernevel"
@@ -274,7 +274,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "monitor"
           ],
@@ -479,7 +479,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas"
+            "basis"
           ],
           "nuttig": [
             "o2",
@@ -679,7 +679,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "monitor"
           ],
           "nuttig": [
@@ -693,7 +693,7 @@
             "brandweer": "Niet nodig: ze kan in de trapstoel naar beneden."
           }
         },
-        "uitleg": "Een jonge diabeet die braakt en suf wordt: denk aan DKA, maar sluit een hypo uit. Glucose meten kan met de spoedkoffer. Zuurstof is hier niet direct nodig: haar saturatie zal goed zijn, de snelle ademhaling is compensatie."
+        "uitleg": "Een jonge diabeet die braakt en suf wordt: denk aan DKA, maar sluit een hypo uit. Glucose meten kan met je basisuitrusting. Zuurstof is hier niet direct nodig: haar saturatie zal goed zijn, de snelle ademhaling is compensatie."
       },
       "terPlaatse": "Een jonge vrouw ligt in bed naast een emmer. Ze ademt diep en snel. Er hangt een zoete, fruitige geur in de kamer.",
       "driehoek": {
@@ -915,7 +915,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "monitor",
             "brancard"
           ],
@@ -1139,7 +1139,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "monitor",
             "afzuig"

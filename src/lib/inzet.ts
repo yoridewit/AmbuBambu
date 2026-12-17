@@ -1,4 +1,5 @@
 import { pageMastery } from "./mastery";
+import { FUNCTIES, type MateriaalKeuze } from "./materiaal";
 import type { Progress } from "./types";
 import cardio from "../../content/inzetten/cardio-respiratoir.json";
 import intern from "../../content/inzetten/intern-neuro.json";
@@ -39,6 +40,7 @@ export type Inzet = {
     hypothesen: { tekst: string; past: boolean }[];
     /** afwijkende bevindingen die je ter plaatse aantreft (kern) en die ook goed te verdedigen zijn (ok) */
     bevindingen: { kern: string[]; ok?: string[] };
+    /** functie-id's uit ./materiaal.ts (niet: welke tas). kern = nodig, nuttig = goed te verdedigen, afgeraden = met reden */
     materiaal: { kern: string[]; nuttig?: string[]; afgeraden?: Record<string, string> };
     /** kern = hoort erbij, nuttig = goed te verdedigen; redenen per extra inzet voor de terugkoppeling */
     extra: { kern: string[]; nuttig?: string[]; redenen?: Record<string, string> };
@@ -63,26 +65,8 @@ export type Inzet = {
   bron: string;
 };
 
-export const MATERIAAL: { id: string; label: string; emoji: string; standaard?: boolean }[] = [
-  { id: "tas", label: "Spoedkoffer (medicatie, infuus, tubes, glucose)", emoji: "🧰", standaard: true },
-  { id: "monitor", label: "Monitor / defibrillator", emoji: "📈" },
-  { id: "o2", label: "Zuurstof (draagbaar)", emoji: "🫁" },
-  { id: "afzuig", label: "Uitzuigunit", emoji: "🌀" },
-  { id: "vernevel", label: "Vernevelset", emoji: "💨" },
-  { id: "cpap", label: "CPAP", emoji: "😷" },
-  { id: "perfusor", label: "Perfusorpomp", emoji: "💉" },
-  { id: "troponine", label: "Troponine-POCT", emoji: "🧪" },
-  { id: "kind", label: "Kinderkoffer", emoji: "🧸" },
-  { id: "verlos", label: "Verlostas", emoji: "👶" },
-  { id: "trauma", label: "Verbandkoffer (drukverband, brandwonden, zwachtels)", emoji: "🩹" },
-  { id: "bekken", label: "Bekkenband", emoji: "🦴" },
-  { id: "spalken", label: "Vacuümspalken", emoji: "🦵" },
-  { id: "schep", label: "Schepbrancard", emoji: "🥄" },
-  { id: "vacuum", label: "Vacuümmatras", emoji: "🛏️" },
-  { id: "brancard", label: "Brancard", emoji: "🛒" },
-  { id: "isolatie", label: "Isolatiepakket / extra dekens", emoji: "🧣" },
-];
-export const MATERIAAL_LABEL = Object.fromEntries(MATERIAAL.map((m) => [m.id, m.label]));
+/** materiaal is functioneel en RAV-onafhankelijk: zie ./materiaal.ts */
+export { FUNCTIES, FUNCTIE_LABEL } from "./materiaal";
 
 export const EXTRA: { id: string; label: string; emoji: string }[] = [
   { id: "mmt", label: "MMT", emoji: "🚁" },
@@ -183,7 +167,17 @@ export const inzetKey = (id: string) => `inzet:${id}`;
 /** 0..1, met een minimum van 0 */
 const clamp = (x: number) => Math.max(0, Math.min(1, x));
 
-export type PatKeuze = { hypothesen: number[]; /** overwogen, maar staat niet in deze inzet */ vrij?: number; bevindingen: string[]; materiaal: string[]; extra: string[] };
+export type PatKeuze = {
+  hypothesen: number[];
+  /** overwogen, maar staat niet in deze inzet */
+  vrij?: number;
+  bevindingen: string[];
+  /** functies die je bij je hebt */
+  materiaal: string[];
+  /** wat je daarvoor koos (functies of tassen van een RAV-profiel); bepaalt wat "extra gesjouwd" is */
+  materiaalKeuzes?: MateriaalKeuze[];
+  extra: string[];
+};
 
 export function scorePat(inzet: Inzet, k: PatKeuze) {
   const pastIdx = inzet.pat.hypothesen.map((h, i) => (h.past ? i : -1)).filter((i) => i >= 0);
@@ -199,7 +193,10 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
   const m = inzet.pat.materiaal;
   const vergeten = m.kern.filter((x) => !k.materiaal.includes(x));
   const afgeraden = k.materiaal.filter((x) => m.afgeraden?.[x]);
-  const overbodigMat = k.materiaal.filter((x) => !m.kern.includes(x) && !(m.nuttig ?? []).includes(x) && !m.afgeraden?.[x] && !MATERIAAL.find((y) => y.id === x)?.standaard);
+  // extra gesjouwd: een keuze (functie of tas) waarvan geen enkele functie nodig of te verdedigen is
+  const keuzes = k.materiaalKeuzes ?? k.materiaal.map((x) => ({ id: x, label: x, emoji: "", functies: [x], standaard: FUNCTIES.find((f) => f.id === x)?.standaard }));
+  const bruikbaar = (x: string) => m.kern.includes(x) || (m.nuttig ?? []).includes(x) || !!m.afgeraden?.[x];
+  const overbodigMat = keuzes.filter((c) => !c.standaard && !c.functies.some(bruikbaar)).map((c) => c.id);
   const mat = clamp((m.kern.length - vergeten.length) / Math.max(1, m.kern.length) - 0.15 * afgeraden.length - 0.05 * overbodigMat.length);
 
   const e = inzet.pat.extra;

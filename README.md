@@ -54,6 +54,9 @@ Lokaal met de Vercel CLI kan ook: `npm i -g vercel`, dan `vercel dev`.
 | Eigen flashcards / waarom-vragen | `content/eigen-kaarten.json` |
 | Eigen quizvragen | `content/quiz.json` |
 | Casussen | `content/casussen.json` |
+| Inzetten | `content/inzetten/*.json` |
+| Materiaal bij "Wat neem je mee?" (functies) | `src/lib/materiaal.ts` |
+| Optionele RAV-profielen (eigen tassen per RAV) | `content/rav-profielen.json` |
 | Thema's en welke protocollen erbij horen | `content/themas.json` |
 
 Kaarten hebben een vaste ID op basis van hun inhoud. Pas je een protocol aan, dan begint die kaart opnieuw; de rest van je voortgang blijft staan.
@@ -61,3 +64,15 @@ Kaarten hebben een vaste ID op basis van hun inhoud. Pas je een protocol aan, da
 ## Techniek
 
 Next.js 16 (App Router, statisch gegenereerd), Tailwind CSS 4, Firebase Auth + Firestore, react-markdown. Slimme herhaling: een vereenvoudigde SM-2 (`src/lib/srs.ts`).
+
+### "Wat neem je mee?" en RAV-profielen
+
+Elke RAV deelt zijn koffers anders in. Daarom kies je in een inzet welk **materiaal** (welke functie) je nodig hebt, niet welke tas. In een inzet staat dat in `pat.materiaal`:
+
+```json
+"materiaal": { "kern": ["basis", "monitor", "o2"], "nuttig": ["brancard"], "afgeraden": { "cpap": "reden" } }
+```
+
+Gebruik alleen functie-id's uit `src/lib/materiaal.ts`: `basis`, `monitor`, `o2`, `afzuig`, `vernevel`, `cpap`, `perfusor`, `poct`, `kind`, `bevalling`, `wond`, `bekken`, `spalk`, `schep`, `wervelkolom`, `brancard`, `warmte`. Noem in een casus geen tas of koffer. `npm run check:materiaal` (ook bij `npm run build`) controleert dit.
+
+Een RAV kan optioneel een profiel aanleveren in `content/rav-profielen.json`: per tas een naam en de functies die erin zitten. De leerling kiest dan bij stap 3 zijn RAV en ziet de eigen tassen; functies die in geen tas zitten blijven als losse keuze staan. De score blijft per functie, dus casussen hoeven niet per RAV te worden aangepast. Het profiel `voorbeeld` is fictief.

@@ -12,8 +12,6 @@ import {
   LAAGDREMPELIG,
   LETTERS,
   LETTER_NAAM,
-  MATERIAAL,
-  MATERIAAL_LABEL,
   ONDERZOEK,
   ONDERZOEK_LABEL,
   ZIJDEN,
@@ -28,6 +26,19 @@ import {
   type Inzet,
   type Zijde,
 } from "@/lib/inzet";
+import {
+  RAV_PROFIELEN,
+  bewaarProfielKeuze,
+  functieLabel,
+  functiesVan,
+  herstelKeuze,
+  keuzeLabel,
+  leesProfielKeuze,
+  materiaalKeuzes,
+  ravProfiel,
+  standaardKeuze,
+  type RavProfiel,
+} from "@/lib/materiaal";
 
 /* ---------- hulpjes ---------- */
 
@@ -169,6 +180,8 @@ type Lopend = {
   vrij?: string[];
   verwacht: string[];
   mat: string[];
+  /** gekozen RAV-profiel (null = functioneel) */
+  profiel?: string | null;
   extra: string[];
   onderzoek: string[];
   onderzocht: boolean;
@@ -193,7 +206,9 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   const [hyp, setHyp] = useState<number[]>([]);
   const [vrij, setVrij] = useState<string[]>([]);
   const [verwacht, setVerwacht] = useState<string[]>([]);
-  const [mat, setMat] = useState<string[]>(MATERIAAL.filter((m) => m.standaard).map((m) => m.id));
+  const [profielId, setProfielId] = useState<string | null>(null);
+  const profiel = ravProfiel(profielId);
+  const [mat, setMat] = useState<string[]>(standaardKeuze(null));
   const [extra, setExtra] = useState<string[]>([]);
   const [onderzoek, setOnderzoek] = useState<string[]>([]);
   const [onderzocht, setOnderzocht] = useState(false);
@@ -208,12 +223,15 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   useEffect(() => {
     const l = leesLopend(inzet.id);
     /* eslint-disable react-hooks/set-state-in-effect -- herstellen uit localStorage kan pas na hydratatie */
+    const p = l ? ravProfiel(l.profiel) : ravProfiel(leesProfielKeuze());
+    setProfielId(p?.id ?? null);
+    if (!l) setMat(standaardKeuze(p));
     if (l) {
       setFase(l.fase);
       setHyp(l.hyp);
       setVrij(l.vrij ?? []);
       setVerwacht(l.verwacht);
-      setMat(l.mat);
+      setMat(herstelKeuze(l.mat, p));
       setExtra(l.extra);
       setOnderzoek(l.onderzoek.filter((id) => ONDERZOEK_LABEL[id]));
       setOnderzocht(l.onderzocht);
@@ -232,15 +250,26 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     try {
       if (fase === "melding" || fase === "klaar") localStorage.removeItem(lopendKey(inzet.id));
       else {
-        const l: Lopend = { fase, hyp, vrij, verwacht, mat, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden };
+        const l: Lopend = { fase, hyp, vrij, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden };
         localStorage.setItem(lopendKey(inzet.id), JSON.stringify(l));
       }
     } catch {
       /* opslag vol of geblokkeerd: dan maar niet bewaren */
     }
-  }, [geladen, inzet.id, fase, hyp, vrij, verwacht, mat, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden]);
+  }, [geladen, inzet.id, fase, hyp, vrij, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden]);
 
-  const pat = useMemo(() => scorePat(inzet, { hypothesen: hyp, vrij: vrij.length, bevindingen: verwacht, materiaal: mat, extra }), [inzet, hyp, vrij, verwacht, mat, extra]);
+  const pat = useMemo(() => {
+    const alle = materiaalKeuzes(profiel);
+    const materiaalKeuzesGekozen = alle.filter((k) => mat.includes(k.id));
+    return scorePat(inzet, { hypothesen: hyp, vrij: vrij.length, bevindingen: verwacht, materiaal: functiesVan(mat, profiel), materiaalKeuzes: materiaalKeuzesGekozen, extra });
+  }, [inzet, hyp, vrij, verwacht, mat, profiel, extra]);
+
+  function kiesProfiel(id: string | null) {
+    const p = ravProfiel(id);
+    setProfielId(p?.id ?? null);
+    setMat(standaardKeuze(p));
+    bewaarProfielKeuze(p?.id ?? null);
+  }
   const ond = useMemo(() => scoreOnderzoek(inzet, onderzoek), [inzet, onderzoek]);
   const th = THEMA[inzet.thema];
   // hypothesen in vaste, gehusselde volgorde: de passende staan niet meer bovenaan
@@ -252,7 +281,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     setHyp([]);
     setVrij([]);
     setVerwacht([]);
-    setMat(MATERIAAL.filter((m) => m.standaard).map((m) => m.id));
+    setMat(standaardKeuze(profiel));
     setExtra([]);
     setOnderzoek([]);
     setOnderzocht(false);
@@ -342,9 +371,17 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               ))}
             </div>
           </Blok>
-          <Blok titel="3. Wat neem je mee naar de patiënt?" sub="De spoedkoffer staat al aan. Monitor, zuurstof, uitzuigunit en perfusorpomp neem je los mee als je ze nodig denkt te hebben.">
+          <Blok
+            titel="3. Wat neem je mee naar de patiënt?"
+            sub={
+              profiel
+                ? `De tassen van ${profiel.naam}. Wat standaard meegaat staat al aan; materiaal dat in geen tas zit, kies je los.`
+                : "Kies welk materiaal je bij de patiënt nodig hebt, niet in welke tas het zit: die indeling verschilt per RAV. De basisuitrusting staat al aan."
+            }
+          >
+            {RAV_PROFIELEN.length > 0 && <ProfielKiezer profiel={profiel} kies={kiesProfiel} />}
             <div className="flex flex-wrap gap-2">
-              {MATERIAAL.map((m) => (
+              {materiaalKeuzes(profiel).map((m) => (
                 <Chip key={m.id} aan={mat.includes(m.id)} onClick={() => setMat(toggle(mat, m.id))}>
                   {m.emoji} {m.label}
                 </Chip>
@@ -374,7 +411,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
 
       {fase === "terplaatse" && (
         <div className="pop space-y-3">
-          <PatTerugkoppeling inzet={inzet} pat={pat} />
+          <PatTerugkoppeling inzet={inzet} pat={pat} profiel={profiel} />
 
           <Blok titel="🔺 Aankomst: PAT" sub="Patiënt-assessment-triangle: je eerste indruk op afstand. Is elke zijde normaal of afwijkend, en is de patiënt zorgelijk?">
             <p className="rounded-xl bg-slate-50 p-3 text-sm">{inzet.terPlaatse}</p>
@@ -503,7 +540,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
 
       {fase === "klaar" && <BevindingenTotDusver inzet={inzet} hyp={hyp} vrij={vrij} onderzoek={onderzoek} totVraag={inzet.vragen.length} />}
 
-      {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} ond={ond} antwoorden={antwoorden} hyp={hyp} vrij={vrij} verwacht={verwacht} opnieuw={opnieuw} />}
+      {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} profiel={profiel} ond={ond} antwoorden={antwoorden} hyp={hyp} vrij={vrij} verwacht={verwacht} opnieuw={opnieuw} />}
     </div>
   );
 }
@@ -802,10 +839,26 @@ function HypotheseInvoer({
   );
 }
 
-function PatTerugkoppeling({ inzet, pat }: { inzet: Inzet; pat: ReturnType<typeof scorePat> }) {
+function ProfielKiezer({ profiel, kies }: { profiel: RavProfiel | null; kies: (id: string | null) => void }) {
+  return (
+    <label className="flex flex-wrap items-center gap-2 text-xs text-slate-600">
+      Indeling:
+      <select value={profiel?.id ?? ""} onChange={(e) => kies(e.target.value || null)} className="rounded-lg border border-slate-200 bg-white px-2 py-1 text-sm">
+        <option value="">Algemeen (per functie, elke RAV)</option>
+        {RAV_PROFIELEN.map((p) => (
+          <option key={p.id} value={p.id}>
+            {p.naam}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+}
+
+function PatTerugkoppeling({ inzet, pat, profiel }: { inzet: Inzet; pat: ReturnType<typeof scorePat>; profiel: RavProfiel | null }) {
   const items: { kleur: string; tekst: string }[] = [];
-  for (const id of pat.vergeten) items.push({ kleur: "bg-red-50 text-red-900", tekst: `🧳 ${MATERIAAL_LABEL[id]} ligt nog in de wagen. Je loopt terug.` });
-  for (const id of pat.afgeraden) items.push({ kleur: "bg-orange-50 text-orange-900", tekst: `⚠️ ${MATERIAAL_LABEL[id]}: ${inzet.pat.materiaal.afgeraden?.[id]}` });
+  for (const id of pat.vergeten) items.push({ kleur: "bg-red-50 text-red-900", tekst: `🧳 ${functieLabel(id, profiel)} ligt nog in de wagen. Je loopt terug.` });
+  for (const id of pat.afgeraden) items.push({ kleur: "bg-orange-50 text-orange-900", tekst: `⚠️ ${functieLabel(id, profiel)}: ${inzet.pat.materiaal.afgeraden?.[id]}` });
   const reden = (id: string) => (extraReden(inzet, id) ? ` ${extraReden(inzet, id)}` : "");
   for (const id of pat.extraGemist) items.push({ kleur: "bg-red-50 text-red-900", tekst: `📞 Je had ${EXTRA_LABEL[id]} moeten aanvragen.${reden(id)}` });
   for (const id of pat.extraOverbodig) items.push({ kleur: "bg-slate-100 text-slate-700", tekst: `${EXTRA_LABEL[id]} is hier niet nodig; je kunt cancelen.${reden(id)}` });
@@ -899,6 +952,7 @@ function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: 
 function Nabespreking({
   inzet,
   pat,
+  profiel,
   ond,
   antwoorden,
   hyp,
@@ -908,6 +962,7 @@ function Nabespreking({
 }: {
   inzet: Inzet;
   pat: ReturnType<typeof scorePat>;
+  profiel: RavProfiel | null;
   ond: ReturnType<typeof scoreOnderzoek>;
   antwoorden: boolean[];
   hyp: number[];
@@ -954,9 +1009,9 @@ function Nabespreking({
           {vrij.length > 0 && <li>💭 Ook overwogen (past hier niet direct): {vrij.join(", ")}.</li>}
           {nietVerwacht.length > 0 && <li>⚠️ Aanwezig maar niet verwacht: {nietVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
           {teVeelVerwacht.length > 0 && <li>Verwacht, maar past niet bij dit beeld: {teVeelVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
-          {pat.vergeten.length > 0 && <li>🧳 Vergeten mee te nemen: {pat.vergeten.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
-          {pat.afgeraden.length > 0 && <li>🧳 Minder geschikt materiaal: {pat.afgeraden.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
-          {pat.overbodigMat.length > 0 && <li>🎒 Extra gesjouwd: {pat.overbodigMat.map((x) => MATERIAAL_LABEL[x]).join(", ")}.</li>}
+          {pat.vergeten.length > 0 && <li>🧳 Vergeten mee te nemen: {pat.vergeten.map((x) => functieLabel(x, profiel)).join(", ")}.</li>}
+          {pat.afgeraden.length > 0 && <li>🧳 Minder geschikt materiaal: {pat.afgeraden.map((x) => functieLabel(x, profiel)).join(", ")}.</li>}
+          {pat.overbodigMat.length > 0 && <li>🎒 Extra gesjouwd: {pat.overbodigMat.map((x) => keuzeLabel(x, profiel)).join(", ")}.</li>}
           <ExtraInzetTerugkoppeling inzet={inzet} pat={pat} />
           {ond.gemist.length > 0 && (
             <li>

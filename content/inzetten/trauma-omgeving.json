@@ -55,15 +55,15 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "monitor",
             "schep",
-            "vacuum",
+            "wervelkolom",
             "brancard"
           ],
           "nuttig": [
             "o2",
-            "trauma"
+            "wond"
           ]
         },
         "extra": {
@@ -281,10 +281,10 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "monitor",
-            "trauma"
+            "wond"
           ],
           "nuttig": [
             "brancard"
@@ -508,16 +508,16 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "monitor",
-            "trauma",
+            "wond",
             "bekken",
             "schep",
-            "vacuum"
+            "wervelkolom"
           ],
           "nuttig": [
-            "spalken",
+            "spalk",
             "brancard"
           ]
         },
@@ -768,10 +768,10 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "monitor",
-            "trauma"
+            "wond"
           ],
           "nuttig": [
             "brancard",
@@ -1030,7 +1030,7 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "o2",
             "monitor",
             "afzuig"
@@ -1261,15 +1261,15 @@
         },
         "materiaal": {
           "kern": [
-            "tas",
+            "basis",
             "monitor",
-            "isolatie",
+            "warmte",
             "brancard"
           ],
           "nuttig": [
             "o2",
             "schep",
-            "vacuum"
+            "wervelkolom"
           ]
         },
         "extra": {
