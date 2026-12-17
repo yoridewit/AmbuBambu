@@ -271,7 +271,6 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     bewaarProfielKeuze(p?.id ?? null);
   }
   const ond = useMemo(() => scoreOnderzoek(inzet, onderzoek), [inzet, onderzoek]);
-  const th = THEMA[inzet.thema];
   // hypothesen in vaste, gehusselde volgorde: de passende staan niet meer bovenaan
   const hypVolgorde = useMemo(() => husselVolgorde(inzet.pat.hypothesen.length, "hyp" + inzet.id), [inzet]);
   const stappen: Fase[] = ["melding", "pat", "terplaatse", "vragen", "klaar"];
@@ -329,11 +328,6 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       <div className="rounded-2xl bg-ambu-donker p-5 text-white shadow">
         <div className="mb-1 flex items-center gap-2 text-xs text-white/60">
           📟 MELDING <span className="rounded bg-ambu-rood px-1.5 font-bold text-white">{inzet.melding.urgentie}</span>
-          {th && (
-            <span className="rounded-full px-2 text-white" style={{ background: th.kleur }}>
-              {th.label}
-            </span>
-          )}
         </div>
         <h1 className="text-xl font-extrabold">{inzet.titel}</h1>
         <p className="mt-2 text-white/90">{inzet.melding.tekst}</p>
