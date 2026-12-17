@@ -165,7 +165,8 @@
             },
             {
               "tekst": "Geen verhoogd risico, minder dan 3 risicofactoren",
-              "juist": false
+              "juist": false,
+              "feedback": "Risicofactoren tel je alleen als er geen aanwijzing is voor ernstig of (sterk) verhoogd risico. Zijn GCS van 13 is zo'n aanwijzing."
             }
           ],
           "uitleg": "(P)GCS < 15 = aanwijzing sterk verhoogd risico op hersenletsel. Gebruik van anti-coagulantia en retrograde amnesie zijn aanwijzingen voor verhoogd risico. Beleid: transfer ziekenhuis. In de indeling van het leerboek (H39, EMV-score) is EMV 9 - 13 een matig schedel-hersenletsel; EMV ≤ 12 met verdenking intracraniële problematiek presenteer je bij een neurochirurgisch centrum.",
@@ -214,11 +215,13 @@
             },
             {
               "tekst": "Geen vocht, dat verhoogt de hersendruk",
-              "juist": false
+              "juist": false,
+              "feedback": "Het protocol geeft bij ernstig hersenletsel juist ringerlactaat tot een systolische druk > 110 mmHg, om de cerebrale perfusiedruk op peil te houden."
             },
             {
               "tekst": "Ringerlactaat 10 ml/kg, maximaal 3 keer",
-              "juist": false
+              "juist": false,
+              "feedback": "Dat is de dosering voor een kind. Voor een volwassene is het 500 ml, herhalen tot systolisch > 110 mmHg."
             }
           ],
           "uitleg": "Bij ernstig hersenletsel verhoogt vocht de MAP en daarmee de cerebrale perfusiedruk, ter compensatie van de verhoogde intracraniële druk. Doel: systolisch > 110 mmHg. Onmiddellijk transfer ziekenhuis.",
@@ -231,6 +234,936 @@
         "De 4 B's (borst, buik, bekken, benen) komen uit het leerboek (H39). Het LPA noemt ze niet letterlijk; het LPA-protocol Verbloeding - hypovolemische shock is leidend voor de behandeling."
       ],
       "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Traumatisch letsel wervelkolom"
+    },
+    {
+      "id": "steiger-ernstig-hoofdletsel",
+      "titel": "Gevallen van een steiger",
+      "thema": "trauma",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/075-traumatisch-hoofd-hersenletsel",
+        "protocollen/043-inzet-mmt",
+        "protocollen/046-keuze-ziekenhuis-trauma"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Bouwplaats. Man, 42 jaar, ongeveer 4 meter van een steiger gevallen op de betonvloer. Collega belt: hij reageert niet goed en snurkt. MMT is door de meldkamer gealarmeerd."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Traumatisch hoofd-/hersenletsel",
+            "past": true
+          },
+          {
+            "tekst": "Wervelletsel",
+            "past": true
+          },
+          {
+            "tekst": "Inwendig bloedverlies (thorax, buik, bekken)",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "a_obstr",
+            "d_emv",
+            "e_letsel"
+          ],
+          "ok": [
+            "a_secreet",
+            "b_brady",
+            "b_hypox",
+            "b_asym",
+            "c_brady",
+            "c_hyper",
+            "c_hypo",
+            "c_tachy",
+            "c_perifeer",
+            "c_bloed",
+            "d_uitval",
+            "d_insult",
+            "e_pijn"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2",
+            "afzuig",
+            "schep",
+            "wervelkolom",
+            "brancard"
+          ],
+          "nuttig": [
+            "wond",
+            "bekken"
+          ]
+        },
+        "extra": {
+          "kern": [
+            "mmt"
+          ],
+          "nuttig": [
+            "tweede"
+          ],
+          "redenen": {
+            "mmt": "Kern: val van grote hoogte met een patiënt die niet goed reageert. Bij GCS ≤ 8 en verdenking intracraniële drukverhoging is het MMT geïndiceerd. De meldkamer heeft het al gealarmeerd; bevestig dat je het nodig hebt.",
+            "tweede": "Goed te verdedigen: een ernstig gewonde met een bedreigde ademweg vraagt veel handen, zeker tot het MMT er is.",
+            "brandweer": "Niet nodig: hij ligt op de begane grond en is met de schepbrancard bereikbaar. Ligt hij nog op de steiger, dan wel.",
+            "politie": "Niet nodig voor de zorg. Een bedrijfsongeval meldt de werkgever bij de Arbeidsinspectie; de politie komt vaak wel, maar daar vraag jij niet om."
+          }
+        },
+        "uitleg": "Een val van 4 meter op beton met een patiënt die snurkt en slecht reageert: denk aan ernstig hoofdletsel met een bedreigde ademweg. Neem uitzuigunit en zuurstof mee, en immobilisatiemateriaal, want de wervelkolom is niet te beoordelen. Een val van hoogte is ook een ernstig ongevalsmechanisme voor thorax, buik en bekken: zoek in de C naar inwendig bloedverlies met de 4 B's."
+      },
+      "terPlaatse": "Een man ligt op zijn rug op de betonvloer naast de steiger. Hij snurkt, er zit bloed bij zijn rechteroor. Een collega houdt zijn hoofd vast.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt slap op zijn rug, reageert niet op jullie komst.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Snurkende, onregelmatige ademhaling.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Normale kleur, bloed bij het rechteroor.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "Geen reactie en een snurkende ademhaling: de ademweg is bedreigd. Dit is meteen zorgelijk, ook al ziet de huid er nog normaal uit."
+      },
+      "abcde": {
+        "A": "Snurkende ademhaling, wat bloed in de mond. Na jaw thrust en uitzuigen vrij; hij accepteert een oropharyngeale airway. CWK wordt manueel gefixeerd.",
+        "B": "AF 10/min, onregelmatig. SpO2 90% zonder zuurstof. Auscultatie: Beiderzijds vesiculair ademgeruis, symmetrische thoraxexcursies.",
+        "C": "Pols 54/min, regulair. RR 172/94. CRT 2 s. Geen uitwendige bloeding behalve de hoofdwond.",
+        "D": "EMV 7 (E1M4V2). Pupillen: rechts 6 mm en lichtstijf, links 3 mm en reageert op licht. Trekt beide armen terug op pijn.",
+        "E": "Hoofdwond occipitaal met zwelling. Brilhematoom in ontwikkeling, bloed met helder vocht uit het rechteroor. Verder geen zichtbaar letsel. Temperatuur 36,3 °C."
+      },
+      "afwijkend": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "onderzoek": {
+        "glucose": {
+          "uitkomst": "6,4 mmol/l.",
+          "belang": "kern"
+        },
+        "vierb": {
+          "uitkomst": "Borst: stabiel, geen crepitaties. Buik: soepel. Bekken: stabiel. Bovenbenen: geen zwelling of deformiteit. Geen aanwijzing voor inwendig bloedverlies.",
+          "belang": "kern"
+        },
+        "wervel": {
+          "uitkomst": "Niet te beoordelen door zijn EMV van 7. Geen zichtbare deformiteit.",
+          "belang": "kern"
+        },
+        "etco2": {
+          "uitkomst": "EtCO2 6,4 kPa (48 mmHg), golfvorm onregelmatig: hij hypoventileert.",
+          "belang": "nuttig"
+        },
+        "secundair": {
+          "uitkomst": "Battle's sign nog niet zichtbaar, wel brilhematoom en bloed met vocht uit het rechteroor: verdenking schedelbasisfractuur. Thorax, buik en extremiteiten zonder afwijkingen.",
+          "belang": "nuttig"
+        },
+        "sample": {
+          "uitkomst": "Collega: gezond voor zover hij weet, gebruikt geen medicijnen. Viel van de tweede steigerlaag.",
+          "belang": "nuttig"
+        },
+        "extremiteit": {
+          "uitkomst": "Geen deformiteit. Beweegt alle ledematen op pijn, rechts iets minder dan links.",
+          "belang": "nuttig"
+        },
+        "ecg12": {
+          "uitkomst": "Sinusbradycardie 54/min.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "36,3 °C.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "In welke categorie van het protocol Traumatisch hoofd-/hersenletsel valt hij?",
+          "opties": [
+            {
+              "tekst": "Ernstig hersenletsel",
+              "juist": true
+            },
+            {
+              "tekst": "Sterk verhoogd risico op hersenletsel",
+              "juist": false,
+              "feedback": "Hij heeft ook aanwijzingen voor 'sterk verhoogd' (schedelbasisfractuur, ernstig mechanisme), maar een initiële GCS ≤ 12 maakt het ernstig. De zwaarste categorie telt."
+            },
+            {
+              "tekst": "Verhoogd risico op hersenletsel",
+              "juist": false,
+              "feedback": "Verhoogd risico is bijvoorbeeld antistolling of herhaald braken bij een normale GCS. Met EMV 7 is dat veel te laag ingeschat."
+            },
+            {
+              "tekst": "Geen verhoogd risico, ≥ 3 risicofactoren",
+              "juist": false,
+              "feedback": "Risicofactoren tel je pas als er geen aanwijzing is voor ernstig of (sterk) verhoogd risico. Bij EMV 7 kom je daar niet aan toe."
+            }
+          ],
+          "uitleg": "Aanwijzing ernstig hersenletsel: initiële (P)GCS ≤ 12, aanhoudend bewustzijnsverlies of bewustzijnsverlies ≥ 30 minuten. Hij heeft EMV 7. Het brilhematoom en het bloed met helder vocht uit het oor passen bij een schedelbasisfractuur, en de wijde lichtstijve pupil rechts wijst op intracraniële drukverhoging. Beleid: onmiddellijk transfer ziekenhuis.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hoe maak je zijn ademweg vrij en houd je hem vrij?",
+          "opties": [
+            {
+              "tekst": "Jaw thrust of chin lift met nek in lijn, uitzuigen, oropharyngeale airway",
+              "juist": true
+            },
+            {
+              "tekst": "Een nasopharyngeale airway: die verdraagt hij beter dan een oropharyngeale",
+              "juist": false,
+              "feedback": "Het LPA noemt de nasopharyngeale airway bij hoofd-/hersenletsel niet de voorkeur, en hier zijn er ook tekenen van een schedelbasisfractuur."
+            },
+            {
+              "tekst": "Een nekkraag aanleggen en hem in stabiele zijligging op de schepbrancard leggen",
+              "juist": false,
+              "feedback": "Een nekspalk is gecontra-indiceerd bij hoofd-/hersenletsel (alleen kort bij extricatie of verplaatsen). Fixeer de CWK manueel en open de ademweg zelf."
+            },
+            {
+              "tekst": "Niets aan de ademweg doen tot het MMT er is om te intuberen",
+              "juist": false,
+              "feedback": "Een snurkende ademweg en SpO2 90% wachten niet. Hypoxie veroorzaakt secundaire hersenschade; open de ademweg nu met basismaatregelen."
+            }
+          ],
+          "uitleg": "LPA ABCDE Airway: chin lift of jaw thrust, uitzuigen, oropharyngeale of nasopharyngeale airway (die laatste niet de voorkeur bij hoofd-/hersenletsel). Bij trauma houd je de nek in lijn en fixeer je de CWK manueel. Daarna B: zuurstof en zo nodig beademen met masker en ballon bij een AF van 10/min en een SpO2 van 90%; streef naar een saturatie van 96 - 98%. Het leerboek (H39) benadrukt dat hypoxie de belangrijkste behandelbare oorzaak van secundaire hersenschade is.",
+          "pagina": "protocollen/002-abcde-airway-ademweg"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je met vocht bij deze RR van 172/94?",
+          "opties": [
+            {
+              "tekst": "Infuus inbrengen, geen bolus: systolisch is al boven 110 mmHg",
+              "juist": true
+            },
+            {
+              "tekst": "Ringerlactaat 500 ml: bij ernstig hersenletsel geef je altijd vocht",
+              "juist": false,
+              "feedback": "Het protocol geeft ringerlactaat tot een systolische druk > 110 mmHg. Die is hier al 172; extra vocht heeft dan geen doel."
+            },
+            {
+              "tekst": "Bloeddruk verlagen tot een systolische druk onder 140 mmHg",
+              "juist": false,
+              "feedback": "De hoge druk is hier compensatie voor de verhoogde hersendruk. Verlagen verlaagt de cerebrale perfusie; dat staat nergens in het protocol."
+            },
+            {
+              "tekst": "Ringerlactaat tot een systolische druk van 80 - 90 mmHg",
+              "juist": false,
+              "feedback": "Dat is permissieve hypotensie bij verbloeding. Bij hersenletsel streef je juist naar een systolische druk > 110 mmHg."
+            }
+          ],
+          "uitleg": "Bij ernstig hersenletsel geef je ringerlactaat 500 ml (kind 10 ml/kg, maximaal 3 keer) tot een systolische druk > 110 mmHg: zo houd je de cerebrale perfusiedruk op peil. Zijn druk is al hoog. Hypertensie met bradycardie en een onregelmatige ademhaling is de Cushing-reactie, een teken van dreigende inklemming (leerboek H39: hypertensie met bradycardie bij disregulatie van de stamfuncties). Zakt zijn druk onderweg onder 110 mmHg, dan start je ringerlactaat alsnog.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Wat is het beleid voor vervoer?",
+          "opties": [
+            {
+              "tekst": "Onmiddellijk naar level 1, MMT erbij zonder erop te wachten",
+              "juist": true
+            },
+            {
+              "tekst": "Ter plaatse blijven tot het MMT hem heeft geïntubeerd en gestabiliseerd",
+              "juist": false,
+              "feedback": "Wacht niet op het MMT: overleg over een rendez-vous of een cancel als jullie eerder kunnen vertrekken. Elke minuut telt bij intracraniële drukverhoging."
+            },
+            {
+              "tekst": "Naar het dichtstbijzijnde ziekenhuis, ook als dat level 3 is",
+              "juist": false,
+              "feedback": "Dat doe je alleen als stabilisatie dichterbij noodzakelijk is (A, B of C niet te stabiliseren). Zijn ademweg is vrij; hij hoort in een level 1-centrum met neurochirurgie."
+            },
+            {
+              "tekst": "Naar een level 2-ziekenhuis, want hij heeft geen bloeding in romp of benen",
+              "juist": false,
+              "feedback": "Ernstig hersenletsel en een RTS < 12 zijn elk een indicatie voor level 1, los van bloedverlies elders."
+            }
+          ],
+          "uitleg": "MMT op basis van D: GCS ≤ 8 en (trauma) verdenking intracraniële drukverhoging. Het LPA zegt: overleg tijdig met het MMT over een rendez-vous of cancel als vertrek zich eerder aandient. Keuze ziekenhuis trauma: ernstig hersenletsel en RTS < 12 (hier GCS 7 = 2 punten, RR 172 = 4, AF 10 = 4: RTS 10) geven level 1. Het leerboek (H39) voegt toe: bij EMV ≤ 12 met verdenking intracraniële problematiek presenteer je rechtstreeks in een centrum met neurochirurgie.",
+          "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
+        }
+      ],
+      "nabespreking": "Bij ernstig hersenletsel draait alles om het voorkomen van secundaire hersenschade: een vrije ademweg, geen hypoxie, een systolische druk > 110 mmHg en snel naar een level 1-centrum. Een nekkraag laat je weg (behalve kort bij verplaatsen); fixeer manueel en immobiliseer met vacuümmatras en headblocks. Een wijde lichtstijve pupil met hypertensie en bradycardie wijst op dreigende inklemming: niet ter plaatse blijven. Hypoglykemie sluit je altijd uit met een glucosemeting.",
+      "controleren": [
+        "Het LPA noemt de nasopharyngeale airway bij hoofd-/hersenletsel 'niet de voorkeur'; dat hij bij een schedelbasisfractuur gecontra-indiceerd is, is algemene kennis en staat niet letterlijk in het LPA.",
+        "De term Cushing-reactie komt niet uit het LPA; het leerboek (H39) beschrijft hypertensie met bradycardie bij ernstig hersenletsel."
+      ],
+      "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, ABCDE Airway, Inzet MMT, Keuze ziekenhuis trauma"
+    },
+    {
+      "id": "hockeybal-lucide-interval",
+      "titel": "Hockeybal tegen de slaap",
+      "thema": "trauma",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/075-traumatisch-hoofd-hersenletsel",
+        "protocollen/043-inzet-mmt",
+        "protocollen/046-keuze-ziekenhuis-trauma"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Sportpark. Jongen, 17 jaar, kreeg tijdens de training een hockeybal tegen het hoofd. Ging even neer, trainde daarna verder. Nu, 40 minuten later, hoofdpijn, braakt steeds en wordt suf."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Traumatisch hoofd-/hersenletsel",
+            "past": true
+          },
+          {
+            "tekst": "Epiduraal hematoom",
+            "past": true
+          },
+          {
+            "tekst": "Hersenschudding",
+            "past": true
+          },
+          {
+            "tekst": "Migraine",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "d_emv",
+            "e_letsel"
+          ],
+          "ok": [
+            "d_verward",
+            "d_uitval",
+            "d_insult",
+            "c_brady",
+            "c_hyper",
+            "a_secreet",
+            "e_pijn",
+            "b_brady"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "afzuig",
+            "brancard"
+          ],
+          "nuttig": [
+            "o2",
+            "wervelkolom",
+            "schep"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "nuttig": [],
+          "redenen": {
+            "mmt": "Bij de melding nog geen MMT-criterium: hij is suf maar aanspreekbaar. Daalt zijn bewustzijn met tekenen van drukverhoging, dan wel."
+          }
+        },
+        "uitleg": "Een klap tegen het hoofd, een helder interval en daarna hoofdpijn, braken en sufheid: dat is het klassieke beeld van een epiduraal hematoom. Verwacht een dalend bewustzijn en houd de uitzuigunit bij de hand vanwege het braken."
+      },
+      "terPlaatse": "Een jongen ligt op zijn zij op de bank in de kleedkamer, een emmer naast zich. De trainer staat erbij. Hij opent zijn ogen als je hem aanspreekt.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt suf op zijn zij, opent zijn ogen pas op aanspreken.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustige ademhaling.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Wat bleek.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "Sufheid na een hoofdtrauma is zorgelijk, zeker als die later is ontstaan. Ademhaling en huid zijn (nog) normaal."
+      },
+      "abcde": {
+        "A": "Vrij. Zuur ruikend braaksel in de emmer.",
+        "B": "AF 16/min, SpO2 97%. Auscultatie: Beiderzijds vesiculair ademgeruis.",
+        "C": "Pols 66/min, regulair. RR 138/78. CRT < 2 s.",
+        "D": "EMV 14 (E3M6V5). Pupillen: Isocoor, reageren op licht. Beweegt alles. Ernstige hoofdpijn rechts.",
+        "E": "Zwelling en roodheid op de rechterslaap. Geen ander letsel."
+      },
+      "afwijkend": [
+        "D",
+        "E"
+      ],
+      "onderzoek": {
+        "glucose": {
+          "uitkomst": "5,8 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Trainer: kreeg de bal van dichtbij tegen de rechterslaap, lag een paar seconden stil, stond op en trainde nog een kwartier mee. Daarna hoofdpijn, 4 keer gebraakt, steeds suffer. Gezond, geen medicatie, geen drugs.",
+          "belang": "kern"
+        },
+        "fast": {
+          "uitkomst": "Nu nog geen lateralisatie.",
+          "belang": "nuttig"
+        },
+        "secundair": {
+          "uitkomst": "Zwelling rechterslaap. Geen brilhematoom, geen Battle's sign, geen bloed of vocht uit oor of neus.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Hoofdpijn NRS 8, rechts.",
+          "belang": "nuttig"
+        },
+        "wervel": {
+          "uitkomst": "Geen nekpijn of drukpijn; geen relevant mechanisme voor de wervelkolom.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "36,8 °C.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "In welke categorie van het protocol Traumatisch hoofd-/hersenletsel valt hij bij aankomst?",
+          "opties": [
+            {
+              "tekst": "Sterk verhoogd risico op hersenletsel",
+              "juist": true
+            },
+            {
+              "tekst": "Verhoogd risico op hersenletsel, vanwege het herhaalde braken",
+              "juist": false,
+              "feedback": "Herhaald braken is een aanwijzing voor verhoogd risico, maar zijn EMV van 14 (GCS < 15) maakt het sterk verhoogd."
+            },
+            {
+              "tekst": "Ernstig hersenletsel",
+              "juist": false,
+              "feedback": "Ernstig is een initiële (P)GCS ≤ 12, aanhoudend bewustzijnsverlies of bewustzijnsverlies ≥ 30 minuten. Hij was een paar seconden weg en heeft nu EMV 14."
+            },
+            {
+              "tekst": "Geen verhoogd risico, ≥ 3 risicofactoren",
+              "juist": false,
+              "feedback": "Risicofactoren tel je alleen als er geen aanwijzingen zijn voor (sterk) verhoogd risico. Zijn GCS van 14 is zo'n aanwijzing."
+            }
+          ],
+          "uitleg": "(P)GCS < 15 is een aanwijzing voor sterk verhoogd risico op hersenletsel; persisterend braken voor verhoogd risico. De zwaarste categorie telt: sterk verhoogd risico, transfer ziekenhuis. Herhaal EMV en pupillen tijdens je inzet, want het beloop is hier het belangrijkst.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        },
+        {
+          "soort": "diagnose",
+          "situatie": "Bij herbeoordeling na 8 minuten: EMV 11 (E2M5V4). De rechterpupil is wijder en reageert traag. Zijn linkerarm is zwakker dan rechts. RR 152/80, pols 58/min.",
+          "vraag": "Wat is de meest waarschijnlijke verklaring?",
+          "opties": [
+            {
+              "tekst": "Epiduraal hematoom rechts met inklemmingsdreiging",
+              "juist": true
+            },
+            {
+              "tekst": "Postictale fase na een niet opgemerkt insult",
+              "juist": false,
+              "feedback": "Er is geen insult gezien, en een postictale fase verklaart geen toenemende pupilverwijding aan één kant met dalend bewustzijn."
+            },
+            {
+              "tekst": "Hersenschudding die langzaam uitwerkt",
+              "juist": false,
+              "feedback": "Een hersenschudding geeft geen dalende EMV, geen pupilverschil en geen halfzijdige uitval."
+            },
+            {
+              "tekst": "Epiduraal hematoom links, want zijn linkerarm is zwakker",
+              "juist": false,
+              "feedback": "De uitval is contralateraal: zwakte links past bij een bloeding rechts, aan dezelfde kant als de wijde pupil en de klap."
+            }
+          ],
+          "uitleg": "Ziektescript epiduraal hematoom: arteriële bloeding tussen schedel en dura na stomp trauma tegen de slaap, met een lucide interval en daarna snel progressieve bewustzijnsdaling, braken, pupilafwijkingen en contralaterale hemiparese. De wijde pupil zit meestal aan de kant van het letsel. Het leerboek (H39) noemt een EMV-daling van 2 punten of meer en een pupilverschil elk een teken van ernstig schedel-hersenletsel.",
+          "pagina": "ziektescripts/007-epiduraal-hematoom"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Wat is nu het beleid?",
+          "opties": [
+            {
+              "tekst": "Direct naar een level 1-centrum met neurochirurgie, MMT via rendez-vous overwegen",
+              "juist": true
+            },
+            {
+              "tekst": "Ter plaatse wachten op het MMT, zodat hij hier geïntubeerd kan worden voor vertrek",
+              "juist": false,
+              "feedback": "Wacht niet: hij heeft een neurochirurgische ingreep nodig. Het LPA zegt: overleg met het MMT over rendez-vous of cancel als vertrek zich eerder aandient."
+            },
+            {
+              "tekst": "Naar het dichtstbijzijnde ziekenhuis: hij is nog stabiel genoeg voor een level 3-ziekenhuis",
+              "juist": false,
+              "feedback": "Een RTS < 12 is een indicatie voor level 1. Dichtbij stabiliseren doe je alleen als A, B of C niet te stabiliseren is."
+            },
+            {
+              "tekst": "Eerst 500 ml ringerlactaat om de cerebrale perfusiedruk te verhogen",
+              "juist": false,
+              "feedback": "Ringerlactaat geef je bij ernstig hersenletsel tot een systolische druk > 110 mmHg. Die is 152; vocht heeft geen doel en vertraagt alleen."
+            }
+          ],
+          "uitleg": "MMT op basis van D: (trauma) verdenking intracraniële drukverhoging, ter beperking van secundaire hersenschade. Overleg tijdig over een rendez-vous; wacht niet. RTS nu: GCS 11 = 3, RR 152 = 4, AF 16 = 4: RTS 11, dus level 1. Het leerboek (H39): bij EMV ≤ 12 met verdenking intracraniële problematiek presenteer je rechtstreeks in een centrum met neurochirurgie; een patiënt met een epiduraal hematoom moet binnen 60 - 90 minuten geopereerd kunnen worden.",
+          "pagina": "protocollen/043-inzet-mmt"
+        }
+      ],
+      "nabespreking": "Een lucide interval is verraderlijk: wie na een klap 'gewoon doortraint', kan een half uur later inklemmen. Je eerste EMV bepaalt de categorie in het protocol, maar het beloop bepaalt je beleid: herhaal EMV en pupillen. Een dalend bewustzijn met een wijde pupil en contralaterale uitval betekent: direct vertrekken naar een centrum met neurochirurgie, MMT via rendez-vous, en de systolische druk > 110 mmHg houden.",
+      "controleren": [
+        "Het LPA rekent tot 'ernstig hersenletsel' alleen een initiële (P)GCS ≤ 12; een latere daling naar 11 staat er niet bij. De casus volgt daarom het leerboek (EMV-daling ≥ 2 en pupilverschil) en de RTS voor de ziekenhuiskeuze.",
+        "Of je bij een dalend bewustzijn met EMV 11 het MMT inzet, is een overweging in het LPA ('overweeg inzet MMT'); regionale afspraken kunnen verschillen."
+      ],
+      "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Inzet MMT, Keuze ziekenhuis trauma, Ziektescript epiduraal hematoom"
+    },
+    {
+      "id": "kind-hoogslaper",
+      "titel": "Uit de hoogslaper gevallen",
+      "thema": "trauma",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/075-traumatisch-hoofd-hersenletsel",
+        "protocollen/076-traumatisch-letsel-wervelkolom"
+      ],
+      "melding": {
+        "urgentie": "A2",
+        "tekst": "Meisje, 4 jaar, ongeveer 45 minuten geleden uit haar hoogslaper gevallen. Heeft één keer gebraakt. Moeder is ongerust."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Traumatisch hoofd-/hersenletsel",
+            "past": true
+          },
+          {
+            "tekst": "Wervelletsel",
+            "past": true
+          },
+          {
+            "tekst": "Kindermishandeling (verhaal past niet bij letsel)",
+            "past": true
+          },
+          {
+            "tekst": "Koortsconvulsie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "e_letsel"
+          ],
+          "ok": [
+            "d_verward",
+            "d_emv",
+            "e_pijn",
+            "a_secreet",
+            "c_tachy"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "kind"
+          ],
+          "nuttig": [
+            "brancard",
+            "wervelkolom"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "politie": "Niet nodig: er is geen aanwijzing voor geweld. Past het verhaal niet bij het letsel, dan volg je de meldcode, niet direct de politie."
+          }
+        },
+        "uitleg": "Een val van een hoogslaper op een harde vloer met één keer braken: verwacht letsel aan het hoofd, en houd rekening met een (kortdurend) veranderd bewustzijn. Neem kindermaterialen mee voor de juiste maten en doseringen. Toets bij elk letsel bij een jong kind of het verhaal past bij wat je ziet."
+      },
+      "terPlaatse": "Een meisje zit bij haar moeder op schoot op de bank. Ze huilt zacht en wijst naar haar achterhoofd. Naast het stapelbed ligt een laminaatvloer.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit op schoot, huilt zacht, kijkt jullie aan en klampt zich aan moeder vast.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Rustige ademhaling.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Normale kleur.",
+          "afwijkend": false
+        },
+        "zorgelijk": false,
+        "uitleg": "Ze reageert passend: ze kijkt, huilt, zoekt troost bij moeder. Ademhaling en huid zijn normaal. Op afstand niet zorgelijk, maar het mechanisme vraagt een zorgvuldige beoordeling."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 24/min, SpO2 99%. Auscultatie: Beiderzijds vesiculair ademgeruis.",
+        "C": "Pols 112/min, RR 98/62. CRT < 2 s. Geen uitwendige bloeding.",
+        "D": "EMV 15 (E4M6V5), volgens de PGCS. Pupillen: Isocoor, reageren op licht. Beweegt armen en benen normaal. Moeder: 'Ze was na de val even helemaal stil en slap, een paar seconden.'",
+        "E": "Zwelling van 4 cm op het achterhoofd. Geen andere letsels, geen blauwe plekken op ongebruikelijke plaatsen."
+      },
+      "afwijkend": [
+        "E"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Gezond, geen medicatie, geen stollingsstoornis. Viel om 18.15 uur uit bed op de laminaatvloer, moeder hoorde de klap. Braakte om 18.40 uur één keer. Het verhaal is consistent en past bij het letsel.",
+          "belang": "kern"
+        },
+        "wervel": {
+          "uitkomst": "Geen drukpijn van de wervelkolom. Ze draait haar hoofd zelf zonder pijn ver naar links en rechts als ze naar haar knuffel kijkt.",
+          "belang": "kern"
+        },
+        "secundair": {
+          "uitkomst": "Zwelling achterhoofd. Geen brilhematoom, geen Battle's sign, geen bloed of vocht uit oor of neus. Verder geen letsel.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Wijst naar het achterhoofd, Wong-Baker gezichtje 4.",
+          "belang": "nuttig"
+        },
+        "glucose": {
+          "uitkomst": "5,4 mmol/l.",
+          "belang": "nuttig"
+        },
+        "extremiteit": {
+          "uitkomst": "Alle ledematen: PMS intact.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "In welke categorie van het protocol Traumatisch hoofd-/hersenletsel valt ze?",
+          "opties": [
+            {
+              "tekst": "Geen (sterk) verhoogd risico, wel ≥ 3 risicofactoren",
+              "juist": true
+            },
+            {
+              "tekst": "Geen (sterk) verhoogd risico, minder dan 3 risicofactoren",
+              "juist": false,
+              "feedback": "Tel opnieuw: val op een harde ondergrond (specifiek ongevalsmechanisme), eenmaal braken, doorgemaakt bewustzijnsverlies en een hematoom op de schedel."
+            },
+            {
+              "tekst": "Verhoogd risico op hersenletsel, omdat ze heeft gebraakt",
+              "juist": false,
+              "feedback": "Eenmaal braken is een risicofactor. Pas persisterend of terugkerend braken is een aanwijzing voor verhoogd risico."
+            },
+            {
+              "tekst": "Sterk verhoogd risico, omdat ze even bewusteloos is geweest",
+              "juist": false,
+              "feedback": "Een kort doorgemaakt bewustzijnsverlies is een risicofactor. Sterk verhoogd risico is onder meer een (P)GCS < 15, en die is nu 15."
+            }
+          ],
+          "uitleg": "Er zijn geen aanwijzingen voor ernstig of (sterk) verhoogd risico: PGCS 15, geen insult, geen uitval, geen tekenen van schedelbasisfractuur. Risicofactoren: specifiek ongevalsmechanisme (direct val op harde ondergrond, zoals val van een commode), eenmaal braken, doorgemaakt bewustzijnsverlies en een klinisch relevant hematoom op de schedel. Dat zijn er 4: transfer ziekenhuis.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        },
+        {
+          "soort": "diagnose",
+          "situatie": "Terwijl je de overdracht voorbereidt, braakt ze nog een keer.",
+          "vraag": "Wat verandert er aan de indeling?",
+          "opties": [
+            {
+              "tekst": "Nu een aanwijzing voor verhoogd risico: transfer ziekenhuis",
+              "juist": true
+            },
+            {
+              "tekst": "Niets: braken bij kinderen na een val is normaal en telt niet mee",
+              "juist": false,
+              "feedback": "Eenmaal braken is al een risicofactor, en terugkerend braken is een aanwijzing voor verhoogd risico op hersenletsel."
+            },
+            {
+              "tekst": "Ze heeft nu ernstig hersenletsel: onmiddellijk transfer ziekenhuis",
+              "juist": false,
+              "feedback": "Ernstig hersenletsel is een initiële (P)GCS ≤ 12 of (langdurig) aanhoudend bewustzijnsverlies. Haar PGCS is 15."
+            },
+            {
+              "tekst": "Ze heeft nu 5 risicofactoren, maar het beleid blijft transfer met thuis laten",
+              "juist": false,
+              "feedback": "Bij ≥ 3 risicofactoren is het al transfer ziekenhuis, en terugkerend braken maakt het een verhoogd risico."
+            }
+          ],
+          "uitleg": "Persisterend of terugkerend braken staat bij de aanwijzingen voor verhoogd risico op hersenletsel. Het beleid (transfer ziekenhuis) verandert niet, maar je overdracht wel: ze schuift een categorie op. Blijf haar PGCS en pupillen herhalen.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Is wervelkolomimmobilisatie nodig?",
+          "opties": [
+            {
+              "tekst": "Nee: geen risicofactoren en ze draait haar hoofd zelf 45° naar beide kanten",
+              "juist": true
+            },
+            {
+              "tekst": "Ja, met een nekkraag, want bij kinderen is wervelletsel moeilijk uit te sluiten",
+              "juist": false,
+              "feedback": "Een nekspalk is gecontra-indiceerd bij kinderen en bij hoofd-/hersenletsel. Bovendien heeft ze geen risicofactoren."
+            },
+            {
+              "tekst": "Ja: na hoofdletsel immobiliseer je altijd de hele wervelkolom",
+              "juist": false,
+              "feedback": "Het protocol kijkt naar risicofactoren voor wervelletsel, niet naar hoofdletsel op zich. Die heeft ze niet."
+            },
+            {
+              "tekst": "Nee, maar alleen omdat cervicaal wervelletsel bij kinderen niet voorkomt",
+              "juist": false,
+              "feedback": "Het komt weinig voor, maar wel. De reden om niet te immobiliseren is dat ze geen risicofactoren heeft en haar hoofd zelf draait."
+            }
+          ],
+          "uitleg": "Risicofactoren voor wervelletsel zijn neurologische uitval, (druk)pijn van de wervelkolom of een onbeoordeelbare wervelkolom. Die heeft ze niet, en ze draait haar hoofd zelf 45° naar links en rechts: geen immobilisatie nodig. Bij twijfel over klachten of mechanisme mag je wel immobiliseren, maar nooit met een nekspalk bij een kind.",
+          "pagina": "protocollen/076-traumatisch-letsel-wervelkolom"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Wanneer treedt verslechtering na hoofdtrauma bij kinderen meestal op?",
+          "opties": [
+            {
+              "tekst": "Meestal binnen 2 uur na het trauma",
+              "juist": true
+            },
+            {
+              "tekst": "Meestal na 6 tot 12 uur, daarom wek je ze 's nachts",
+              "juist": false,
+              "feedback": "Bij kinderen zijn juist de eerste uren het belangrijkst. Het wekadvies is verlaten: het spoort complicaties niet sneller op."
+            },
+            {
+              "tekst": "Meestal pas na 24 tot 48 uur",
+              "juist": false,
+              "feedback": "Het advies om iemand 24 uur niet alleen te laten gaat over volwassenen en kinderen samen. Bij kinderen treedt verslechtering meestal < 2 uur op."
+            },
+            {
+              "tekst": "Op elk moment in de eerste week, even vaak",
+              "juist": false,
+              "feedback": "Het LPA noemt de eerste uren als belangrijkste periode bij kinderen: verslechtering treedt meestal < 2 uur na het trauma op."
+            }
+          ],
+          "uitleg": "Toelichting LPA: bij kinderen zijn de eerste uren na het hoofdtrauma het belangrijkst, omdat een eventuele verslechtering meestal < 2 uur na het trauma optreedt. Het wekadvies is verlaten. Zij is 45 minuten na de val gezien; herhaal je beoordeling onderweg.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        }
+      ],
+      "nabespreking": "Bij kinderen tel je de risicofactoren net zo als bij volwassenen. Lichte trauma's, zoals staand of lopend vallen of tegen een stilstaand object lopen, tellen bij jonge kinderen niet als risicofactor, maar een val uit een hoogslaper op laminaat wel. Eenmaal braken is een risicofactor; terugkerend braken een aanwijzing voor verhoogd risico. Geen nekspalk bij kinderen. Vraag altijd door naar het verloop van de val en kijk of het verhaal past bij het letsel; zo niet, volg de meldcode.",
+      "controleren": [
+        "De PGCS-score voor de V bij een 4-jarige is hier vereenvoudigd tot V5 (praat passend voor de leeftijd).",
+        "Of een val uit een hoogslaper als 'specifiek ongevalsmechanisme' telt, is een professionele inschatting. Met of zonder die factor zijn er ≥ 3 risicofactoren."
+      ],
+      "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Traumatisch letsel wervelkolom"
+    },
+    {
+      "id": "keukenkastje-laag-risico",
+      "titel": "Hoofd gestoten tegen een kastje",
+      "thema": "trauma",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/075-traumatisch-hoofd-hersenletsel",
+        "protocollen/074-transfer"
+      ],
+      "melding": {
+        "urgentie": "A2",
+        "tekst": "Vrouw, 61 jaar, heeft haar hoofd hard gestoten tegen een openstaand keukenkastje. Bult op het hoofd. Ze gebruikt 'bloedverdunners' en is ongerust."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Traumatisch hoofd-/hersenletsel",
+            "past": true
+          },
+          {
+            "tekst": "Hoofdwond of hematoom zonder hersenletsel",
+            "past": true
+          },
+          {
+            "tekst": "Medische oorzaak (duizeligheid, syncope)",
+            "past": true
+          },
+          {
+            "tekst": "Wervelletsel",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "e_letsel"
+          ],
+          "ok": [
+            "e_pijn",
+            "c_hyper",
+            "c_bloed",
+            "d_verward"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor"
+          ],
+          "nuttig": [
+            "wond",
+            "brancard"
+          ],
+          "afgeraden": {
+            "wervelkolom": "Geen relevant trauma voor de wervelkolom: ze stond rechtop en stootte haar hoofd. Immobilisatiemateriaal is hier niet nodig.",
+            "schep": "Geen relevant trauma voor de wervelkolom: ze stond rechtop en stootte haar hoofd. Een schepbrancard is niet nodig."
+          }
+        },
+        "extra": {
+          "kern": []
+        },
+        "uitleg": "Een stoot tegen een kastje vanuit stand is een licht mechanisme. Verwacht een bult of wondje op het hoofd. De vraag ter plaatse is vooral welke 'bloedverdunner' ze gebruikt en hoeveel risicofactoren er zijn. Vraag ook waarom ze het kastje niet zag: duizelig?"
+      },
+      "terPlaatse": "Een vrouw zit aan de keukentafel met een koud washandje tegen haar voorhoofd. Haar man staat naast haar. Een kastdeur staat nog open.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit rechtop, praat jullie aan, alert.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Rustige ademhaling.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Normale kleur.",
+          "afwijkend": false
+        },
+        "zorgelijk": false,
+        "uitleg": "Alert, rustige ademhaling, normale huid: op afstand niet zorgelijk."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 14/min, SpO2 98%. Auscultatie: Beiderzijds vesiculair ademgeruis.",
+        "C": "Pols 78/min, regulair. RR 146/84. Geen uitwendige bloeding.",
+        "D": "EMV 15 (E4M6V5). Pupillen: Isocoor, reageren op licht. Weet alles nog van voor en na de stoot.",
+        "E": "Hematoom van 3 cm op het voorhoofd, 2 cm boven de rechterwenkbrauw. Geen wond."
+      },
+      "afwijkend": [
+        "E"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Medicatie: carbasalaatcalcium 100 mg (Ascal) sinds een TIA twee jaar geleden, verder een statine. Geen andere antistolling. Gebeurd een uur geleden; ze bukte, kwam omhoog en stootte tegen de kastdeur. Niet duizelig, niet gebraakt, niet weggeweest. Hoofdpijn matig, alleen op de plek van de bult. Haar man is de komende dagen thuis.",
+          "belang": "kern"
+        },
+        "pijn": {
+          "uitkomst": "NRS 3, alleen lokaal bij de bult.",
+          "belang": "nuttig"
+        },
+        "secundair": {
+          "uitkomst": "Hematoom voorhoofd. Geen brilhematoom, geen Battle's sign, geen bloed of vocht uit oor of neus. Verder geen letsel.",
+          "belang": "nuttig"
+        },
+        "fast": {
+          "uitkomst": "Geen afwijkingen.",
+          "belang": "nuttig"
+        },
+        "glucose": {
+          "uitkomst": "6,1 mmol/l.",
+          "belang": "nuttig"
+        },
+        "ecg12": {
+          "uitkomst": "Sinusritme 78/min, geen afwijkingen.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Telt haar carbasalaatcalcium (Ascal) mee in het protocol?",
+          "opties": [
+            {
+              "tekst": "Nee: carbasalaatcalcium is uitgezonderd bij de plaatjesremmers",
+              "juist": true
+            },
+            {
+              "tekst": "Ja: het is antistolling en dat is een aanwijzing voor verhoogd risico",
+              "juist": false,
+              "feedback": "Carbasalaatcalcium is een trombocytenaggregatieremmer, geen anticoagulans. Antistolling zoals een DOAC of acenocoumarol telt wel als aanwijzing verhoogd risico."
+            },
+            {
+              "tekst": "Ja, als risicofactor: ze gebruikt een trombocytenaggregatieremmer",
+              "juist": false,
+              "feedback": "Trombocytenaggregatieremmers tellen als risicofactor, maar acetylsalicylzuur en carbasalaatcalcium zijn uitgezonderd. Clopidogrel zou wel tellen."
+            },
+            {
+              "tekst": "Alleen als ze ook ouder is dan 65 jaar",
+              "juist": false,
+              "feedback": "Leeftijd ≥ 65 is een losse risicofactor. Carbasalaatcalcium telt op geen enkele leeftijd mee."
+            }
+          ],
+          "uitleg": "Risicofactor: gebruik van trombocytenaggregatieremmers, met uitzondering van acetylsalicylzuur en carbasalaatcalcium. Anti-coagulantia (DOAC, vitamine K-antagonist) zijn een aanwijzing voor verhoogd risico. Vraag daarom altijd welk middel iemand precies gebruikt: 'bloedverdunner' zegt niet genoeg.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        },
+        {
+          "soort": "diagnose",
+          "vraag": "In welke categorie valt ze en wat is het beleid?",
+          "opties": [
+            {
+              "tekst": "Minder dan 3 risicofactoren: transfer, thuis laten met voorlichting kan",
+              "juist": true
+            },
+            {
+              "tekst": "Verhoogd risico: transfer ziekenhuis vanwege haar bloedverdunner",
+              "juist": false,
+              "feedback": "Haar 'bloedverdunner' is carbasalaatcalcium: geen anti-coagulans en uitgezonderd als risicofactor."
+            },
+            {
+              "tekst": "≥ 3 risicofactoren: hematoom, hoofdpijn en haar leeftijd, dus transfer ziekenhuis",
+              "juist": false,
+              "feedback": "Alleen het hematoom op de schedel telt. Ernstige hoofdpijn is een risicofactor, matige lokale pijn niet, en ze is jonger dan 65."
+            },
+            {
+              "tekst": "Het protocol is niet van toepassing: dit is letsel van het aangezicht",
+              "juist": false,
+              "feedback": "Het aangezicht loopt van kaaklijn tot wenkbrauwgrens. Haar hematoom zit boven de wenkbrauw, op de schedel, dus het protocol geldt wel."
+            }
+          ],
+          "uitleg": "Geen aanwijzingen voor ernstig of (sterk) verhoogd risico. Risicofactoren: alleen een klinisch relevant hematoom op de schedel (boven de wenkbrauwgrens is schedel, geen aangezicht). Dat is < 3: transfer. Thuis laten mag, met voorlichting; het protocol verplicht geen ziekenhuis. Twijfel je of wil ze toch beoordeling, dan kan dat in overleg.",
+          "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Ze blijft thuis. Welke voorlichting geef je?",
+          "opties": [
+            {
+              "tekst": "Eerste 24 uur liefst niet alleen, alarmsymptomen uitleggen, huisarts informeren",
+              "juist": true
+            },
+            {
+              "tekst": "Haar man moet haar vannacht elke 2 uur wekken om haar bewustzijn te controleren",
+              "juist": false,
+              "feedback": "Het wekadvies is verlaten: er zijn geen aanwijzingen dat het intracraniële complicaties sneller opspoort."
+            },
+            {
+              "tekst": "Geen voorlichting nodig: ze heeft maar één risicofactor en is goed aanspreekbaar",
+              "juist": false,
+              "feedback": "Bij transfer patiënt moet voorlichting gegeven worden, ook bij laag risico."
+            },
+            {
+              "tekst": "Stop de carbasalaatcalcium de komende week om nabloeding te voorkomen",
+              "juist": false,
+              "feedback": "Dat is geen advies uit het protocol en verhoogt haar risico op een nieuwe TIA. Laat dat aan de huisarts."
+            }
+          ],
+          "uitleg": "Toelichting LPA: bij transfer patiënt moet voorlichting gegeven worden. Advies: de patiënt bij voorkeur de eerste 24 uur niet alleen laten, zodat veranderingen tijdig opgemerkt worden. Het wekadvies is verlaten. Volgens het protocol Transfer leg je de alarmsymptomen uit (toenemende hoofdpijn, herhaald braken, sufheid, verwardheid, uitval), zeg je wanneer ze moeten bellen, informeer je de huisarts en laat je een samenvatting achter. Verwijs naar thuisarts.nl 'Val of klap op het hoofd'.",
+          "pagina": "protocollen/074-transfer"
+        }
+      ],
+      "nabespreking": "Laag risico betekent niet dat je klaar bent na het tellen: vraag precies naar 'bloedverdunners', want carbasalaatcalcium en acetylsalicylzuur tellen niet, een DOAC of acenocoumarol maakt het een verhoogd risico en clopidogrel is een risicofactor. Het aangezicht loopt van kaaklijn tot wenkbrauwgrens; daarboven telt een hematoom als letsel op de schedel. Bij thuis laten hoort voorlichting: 24 uur niet alleen, alarmsymptomen, geen wekadvies.",
+      "controleren": [
+        "De genoemde alarmsymptomen komen uit thuisarts.nl en het protocol Transfer; het LPA-protocol hoofdletsel noemt ze niet letterlijk."
+      ],
+      "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Transfer"
     },
     {
       "id": "zaagongeluk",
