@@ -44,7 +44,8 @@ Op elk scherm staat een knop **💬 Feedback** (ook tijdens een inzet, met de in
 
 | Rol | Kan |
 | --- | --- |
-| Gebruiker (ook zonder account) | Feedback insturen, niets van anderen lezen |
+| Niet ingelogd | Oefenen, maar geen feedback insturen |
+| Gebruiker (ingelogd) | Feedback insturen, niets van anderen lezen |
 | Admin | Alle feedback lezen, afhandelen en verwijderen op `/admin/feedback` |
 
 Zo zet je dit aan:

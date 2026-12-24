@@ -71,7 +71,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
 
   async function verstuur(e: React.FormEvent) {
     e.preventDefault();
-    if (!tekst.trim() || status === "bezig") return;
+    if (!user || !tekst.trim() || status === "bezig") return;
     if (!navigator.onLine) {
       setFout("Je hebt nu geen internet. Je bericht blijft staan, probeer het zo opnieuw.");
       return;
@@ -90,6 +90,19 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
   }
 
   if (!firebaseEnabled) return <p className="rounded-xl bg-orange-50 p-3 text-sm text-orange-900">Feedback werkt pas als Firebase is gekoppeld. Zie de README.</p>;
+  if (!user)
+    return (
+      <div className="space-y-3">
+        <p className="text-sm text-slate-600">Log in om feedback te geven. Dan kunnen we reageren als we nog een vraag hebben. Een lopende inzet blijft bewaard.</p>
+        <Link
+          href="/account"
+          onClick={(e) => e.currentTarget.closest("dialog")?.close()}
+          className="block w-full rounded-xl bg-ambu-groen py-3 text-center font-bold text-white"
+        >
+          Inloggen of account maken
+        </Link>
+      </div>
+    );
   if (status === "verstuurd")
     return (
       <div className="space-y-3 text-center" role="status">
@@ -131,7 +144,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
         </p>
       )}
       <p className="text-xs text-slate-500">
-        {user ? `Je e-mailadres (${user.email ?? "onbekend"}) gaat mee, zodat we kunnen reageren.` : "Je bent niet ingelogd, dus dit is anoniem."} Zet er geen patiëntgegevens in.
+        Je e-mailadres ({user.email ?? "onbekend"}) gaat mee, zodat we kunnen reageren. Zet er geen patiëntgegevens in.
       </p>
       {fout && (
         <p role="alert" className="text-sm text-red-600">

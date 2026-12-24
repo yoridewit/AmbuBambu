@@ -18,9 +18,9 @@ service cloud.firestore {
       allow list, write: if false;
     }
 
-    // Iedereen mag feedback insturen, ook zonder account. Alleen de admin mag lezen, afhandelen en verwijderen.
+    // Wie is ingelogd mag feedback insturen. Alleen de admin mag lezen, afhandelen en verwijderen.
     match /feedback/{id} {
-      allow create: if geldigeFeedback(request.resource.data);
+      allow create: if request.auth != null && geldigeFeedback(request.resource.data);
       allow read, delete: if isAdmin();
       allow update: if isAdmin()
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
@@ -37,9 +37,8 @@ service cloud.firestore {
         && d.status == 'nieuw'
         && d.gemaakt == request.time
         // afzender komt uit het inlogtoken, dus niemand kan zich als een ander voordoen
-        && (request.auth == null
-          ? d.uid == null && d.email == null
-          : d.uid == request.auth.uid && d.email == request.auth.token.get('email', null));
+        && d.uid == request.auth.uid
+        && d.email == request.auth.token.get('email', null);
     }
   }
 }

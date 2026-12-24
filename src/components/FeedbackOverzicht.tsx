@@ -68,7 +68,7 @@ function Lijst() {
                 {s?.emoji} {s?.label}
               </span>
               <span>{f.gemaakt?.toLocaleString("nl-NL", { dateStyle: "medium", timeStyle: "short" })}</span>
-              <span>· {f.email ?? "anoniem"}</span>
+              <span>· {f.email ?? "geen e-mailadres"}</span>
             </div>
             <p className="whitespace-pre-wrap break-words">{f.tekst}</p>
             <p className="break-words text-xs text-slate-500">

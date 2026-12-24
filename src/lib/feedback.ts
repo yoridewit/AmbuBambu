@@ -59,7 +59,7 @@ export function useHuidigePlek() {
 
 /* ---------- opslag ---------- */
 
-export async function stuurFeedback(f: { soort: Soort; tekst: string; pad: string; plek: string }, user: User | null) {
+export async function stuurFeedback(f: { soort: Soort; tekst: string; pad: string; plek: string }, user: User) {
   const { db } = fb()!;
   const { addDoc, collection, serverTimestamp } = await import("firebase/firestore");
   await addDoc(collection(db, "feedback"), {
@@ -67,8 +67,8 @@ export async function stuurFeedback(f: { soort: Soort; tekst: string; pad: strin
     tekst: f.tekst.trim().slice(0, MAX_TEKST),
     pad: f.pad.slice(0, 300),
     plek: f.plek.slice(0, 300),
-    uid: user?.uid ?? null,
-    email: user?.email ?? null,
+    uid: user.uid,
+    email: user.email,
     status: "nieuw",
     gemaakt: serverTimestamp(),
   });
