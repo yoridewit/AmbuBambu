@@ -651,6 +651,1104 @@
         "Of en hoe snel de brandweer tilassistentie geeft bij een smalle trap, verschilt per regio."
       ],
       "bron": "LPA 11: Hemorraghia post partum, medicatie oxytocine"
+    },
+    {
+      "id": "partus-thuis",
+      "titel": "Persdrang op de badkamervloer",
+      "thema": "obstetrie",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/057-partus",
+        "protocollen/058-pasgeborene-ondersteuning-transitie-reanimatie",
+        "medicatie/024-oxytocine"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 29 jaar, 39 weken zwanger van haar tweede kind. Weeën om de 2 minuten, ze moet persen. De verloskundige is onderweg en is er over ongeveer 20 minuten. Eerste bevalling duurde 3 uur."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Partus (natuurlijk verloop)",
+            "past": true
+          },
+          {
+            "tekst": "Bedreigde pasgeborene na de geboorte",
+            "past": true
+          },
+          {
+            "tekst": "Haemorrhagia post partum (HPP)",
+            "past": true
+          },
+          {
+            "tekst": "Uitgezakte navelstreng",
+            "past": true
+          },
+          {
+            "tekst": "Abruptio placentae",
+            "past": false
+          },
+          {
+            "tekst": "Pre-eclampsie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "e_pijn"
+          ],
+          "ok": [
+            "c_tachy",
+            "b_tachy",
+            "d_verward"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "bevalling"
+          ],
+          "nuttig": [
+            "monitor",
+            "o2",
+            "kind",
+            "warmte",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "nuttig": [
+            "tweede"
+          ],
+          "redenen": {
+            "tweede": "Goed te verdedigen: na de geboorte heb je twee patiënten. Vraagt de pasgeborene ondersteuning, dan heb je extra handen nodig. Hoe dit geregeld is, verschilt per regio.",
+            "mmt": "Geen MMT-criterium bij een normaal verlopende partus. Wordt het een verloskundige complicatie of een bedreigde pasgeborene, dan kun je het alsnog overwegen."
+          }
+        },
+        "uitleg": "Een tweede bevalling met persdrang en weeën om de 2 minuten: grote kans dat het kind thuis geboren wordt. Neem het bevallingsmateriaal mee, ook voor de opvang van de pasgeborene, en denk vooraf aan twee patiënten en een mogelijke HPP."
+      },
+      "terPlaatse": "De vrouw zit op haar knieën op de badkamervloer en puft een wee weg. Haar partner staat in de deuropening met een stapel handdoeken. Tussen de weeën door zegt ze: 'Het komt, ik voel het hoofdje.'",
+      "driehoek": {
+        "houding": {
+          "tekst": "Geknield, puft de wee weg, reageert helder.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Snel tijdens de wee, daarna rustig.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Rood aangelopen, bezweet.",
+          "afwijkend": false
+        },
+        "zorgelijk": false,
+        "uitleg": "Een vrouw in een actieve bevalling: druk, maar passend. Op afstand niet zorgelijk."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 22/min (tussen de weeën), SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds.",
+        "C": "Pols 104/min, RR 128/78. CRT < 2 s. Wat helder vruchtwater, geen bloedverlies.",
+        "D": "Alert, EMV 15. Pupillen: isocoor, reageren op licht.",
+        "E": "Bij inspectie staat het hoofdje tijdens de wee in de vulva. Temperatuur 37,2 °C."
+      },
+      "afwijkend": [
+        "E"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "G2P1, 39 + 2 weken. Zwangerschap zonder bijzonderheden, geen hoge bloeddruk. Eerste kind vlot geboren. Vliezen 15 minuten geleden gebroken, helder vruchtwater. Geen medicatie.",
+          "belang": "kern"
+        },
+        "buik": {
+          "uitkomst": "Harde uterus tijdens de wee, ontspant daarna. Fundus net onder het borstbeen.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Weeën om de 2 minuten, elk ongeveer 60 seconden. Tussen de weeën pijnvrij.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "beleid",
+          "vraag": "Het hoofdje staat in de vulva. Wat is je beleid?",
+          "opties": [
+            {
+              "tekst": "Thuis laten bevallen: de geboorte begeleiden en de verloskundige laten komen",
+              "juist": true
+            },
+            {
+              "tekst": "Direct naar de ambulance en met spoed naar het ziekenhuis, zodat ze daar kan bevallen",
+              "juist": false,
+              "feedback": "Bij een gevorderde partus met persdrang en een zichtbaar hoofdje laat je het kind thuis geboren worden. Bevallen in een rijdende ambulance is riskanter."
+            },
+            {
+              "tekst": "Laten zuchten en de benen bij elkaar houden tot de verloskundige er is",
+              "juist": false,
+              "feedback": "Een geboorte tegenhouden is onveilig. De partus is gevorderd: het kind wordt thuis geboren, jullie begeleiden."
+            },
+            {
+              "tekst": "Haar op de brancard in Trendelenburg leggen om de persdrang te remmen",
+              "juist": false,
+              "feedback": "Trendelenburg hoort bij een uitgezakte navelstreng. Hier laat je haar de beste houding zoeken en begeleid je de geboorte."
+            }
+          ],
+          "uitleg": "Is de partus al gevorderd, met persdrang en het hoofdje of de stuit zichtbaar, dan laat je het kind thuis geboren worden. Wees rustig, bemoedigend en terughoudend. Laat de barende de beste houding zoeken, zorg voor een warme omgeving en warme doeken, en vraag de verloskundige ter plaatse.",
+          "pagina": "protocollen/057-partus"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Hoe begeleid je het persen?",
+          "opties": [
+            {
+              "tekst": "Laat 3 keer persen in 1 wee, laat zuchten en vermijd persen tussen de weeën",
+              "juist": true
+            },
+            {
+              "tekst": "Laat continu persen, ook tussen de weeën, zodat het kind snel geboren wordt",
+              "juist": false,
+              "feedback": "Persen tussen de weeën vermijd je. Je laat 3 keer persen in 1 wee."
+            },
+            {
+              "tekst": "Laat niet persen: het kind wordt geboren door de weeën alleen",
+              "juist": false,
+              "feedback": "Het protocol laat juist 3 keer persen in 1 wee. Wel laat je zuchten en vermijd je persen tussen de weeën."
+            },
+            {
+              "tekst": "Trek bij elke wee zachtjes aan het hoofdje om te helpen",
+              "juist": false,
+              "feedback": "Vermijd trekken aan het kind of kindsdelen. Alleen bij een schouderdystocie beweeg je het hoofd met zachte tractie neerwaarts."
+            }
+          ],
+          "uitleg": "Begeleid het natuurlijk verloop: vermijd persen tussen de weeën, laat zuchten en laat 3 keer persen in 1 wee. Vermijd trekken aan het kind of kindsdelen.",
+          "pagina": "protocollen/057-partus"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Een jongen wordt geboren. Je droogt hem af en zet een mutsje op, maar hij is slap en maakt alleen af en toe een happende beweging.",
+          "vraag": "Wat doe je nu?",
+          "opties": [
+            {
+              "tekst": "Luchtweg openen en 5 inflatiebeademingen van 3 seconden met kamerlucht",
+              "juist": true
+            },
+            {
+              "tekst": "Luchtweg openen en 5 inflatiebeademingen van 3 seconden met FiO2 1,0",
+              "juist": false,
+              "feedback": "Bij een zwangerschapsduur ≥ 32 weken beadem je met kamerlucht (FiO2 0,21). FiO2 1,0 is voor < 32 weken, of zodra je thoraxcompressies geeft."
+            },
+            {
+              "tekst": "Eerst mond en neus uitzuigen, dan pas beademen",
+              "juist": false,
+              "feedback": "Direct uitzuigen wordt afgeraden. Je zuigt alleen uit onder zicht als er na herpositioneren een obstructie blijft."
+            },
+            {
+              "tekst": "Direct thoraxcompressies en beademing in een verhouding 3 : 1",
+              "juist": false,
+              "feedback": "Bij gaspen begin je met 5 inflatiebeademingen. Compressies pas als de hartfrequentie na 30 seconden effectieve beademing < 60/min is."
+            }
+          ],
+          "uitleg": "Bij apneu of gaspen: open de luchtweg en geef 5 inflatiebeademingen van elk 3 seconden. Bij ≥ 32 weken met kamerlucht (FiO2 0,21). Monitor SpO2 en hartritme. Stijgt de hartfrequentie of zie je thoraxexcursies, beadem dan 30 seconden (30/min). Compressies 3 : 1 met FiO2 1,0 pas bij een hartfrequentie < 60/min.",
+          "pagina": "protocollen/058-pasgeborene-ondersteuning-transitie-reanimatie"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Na de beademing stijgt zijn hartfrequentie naar 130/min en begint hij te huilen. Hij ligt bloot op de buik van zijn moeder, onder een warme handdoek.",
+          "vraag": "Welke medicatie krijgt de moeder nu?",
+          "opties": [
+            {
+              "tekst": "Oxytocine 5 IE i.m.",
+              "juist": true
+            },
+            {
+              "tekst": "Oxytocine 10 IE i.v. in 5 - 10 minuten",
+              "juist": false,
+              "feedback": "Dat is de dosering bij een HPP. Na een partus zonder bijzonderheden geef je 5 IE i.m."
+            },
+            {
+              "tekst": "Geen oxytocine: dat geeft alleen de verloskundige",
+              "juist": false,
+              "feedback": "Het protocol Partus geeft oxytocine 5 IE i.m. aan de moeder."
+            },
+            {
+              "tekst": "Tranexaminezuur 1000 mg i.v. om een HPP te voorkomen",
+              "juist": false,
+              "feedback": "Tranexaminezuur hoort bij de behandeling van een HPP, niet bij een partus zonder bijzonderheden."
+            }
+          ],
+          "uitleg": "Het protocol Partus geeft de moeder oxytocine 5 IE i.m. Neem de placenta, als die geboren is, mee naar het ziekenhuis. Bepaal bij de pasgeborene de APGAR-score na 1, 5 en 10 minuten en houd hem warm (36,5 - 37,5 °C).",
+          "pagina": "medicatie/024-oxytocine"
+        }
+      ],
+      "nabespreking": "Een gevorderde partus laat je thuis gebeuren: rustig, terughoudend, warme omgeving. Na de geboorte heb je twee patiënten. Een slappe, gaspende pasgeborene krijgt eerst 5 inflatiebeademingen met kamerlucht (≥ 32 weken). Wacht bij een onbedreigde pasgeborene minstens 60 seconden met afnavelen. Een bedreigde pasgeborene navel je binnen 30 seconden af, maar ondersteuning kan ook met een intacte navelstreng beginnen als dat veilig kan.",
+      "controleren": [
+        "Of de oxytocine 5 IE i.m. direct na de geboorte van het kind of pas na de placenta wordt gegeven: het LPA noemt het moment niet. Overleg met de verloskundige.",
+        "Of je een tweede ambulance vraagt voor de pasgeborene, verschilt per regio."
+      ],
+      "bron": "LPA: Partus, Pasgeborene ondersteuning transitie / reanimatie, medicatie oxytocine"
+    },
+    {
+      "id": "eclampsie-kraamweek",
+      "titel": "Insult in de kraamweek",
+      "thema": "obstetrie",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/034-hypertensieve-aandoening-ante-partum-durante-partu-of-post-partum",
+        "protocollen/022-convulsie"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 34 jaar, 5 dagen geleden bevallen. Partner belt: ze schokt met armen en benen en reageert niet. Ze had sinds gisteren hoofdpijn."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Eclampsie (hypertensieve aandoening post partum)",
+            "past": true
+          },
+          {
+            "tekst": "Epilepsie",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Intracerebrale bloeding (CVA)",
+            "past": true
+          },
+          {
+            "tekst": "Koortsconvulsie",
+            "past": false
+          },
+          {
+            "tekst": "Haemorrhagia post partum (HPP)",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "d_insult",
+            "d_emv"
+          ],
+          "ok": [
+            "c_hyper",
+            "a_secreet",
+            "a_obstr",
+            "b_hypox",
+            "c_tachy",
+            "e_huid"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2",
+            "afzuig"
+          ],
+          "nuttig": [
+            "brancard",
+            "schep"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "nuttig": [
+            "mmt"
+          ],
+          "redenen": {
+            "mmt": "Goed te verdedigen: verloskundige complicaties staan bij de MMT-criteria op basis van het event. Overweeg de MMT, maar wacht er niet op: uitstel van vervoer wil je voorkomen.",
+            "tweede": "Eén ambulance kan haar behandelen. De baby blijft bij de partner."
+          }
+        },
+        "uitleg": "Een insult in de eerste weken na een bevalling is eclampsie tot het tegendeel bewezen is, zeker met hoofdpijn vooraf. Verwacht een bedreigde luchtweg: neem afzuiging en zuurstof mee. Meet ook de glucose."
+      },
+      "terPlaatse": "De vrouw ligt op de bank en schokt ritmisch met armen en benen. Er staat schuim op haar lippen. Haar partner houdt de baby vast. 'Het duurt nu al zeker 8 minuten.'",
+      "driehoek": {
+        "houding": {
+          "tekst": "Gegeneraliseerd schokken, reageert niet.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Onregelmatig, snurkend.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Rood, rond de lippen wat grauw.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Een aanhoudend insult met snurkende ademhaling: zeer zorgelijk."
+      },
+      "abcde": {
+        "A": "Snurkend, schuim en speeksel in de mond.",
+        "B": "AF 26/min, onregelmatig. SpO2 89%. Auscultatie: beiderzijds vesiculair, wat rhonchi.",
+        "C": "Pols 118/min, RR 172/112. CRT < 2 s.",
+        "D": "Gegeneraliseerd tonisch-klonisch insult, EMV 3 (E1M1V1). Pupillen: isocoor, traag reagerend.",
+        "E": "Oedeem van gezicht, handen en enkels. Temperatuur 37,4 °C. Gering vaginaal bloedverlies (passend bij de kraamweek)."
+      },
+      "afwijkend": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "onderzoek": {
+        "glucose": {
+          "uitkomst": "6,1 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Partner: thuisbevalling 5 dagen geleden zonder problemen. Sinds gisteren hoofdpijn die niet wegging met paracetamol, vanochtend 'sterretjes' zien en pijn bovenin de buik. Geen epilepsie, geen medicatie behalve paracetamol.",
+          "belang": "nuttig",
+          "hetero": true
+        },
+        "temp": {
+          "uitkomst": "37,4 °C.",
+          "belang": "nuttig"
+        },
+        "buik": {
+          "uitkomst": "Pijn bij drukken in de rechter bovenbuik. Uterus goed gecontraheerd.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Er is nog geen infuus. Wat doe je om het insult te couperen?",
+          "opties": [
+            {
+              "tekst": "Midazolam 10 mg intranasaal of i.m., eenmalig herhalen na 5 minuten op geleide van effect",
+              "juist": true
+            },
+            {
+              "tekst": "Midazolam 5 mg intranasaal of i.m., herhalen na 5 minuten",
+              "juist": false,
+              "feedback": "5 mg is de i.v.-dosering voor een volwassene. Intranasaal of i.m. is het 10 mg."
+            },
+            {
+              "tekst": "Niet couperen: een eclamptisch insult stopt vanzelf, de behandeling volgt in het ziekenhuis",
+              "juist": false,
+              "feedback": "Een insult dat langer dan 5 minuten duurt, coupeer je. Couperen is een van de beste manieren om de ademhaling veilig te stellen."
+            },
+            {
+              "tekst": "Eerst een infuus prikken en dan midazolam 0,1 mg/kg i.v.",
+              "juist": false,
+              "feedback": "0,1 mg/kg i.v. is de kinderdosering. En wacht niet op een infuus: intranasaal of i.m. kan direct."
+            }
+          ],
+          "uitleg": "Convulsie volwassene: midazolam 5 mg i.v., of 10 mg intranasaal of i.m. als i.v. niet beschikbaar is. Eenmalig herhalen na 5 minuten op geleide van effect. Couperen kan tegelijk met je ABCDE.",
+          "pagina": "protocollen/022-convulsie"
+        },
+        {
+          "soort": "diagnose",
+          "vraag": "Wat maakt eclampsie hier waarschijnlijk?",
+          "opties": [
+            {
+              "tekst": "Convulsies met een RR ≥ 160/110, hoofdpijn en visusklachten, 5 dagen na de bevalling",
+              "juist": true
+            },
+            {
+              "tekst": "Niets: na de bevalling bestaat eclampsie niet meer, dit is eerder epilepsie",
+              "juist": false,
+              "feedback": "Bijna een derde van de diagnoses pre-eclampsie, eclampsie en HELLP wordt post partum gesteld, tot twee weken na de bevalling."
+            },
+            {
+              "tekst": "Alleen de bloeddruk: convulsies horen niet bij een hypertensieve aandoening",
+              "juist": false,
+              "feedback": "Convulsies staan juist bij de symptomen van een hypertensieve aandoening, net als hoofdpijn, bovenbuikpijn en visusklachten."
+            },
+            {
+              "tekst": "De hoofdpijn, maar alleen omdat die goed reageerde op paracetamol",
+              "juist": false,
+              "feedback": "Het symptoom is juist hoofdpijn die toeneemt en niet reageert op paracetamol. Dat had zij."
+            }
+          ],
+          "uitleg": "Symptomen van een hypertensieve aandoening: systolisch ≥ 160 of diastolisch ≥ 110 mmHg, of ten minste 1 symptoom zoals convulsies, toenemende hoofdpijn (paracetamol geen effect), pijn in de bovenbuik, misselijkheid/braken, visusklachten, oedeem van gelaat of extremiteiten. Dit kan tot twee weken na de bevalling.",
+          "pagina": "protocollen/034-hypertensieve-aandoening-ante-partum-durante-partu-of-post-partum"
+        },
+        {
+          "soort": "beleid",
+          "situatie": "Na de midazolam stopt het schokken. Ze ademt rustig, SpO2 96% met zuurstof. EMV 9, RR 168/108.",
+          "vraag": "Wat is je beleid?",
+          "opties": [
+            {
+              "tekst": "Zo snel mogelijk transfer ziekenhuis met vooraankondiging",
+              "juist": true
+            },
+            {
+              "tekst": "Overleggen met de verloskundige en thuis laten als ze goed bijkomt",
+              "juist": false,
+              "feedback": "Overleg geldt alleen als er geen snelle transfer nodig is. Bij verdenking op (pre-)eclampsie is transfer ziekenhuis altijd geïndiceerd."
+            },
+            {
+              "tekst": "Ter plaatse eerst de bloeddruk onder 140/90 krijgen, dan vervoeren",
+              "juist": false,
+              "feedback": "Het LPA heeft geen bloeddrukverlagende behandeling voor deze aandoening. Uitstel van vervoer moet je voorkomen."
+            },
+            {
+              "tekst": "Transfer naar de huisartsenpost, omdat ze niet meer zwanger is",
+              "juist": false,
+              "feedback": "Ook post partum is dit een levensbedreigende aandoening. Transfer ziekenhuis."
+            }
+          ],
+          "uitleg": "Transfer ziekenhuis is altijd geïndiceerd bij verdenking op pre-eclampsie of HELLP. Voorkom uitstel van vervoer: hypertensieve aandoeningen kunnen zich snel ontwikkelen tot een levensbedreigende situatie. Houd rekening met een nieuw insult onderweg.",
+          "pagina": "protocollen/034-hypertensieve-aandoening-ante-partum-durante-partu-of-post-partum"
+        }
+      ],
+      "nabespreking": "Eclampsie kan tot twee weken na de bevalling optreden: vraag bij elk insult, elke ernstige hoofdpijn of bovenbuikpijn bij een vrouw in de kraamweek naar de bevalling. Couperen gaat volgens het protocol Convulsie. Het LPA heeft geen eigen medicatie tegen de hoge bloeddruk: snel vervoeren is de behandeling.",
+      "controleren": [
+        "Magnesiumsulfaat is de behandeling van eclampsie in het ziekenhuis, maar staat niet in het LPA. In sommige regio's heeft de MMT het bij zich.",
+        "Naar welk ziekenhuis (verloskunde, eventueel met IC) je haar brengt, verschilt per regio."
+      ],
+      "bron": "LPA: Hypertensieve aandoening ante partum, durante partu of post partum; Convulsie"
+    },
+    {
+      "id": "uitgezakte-navelstreng",
+      "titel": "Iets voelbaar na het breken van de vliezen",
+      "thema": "obstetrie",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/077-uitgezakte-navelstreng-kindsdelen"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Verloskundige vraagt met spoed een ambulance. Vrouw, 33 jaar, 37 weken zwanger. De vliezen zijn net gebroken en de verloskundige voelt de navelstreng in de vagina. Slaapkamer op de 1e verdieping."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Uitgezakte navelstreng",
+            "past": true
+          },
+          {
+            "tekst": "Foetale nood",
+            "past": true
+          },
+          {
+            "tekst": "Partus (natuurlijk verloop)",
+            "past": false
+          },
+          {
+            "tekst": "Abruptio placentae",
+            "past": false
+          },
+          {
+            "tekst": "Pre-eclampsie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [],
+          "ok": [
+            "c_tachy",
+            "d_verward",
+            "e_pijn"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "bevalling",
+            "brancard"
+          ],
+          "nuttig": [
+            "monitor",
+            "warmte",
+            "kind"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "mmt": "Niet nodig: wat het kind nodig heeft is een keizersnede in het ziekenhuis. Onmiddellijk vervoeren gaat voor.",
+            "brandweer": "Niet nodig: ze loopt zelf de trap af. Wachten op tilassistentie kost tijd.",
+            "tweede": "Niet nodig: de verloskundige gaat mee in de ambulance."
+          }
+        },
+        "uitleg": "Een uitgezakte navelstreng is een zeer kritische situatie voor het ongeboren kind. Elke minuut telt: je doel is onmiddellijk transfer ziekenhuis. De verloskundige is er al."
+      },
+      "terPlaatse": "De vrouw ligt op bed, de verloskundige zit tussen haar benen met twee vingers in de vagina. 'Ik duw het hoofdje op. Ik voel de navelstreng nog kloppen.' Er ligt een plas helder vruchtwater op het matras.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt op bed, angstig, praat met jullie.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Snel van spanning.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Normale kleur.",
+          "afwijkend": false
+        },
+        "zorgelijk": false,
+        "uitleg": "De moeder zelf is niet zorgelijk. Het gevaar zit bij het kind: dat zie je niet in de driehoek."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 22/min, SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds.",
+        "C": "Pols 104/min, RR 126/80. CRT < 2 s. Geen bloedverlies.",
+        "D": "Alert, angstig. EMV 15.",
+        "E": "Een lus navelstreng van ongeveer 15 cm ligt in de vagina, een deel zichtbaar buiten de vulva. Temperatuur 36,9 °C."
+      },
+      "afwijkend": [
+        "E"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "G1P0, 37 weken. Hoofdligging, maar het hoofdje was volgens de verloskundige nog niet ingedaald. Geen weeën. Laatst geplast 2 uur geleden. Geen medicatie.",
+          "belang": "kern"
+        },
+        "buik": {
+          "uitkomst": "Zachte buik, geen weeën, fundus net onder het borstbeen.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "beleid",
+          "vraag": "Hoe krijg je haar in de ambulance?",
+          "opties": [
+            {
+              "tekst": "Zelf de trap af laten lopen en daarna in Trendelenburg op de brancard",
+              "juist": true
+            },
+            {
+              "tekst": "Op de schepbrancard horizontaal de trap af tillen",
+              "juist": false,
+              "feedback": "Het protocol laat haar zelf (van de trap) lopen. Dat is sneller dan tillen."
+            },
+            {
+              "tekst": "Tilassistentie van de brandweer aanvragen en zo lang op bed blijven",
+              "juist": false,
+              "feedback": "Wachten kost tijd die het kind niet heeft. Laat haar zelf lopen."
+            },
+            {
+              "tekst": "Op de draagstoel naar beneden en halfzittend vervoeren",
+              "juist": false,
+              "feedback": "Halfzittend geeft meer druk op de navelstreng. Vervoer in Trendelenburg."
+            }
+          ],
+          "uitleg": "Laat de patiënt zelf (van de trap) lopen. Vervoer in Trendelenburg: dat geeft de minste druk op de navelstreng. Onmiddellijk transfer ziekenhuis.",
+          "pagina": "protocollen/077-uitgezakte-navelstreng-kindsdelen"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je met haar blaas?",
+          "opties": [
+            {
+              "tekst": "Vullen met 500 ml ringerlactaat via een katheter, als dat geen tijdverlies geeft",
+              "juist": true
+            },
+            {
+              "tekst": "Haar eerst laten plassen, zodat er meer ruimte is voor het hoofdje",
+              "juist": false,
+              "feedback": "Een volle blaas werkt als kussen onder het hoofdje en vermindert de druk op de navelstreng. Niet laten plassen."
+            },
+            {
+              "tekst": "Vullen met 1000 ml NaCl 0,9% via een katheter, ook als het vertrek daardoor later wordt",
+              "juist": false,
+              "feedback": "Het protocol vult met 500 ml ringerlactaat en alleen als het niet tot tijdverlies leidt."
+            },
+            {
+              "tekst": "Niets: de blaas speelt geen rol bij een uitgezakte navelstreng",
+              "juist": false,
+              "feedback": "Een gevulde blaas tilt het hoofdje op en ontlast de navelstreng. Vul hem als dat geen tijd kost."
+            }
+          ],
+          "uitleg": "Vul de blaas (of laat vullen) met 500 ml ringerlactaat als dit niet tot tijdverlies leidt. Klem de katheter daarna af en plak hem op de buik, zodat het ziekenhuis weet dat de blaas gevuld is. Ideaal is het als de verloskundige dat al voor jullie aankomst doet.",
+          "pagina": "protocollen/077-uitgezakte-navelstreng-kindsdelen"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Wat doe je met de navelstreng en het hoofdje?",
+          "opties": [
+            {
+              "tekst": "Caput opduwen en volhouden; navelstreng warm houden, niet aanraken",
+              "juist": true
+            },
+            {
+              "tekst": "De hele lus terugduwen in de vagina, en daarna het hoofdje loslaten",
+              "juist": false,
+              "feedback": "Alleen een klein stukje navelstreng mag je terugplaatsen. En wie begint met opduwen, gaat daarmee door tijdens het vervoer."
+            },
+            {
+              "tekst": "De navelstreng afklemmen en doorknippen, zodat hij niet meer bekneld raakt",
+              "juist": false,
+              "feedback": "Het kind is nog niet geboren: afklemmen stopt de zuurstofvoorziening. Voorkom juist elke manipulatie."
+            },
+            {
+              "tekst": "De navelstreng koel en droog houden om zwelling te voorkomen",
+              "juist": false,
+              "feedback": "Afkoelen van de navelstreng geeft vasospasme. Houd hem warm, bijvoorbeeld met warme, vochtige gazen."
+            }
+          ],
+          "uitleg": "Duw het caput op om de druk op de navelstreng te verminderen. Eenmaal begonnen, ga je daarmee door tijdens het vervoer. Voorkom afkoeling en manipulatie van de navelstreng (vasospasme). Een klein deel mag terug in de vagina, de rest dek je af met warme, vochtige gazen. Neem de verloskundige mee in de ambulance.",
+          "pagina": "protocollen/077-uitgezakte-navelstreng-kindsdelen"
+        }
+      ],
+      "nabespreking": "Een uitgezakte navelstreng is een race tegen de klok voor het kind. Laat haar zelf lopen, vul de blaas alleen als dat geen tijd kost, duw het hoofdje op en houd dat vol, en vervoer in Trendelenburg. De verloskundige gaat mee. Kondig jullie komst vooraf aan, zodat het ziekenhuis een spoedsectio kan voorbereiden.",
+      "controleren": [
+        "Wie het caput opduwt tijdens het vervoer (verloskundige of ambulanceverpleegkundige) en hoe je dat in de wagen organiseert, verschilt per regio."
+      ],
+      "bron": "LPA: Uitgezakte navelstreng / kindsdelen"
+    },
+    {
+      "id": "eug-toilet",
+      "titel": "Flauwgevallen op het toilet",
+      "thema": "obstetrie",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/015-bloedverlies-buikpijn-in-zwangerschap",
+        "protocollen/079-verbloeding-hypovolemische-shock"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 27 jaar, is op het toilet flauwgevallen. Ze heeft sinds vanochtend pijn in de onderbuik. Ze is nu weer aanspreekbaar maar heel bleek. Huisgenote belt."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Ectopische zwangerschap (EUG), geruptureerd",
+            "past": true
+          },
+          {
+            "tekst": "Vasovagale collaps / syncope",
+            "past": true
+          },
+          {
+            "tekst": "Hypovolemische shock",
+            "past": true
+          },
+          {
+            "tekst": "Appendicitis",
+            "past": true
+          },
+          {
+            "tekst": "Nierkoliek",
+            "past": false
+          },
+          {
+            "tekst": "Hyperventilatie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_perifeer",
+            "e_pijn"
+          ],
+          "ok": [
+            "c_hypo",
+            "d_verward",
+            "b_tachy"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2"
+          ],
+          "nuttig": [
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "mmt": "Geen MMT-criterium op dit moment: wat ze nodig heeft is een operatie. Zo kort mogelijk ter plaatse."
+          }
+        },
+        "uitleg": "Buikpijn met een collaps bij een vrouw in de vruchtbare leeftijd: denk aan een EUG, ook als niemand een zwangerschap noemt. Verwacht een C-probleem en houd het kort ter plaatse."
+      },
+      "terPlaatse": "Een jonge vrouw ligt op de badkamervloer, haar huisgenote houdt haar benen omhoog. Ze kreunt en houdt haar handen op haar onderbuik.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt plat, kreunt, reageert wel.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Iets versneld.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Lijkbleek, zweterig.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Lijkbleek en zweterig na een collaps, met buikpijn: zorgelijk, denk aan shock."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 24/min, SpO2 97%. Auscultatie: vesiculair ademgeruis beiderzijds.",
+        "C": "Pols 124/min, RR 88/54. Bleek, klam, CRT 4 s. Gering vaginaal bloedverlies.",
+        "D": "Alert, wat traag. EMV 15. Pupillen: isocoor, reageren op licht.",
+        "E": "Pijn in de onderbuik, straalt uit naar de rechterschouder. Temperatuur 36,8 °C."
+      },
+      "afwijkend": [
+        "C",
+        "E"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Twee weken geleden een positieve zwangerschapstest, laatste menstruatie 7 weken geleden. Heeft een spiraaltje (koperspiraal). Nog niet bij de verloskundige geweest. Geen medicatie, geen allergieën.",
+          "belang": "kern"
+        },
+        "buik": {
+          "uitkomst": "Gespannen onderbuik, rechts meer dan links, loslaatpijn. Geen zwelling boven de navel.",
+          "belang": "kern"
+        },
+        "pijn": {
+          "uitkomst": "NRS 8, plots begonnen, continu. Straalt uit naar de rechterschouder.",
+          "belang": "nuttig"
+        },
+        "glucose": {
+          "uitkomst": "5,6 mmol/l.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "kennis",
+          "vraag": "Wat in haar verhaal verhoogt het risico op een EUG?",
+          "opties": [
+            {
+              "tekst": "Het spiraaltje (IUD)",
+              "juist": true
+            },
+            {
+              "tekst": "Dat dit haar eerste zwangerschap is",
+              "juist": false,
+              "feedback": "Een eerste zwangerschap is geen risicofactor. De risicofactoren zijn onder meer een eerdere EUG, PID, subfertiliteit/IVF, eileideroperaties, IUD en sterilisatie."
+            },
+            {
+              "tekst": "Dat ze nog niet bij de verloskundige is geweest",
+              "juist": false,
+              "feedback": "Dat verklaart waarom de EUG nog niet ontdekt is, maar het is geen risicofactor."
+            },
+            {
+              "tekst": "Dat ze jonger is dan 30 jaar",
+              "juist": false,
+              "feedback": "Leeftijd staat niet bij de risicofactoren in het LPA. Bij ongeveer de helft van de vrouwen met een EUG is er zelfs geen risicofactor."
+            }
+          ],
+          "uitleg": "Risicofactoren voor een EUG: een EUG in de voorgeschiedenis, een doorgemaakte infectie in het kleine bekken (PID), subfertiliteit of IVF, een operatie aan de eileiders, een IUD, en een sterilisatie. Bij ongeveer 50% zijn er geen risicofactoren. Schouderpijn past bij bloed in de buikholte.",
+          "pagina": "protocollen/015-bloedverlies-buikpijn-in-zwangerschap"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Wat zegt het protocol over het vervolg?",
+          "opties": [
+            {
+              "tekst": "Transfer ziekenhuis: < 16 weken met buikpijn",
+              "juist": true
+            },
+            {
+              "tekst": "Transfer naar de verloskundige of huisarts: < 16 weken",
+              "juist": false,
+              "feedback": "Dat geldt bij < 16 weken alleen als er bloedverlies is zonder buikpijn. Zij heeft buikpijn en shockverschijnselen."
+            },
+            {
+              "tekst": "Thuis laten: bloedverlies in de eerste 16 weken is vaak een miskraam",
+              "juist": false,
+              "feedback": "Bij buikpijn (en zeker bij shock) denk je aan een EUG: transfer ziekenhuis."
+            },
+            {
+              "tekst": "Transfer ziekenhuis, maar pas na overleg met de verloskundige",
+              "juist": false,
+              "feedback": "Overleggen kost hier tijd die ze niet heeft. Bij buikpijn < 16 weken is het direct transfer ziekenhuis."
+            }
+          ],
+          "uitleg": "< 16 weken met buikpijn, eventueel bloedverlies: transfer ziekenhuis. Bij buikpijn (schouderpijn), bloedverlies en zeker bij shockverschijnselen moet je bedacht zijn op een EUG.",
+          "pagina": "protocollen/015-bloedverlies-buikpijn-in-zwangerschap"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Welke behandeling start je?",
+          "opties": [
+            {
+              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml i.v. tot alert of systolisch > 80 mmHg",
+              "juist": true
+            },
+            {
+              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 10 ml/kg i.v., maximaal 3 keer",
+              "juist": false,
+              "feedback": "10 ml/kg met maximaal 3 keer is de kinderdosering."
+            },
+            {
+              "tekst": "Geen infuus: vocht verdunt de stolling, alleen zuurstof geven",
+              "juist": false,
+              "feedback": "Ze is in shock. Het protocol Verbloeding geeft ringerlactaat 500 ml, herhalen op geleide van effect."
+            },
+            {
+              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml herhalen tot systolisch > 110 mmHg",
+              "juist": false,
+              "feedback": "Vullen tot normotensie verhoogt de druk op de bloeding, spoelt stolsels weg en verdunt de stolling. Bij een EUG accepteer je hypotensie zolang ze alert is."
+            }
+          ],
+          "uitleg": "Verbloeding / hypovolemische shock: zuurstof FiO2 1,0 en ringerlactaat 500 ml, herhalen tot alert of systolisch > 80 mmHg (permissieve hypotensie). Het LPA sluit permissieve hypotensie uit bij zwangeren, omdat de moeder haar bloedverlies compenseert ten koste van de foetale circulatie. Bij een EUG is er geen levensvatbare foetus, dus die reden vervalt: dit is een niet te stelpen inwendige bloeding bij een volwassene. Bij een niet te stelpen bloeding staat ook tranexaminezuur 1000 mg i.v. in het protocol. Plat leggen; left lateral tilt is pas zinvol als de fundus boven de navel staat.",
+          "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
+        }
+      ],
+      "nabespreking": "Bij elke vrouw in de vruchtbare leeftijd met buikpijn en een collaps vraag je naar een (mogelijke) zwangerschap. Een geruptureerde EUG bloedt in de buik: je kunt het niet stelpen. Vul tot alert of systolisch > 80 mmHg: de uitzondering voor zwangeren beschermt het ongeboren kind, en dat is er bij een EUG niet. Zo kort mogelijk ter plaatse en snel naar een ziekenhuis met gynaecologie en OK. Kondig haar vooraf aan.",
+      "controleren": [
+        "Of je tranexaminezuur geeft bij een (vermoedelijke) EUG: het LPA noemt het bij een niet te stelpen bloeding, maar niet specifiek bij een EUG."
+      ],
+      "bron": "LPA: Bloedverlies / buikpijn in zwangerschap; Verbloeding - hypovolemische shock"
+    },
+    {
+      "id": "verdrinking-peuter",
+      "titel": "Peuter in de tuinvijver",
+      "thema": "reanimatie",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/064-reanimatie-kind",
+        "protocollen/043-inzet-mmt"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Jongen, 3 jaar, levenloos uit de tuinvijver gehaald. Vader is gestart met reanimeren. Hoe lang hij in het water lag is onbekend, maximaal 10 minuten."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Circulatiestilstand na verdrinking",
+            "past": true
+          },
+          {
+            "tekst": "Hypothermie",
+            "past": true
+          },
+          {
+            "tekst": "Hoofd- of wervelletsel (val in de vijver)",
+            "past": true
+          },
+          {
+            "tekst": "Koortsconvulsie",
+            "past": false
+          },
+          {
+            "tekst": "Laryngitis subglottica",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "a_secreet",
+            "b_brady",
+            "c_brady",
+            "d_emv",
+            "e_koud"
+          ],
+          "ok": [
+            "c_perifeer",
+            "b_hypox",
+            "a_obstr",
+            "c_hypo"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2",
+            "kind",
+            "afzuig"
+          ],
+          "nuttig": [
+            "warmte",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": [
+            "mmt"
+          ],
+          "nuttig": [
+            "tweede"
+          ],
+          "redenen": {
+            "mmt": "Hoort erbij: (dreigende) circulatiestilstand bij een kind is een MMT-criterium. Vraag de MMT direct bij de melding.",
+            "tweede": "Goed te verdedigen: een kinderreanimatie met beademing, compressies, medicatie en ouders vraagt meer handen.",
+            "politie": "Niet nodig voor de zorg. Bij een overleden kind volgt later wel een standaardprocedure (NODO), maar dat is nu niet aan de orde."
+          }
+        },
+        "uitleg": "Een levenloos kind uit het water: verwacht een circulatiestilstand door hypoxie, en onderkoeling. Neem kindermaterialen, zuurstof en afzuiging mee, en vraag de MMT bij."
+      },
+      "terPlaatse": "Op het gras naast de vijver ligt een jongetje in natte kleren. Vader geeft borstcompressies met twee handen, moeder staat er huilend naast. Het jongetje is grauw en slap.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Slap, geen reactie.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Geen ademhaling.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Grauw, lippen blauw.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Geen reactie, geen ademhaling, grauw: circulatiestilstand."
+      },
+      "abcde": {
+        "A": "Water en wat braaksel in de mond.",
+        "B": "Geen ademhaling.",
+        "C": "Geen voelbare pulsaties. Monitor: brede complexen, frequentie 30/min (PEA).",
+        "D": "EMV 3. Pupillen: wijd, reageren niet op licht.",
+        "E": "Natte kleren, koud aanvoelend. Geschat gewicht 14 kg. Geen zichtbaar letsel."
+      },
+      "afwijkend": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "onderzoek": {
+        "temp": {
+          "uitkomst": "Kerntemperatuur 33,0 °C.",
+          "belang": "kern"
+        },
+        "glucose": {
+          "uitkomst": "7,2 mmol/l.",
+          "belang": "nuttig"
+        },
+        "etco2": {
+          "uitkomst": "Na plaatsen larynxmasker: EtCO2 2,1 kPa tijdens compressies.",
+          "belang": "nuttig"
+        },
+        "sample": {
+          "uitkomst": "Moeder: gezond kind, geen medicatie. Hij speelde alleen in de tuin, ze miste hem ongeveer 10 minuten. Vader begon direct met compressies, maar gaf geen beademingen.",
+          "belang": "nuttig",
+          "hetero": true
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Jullie nemen de reanimatie over. Waarmee begin je?",
+          "opties": [
+            {
+              "tekst": "5 initiële beademingen met FiO2 1,0, daarna BLS 15 : 2",
+              "juist": true
+            },
+            {
+              "tekst": "Direct BLS 30 : 2 met FiO2 1,0",
+              "juist": false,
+              "feedback": "30 : 2 is de verhouding bij volwassenen. Bij een kind begin je met 5 initiële beademingen en doe je daarna 15 : 2."
+            },
+            {
+              "tekst": "Eerst de trachea uitzuigen om het water uit de longen te krijgen",
+              "juist": false,
+              "feedback": "Bij een drenkeling zuig je de trachea niet uit. Wel decomprimeer je de maag."
+            },
+            {
+              "tekst": "Eerst buikstoten om het water uit de longen te persen",
+              "juist": false,
+              "feedback": "Buikstoten zijn voor een corpus alienum. Bij een drenkeling begin je met 5 beademingen."
+            }
+          ],
+          "uitleg": "Reanimatie kind: 5 initiële beademingen met FiO2 1,0, daarna BLS 15 : 2, minimaliseer elke onderbreking en beoordeel het hartritme. Bij een drenkeling zuig je de trachea niet uit en decomprimeer je de maag. Defipads bij kinderen tot 8 jaar anteroposterieur.",
+          "pagina": "protocollen/064-reanimatie-kind"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Het ritme is PEA. Hoeveel adrenaline geef je en wanneer?",
+          "opties": [
+            {
+              "tekst": "0,14 mg i.v. of i.o. zo snel mogelijk, herhalen om het blok",
+              "juist": true
+            },
+            {
+              "tekst": "0,14 mg i.v. of i.o. in het 3e blok, herhalen om het blok",
+              "juist": false,
+              "feedback": "In het 3e blok geldt bij schokbare ritmes. Bij PEA geef je adrenaline zo snel mogelijk."
+            },
+            {
+              "tekst": "1 mg i.v. of i.o. zo snel mogelijk, herhalen om het blok",
+              "juist": false,
+              "feedback": "1 mg is de volwassenendosis en de maximale dosis bij een kind. Hij krijgt 0,01 mg/kg: 0,14 mg."
+            },
+            {
+              "tekst": "1,4 mg i.v. of i.o. zo snel mogelijk, eenmalig",
+              "juist": false,
+              "feedback": "Reken na: 0,01 mg/kg × 14 kg = 0,14 mg. Bovendien is de maximale dosis 1 mg."
+            }
+          ],
+          "uitleg": "Niet schokbaar (PEA, asystolie, bradycardie met slechte circulatie): adrenaline 0,01 mg/kg i.v. (maximaal 1 mg), zo snel mogelijk, herhalen om het blok. Bij 14 kg is dat 0,14 mg. Flush na iedere gift met 5 ml NaCl 0,9%.",
+          "pagina": "protocollen/064-reanimatie-kind"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "De kerntemperatuur is 33,0 °C.",
+          "vraag": "Wat verandert er aan je reanimatie?",
+          "opties": [
+            {
+              "tekst": "Je verdubbelt het tijdsinterval van de medicatie",
+              "juist": true
+            },
+            {
+              "tekst": "Adrenaline nog maar eenmalig en maximaal drie keer defibrilleren",
+              "juist": false,
+              "feedback": "Dat geldt bij een kerntemperatuur < 30 °C. Bij 30 - 35 °C verdubbel je het medicatie-interval."
+            },
+            {
+              "tekst": "Geen adrenaline meer tot hij is opgewarmd tot 35 °C",
+              "juist": false,
+              "feedback": "Bij 30 - 35 °C geef je wel adrenaline, maar met een verdubbeld tijdsinterval."
+            },
+            {
+              "tekst": "Niets: een temperatuur boven 30 °C heeft geen gevolgen voor de reanimatie",
+              "juist": false,
+              "feedback": "Bij 30 - 35 °C verdubbel je het tijdsinterval van de medicatie."
+            }
+          ],
+          "uitleg": "Hypothermie bij reanimatie: kerntemperatuur < 30 °C: adrenaline eenmalig, maximaal drie keer defibrilleren. Kerntemperatuur 30 - 35 °C: verdubbel het medicatietijdsinterval. Hypothermie is ook een reversibele oorzaak: voorkom verder afkoelen.",
+          "pagina": "protocollen/064-reanimatie-kind"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Wie beslist over het staken van deze reanimatie?",
+          "opties": [
+            {
+              "tekst": "Jullie, maar altijd in overleg met een (kinder)arts",
+              "juist": true
+            },
+            {
+              "tekst": "Jullie zelf, na 20 minuten asystolie zonder reversibele oorzaak",
+              "juist": false,
+              "feedback": "20 minuten asystolie kan een reden zijn, maar bij een kind overleg je altijd met een (kinder)arts."
+            },
+            {
+              "tekst": "De ouders: zij mogen op elk moment vragen om te stoppen",
+              "juist": false,
+              "feedback": "Je betrekt de ouders, maar de beslissing is medisch. Bij een kind overleg je altijd met een (kinder)arts."
+            },
+            {
+              "tekst": "Niemand ter plaatse: bij een kind stop je nooit buiten het ziekenhuis",
+              "juist": false,
+              "feedback": "Staken buiten het ziekenhuis kan wel, maar altijd in overleg met een (kinder)arts."
+            }
+          ],
+          "uitleg": "Asystolie gedurende meer dan 20 minuten ondanks adequate specialistische reanimatie zonder reversibele oorzaak kan een reden zijn om te stoppen. Overleg over het al dan niet staken bij een kind altijd met een (kinder)arts. Hypothermie en hypoxie zijn hier reversibele oorzaken.",
+          "pagina": "protocollen/064-reanimatie-kind"
+        }
+      ],
+      "nabespreking": "Een verdrinking is een hypoxisch arrest: beademen staat voorop. Begin met 5 beademingen met FiO2 1,0, zuig de trachea niet uit en decomprimeer de maag. Reken de adrenaline uit op gewicht (0,01 mg/kg) en geef die bij een niet-schokbaar ritme zo snel mogelijk. Onderkoeling verandert het medicatie-interval. Mechanische thoraxcompressie pas je bij kinderen niet toe.",
+      "controleren": [
+        "Of je ter plaatse doorgaat of onder reanimatie vervoert, en naar welk ziekenhuis (met kinder-IC), verschilt per regio en wordt vaak met de MMT afgestemd.",
+        "Het gewicht is geschat. In de praktijk gebruik je een lengtelint of een gewichtstabel."
+      ],
+      "bron": "LPA: Reanimatie kind, Inzet MMT"
     }
   ]
 }

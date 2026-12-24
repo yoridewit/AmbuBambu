@@ -1296,6 +1296,243 @@
       ],
       "nabespreking": "Bij een langdurig insult is couperen de belangrijkste A- en B-interventie. Tijd telt: intranasaal of i.m. is vaak sneller dan eerst een infuus. Denk vooruit aan het MMT als de tweede gift niet werkt.",
       "bron": "LPA 11: Convulsie, Inzet MMT"
+    },
+    {
+      "id": "addison-crisis",
+      "titel": "Buikgriep bij de ziekte van Addison",
+      "thema": "intern",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/014-bijnierschorsinsufficientie",
+        "protocollen/036-hypoglykemie",
+        "protocollen/024-dehydratie-hypovolemische-shock"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 45 jaar, braakt al twee dagen en is nu suf. Partner zegt dat ze 'iets met haar bijnieren' heeft."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Addisoncrisis (acute bijnierschorsinsufficiëntie)",
+            "past": true
+          },
+          {
+            "tekst": "Dehydratie",
+            "past": true
+          },
+          {
+            "tekst": "Sepsis",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Beroerte",
+            "past": false
+          },
+          {
+            "tekst": "Anafylaxie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_hypo",
+            "d_emv"
+          ],
+          "ok": [
+            "c_perifeer",
+            "d_verward",
+            "e_pijn",
+            "e_koorts",
+            "b_tachy"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "mmt": "Geen MMT-criterium: jullie kunnen haar zelf behandelen met hydrocortison en vocht."
+          }
+        },
+        "uitleg": "Braken en suf bij iemand met een bijnieraandoening: denk aan een Addisoncrisis. Ze kan haar tabletten niet binnenhouden. Vraag de partner de noodmedicatie (Solu-Cortef) klaar te leggen."
+      },
+      "terPlaatse": "De vrouw ligt op de bank met een emmer naast zich. Ze opent haar ogen als je haar aanspreekt, maar valt steeds weg. Op de salontafel liggen een SOS-pas en een doosje Solu-Cortef.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Suf, valt steeds weg.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustig.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek, droog, bruinig getint.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Suf en bleek na twee dagen braken: zorgelijk."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 20/min, SpO2 97%. Auscultatie: vesiculair ademgeruis beiderzijds.",
+        "C": "Pols 122/min, RR 78/42. CRT 4 s. Droge slijmvliezen.",
+        "D": "EMV 13 (E3M6V4). Pupillen: isocoor, reageren op licht. Geen uitval.",
+        "E": "Temperatuur 37,9 °C. Huid wat donker getint, ook in de handlijnen."
+      },
+      "afwijkend": [
+        "C",
+        "D",
+        "E"
+      ],
+      "onderzoek": {
+        "glucose": {
+          "uitkomst": "3,2 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Partner en SOS-pas (zij is te suf om betrouwbaar te antwoorden): ziekte van Addison sinds 6 jaar. Gebruikt hydrocortison 3 keer per dag en fludrocortison. Sinds twee dagen buikgriep, kan sinds gisteren haar tabletten niet binnenhouden. Geen allergieën. SOS-pas: 'Bij braken of shock: 100 mg hydrocortison i.m. of i.v.'",
+          "belang": "kern",
+          "hetero": true
+        },
+        "buik": {
+          "uitkomst": "Diffuus gevoelig, geen défense, levendige darmgeluiden.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "37,9 °C.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Addisoncrisis door gastro-enteritis",
+              "juist": true
+            },
+            {
+              "tekst": "Gastro-enteritis met dehydratie, zonder meer",
+              "juist": false,
+              "feedback": "Ze heeft dehydratie, maar bij de ziekte van Addison en het niet binnenhouden van haar hydrocortison moet je aan een crisis denken: hypotensie, braken, hypoglykemie, verminderd bewustzijn."
+            },
+            {
+              "tekst": "Hypoglykemie door te weinig eten",
+              "juist": false,
+              "feedback": "De glucose is laag, maar dat is een symptoom van de crisis. Alleen glucose geven lost de hypotensie en de oorzaak niet op."
+            },
+            {
+              "tekst": "Sepsis door een buikinfectie",
+              "juist": false,
+              "feedback": "Een infectie kan meespelen, maar de combinatie van Addison, braken, hypotensie, hypoglykemie en suf zijn maakt een Addisoncrisis het eerst te behandelen beeld."
+            }
+          ],
+          "uitleg": "Symptomen van een (Addison)crisis: acute buikpijn, braken, misselijkheid, hypoglykemie, hypotensie, koorts en verminderd bewustzijn. Bij iemand met een bekende bijnierschorsinsufficiëntie die haar medicatie niet binnenhoudt, past dat.",
+          "pagina": "protocollen/014-bijnierschorsinsufficientie"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hoeveel hydrocortison geef je, en hoe?",
+          "opties": [
+            {
+              "tekst": "100 mg i.v.; lukt i.v. niet, dan i.m.",
+              "juist": true
+            },
+            {
+              "tekst": "25 mg i.m. volgens het stress-schema",
+              "juist": false,
+              "feedback": "25 mg i.m. is voor matige tot ernstige stress zonder crisis. Bij een crisis geef je 100 mg."
+            },
+            {
+              "tekst": "Geen hydrocortison: dat geeft het ziekenhuis na bloedonderzoek",
+              "juist": false,
+              "feedback": "Hydrocortison is de behandeling van de crisis en hoort er zo snel mogelijk in. Je mag ook haar eigen Solu-Cortef gebruiken."
+            },
+            {
+              "tekst": "100 mg i.v., maar pas na overleg met de huisarts",
+              "juist": false,
+              "feedback": "Bij een crisis geef je het direct volgens het protocol. Overleg vertraagt de behandeling."
+            }
+          ],
+          "uitleg": "(Addison)crisis: eigen medicatie en dosering van de patiënt (Solu-Cortef), of hydrocortison volwassene 100 mg i.v.; lukt i.v. niet, dan i.m. Kind: < 1 jaar 25 mg, 1 - 6 jaar 50 mg, ≥ 6 jaar 100 mg.",
+          "pagina": "protocollen/014-bijnierschorsinsufficientie"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je aan de hypotensie en de glucose van 3,2?",
+          "opties": [
+            {
+              "tekst": "Ringerlactaat 500 ml i.v. en glucose 10% 50 ml i.v.",
+              "juist": true
+            },
+            {
+              "tekst": "Glucagon 1 mg i.m. en laten drinken",
+              "juist": false,
+              "feedback": "Ze braakt en is suf: drinken lukt niet, en glucagon is voor als i.v. niet mogelijk is. Bovendien moet de hypotensie behandeld worden."
+            },
+            {
+              "tekst": "Ringerlactaat 500 ml i.v.; de glucose herstelt vanzelf door de hydrocortison",
+              "juist": false,
+              "feedback": "Een glucose < 3,9 mmol/l bij iemand die niet zelf kan eten of drinken, behandel je met glucose 10% i.v."
+            },
+            {
+              "tekst": "Glucose 10% 100 ml i.v. in één keer, en geen vocht vanwege het braken",
+              "juist": false,
+              "feedback": "Het LPA geeft 50 ml glucose 10%, herhalen op geleide van effect. En de hypotensie vraagt om vocht."
+            }
+          ],
+          "uitleg": "Naast hydrocortison behandel je de symptomen volgens de specifieke protocollen. Dehydratie: ringerlactaat 500 ml, herhalen op geleide van effect. Hypoglykemie (< 3,9 mmol/l, kan niet zelf eten/drinken): glucose 10% 50 ml i.v., herhalen op geleide van effect. Controleer de glucose bij een Addisoncrisis altijd.",
+          "pagina": "protocollen/036-hypoglykemie"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Wanneer geef je hydrocortison 25 mg i.m. in plaats van 100 mg?",
+          "opties": [
+            {
+              "tekst": "Bij stress zonder crisis, zonder eigen medicatie",
+              "juist": true
+            },
+            {
+              "tekst": "Bij een crisis waarbij een infuus niet lukt",
+              "juist": false,
+              "feedback": "Lukt i.v. niet bij een crisis, dan geef je 100 mg i.m., niet 25 mg."
+            },
+            {
+              "tekst": "Altijd bij kinderen vanaf 6 jaar met een crisis",
+              "juist": false,
+              "feedback": "Kinderen ≥ 6 jaar krijgen bij een crisis 100 mg. 25 mg i.m. is voor stress zonder crisis."
+            },
+            {
+              "tekst": "Nooit: 25 mg i.m. komt in het LPA niet voor",
+              "juist": false,
+              "feedback": "Het protocol noemt 25 mg i.m. voor volwassenen bij matige tot ernstige lichamelijke of psychische stress zonder crisis."
+            }
+          ],
+          "uitleg": "Matige tot ernstige lichamelijke stress of ernstige psychische stress, zonder crisis: eigen medicatie volgens het stress-schema van de patiënt. Is die niet aanwezig: hydrocortison volwassene 25 mg i.m. Laat daarna het eigen stress-schema vervolgen.",
+          "pagina": "protocollen/014-bijnierschorsinsufficientie"
+        }
+      ],
+      "nabespreking": "Bij iemand met bijnierschorsinsufficiëntie die braakt of ziek is, is een Addisoncrisis levensbedreigend en goed te behandelen. Kijk naar de SOS-pas, gebruik de eigen Solu-Cortef als die er is, en geef 100 mg hydrocortison i.v. of i.m. Behandel daarnaast de hypotensie en de hypoglykemie. Zoek de uitlokkende factor.",
+      "controleren": [
+        "Het LPA zegt bij een crisis 'transfer professional / behandelaar'. Of dat voor jouw regio altijd het ziekenhuis is, of soms overdracht aan de huisarts na herstel, bespreek je met je praktijkbegeleider."
+      ],
+      "bron": "LPA: Bijnierschorsinsufficiëntie, Hypoglykemie, Dehydratie - hypovolemische shock"
     }
   ]
 }

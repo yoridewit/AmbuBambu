@@ -2386,6 +2386,739 @@
       "controleren": [
         "Leerboek H51 noemt bij opwarmen 1 liter ringerlactaat i.v. per graad temperatuurstijging; het LPA zegt dat een stabiele hypotherme patiënt geen warme infusievloeistof krijgt als behandeling van de hypothermie. De casus volgt het LPA."
       ]
+    },
+    {
+      "id": "frituurpanbrand",
+      "titel": "Brand in de keuken",
+      "thema": "trauma",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/018-brandwonden",
+        "protocollen/041-intoxicatie",
+        "protocollen/060-pijnbestrijding",
+        "protocollen/046-keuze-ziekenhuis-trauma"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 42 jaar, brandwonden na een vlam in de pan. Hij probeerde het vuur te doven in een kleine, dichte keuken. Brandweer is onderweg."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Brandwonden (thermisch letsel)",
+            "past": true
+          },
+          {
+            "tekst": "Inhalatieletsel",
+            "past": true
+          },
+          {
+            "tekst": "CO-intoxicatie",
+            "past": true
+          },
+          {
+            "tekst": "Cyanide-intoxicatie",
+            "past": true
+          },
+          {
+            "tekst": "Anafylaxie",
+            "past": false
+          },
+          {
+            "tekst": "Hyperventilatie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "e_letsel",
+            "e_pijn"
+          ],
+          "ok": [
+            "a_stridor",
+            "b_tachy",
+            "b_hypox",
+            "b_geluid",
+            "c_tachy",
+            "d_verward"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2",
+            "wond"
+          ],
+          "nuttig": [
+            "brancard",
+            "warmte",
+            "afzuig"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "nuttig": [
+            "mmt"
+          ],
+          "redenen": {
+            "mmt": "Goed te verdedigen, zeker bij brandwonden > 15% TVLO of tekenen van inhalatieletsel van de bovenste luchtweg. De MMT kan zo nodig vroeg intuberen.",
+            "brandweer": "De brandweer is al onderweg voor de brand. Voor de zorg heb je ze niet extra nodig.",
+            "politie": "Geen aanwijzing voor geweld of opzet."
+          }
+        },
+        "uitleg": "Brand in een kleine, dichte ruimte: denk naast brandwonden aan inhalatieletsel en aan CO (en cyanide). De luchtweg kan in korte tijd zwellen. Je eigen veiligheid gaat voor: ga pas naar binnen als de brand uit is."
+      },
+      "terPlaatse": "De man zit buiten op de stoep, een buurvrouw spoelt zijn onderarmen met een tuinslang. Zijn gezicht is rood en glimt, de wenkbrauwen zijn verschroeid. Hij hoest en zijn stem klinkt hees.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit rechtop, onrustig, praat met jullie.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Hoest, iets versneld.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Gezicht rood en verbrand, verder normale kleur.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Hij praat, maar hoest en is hees na een brand in een dichte ruimte: zorgelijk vanwege mogelijk inhalatieletsel."
+      },
+      "abcde": {
+        "A": "Vrij, maar hese stem. Roet in de mond en neus, verschroeide neusharen.",
+        "B": "AF 24/min, SpO2 97% (onbetrouwbaar bij CO). Auscultatie: vesiculair, wat verlengd expirium.",
+        "C": "Pols 112/min, RR 142/88. CRT < 2 s.",
+        "D": "Alert, angstig. EMV 15. Pupillen: isocoor, reageren op licht.",
+        "E": "Brandwonden aan gezicht, beide onderarmen en handen, en de bovenkant van de borst. Temperatuur 36,6 °C."
+      },
+      "afwijkend": [
+        "A",
+        "B",
+        "E"
+      ],
+      "onderzoek": {
+        "secundair": {
+          "uitkomst": "Gezicht: rood met blaren (2e graads, ongeveer 4,5%). Beide onderarmen en handen: blaren en wit, pijnloos plekje op de rechterhand (2e en 3e graads, samen ongeveer 9%). Bovenste helft van de borst: blaren (ongeveer 4,5%). Onderste helft van de borst: alleen rood, geen blaren.",
+          "belang": "kern"
+        },
+        "pijn": {
+          "uitkomst": "NRS 8, vooral de handen.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Ongeveer 15 minuten geleden. Stond 2 - 3 minuten in de rokerige keuken. Gezond, geen medicatie, geen allergieën. Tetanus onbekend.",
+          "belang": "kern"
+        },
+        "etco2": {
+          "uitkomst": "4,8 kPa, normale curve.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Wat is het TVLO dat telt voor je behandeling?",
+          "opties": [
+            {
+              "tekst": "Ongeveer 18%: alleen de 2e- en 3e-graads brandwonden tellen mee",
+              "juist": true
+            },
+            {
+              "tekst": "Ongeveer 27%: alle rode en verbrande huid telt mee",
+              "juist": false,
+              "feedback": "De onderste helft van de borst is alleen rood (1e graads). Het TVLO telt alleen 2e- en 3e-graads brandwonden."
+            },
+            {
+              "tekst": "Ongeveer 9%: alleen de armen en handen tellen, want gezicht en borst zijn oppervlakkig",
+              "juist": false,
+              "feedback": "Blaren zijn 2e graads en tellen mee: gezicht 4,5% en bovenste helft borst 4,5% erbij."
+            },
+            {
+              "tekst": "Ongeveer 36%: één arm is 9%, het hoofd 9% en de voorkant van de romp 18%",
+              "juist": false,
+              "feedback": "Je telt alleen wat 2e of 3e graads verbrand is: halve armen, half hoofd, halve borst."
+            }
+          ],
+          "uitleg": "TVLO is het Totaal Verbrand Lichaamsoppervlak van 2e- en 3e-graads brandwonden. Gezicht ongeveer 4,5%, onderarmen en handen samen ongeveer 9%, bovenste helft borst ongeveer 4,5%: samen ongeveer 18%. De alleen rode huid (1e graads) telt niet mee.",
+          "pagina": "protocollen/018-brandwonden"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je met koelen en vocht?",
+          "opties": [
+            {
+              "tekst": "Koelen tot 20 minuten met lauw stromend water; waakinfuus met ringerlactaat",
+              "juist": true
+            },
+            {
+              "tekst": "Koelen tot 45 minuten met lauw stromend water; ringerlactaat 500 ml herhalen",
+              "juist": false,
+              "feedback": "45 minuten spoelen is voor chemisch letsel. Bij thermisch letsel koel je tot 20 minuten vanwege hypothermie."
+            },
+            {
+              "tekst": "Koelen tot 20 minuten met ijskoud water; ringerlactaat 500 ml tot systolisch > 90",
+              "juist": false,
+              "feedback": "Koel met lauw water (ijskoud water geeft afkoeling en vasoconstrictie). Brandwonden geven niet direct shock: een waakinfuus volstaat."
+            },
+            {
+              "tekst": "Niet koelen maar direct hydrogelkompressen; geen infuus nodig",
+              "juist": false,
+              "feedback": "Hydrogel is voor als er geen water is. En bij ≥ 15% TVLO bij een volwassene leg je een waakinfuus aan."
+            }
+          ],
+          "uitleg": "Thermisch letsel: koel tot 20 minuten met lauw stromend water, en niet langer vanwege hypothermie. Daarna afdekken met metalline of huishoudfolie (in lagen, niet circulair). Ringerlactaat volwassene: waakinfuus bij ≥ 15% TVLO. Actief vullen is in de ambulancezorg niet nodig: brandwonden geven niet direct shock.",
+          "pagina": "protocollen/018-brandwonden"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je vanwege de hese stem, het roet en de rook?",
+          "opties": [
+            {
+              "tekst": "Zuurstof FiO2 1,0, halfzittend vervoeren en de MMT overwegen",
+              "juist": true
+            },
+            {
+              "tekst": "Zuurstof op geleide van de saturatie, die is 97%",
+              "juist": false,
+              "feedback": "De saturatiemeter is onbetrouwbaar bij CO. Bij rookinhalatie geef je FiO2 1,0."
+            },
+            {
+              "tekst": "Plat vervoeren met de benen hoog, vanwege de brandwonden",
+              "juist": false,
+              "feedback": "Bij verdenking inhalatieletsel of verbranding van hoofd of hals vervoer je halfzittend."
+            },
+            {
+              "tekst": "Niets extra: hij praat, dus de luchtweg is niet bedreigd",
+              "juist": false,
+              "feedback": "Heesheid, roet en verschroeide neusharen zijn tekenen van inhalatieletsel. De luchtweg kan in korte tijd zwellen."
+            }
+          ],
+          "uitleg": "Hij was in een afgesloten ruimte met vuur, en is hees met roet in mond en neus: inhalatieletsel van de bovenste luchtweg. Geef FiO2 1,0 (CO-intoxicatie, onbetrouwbare pulse-oxymetrie), vervoer halfzittend en overweeg de MMT. Let op de combinatie van cyanide en CO, en overleg laagdrempelig met de GAGS.",
+          "pagina": "protocollen/041-intoxicatie"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hoe bestrijd je zijn pijn (NRS 8)?",
+          "opties": [
+            {
+              "tekst": "Afdekken en fentanyl of esketamine i.v., getitreerd",
+              "juist": true
+            },
+            {
+              "tekst": "Diclofenac 75 mg i.m. als enige pijnstiller",
+              "juist": false,
+              "feedback": "Bij NRS 8 door brandwonden verwacht je onvoldoende resultaat van alleen een NSAID. Titreer fentanyl of esketamine."
+            },
+            {
+              "tekst": "Geen pijnstilling voor het koelen klaar is, om de beoordeling niet te verstoren",
+              "juist": false,
+              "feedback": "Start pijnbestrijding gelijktijdig met het koelen."
+            },
+            {
+              "tekst": "Fentanyl 0,01 mg/kg i.v. in één keer",
+              "juist": false,
+              "feedback": "Fentanyl titreer je in stappen van 0,001 - 0,004 mg/kg, tot maximaal 0,008 mg/kg."
+            }
+          ],
+          "uitleg": "Start gelijktijdig met koelen adequate pijnbestrijding. Afdekken werkt ook pijnverlagend. Fentanyl 0,001 - 0,004 mg/kg (intranasaal/i.v.) of esketamine 0,10 - 0,25 mg/kg i.v., titreren. Bij onvoldoende resultaat combineer je beide, tot maximaal fentanyl 0,008 mg/kg en esketamine 0,50 mg/kg.",
+          "pagina": "protocollen/060-pijnbestrijding"
+        },
+        {
+          "soort": "ziekenhuis",
+          "vraag": "Hij voldoet aan de criteria voor een brandwondencentrum. Waar breng je hem heen?",
+          "opties": [
+            {
+              "tekst": "Regionaal ziekenhuis voor ABCD-stabilisatie, daarna overleg met een brandwondencentrum",
+              "juist": true
+            },
+            {
+              "tekst": "Direct naar het dichtstbijzijnde brandwondencentrum, ook als dat een uur rijden is",
+              "juist": false,
+              "feedback": "Het VLPA vindt direct vervoer naar een brandwondencentrum ongewenst. Eerst ABCD-stabilisatie in een regionaal ziekenhuis, zeker met een mogelijk bedreigde luchtweg."
+            },
+            {
+              "tekst": "Huisartsenpost: hij is alert en de wonden zijn afgedekt",
+              "juist": false,
+              "feedback": "Met inhalatieletsel en 18% TVLO hoort hij in een ziekenhuis met voldoende opvangcapaciteit."
+            },
+            {
+              "tekst": "Level 1 traumacentrum, omdat elke brandwond > 15% TVLO daar hoort",
+              "juist": false,
+              "feedback": "Brandwonden alleen zijn geen level 1-indicatie. Een traumacentrum gaat alleen voor bij ernstig gecombineerd mechanisch letsel."
+            }
+          ],
+          "uitleg": "VLPA Brandwonden: patiënten met > 10% TVLO niet in alle gevallen direct naar een brandwondencentrum, maar eerst ABCD-stabilisatie in een regionaal ziekenhuis met voldoende opvangcapaciteit, daarna overleg met een brandwondencentrum (Beverwijk, Groningen, Rotterdam). Criteria voor verwijzing (richtlijn Brandwondenzorg Nederland): TVLO > 10% bij volwassenen of > 5% bij kinderen en ouderen; 3e-graads brandwonden > 2 - 5%; gelaat, handen, voeten, genitalia, grote gewrichten of hals; inhalatieletsel; elektrisch of chemisch letsel; circulaire brandwonden; ernstige comorbiditeit of zwangerschap. Bij ernstig gecombineerd mechanisch trauma gaat een level 1-traumacentrum voor.",
+          "pagina": "protocollen/018-brandwonden"
+        }
+      ],
+      "nabespreking": "Brandwonden zelf zijn zelden direct levensbedreigend, inhalatieletsel wel. Kijk bij elke brand in een dichte ruimte naar heesheid, roet, verschroeide neusharen en het bewustzijn. Tel alleen 2e- en 3e-graads brandwonden voor het TVLO. Koel tot 20 minuten met lauw water, dek af, leg een waakinfuus aan (≥ 15% TVLO bij een volwassene) en geef ruim pijnstilling.",
+      "controleren": [
+        "Het TVLO is geschat met de regel van negen. In de praktijk is de handpalmmethode (1%) een alternatief."
+      ],
+      "bron": "LPA: Brandwonden, Intoxicatie (rookinhalatie, CO), Inzet MMT, Pijnbestrijding"
+    },
+    {
+      "id": "duik-ondiep-water",
+      "titel": "Hoofdsprong in de zwemplas",
+      "thema": "trauma",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/066-ruggenmergletsel-neurogene-distributieve-shock",
+        "protocollen/076-traumatisch-letsel-wervelkolom",
+        "protocollen/046-keuze-ziekenhuis-trauma"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 19 jaar, dook van een steiger in ondiep water. Vrienden hebben hem uit het water gehaald. Hij kan zijn armen en benen niet bewegen. Strand van een zwemplas."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Cervicaal ruggenmergletsel",
+            "past": true
+          },
+          {
+            "tekst": "Neurogene shock",
+            "past": true
+          },
+          {
+            "tekst": "Traumatisch hoofd-/hersenletsel",
+            "past": true
+          },
+          {
+            "tekst": "Verdrinking / aspiratie",
+            "past": true
+          },
+          {
+            "tekst": "Hypovolemische shock",
+            "past": false
+          },
+          {
+            "tekst": "Hyperventilatie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "d_uitval"
+          ],
+          "ok": [
+            "c_brady",
+            "c_hypo",
+            "b_brady",
+            "b_arbeid",
+            "e_letsel",
+            "e_koud"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2",
+            "wervelkolom",
+            "schep"
+          ],
+          "nuttig": [
+            "warmte",
+            "brancard",
+            "afzuig"
+          ]
+        },
+        "extra": {
+          "kern": [
+            "mmt"
+          ],
+          "nuttig": [
+            "brandweer"
+          ],
+          "redenen": {
+            "mmt": "Hoort erbij: een (dreigende) dwarslaesie is een MMT-criterium.",
+            "brandweer": "Goed te verdedigen: tilassistentie om hem zonder draaien over het zand naar de wagen te krijgen.",
+            "politie": "Niet nodig voor de zorg."
+          }
+        },
+        "uitleg": "Een hoofdsprong in ondiep water met uitval van armen en benen: cervicaal ruggenmergletsel tot het tegendeel bewezen is. Neem materiaal mee om de wervelkolom te immobiliseren en hem zonder draaien te verplaatsen."
+      },
+      "terPlaatse": "Op het zand ligt een jonge man op zijn rug, een vriend houdt zijn hoofd vast. Hij is bij bewustzijn en praat: 'Ik voel mijn benen niet.' Zijn buik beweegt mee met de ademhaling, zijn borst nauwelijks.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt stil, beweegt armen en benen niet, praat wel.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Buikademhaling, borst beweegt nauwelijks.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Normale kleur, warm.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "Uitval van armen en benen en een buikademhaling: zeer zorgelijk voor een hoog ruggenmergletsel."
+      },
+      "abcde": {
+        "A": "Vrij, praat in korte zinnen.",
+        "B": "AF 26/min, oppervlakkig, buikademhaling. SpO2 93%. Auscultatie: vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
+        "C": "Pols 46/min, RR 82/44. Huid warm en droog, CRT < 2 s.",
+        "D": "EMV 15. Pupillen: isocoor, reageren op licht. Geen kracht en geen gevoel vanaf de schouders. Kan zijn schouders licht optrekken.",
+        "E": "Schaafwond op het voorhoofd. Temperatuur 36,0 °C. Verder geen letsel."
+      },
+      "afwijkend": [
+        "B",
+        "C",
+        "D"
+      ],
+      "onderzoek": {
+        "wervel": {
+          "uitkomst": "Drukpijn hoog in de nek. Uitval van motoriek en sensibiliteit vanaf C5.",
+          "belang": "kern"
+        },
+        "vierb": {
+          "uitkomst": "Borst, buik, bekken en bovenbenen zonder afwijkingen. Buik soepel.",
+          "belang": "kern"
+        },
+        "secundair": {
+          "uitkomst": "Schaafwond voorhoofd. Priapisme. Geen ander letsel.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "36,0 °C.",
+          "belang": "nuttig"
+        },
+        "sample": {
+          "uitkomst": "Gezond, geen medicatie. Twee biertjes gedronken. Hij is niet bewusteloos geweest.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Wat verklaart de lage bloeddruk met een trage pols en een warme huid?",
+          "opties": [
+            {
+              "tekst": "Neurogene shock door een hoog ruggenmergletsel",
+              "juist": true
+            },
+            {
+              "tekst": "Hypovolemische shock door inwendig bloedverlies",
+              "juist": false,
+              "feedback": "Bij hypovolemie verwacht je een snelle pols en een bleke, klamme huid. Wel moet je actief zoeken naar ander letsel."
+            },
+            {
+              "tekst": "Een vasovagale reactie door de schrik",
+              "juist": false,
+              "feedback": "Een vasovagale reactie herstelt in liggende houding. Hij heeft uitval vanaf C5: denk aan neurogene shock."
+            },
+            {
+              "tekst": "Hypothermie door het koude water",
+              "juist": false,
+              "feedback": "36,0 °C verklaart geen RR 82/44 met een pols van 46. Het beeld past bij uitval van de sympathicus."
+            }
+          ],
+          "uitleg": "Bij een ruggenmergletsel boven ongeveer Th6 valt de sympathicus uit: vaatverwijding (warme, droge huid, hypotensie) en een bradycardie. Houd er rekening mee dat deze patiënten ook ander letsel kunnen hebben dat hypovolemie geeft.",
+          "pagina": "protocollen/066-ruggenmergletsel-neurogene-distributieve-shock"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hoe behandel je de hypotensie?",
+          "opties": [
+            {
+              "tekst": "Ringerlactaat 500 ml i.v., herhalen tot systolisch > 90 mmHg",
+              "juist": true
+            },
+            {
+              "tekst": "Ringerlactaat 500 ml tot alert of systolisch > 80 mmHg (permissieve hypotensie)",
+              "juist": false,
+              "feedback": "Dat is het streefdoel bij een verbloeding. Bij neurogene shock vul je tot systolisch > 90 mmHg."
+            },
+            {
+              "tekst": "Geen vocht: een dwarslaesie geeft snel longoedeem",
+              "juist": false,
+              "feedback": "Het protocol geeft ringerlactaat 500 ml, op geleide van effect, tot systolisch > 90 mmHg."
+            },
+            {
+              "tekst": "Ringerlactaat 10 ml/kg, maximaal 3 keer",
+              "juist": false,
+              "feedback": "10 ml/kg met maximaal 3 keer is de kinderdosering."
+            }
+          ],
+          "uitleg": "Ruggenmergletsel met shock: zuurstof FiO2 1,0, wervelkolom immobiliseren, ringerlactaat 500 ml i.v., herhalen op geleide van effect tot systolisch > 90 mmHg. Let op het verschil met verbloeding, waar je bij een alerte patiënt hypotensie accepteert.",
+          "pagina": "protocollen/066-ruggenmergletsel-neurogene-distributieve-shock"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Bij het verplaatsen op de schepbrancard zakt zijn pols naar 38/min.",
+          "vraag": "Wat geef je?",
+          "opties": [
+            {
+              "tekst": "Atropine 0,5 mg i.v., herhalen iedere 2 - 4 minuten tot maximaal 3 mg",
+              "juist": true
+            },
+            {
+              "tekst": "Atropine 1 mg i.v., eenmalig herhalen na 5 minuten bij onvoldoende effect",
+              "juist": false,
+              "feedback": "De dosis is 0,5 mg i.v., te herhalen op geleide van effect iedere 2 - 4 minuten, tot maximaal 3 mg."
+            },
+            {
+              "tekst": "Adrenaline 1 mg i.v., herhalen iedere 3 - 5 minuten op geleide van effect",
+              "juist": false,
+              "feedback": "Adrenaline 1 mg is een reanimatiedosis. Bij bradycardie door ruggenmergletsel geef je atropine."
+            },
+            {
+              "tekst": "Atropine 0,02 mg/kg i.v., minimaal 0,1 mg en maximaal 0,5 mg per gift",
+              "juist": false,
+              "feedback": "Dat is de kinderdosering. Een volwassene krijgt 0,5 mg, te herhalen tot maximaal 3 mg."
+            }
+          ],
+          "uitleg": "Ruggenmergletsel met bradycardie: atropine volwassene 0,5 mg i.v., herhalen tot maximaal 3 mg op geleide van effect, iedere 2 - 4 minuten. Kind: 0,02 mg/kg (minimaal 0,1, maximaal 0,5 mg). Verplaatsen en uitzuigen kunnen een vagale bradycardie uitlokken.",
+          "pagina": "protocollen/066-ruggenmergletsel-neurogene-distributieve-shock"
+        },
+        {
+          "soort": "ziekenhuis",
+          "vraag": "Naar welk ziekenhuis gaat hij?",
+          "opties": [
+            {
+              "tekst": "Een (bovenregionaal) traumacentrum (level 1)",
+              "juist": true
+            },
+            {
+              "tekst": "Een regionaal ziekenhuis (level 2), omdat het mechanisme relevant is",
+              "juist": false,
+              "feedback": "Wervelletsel met neurologische afwijkingen is een indicatie voor level 1."
+            },
+            {
+              "tekst": "Het dichtstbijzijnde ziekenhuis (level 3), omdat hij aanspreekbaar is",
+              "juist": false,
+              "feedback": "Aanspreekbaar zijn verandert niets: wervelletsel met neurologische afwijkingen is level 1."
+            },
+            {
+              "tekst": "Een ziekenhuis met een stroke unit, vanwege de verlamming",
+              "juist": false,
+              "feedback": "Dit is een traumatische dwarslaesie, geen beroerte. Wervelletsel met neurologische afwijkingen gaat naar een traumacentrum."
+            }
+          ],
+          "uitleg": "Keuze ziekenhuis trauma: wervelletsel met neurologische afwijkingen is een indicatie voor level 1, een (bovenregionaal) traumacentrum, tenzij stabilisatie in een dichterbij gelegen ziekenhuis noodzakelijk is.",
+          "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
+        }
+      ],
+      "nabespreking": "Bij een hoog ruggenmergletsel zie je een lage bloeddruk met een trage pols en een warme huid: neurogene shock. Vul tot systolisch > 90 mmHg (geen permissieve hypotensie), geef atropine bij bradycardie, immobiliseer de wervelkolom en houd hem warm, want hij kan zijn temperatuur niet meer goed regelen. Zoek actief naar ander letsel dat bloedverlies kan geven. Een buikademhaling wijst op uitval van de tussenribspieren: houd de ademhaling goed in de gaten.",
+      "controleren": [
+        "Of je bij een aanspreekbare patiënt het hoofd manueel stabiliseert, een vacuümmatras gebruikt of beide: volg het protocol Traumatisch letsel wervelkolom en je regionale afspraken."
+      ],
+      "bron": "LPA: Ruggenmergletsel / neurogene-, distributieve shock; Traumatisch letsel wervelkolom; Keuze ziekenhuis trauma"
+    },
+    {
+      "id": "hitteberoerte-hardloopster",
+      "titel": "Verwarde loopster bij de finish",
+      "thema": "omgeving",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/035-hyperthermie",
+        "protocollen/043-inzet-mmt"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Vrouw, 24 jaar, tijdens een halve marathon bij kilometer 20 in elkaar gezakt. Ze is verward en slaat om zich heen. Buitentemperatuur 27 °C. EHBO-post is bij haar."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Hyperthermie / hitteberoerte",
+            "past": true
+          },
+          {
+            "tekst": "Hyponatriëmie (inspanning)",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Circulatiestilstand door een ritmestoornis",
+            "past": false
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "d_verward",
+            "e_koorts",
+            "c_tachy"
+          ],
+          "ok": [
+            "b_tachy",
+            "c_hypo",
+            "d_emv",
+            "d_insult"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor"
+          ],
+          "nuttig": [
+            "brancard",
+            "o2"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "nuttig": [
+            "mmt"
+          ],
+          "redenen": {
+            "mmt": "Goed te verdedigen: hitteberoerte staat bij de MMT-criteria. Wacht er niet op met koelen.",
+            "politie": "Niet nodig: ze is verward door haar ziekte, niet gevaarlijk."
+          }
+        },
+        "uitleg": "Een verwarde loper op een warme dag: denk aan hitteberoerte, maar ook aan hyponatriëmie en hypoglykemie. Koelen is de belangrijkste behandeling en kan ter plaatse beginnen."
+      },
+      "terPlaatse": "In een tent van de EHBO ligt een jonge vrouw in hardloopkleding op een veldbed. Ze is rood, gloeiend heet en droog. Ze probeert op te staan en roept dat ze verder moet lopen.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Onrustig, verward, wil opstaan.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Snel.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Rood en heet.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Verward na inspanning in de warmte, met een rode, hete huid: zeer zorgelijk."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 30/min, SpO2 97%. Auscultatie: vesiculair ademgeruis beiderzijds.",
+        "C": "Pols 148/min, regulair. RR 98/56. CRT 3 s.",
+        "D": "Verward, EMV 13 (E4M6V3). Pupillen: isocoor, reageren op licht. Geen uitval.",
+        "E": "Rode, hete, droge huid. Geen letsel."
+      },
+      "afwijkend": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "onderzoek": {
+        "temp": {
+          "uitkomst": "Kerntemperatuur 41,2 °C.",
+          "belang": "kern"
+        },
+        "glucose": {
+          "uitkomst": "5,8 mmol/l.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Vriendin: getraind, gezond. Geen medicatie, geen drugs. Ze dronk bij elke drankpost een bekertje water, 'niet overdreven veel'. Had de laatste kilometers al dorst en hoofdpijn.",
+          "belang": "nuttig",
+          "hetero": true
+        },
+        "ecg12": {
+          "uitkomst": "Sinustachycardie 148/min, verder geen afwijkingen.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Hitteberoerte",
+              "juist": true
+            },
+            {
+              "tekst": "Hitte-uitputting",
+              "juist": false,
+              "feedback": "Bij hitte-uitputting is het bewustzijn niet gestoord. Verwardheid met deze temperatuur maakt het een hitteberoerte."
+            },
+            {
+              "tekst": "Hyponatriëmie door te veel drinken",
+              "juist": false,
+              "feedback": "Hyponatriëmie kan bij langdurige inspanning, maar ze dronk niet overdreven veel en 41,2 °C met verwardheid past bij hitteberoerte."
+            },
+            {
+              "tekst": "Koorts door een infectie",
+              "juist": false,
+              "feedback": "Er is geen aanwijzing voor een infectie. Dit is warmte door inspanning, geen koorts."
+            }
+          ],
+          "uitleg": "Hoe hoger de kerntemperatuur, hoe ernstiger het beeld. Een kerntemperatuur boven 40 °C met een gestoord bewustzijn is een hitteberoerte. Meet altijd ook de glucose. Natrium kun je in de ambulancezorg meestal niet meten.",
+          "pagina": "protocollen/035-hyperthermie"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hoe koel je haar?",
+          "opties": [
+            {
+              "tekst": "Ontkleden en snel koelen met water en ijskompressen, tot onder 39 °C",
+              "juist": true
+            },
+            {
+              "tekst": "Koelen tot 37 °C, daarna pas vervoeren",
+              "juist": false,
+              "feedback": "Je koelt tot < 39 °C. Doorkoelen tot 37 °C geeft kans op onderkoeling en kost tijd."
+            },
+            {
+              "tekst": "Niet koelen, maar zo snel mogelijk naar het ziekenhuis",
+              "juist": false,
+              "feedback": "Snel koelen (binnen 30 minuten) is bij hitteberoerte essentieel. Begin ter plaatse."
+            },
+            {
+              "tekst": "Paracetamol 1000 mg i.v. en een koude, natte doek op het voorhoofd",
+              "juist": false,
+              "feedback": "Paracetamol werkt niet bij hitteberoerte: dat is geen koorts. En één doek op het voorhoofd koelt te weinig."
+            }
+          ],
+          "uitleg": "Hitteberoerte: vermijd inspanning, ontkleed, en koel snel (binnen 30 minuten) met water of ijskompressen tot de temperatuur < 39 °C is. Pas op voor vasoconstrictie, waardoor de kerntemperatuur juist kan oplopen: blijf meten.",
+          "pagina": "protocollen/035-hyperthermie"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hoe geef je haar vocht?",
+          "opties": [
+            {
+              "tekst": "Ringerlactaat 500 ml i.v., herhalen op geleide van effect",
+              "juist": true
+            },
+            {
+              "tekst": "Laten drinken: koude isotone sportdrank, 500 ml in kleine slokjes",
+              "juist": false,
+              "feedback": "Oraal heeft de voorkeur bij een alerte patiënt. Zij is verward: verslikgevaar. Geef het i.v."
+            },
+            {
+              "tekst": "Geen vocht: bij inspanning is het risico op hyponatriëmie te groot",
+              "juist": false,
+              "feedback": "Vocht helpt juist tegen de gevolgen van rhabdomyolyse. Het protocol geeft ringerlactaat 500 ml."
+            },
+            {
+              "tekst": "Ringerlactaat 10 ml/kg i.v., herhalen maximaal 3 keer",
+              "juist": false,
+              "feedback": "10 ml/kg met maximaal 3 keer is de kinderdosering."
+            }
+          ],
+          "uitleg": "Hitteberoerte: ringerlactaat volwassene 500 ml i.v., herhalen op geleide van effect, en transfer ziekenhuis. Het effect van rhabdomyolyse kun je bestrijden met vocht. Bij een alerte patiënt geef je vocht liefst oraal (isotoon), maar zij is verward.",
+          "pagina": "protocollen/035-hyperthermie"
+        }
+      ],
+      "nabespreking": "Bij een hitteberoerte is koelen de behandeling, en die begint ter plaatse: ontkleden, water, ijs, tot < 39 °C. Meet de temperatuur herhaald, ook onderweg. Denk bij verwarde lopers ook aan hyponatriëmie en hypoglykemie: vraag naar dorst en wat ze heeft gedronken. Een hitteberoerte is een MMT-criterium.",
+      "controleren": [
+        "Welke koelmethode je ter plaatse hebt (ijsbad bij evenementen, natte lakens, ijskompressen), verschilt per evenement en regio.",
+        "Hoe je een kerntemperatuur meet (rectaal of tympanisch) en hoe betrouwbaar dat is bij een onrustige patiënt."
+      ],
+      "bron": "LPA: Hyperthermie, Inzet MMT"
     }
   ]
 }

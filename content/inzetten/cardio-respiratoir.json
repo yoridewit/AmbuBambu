@@ -1148,6 +1148,248 @@
       ],
       "nabespreking": "Twijfel tussen hartfalen en COPD komt vaak voor: auscultatie en voorgeschiedenis helpen. Vergeet de lagere streefsaturatie bij COPD niet en schakel tijdig over op CPAP.",
       "bron": "LPA 11: Exacerbatie astma/COPD, ABCDE Breathing"
+    },
+    {
+      "id": "reanimatie-sportkantine",
+      "titel": "Collaps in de sportkantine",
+      "thema": "reanimatie",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/065-reanimatie-volwassene",
+        "protocollen/062-post-reanimatie-behandeling-bij-rosc",
+        "protocollen/045-keuze-ziekenhuis-non-trauma"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, ongeveer 60 jaar, in elkaar gezakt in de kantine van de tennisclub. Omstanders reanimeren, de AED is aangesloten en heeft 2 schokken gegeven."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Circulatiestilstand door een acuut coronair syndroom",
+            "past": true
+          },
+          {
+            "tekst": "Circulatiestilstand door een ritmestoornis",
+            "past": true
+          },
+          {
+            "tekst": "Longembolie",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": false
+          },
+          {
+            "tekst": "Vasovagale collaps / syncope",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "b_brady",
+            "c_irreg",
+            "d_emv"
+          ],
+          "ok": [
+            "a_obstr",
+            "c_perifeer",
+            "c_hypo",
+            "b_hypox"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2",
+            "afzuig"
+          ],
+          "nuttig": [
+            "brancard",
+            "perfusor"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "nuttig": [
+            "tweede",
+            "mmt"
+          ],
+          "redenen": {
+            "tweede": "Goed te verdedigen: extra handen voor compressies, medicatie en de verplaatsing. In veel regio's gaat bij een reanimatiemelding standaard een tweede eenheid mee.",
+            "mmt": "Goed te verdedigen: inotropica na ROSC zijn geen reguliere ambulancezorg, daarvoor kun je de MMT overwegen. Bij een reanimatie volwassene is intubatie zelf geen MMT-criterium."
+          }
+        },
+        "uitleg": "Een AED die al 2 keer heeft geschokt: verwacht een schokbaar ritme. Die schokken tellen mee in je ALS. Neem monitor/defibrillator, zuurstof en afzuiging mee."
+      },
+      "terPlaatse": "In de kantine geeft een clublid borstcompressies bij een man in sportkleding. Een tweede omstander houdt een pocketmasker vast. De AED zegt: 'Analyse bezig, raak de patiënt niet aan.' De analyse is net klaar als jullie binnenkomen: 'Geen schok geadviseerd, start reanimatie.'",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt slap op de grond, reageert niet.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Geen ademhaling.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Grauw.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Circulatiestilstand met lopende reanimatie."
+      },
+      "abcde": {
+        "A": "Vrij na kinlift, geen braaksel.",
+        "B": "Geen ademhaling.",
+        "C": "Geen pulsaties. Op jullie monitor bij de eerstvolgende ritmecheck: grofmazig ventrikelfibrilleren.",
+        "D": "EMV 3. Pupillen: middelwijd, reageren traag.",
+        "E": "Geen letsel. Geschat gewicht 85 kg."
+      },
+      "afwijkend": [
+        "B",
+        "C",
+        "D"
+      ],
+      "onderzoek": {
+        "etco2": {
+          "uitkomst": "Tijdens compressies 2,8 kPa. Na ROSC stijgt de EtCO2 naar 6,4 kPa.",
+          "belang": "kern"
+        },
+        "ecg12": {
+          "uitkomst": "Na ROSC: sinusritme 98/min, ST-elevatie in II, III en aVF met spiegelbeeldige depressie in I en aVL.",
+          "belang": "kern"
+        },
+        "glucose": {
+          "uitkomst": "8,4 mmol/l.",
+          "belang": "nuttig"
+        },
+        "sample": {
+          "uitkomst": "Vriend: had na de dubbel al wat pijn op de borst, 'dacht dat het spierpijn was'. Hoge bloeddruk, gebruikt een plaspil. Geen allergieën. Geen wilsverklaring bekend.",
+          "belang": "nuttig",
+          "hetero": true
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Jullie defibrillator toont VF. Wat doe je?",
+          "opties": [
+            {
+              "tekst": "Schokken op maximaal vermogen en direct 2 minuten BLS hervatten",
+              "juist": true
+            },
+            {
+              "tekst": "Schokken met 150 joule: met jullie defibrillator begin je het algoritme opnieuw",
+              "juist": false,
+              "feedback": "De AED-periode telt mee in het ALS-algoritme. Heeft de AED al geschokt, dan laad je bij de ritmecheck op tot maximaal vermogen."
+            },
+            {
+              "tekst": "Drie schokken achter elkaar met een ritmecheck na elke schok",
+              "juist": false,
+              "feedback": "De drie-schok strategie geldt alleen bij een witnessed monitored arrest. Hier geef je 1 schok en direct BLS."
+            },
+            {
+              "tekst": "Eerst adrenaline 1 mg i.v. en daarna pas schokken",
+              "juist": false,
+              "feedback": "Bij VF schok je eerst. Adrenaline volgt pas in het 3e blok."
+            }
+          ],
+          "uitleg": "Schokbaar ritme: 1 schok en direct 2 minuten BLS, ritmecheck elke 2 minuten. Heeft een AED al gedefibrilleerd voor jullie aankomst, dan laad je bij de ritmecheck op tot maximaal vermogen: de AED-periode telt mee voor energie en medicatie.",
+          "pagina": "protocollen/065-reanimatie-volwassene"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Dat was de 3e schok in totaal. Na 2 minuten BLS persisteert VF. Je geeft de 4e schok. Er is een infuus.",
+          "vraag": "Welke medicatie is nu aan de beurt?",
+          "opties": [
+            {
+              "tekst": "Amiodaron 300 mg i.v. en adrenaline 1 mg i.v.",
+              "juist": true
+            },
+            {
+              "tekst": "Adrenaline 1 mg i.v.; amiodaron pas na de 5e schok",
+              "juist": false,
+              "feedback": "Amiodaron 300 mg hoort na de 3e defibrillatie, en de AED-schokken tellen mee. Na de 5e volgt 150 mg."
+            },
+            {
+              "tekst": "Amiodaron 150 mg i.v. en adrenaline 1 mg i.v.",
+              "juist": false,
+              "feedback": "De eerste dosis amiodaron is 300 mg (na de 3e defibrillatie). 150 mg is de tweede, na de 5e."
+            },
+            {
+              "tekst": "Alleen adrenaline 1 mg: na AED-schokken geef je geen amiodaron",
+              "juist": false,
+              "feedback": "De AED-periode telt juist mee. Na de 3e defibrillatie geef je amiodaron 300 mg."
+            }
+          ],
+          "uitleg": "Bij VF/VT: adrenaline 1 mg i.v. in het 3e blok, herhalen om het blok. Amiodaron 300 mg i.v. na de 3e defibrillatie, 150 mg na de 5e. De AED-schokken van voor jullie aankomst tellen mee. Overweeg na 4 opeenvolgende schokken bij persisterend VF een andere positie van de defipads.",
+          "pagina": "protocollen/065-reanimatie-volwassene"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Na de 5e schok: ROSC. Pols 98/min, RR 104/62, SpO2 100% met FiO2 1,0 via het larynxmasker. Hij ademt nog niet zelf.",
+          "vraag": "Hoe beadem je hem nu?",
+          "opties": [
+            {
+              "tekst": "FiO2 op geleide van een streefsaturatie, en beademen naar een normale EtCO2",
+              "juist": true
+            },
+            {
+              "tekst": "FiO2 1,0 vasthouden tot in het ziekenhuis, ongeacht de saturatie",
+              "juist": false,
+              "feedback": "Hyperoxygenatie na ROSC lijkt ongunstig. FiO2 1,0 houd je alleen aan bij een CO- of cyanide-intoxicatie of een duikongeval."
+            },
+            {
+              "tekst": "Hyperventileren tot een lage EtCO2, om het hersenoedeem te beperken",
+              "juist": false,
+              "feedback": "Het protocol streeft naar normale expiratoire CO2-waarden."
+            },
+            {
+              "tekst": "Niet meer beademen: na ROSC ademt hij binnen een minuut vanzelf",
+              "juist": false,
+              "feedback": "Hij ademt niet zelf. Je blijft beademen, met de FiO2 op geleide van de saturatie en een normale EtCO2."
+            }
+          ],
+          "uitleg": "Post-reanimatie bij ROSC: zuurstof op geleide van een streefsaturatie, streef naar normale expiratoire CO2-waarden, beoordeel een 12-afleidingen-ECG, corrigeer een hypoglykemie, decomprimeer de maag en transfer ziekenhuis. Blijf de onderliggende oorzaak behandelen.",
+          "pagina": "protocollen/062-post-reanimatie-behandeling-bij-rosc"
+        },
+        {
+          "soort": "ziekenhuis",
+          "vraag": "Het ECG toont een inferieur infarct. Waar breng je hem heen?",
+          "opties": [
+            {
+              "tekst": "Overleg met het PCI-centrum en vervoer hem daarheen",
+              "juist": true
+            },
+            {
+              "tekst": "Het dichtstbijzijnde ziekenhuis, zonder overleg, want hij is net gereanimeerd",
+              "juist": false,
+              "feedback": "Kies een ziekenhuis met adequate opvang. Bij een (vermoedelijk) cardiale oorzaak overleg je met het PCI-centrum over de vervolgzorg."
+            },
+            {
+              "tekst": "Het dichtstbijzijnde ziekenhuis met een IC, de cardioloog ziet hem later",
+              "juist": false,
+              "feedback": "Bij een cardiale oorzaak overleg je met het PCI-centrum. Een IC zonder PCI-mogelijkheid is voor hem niet de adequate opvang."
+            },
+            {
+              "tekst": "Een traumacentrum, omdat hij na de val ook letsel kan hebben",
+              "juist": false,
+              "feedback": "Er is geen aanwijzing voor letsel. Bij een cardiale oorzaak is het PCI-centrum de plek."
+            }
+          ],
+          "uitleg": "Transfer naar een ziekenhuis met adequate opvang. Bij een vermoedelijk cardiale oorzaak van de reanimatie overleg je met het PCI-centrum over de vervolgzorg. Inotropica zijn geen reguliere ambulancezorg: daarvoor kun je de MMT overwegen.",
+          "pagina": "protocollen/062-post-reanimatie-behandeling-bij-rosc"
+        }
+      ],
+      "nabespreking": "De AED-periode telt mee: schokken op maximaal vermogen, en tel de AED-schokken mee voor amiodaron (na de 3e en de 5e defibrillatie). Adrenaline bij VF/VT pas in het 3e blok, bij PEA/asystolie zo snel mogelijk. Na ROSC: niet blijven hyperoxygeneren, normale EtCO2, 12-afleidingen-ECG, glucose, en bij een cardiale oorzaak overleg met het PCI-centrum.",
+      "controleren": [
+        "Of je na ROSC eerst stabiliseert ter plaatse of direct vertrekt, en welke streefsaturatie je regio aanhoudt (vaak 94 - 98%): het LPA noemt geen getal.",
+        "Of een tweede eenheid standaard meekomt bij een reanimatiemelding, verschilt per regio."
+      ],
+      "bron": "LPA: Reanimatie volwassene, Post-reanimatie behandeling bij ROSC"
     }
   ]
 }
