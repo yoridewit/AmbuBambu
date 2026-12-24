@@ -57,7 +57,8 @@ export type Inzet = {
   };
   abcde: Record<Letter, string>;
   afwijkend: Letter[];
-  onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig" }>;
+  /** hetero (alleen bij sample): de patiënt kan zelf niet (betrouwbaar) antwoorden, de uitkomst komt van omstanders, familie of een SOS-kaart */
+  onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig"; hetero?: boolean }>;
   vragen: InzetVraag[];
   nabespreking: string;
   /** punten die Yori nog moet controleren (onzeker of regionaal) */
@@ -158,6 +159,12 @@ export const ONDERZOEK: { id: string; label: string; min: number; groep: "abcde"
   { id: "secundair", label: "Secondary survey (top-teen)", min: 4, groep: "na" },
 ];
 export const ONDERZOEK_LABEL = Object.fromEntries(ONDERZOEK.map((m) => [m.id, m.label]));
+
+/** label in deze inzet: SAMPLE heet heteroanamnese als de patiënt zelf niet (betrouwbaar) kan antwoorden */
+export function onderzoekLabel(inzet: Inzet, id: string): string {
+  if (inzet.onderzoek[id]?.hetero) return "Heteroanamnese: SAMPLE via omstanders, familie, SOS-kaart of medicatie";
+  return ONDERZOEK_LABEL[id];
+}
 
 type Bestand = { inzetten: Inzet[] };
 export const INZETTEN: Inzet[] = [cardio, intern, trauma, kind].flatMap((b) => (b as unknown as Bestand).inzetten);

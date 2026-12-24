@@ -107,8 +107,9 @@
           "belang": "kern"
         },
         "sample": {
-          "uitkomst": "Eerste keer. Gegeneraliseerd schokken, ongeveer 2 minuten, geen focale verschijnselen. Gezond, sinds gisteren verkouden. Geen neurologische voorgeschiedenis.",
-          "belang": "kern"
+          "uitkomst": "Moeder: eerste keer. Gegeneraliseerd schokken, ongeveer 2 minuten, geen focale verschijnselen. Gezond, sinds gisteren verkouden. Geen neurologische voorgeschiedenis.",
+          "belang": "kern",
+          "hetero": true
         },
         "glucose": {
           "uitkomst": "5,6 mmol/l.",
@@ -322,8 +323,9 @@
       ],
       "onderzoek": {
         "sample": {
-          "uitkomst": "Sinds gisteren verkouden, vanavond blafhoest. Kan slikken, geen kwijlen. Volledig gevaccineerd. Geen verslikincident.",
-          "belang": "kern"
+          "uitkomst": "Vader: sinds gisteren verkouden, vanavond blafhoest. Kan slikken, geen kwijlen. Volledig gevaccineerd. Geen verslikincident.",
+          "belang": "kern",
+          "hetero": true
         },
         "temp": {
           "uitkomst": "38,1 °C.",

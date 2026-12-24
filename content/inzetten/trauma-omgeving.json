@@ -113,7 +113,8 @@
         },
         "sample": {
           "uitkomst": "Volgens zijn vrouw (telefonisch): gebruikt acenocoumarol vanwege een kunstklep. Geen bekende epilepsie of diabetes.",
-          "belang": "kern"
+          "belang": "kern",
+          "hetero": true
         },
         "wervel": {
           "uitkomst": "Geeft geen pijn aan, maar door zijn verwardheid is de wervelkolom niet betrouwbaar te beoordelen.",
@@ -375,7 +376,8 @@
         },
         "sample": {
           "uitkomst": "Collega: gezond voor zover hij weet, gebruikt geen medicijnen. Viel van de tweede steigerlaag.",
-          "belang": "nuttig"
+          "belang": "nuttig",
+          "hetero": true
         },
         "extremiteit": {
           "uitkomst": "Geen deformiteit. Beweegt alle ledematen op pijn, rechts iets minder dan links.",
@@ -613,7 +615,8 @@
         },
         "sample": {
           "uitkomst": "Trainer: kreeg de bal van dichtbij tegen de rechterslaap, lag een paar seconden stil, stond op en trainde nog een kwartier mee. Daarna hoofdpijn, 4 keer gebraakt, steeds suffer. Gezond, geen medicatie, geen drugs.",
-          "belang": "kern"
+          "belang": "kern",
+          "hetero": true
         },
         "fast": {
           "uitkomst": "Nu nog geen lateralisatie.",
@@ -819,8 +822,9 @@
       ],
       "onderzoek": {
         "sample": {
-          "uitkomst": "Gezond, geen medicatie, geen stollingsstoornis. Viel om 18.15 uur uit bed op de laminaatvloer, moeder hoorde de klap. Braakte om 18.40 uur één keer. Het verhaal is consistent en past bij het letsel.",
-          "belang": "kern"
+          "uitkomst": "Moeder: gezond, geen medicatie, geen stollingsstoornis. Viel om 18.15 uur uit bed op de laminaatvloer, ze hoorde de klap. Braakte om 18.40 uur één keer. Het verhaal is consistent en past bij het letsel.",
+          "belang": "kern",
+          "hetero": true
         },
         "wervel": {
           "uitkomst": "Geen drukpijn van de wervelkolom. Ze draait haar hoofd zelf zonder pijn ver naar links en rechts als ze naar haar knuffel kijkt.",
@@ -2013,6 +2017,11 @@
         "D"
       ],
       "onderzoek": {
+        "sample": {
+          "uitkomst": "Hijzelf kan niets vertellen. De voorbijganger kent hem niet en heeft niets zien gebeuren. Voorgeschiedenis, medicatie en allergieën blijven onbekend; de spuit naast hem is je enige aanwijzing.",
+          "belang": "nuttig",
+          "hetero": true
+        },
         "glucose": {
           "uitkomst": "5,4 mmol/l.",
           "belang": "kern"
@@ -2261,8 +2270,9 @@
           "belang": "nuttig"
         },
         "sample": {
-          "uitkomst": "Dementie, hypertensie. Gebruikt donepezil en metoprolol.",
-          "belang": "nuttig"
+          "uitkomst": "Zoon: dementie, hypertensie. Gebruikt donepezil en metoprolol.",
+          "belang": "nuttig",
+          "hetero": true
         },
         "vierb": {
           "uitkomst": "Borst en buik zonder afwijkingen. Bekken: stabiel, pijn in de rechterlies. Rechterbovenbeen: verkort en naar buiten gedraaid, geen grote zwelling. Past bij een heupfractuur.",
