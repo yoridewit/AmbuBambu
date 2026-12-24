@@ -38,6 +38,25 @@ Open daarna http://localhost:3000.
 
 Deze `NEXT_PUBLIC_…`-waarden mogen openbaar zijn: de beveiliging zit in de Firestore-regels (iedereen kan alleen zijn eigen voortgang lezen en schrijven).
 
+### Feedback en rollen
+
+Op elk scherm staat een knop **💬 Feedback** (ook tijdens een inzet, met de inzet en stap erbij); algemene feedback kan op `/feedback`.
+
+| Rol | Kan |
+| --- | --- |
+| Niet ingelogd | Oefenen, maar geen feedback insturen |
+| Gebruiker (ingelogd) | Feedback insturen, niets van anderen lezen |
+| Admin | Alle feedback lezen, afhandelen en verwijderen op `/admin/feedback` |
+
+Zo zet je dit aan:
+
+1. Publiceer de nieuwe [`firestore.rules`](firestore.rules) (Firestore Database > Rules). Zonder deze stap komt er geen feedback binnen.
+2. Log één keer in op de site met het account dat admin moet worden.
+3. Kopieer in de Firebase-console bij **Authentication > Users** de **User UID** van dat account.
+4. Maak bij **Firestore Database > Data** een collectie `admins` met een document dat die UID als document-ID heeft. De velden maken niet uit, bijvoorbeeld `rol: "admin"`.
+
+Admins kun je alleen in de console toevoegen of weghalen; vanuit de site kan dat niet. Zet geen e-mailadressen van admins in de code, want deze repo is openbaar.
+
 ## Op Vercel zetten
 
 1. Ga naar https://vercel.com/new en importeer de repo `AmbuBambu`.

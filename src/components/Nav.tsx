@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useProgress, levelInfo } from "@/lib/progress";
+import { FeedbackKnop } from "./Feedback";
 
 const LINKS = [
   { href: "/", label: "Home", icon: "🏠" },
@@ -39,6 +40,7 @@ export function Nav() {
             ))}
           </nav>
           <div className="ml-auto flex items-center gap-3 text-sm">
+            <FeedbackKnop className="hidden rounded-lg border border-slate-200 px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-100 sm:block">💬 Feedback</FeedbackKnop>
             {ready && (
               <>
                 <span title="Streak (dagen op rij)" className="font-semibold">
@@ -65,13 +67,17 @@ export function Nav() {
           </div>
         </div>
       </header>
-      <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-6 border-t border-black/10 bg-white pb-[env(safe-area-inset-bottom)] sm:hidden">
+      <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-black/10 bg-white pb-[env(safe-area-inset-bottom)] sm:hidden">
         {LINKS.filter((l) => !("desktop" in l)).map((l) => (
           <Link key={l.href} href={l.href} className={`flex flex-col items-center py-2 text-[11px] ${active(l.href) ? "text-ambu-groen font-semibold" : "text-slate-500"}`}>
             <span className="text-lg leading-none">{l.icon}</span>
             {l.label}
           </Link>
         ))}
+        <FeedbackKnop className="flex flex-col items-center py-2 text-[11px] text-slate-500">
+          <span className="text-lg leading-none">💬</span>
+          Feedback
+        </FeedbackKnop>
       </nav>
     </>
   );

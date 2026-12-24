@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useProgress, XP } from "@/lib/progress";
+import { useFeedbackPlek } from "@/lib/feedback";
 import { THEMA, PAGE, pageHref } from "@/lib/data";
 import {
   BEVINDINGEN,
@@ -275,6 +276,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   // hypothesen in vaste, gehusselde volgorde: de passende staan niet meer bovenaan
   const hypVolgorde = useMemo(() => husselVolgorde(inzet.pat.hypothesen.length, "hyp" + inzet.id), [inzet]);
   const stappen: Fase[] = ["melding", "pat", "terplaatse", "vragen", "klaar"];
+  const stapNaam = { melding: "melding", pat: "PAP", terplaatse: "ter plaatse", vragen: `vraag ${vraag + 1}: ${inzet.vragen[vraag]?.vraag}`, klaar: "nabespreking" }[fase];
+  useFeedbackPlek(`Inzet: ${inzet.titel} · ${stapNaam}`);
 
   function opnieuw() {
     setFase("melding");

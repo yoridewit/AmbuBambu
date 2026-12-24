@@ -7,6 +7,7 @@ import remarkGfm from "remark-gfm";
 import { PAGE, PROTOCOLS, THEMAS, pageHref } from "@/lib/data";
 import { nieuweVraag, type QuizSoort } from "@/lib/quiz";
 import { useProgress, XP } from "@/lib/progress";
+import { useFeedbackPlek } from "@/lib/feedback";
 import type { QuizVraag } from "@/lib/types";
 import { Select } from "./Flashcards";
 
@@ -30,6 +31,7 @@ export function Quiz() {
   const [klaar, setKlaar] = useState(false);
   const [record, setRecord] = useState(0);
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
+  useFeedbackPlek(running && vraag ? `Quizvraag: ${vraag.vraag}` : "Quiz");
 
   useEffect(() => {
     setRecord(Number(localStorage.getItem("ambubambu:snelrecord") ?? 0));
