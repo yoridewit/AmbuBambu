@@ -1,0 +1,1971 @@
+{
+  "inzetten": [
+    {
+      "id": "verslikking-druif",
+      "titel": "Peuter verslikt zich aan tafel",
+      "thema": "kind",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/023-corpus-alienum"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Meisje, 2 jaar, heeft zich verslikt in een druif. Ze hoest niet meer goed en wordt blauw rond de mond. Moeder heeft op haar rug geklopt."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Corpus alienum in de luchtweg",
+            "past": true
+          },
+          {
+            "tekst": "Dreigende circulatiestilstand door hypoxie",
+            "past": true
+          },
+          {
+            "tekst": "Laryngitis subglottica",
+            "past": false
+          },
+          {
+            "tekst": "Anafylaxie",
+            "past": false
+          },
+          {
+            "tekst": "Koortsconvulsie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "a_obstr",
+            "b_hypox",
+            "b_arbeid"
+          ],
+          "ok": [
+            "a_stridor",
+            "c_tachy",
+            "d_verward",
+            "d_emv",
+            "c_perifeer"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "kind",
+            "o2",
+            "afzuig",
+            "monitor"
+          ],
+          "nuttig": []
+        },
+        "extra": {
+          "kern": [],
+          "nuttig": [
+            "mmt"
+          ],
+          "redenen": {
+            "mmt": "Goed te verdedigen: een acuut bedreigde ademweg bij een kind kan tot een (dreigende) circulatiestilstand leiden, en dat is een MMT-criterium. Wacht er niet op."
+          }
+        },
+        "uitleg": "Een verslikking met niet-effectieve hoest en cyanose: de luchtweg is acuut bedreigd. Neem kindermaterialen mee (laryngoscoop en Magilltang in kindermaat), zuurstof, afzuiging en de monitor."
+      },
+      "terPlaatse": "In de keuken zit een meisje op schoot bij haar moeder. Ze maakt piepende, stille hoestbewegingen, haar lippen zijn blauw. Ze kijkt jullie angstig aan.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Angstig, kijkt nog rond, zit rechtop.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Intrekkingen, stille hoest, nauwelijks luchtverplaatsing.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Cyanose rond de mond.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Ze is nog alert, maar beweegt nauwelijks lucht en is cyanotisch: zeer zorgelijk."
+      },
+      "abcde": {
+        "A": "Stille, niet-effectieve hoest. Geen stemgeluid.",
+        "B": "AF 40/min met forse intrekkingen. SpO2 82%. Auscultatie: nauwelijks ademgeruis beiderzijds.",
+        "C": "Pols 168/min. CRT 2 s.",
+        "D": "Alert, angstig.",
+        "E": "Geen huidafwijkingen, geen zwelling van lippen of gezicht."
+      },
+      "afwijkend": [
+        "A",
+        "B",
+        "D"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Moeder: gezond, geen allergieën, geen medicatie. Ze at een hele druif en verslikte zich toen ze lachte. Moeder klopte twee keer op haar rug.",
+          "belang": "nuttig",
+          "hetero": true
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Ze is alert, maar de hoest is niet effectief. Wat doe je?",
+          "opties": [
+            {
+              "tekst": "5 rugslagen, daarna 5 buikstoten",
+              "juist": true
+            },
+            {
+              "tekst": "5 rugslagen, daarna 5 thoraxcompressies",
+              "juist": false,
+              "feedback": "Thoraxcompressies in plaats van buikstoten zijn voor kinderen jonger dan 1 jaar. Zij is 2: buikstoten."
+            },
+            {
+              "tekst": "Met de Magilltang onder zicht het corpus alienum verwijderen",
+              "juist": false,
+              "feedback": "Laryngoscoop en Magilltang gebruik je als ze unresponsive is. Bij een alert kind met niet-effectieve hoest: rugslagen en buikstoten."
+            },
+            {
+              "tekst": "Laten hoesten en zuurstof geven, verder afwachten",
+              "juist": false,
+              "feedback": "Stimuleer hoesten alleen bij een effectieve hoest. Haar hoest is niet effectief."
+            }
+          ],
+          "uitleg": "Alert met niet-effectieve hoest: 5 rugslagen, daarna 5 buikstoten (Heimlich). Bij kinderen < 1 jaar geef je 5 thoraxcompressies in plaats van buikstoten. Bij een effectieve hoest stimuleer je alleen het hoesten.",
+          "pagina": "protocollen/023-corpus-alienum"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Na twee rondes rugslagen en buikstoten zakt ze weg en wordt slap. Ze reageert niet meer.",
+          "vraag": "Wat doe je nu?",
+          "opties": [
+            {
+              "tekst": "Laryngoscoop en Magilltang, dan 5 beademingen en 15 : 2",
+              "juist": true
+            },
+            {
+              "tekst": "Doorgaan met rugslagen en buikstoten tot de druif eruit komt",
+              "juist": false,
+              "feedback": "Bij een kind dat niet meer reageert, stop je met buikstoten. Je inspecteert met de laryngoscoop, gebruikt de Magilltang en start BLS."
+            },
+            {
+              "tekst": "Direct BLS 30 : 2 zonder in de mond te kijken",
+              "juist": false,
+              "feedback": "Een kind krijgt eerst 5 beademingen en daarna 15 : 2. En kijk eerst met de laryngoscoop: misschien kun je de druif verwijderen."
+            },
+            {
+              "tekst": "Direct een cricothyroïdotomie plaatsen en beademen",
+              "juist": false,
+              "feedback": "Een cricothyroïdotomie overweeg je pas als laryngoscoop, Magilltang en beademen niet lukken."
+            }
+          ],
+          "uitleg": "Unresponsive: inspecteer met de laryngoscoop en verwijder het corpus alienum met de Magilltang. Start BLS: bij een kind 5 beademingen, daarna 15 : 2, met zuurstof FiO2 1,0. Overweeg een cricothyroïdotomie als dit niet lukt.",
+          "pagina": "protocollen/023-corpus-alienum"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Wat doe je anders bij een zuigeling van 8 maanden die alert is maar niet effectief hoest?",
+          "opties": [
+            {
+              "tekst": "5 rugslagen en daarna 5 thoraxcompressies in plaats van buikstoten",
+              "juist": true
+            },
+            {
+              "tekst": "5 rugslagen en daarna 5 buikstoten, net als bij een peuter",
+              "juist": false,
+              "feedback": "Bij kinderen < 1 jaar geef je geen buikstoten maar 5 thoraxcompressies."
+            },
+            {
+              "tekst": "Alleen rugslagen: buikstoten en compressies zijn bij een zuigeling te gevaarlijk",
+              "juist": false,
+              "feedback": "Na 5 rugslagen volgen bij een zuigeling 5 thoraxcompressies."
+            },
+            {
+              "tekst": "Direct de Magilltang, omdat een zuigeling geen rugslagen verdraagt",
+              "juist": false,
+              "feedback": "De Magilltang is voor een kind dat unresponsive is. Bij een alerte zuigeling: rugslagen en thoraxcompressies."
+            }
+          ],
+          "uitleg": "Bij een alert kind met niet-effectieve hoest geef je 5 rugslagen en 5 buikstoten. Bij kinderen < 1 jaar vervangen 5 thoraxcompressies de buikstoten.",
+          "pagina": "protocollen/023-corpus-alienum"
+        }
+      ],
+      "nabespreking": "Bij een verslikking hangt de aanpak af van bewustzijn en hoest. Effectieve hoest: laten hoesten. Alert met niet-effectieve hoest: 5 rugslagen en 5 buikstoten (< 1 jaar: thoraxcompressies). Unresponsive: laryngoscoop en Magilltang, dan BLS met 5 beademingen en 15 : 2. Blijf ook na het verwijderen alert op restanten en aspiratie: transfer ziekenhuis.",
+      "controleren": [
+        "Of je na een geslaagde verwijdering een alert kind dat weer goed ademt altijd naar het ziekenhuis brengt: het protocol zegt dat niet expliciet."
+      ],
+      "bron": "LPA: Corpus alienum"
+    },
+    {
+      "id": "svt-zuigeling",
+      "titel": "Baby drinkt slecht en ademt snel",
+      "thema": "kind",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/069-tachycardie-kind",
+        "medicatie/004-amiodaron"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Baby, 6 weken, drinkt sinds vanmiddag slecht en ademt snel. Moeder voelt zijn hartje 'razendsnel' kloppen."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Supraventriculaire tachycardie (SVT)",
+            "past": true
+          },
+          {
+            "tekst": "Sepsis",
+            "past": true
+          },
+          {
+            "tekst": "Dehydratie",
+            "past": true
+          },
+          {
+            "tekst": "Bronchiolitis",
+            "past": true
+          },
+          {
+            "tekst": "Laryngitis subglottica",
+            "past": false
+          },
+          {
+            "tekst": "Koortsconvulsie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy"
+          ],
+          "ok": [
+            "b_tachy",
+            "c_perifeer",
+            "d_verward",
+            "e_koorts"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "kind",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "perfusor"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "mmt": "Geen MMT-criterium zolang hij stabiel is. Wordt hij instabiel of unresponsive, dan kun je het alsnog overwegen."
+          }
+        },
+        "uitleg": "Een zuigeling met een razendsnelle hartslag die slecht drinkt: denk aan een SVT, maar ook aan sepsis en dehydratie. Neem kindermaterialen en de monitor met defibrillator mee."
+      },
+      "terPlaatse": "Een baby ligt in de wieg en drinkt niet uit de fles. Hij huilt zwak, maar volgt moeder met zijn ogen.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Wat stil, volgt moeder met de ogen, huilt zwak.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Snel, geen intrekkingen.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Wat bleek, verder roze.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Een stille, bleke zuigeling met een snelle ademhaling: zorgelijk."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 56/min, geen intrekkingen. SpO2 97%. Auscultatie: vesiculair ademgeruis beiderzijds, geen crepitaties.",
+        "C": "Monitor: regelmatige smalcomplextachycardie 270/min, geen P-toppen zichtbaar. CRT 3 s. Fontanel niet ingezonken.",
+        "D": "Reageert op aanspreken en aanraken, volgt met de ogen. Normale spierspanning.",
+        "E": "Temperatuur 36,9 °C. Geen huidafwijkingen. Gewicht volgens het consultatiebureau 4,5 kg."
+      },
+      "afwijkend": [
+        "B",
+        "C"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Moeder: à terme geboren, gezond. Gisteren nog goed gedronken. Sinds 14.00 uur drinkt hij slecht. Geen koorts, geen diarree. Geen medicatie.",
+          "belang": "nuttig",
+          "hetero": true
+        },
+        "temp": {
+          "uitkomst": "36,9 °C.",
+          "belang": "nuttig"
+        },
+        "glucose": {
+          "uitkomst": "4,8 mmol/l.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Hij is responsive. Welke behandeling van het ritme start je?",
+          "opties": [
+            {
+              "tekst": "Geen ritmebehandeling, transfer ziekenhuis",
+              "juist": true
+            },
+            {
+              "tekst": "Gesynchroniseerde cardioversie 1 joule/kg",
+              "juist": false,
+              "feedback": "Cardioversie is voor een kind dat instabiel én unresponsive is. Hij reageert nog."
+            },
+            {
+              "tekst": "Amiodaron 5 mg/kg i.v. via de spuitenpomp in 15 minuten",
+              "juist": false,
+              "feedback": "Bij een responsief kind geef je amiodaron pas bij verslechtering met een breedcomplextachycardie. Dit is smalcomplex."
+            },
+            {
+              "tekst": "Adenosine i.v. snel toedienen en flushen",
+              "juist": false,
+              "feedback": "Het LPA heeft geen adenosine voor kinderen. Een smalcomplextachycardie bij een kind behandel je in de ambulance niet."
+            }
+          ],
+          "uitleg": "Kinderen verdragen een smalcomplextachycardie in het algemeen goed: daarvoor is in de ambulancezorg geen behandeling geïndiceerd. Behandeling alleen als het kind hemodynamisch instabiel is: bij bewusteloosheid cardioversie, bij een responsief kind dat verslechtert met een breedcomplextachycardie amiodaron.",
+          "pagina": "protocollen/069-tachycardie-kind"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Onderweg wordt hij slap en grauw. Hij reageert niet meer op aanraken. Monitor: smalcomplextachycardie 280/min, CRT 5 s.",
+          "vraag": "Wat doe je nu?",
+          "opties": [
+            {
+              "tekst": "Cardioversie 1 joule/kg, zo nodig 2 en daarna 4 joule/kg",
+              "juist": true
+            },
+            {
+              "tekst": "Defibrilleren met 4 joule/kg",
+              "juist": false,
+              "feedback": "Een instabiele tachycardie met output behandel je met een gesynchroniseerde cardioversie, oplopend vanaf 1 joule/kg."
+            },
+            {
+              "tekst": "Eerst amiodaron 5 mg/kg, daarna cardioversie 4 joule/kg",
+              "juist": false,
+              "feedback": "Bij een unresponsive kind begin je met cardioversie (1, 2, 4 joule/kg). Amiodaron volgt pas daarna."
+            },
+            {
+              "tekst": "Niets: smalcomplextachycardieën behandel je bij kinderen nooit",
+              "juist": false,
+              "feedback": "Bij een instabiel, unresponsive kind is cardioversie juist de primaire behandeling."
+            }
+          ],
+          "uitleg": "Tachycardie met instabiele circulatie, unresponsive: cardioversie 1 joule/kg, dan 2 joule/kg, dan 4 joule/kg. Daarna amiodaron 5 mg/kg i.v. (bij voorkeur via de spuitenpomp in 15 minuten) en opnieuw cardioversie 4 joule/kg. Onmiddellijk transfer ziekenhuis.",
+          "pagina": "protocollen/069-tachycardie-kind"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Hoe geef je amiodaron bij hem (4,5 kg) als dat nodig wordt?",
+          "opties": [
+            {
+              "tekst": "22,5 mg i.v. via de spuitenpomp in 15 minuten",
+              "juist": true
+            },
+            {
+              "tekst": "22,5 mg i.v. als snelle bolus, daarna flushen",
+              "juist": false,
+              "feedback": "Amiodaron geef je bij een kind bij voorkeur via de spuitenpomp in 15 minuten."
+            },
+            {
+              "tekst": "45 mg i.v. via de spuitenpomp in 15 minuten (10 mg/kg)",
+              "juist": false,
+              "feedback": "De dosering is 5 mg/kg: 5 × 4,5 = 22,5 mg."
+            },
+            {
+              "tekst": "300 mg i.v. in 15 minuten, de volwassenendosis",
+              "juist": false,
+              "feedback": "Bij een kind reken je op gewicht: 5 mg/kg, dus 22,5 mg."
+            }
+          ],
+          "uitleg": "Amiodaron kind: 5 mg/kg i.v., bij voorkeur via de spuitenpomp in 15 minuten. Staak de toediening bij toename van de hypotensie of een ritmeverandering.",
+          "pagina": "medicatie/004-amiodaron"
+        }
+      ],
+      "nabespreking": "Een SVT bij een zuigeling is meestal smalcomplex en wordt lang goed verdragen. Het LPA behandelt die in de ambulance niet: monitor en vervoer. Pas als het kind instabiel en unresponsive wordt, cardioverteer je (1, 2, 4 joule/kg). Houd sepsis en dehydratie in je differentiaaldiagnose: een sinustachycardie bij een zuigeling kan ook boven de 200 komen.",
+      "controleren": [
+        "Vagale manoeuvres (bijvoorbeeld ijswater op het gezicht) bij een stabiele zuigeling staan niet in het LPA. Bespreek met je praktijkbegeleider of je regio daar afspraken over heeft."
+      ],
+      "bron": "LPA: Tachycardie kind, medicatie amiodaron"
+    },
+    {
+      "id": "brue-wieg",
+      "titel": "Even slap en blauw in de wieg",
+      "thema": "kind",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/019-brief-resolved-unexplained-event-brue"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Baby, 2 maanden. Moeder vond haar slap en blauw rond de mond in de wieg. Na optillen en aanspreken werd ze weer roze. Nu huilt ze."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Brief Resolved Unexplained Event (BRUE)",
+            "past": true
+          },
+          {
+            "tekst": "Sepsis",
+            "past": true
+          },
+          {
+            "tekst": "Reflux of verslikking",
+            "past": true
+          },
+          {
+            "tekst": "Convulsie",
+            "past": true
+          },
+          {
+            "tekst": "Kindermishandeling (verhaal past niet bij letsel)",
+            "past": true
+          },
+          {
+            "tekst": "Laryngitis subglottica",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [],
+          "ok": [
+            "b_tachy",
+            "c_tachy"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "kind",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "warmte"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {}
+        },
+        "uitleg": "Een kort, voorbij incident bij een zuigeling. Verwacht een baby die er nu gezond uitziet: het verhaal van de ouder is je belangrijkste informatie."
+      },
+      "terPlaatse": "Een moeder zit op de bank met een baby in haar armen. De baby huilt krachtig en is roze. Moeder trilt nog.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Huilt krachtig, normale spierspanning.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Rustig tussen het huilen door.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Roze.",
+          "afwijkend": false
+        },
+        "zorgelijk": false,
+        "uitleg": "Een ogenschijnlijk gezonde zuigeling: op afstand niet zorgelijk. Dat maakt het incident niet onschuldig."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 40/min, SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds.",
+        "C": "Pols 150/min, CRT < 2 s.",
+        "D": "Alert, huilt krachtig, normale spierspanning. Fontanel niet bol.",
+        "E": "Temperatuur 37,0 °C. Geen huidafwijkingen, geen blauwe plekken, geen petechiën."
+      },
+      "afwijkend": [],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Moeder: à terme geboren, gezond, geen medicatie. Ongeveer 20 seconden slap en blauw rond de mond, ademde 'heel oppervlakkig'. Niet gespuugd, geen schokken, niet net gedronken. Na optillen direct weer roze. Nooit eerder gebeurd.",
+          "belang": "kern",
+          "hetero": true
+        },
+        "temp": {
+          "uitkomst": "37,0 °C.",
+          "belang": "nuttig"
+        },
+        "glucose": {
+          "uitkomst": "5,1 mmol/l.",
+          "belang": "nuttig"
+        },
+        "secundair": {
+          "uitkomst": "Geen afwijkingen, geen letsel.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Voldoet dit aan de BRUE-criteria?",
+          "opties": [
+            {
+              "tekst": "Ja, het voldoet aan alle vier de criteria",
+              "juist": true
+            },
+            {
+              "tekst": "Nee: ze is nu weer gezond, dus er is geen event",
+              "juist": false,
+              "feedback": "'Resolved' betekent juist dat het kind bij presentatie ogenschijnlijk gezond is. Dat hoort bij de criteria."
+            },
+            {
+              "tekst": "Nee: daarvoor moet de ademstilstand langer dan 1 minuut duren",
+              "juist": false,
+              "feedback": "'Brief' betekent korter dan 1 minuut."
+            },
+            {
+              "tekst": "Alleen als ze er ook koorts bij heeft",
+              "juist": false,
+              "feedback": "Koorts staat niet in de criteria. Een verklaring zoals een infectie maakt het juist geen BRUE meer."
+            }
+          ],
+          "uitleg": "BRUE: brief (< 1 minuut), resolved (ogenschijnlijk gezond kind bij presentatie), unexplained (anamnese en lichamelijk onderzoek geven geen verklaring), event bij een kind < 1 jaar met cyanose of bleekheid, een afwezige, verminderde of irregulaire ademhaling, een duidelijke verandering in spiertonus, of een verandering in bewustzijn of reactiviteit.",
+          "pagina": "protocollen/019-brief-resolved-unexplained-event-brue"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Wat is je beleid?",
+          "opties": [
+            {
+              "tekst": "Transfer ziekenhuis",
+              "juist": true
+            },
+            {
+              "tekst": "Thuis laten: ze is nu gezond, moeder belt bij herhaling opnieuw",
+              "juist": false,
+              "feedback": "Bij een BRUE is het transfer ziekenhuis, ook al ziet het kind er nu gezond uit."
+            },
+            {
+              "tekst": "Transfer naar de huisarts voor controle morgen",
+              "juist": false,
+              "feedback": "Het protocol zegt transfer ziekenhuis."
+            },
+            {
+              "tekst": "Thuis laten als moeder een verklaring tekent",
+              "juist": false,
+              "feedback": "Het protocol zegt transfer ziekenhuis. Bespreek met moeder waarom."
+            }
+          ],
+          "uitleg": "Bij een BRUE is het beleid transfer ziekenhuis.",
+          "pagina": "protocollen/019-brief-resolved-unexplained-event-brue"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Stel: het duurde volgens moeder bijna 2 minuten. Wat dan?",
+          "opties": [
+            {
+              "tekst": "Formeel geen BRUE, toch laagdrempelig transfer ziekenhuis",
+              "juist": true
+            },
+            {
+              "tekst": "Dan is het geen BRUE, dus thuis laten met uitleg aan moeder",
+              "juist": false,
+              "feedback": "De criteria zijn absoluut, maar het LPA zegt: overweeg laagdrempelig transfer ziekenhuis, ook als het niet volledig voldoet."
+            },
+            {
+              "tekst": "Dan is het een BRUE met hoog risico: onmiddellijk transfer met MMT",
+              "juist": false,
+              "feedback": "Het LPA kent geen hoog- en laagrisico-BRUE. Het is formeel geen BRUE, maar transfer ziekenhuis ligt voor de hand."
+            },
+            {
+              "tekst": "Dan pas je het protocol Convulsie toe",
+              "juist": false,
+              "feedback": "Een langere duur maakt het nog geen convulsie. Zonder verklaring overweeg je laagdrempelig transfer ziekenhuis."
+            }
+          ],
+          "uitleg": "De BRUE-criteria zijn absoluut gedefinieerd. Overweeg laagdrempelig transfer naar een ziekenhuis, ook als het incident niet volledig aan de criteria voldoet, vooral als er geen verklaring voor te geven is.",
+          "pagina": "protocollen/019-brief-resolved-unexplained-event-brue"
+        }
+      ],
+      "nabespreking": "Bij een BRUE zie je bijna altijd een gezond kind: het verhaal van de ouder is je diagnose. Vraag precies naar de duur, de kleur, de ademhaling, de spierspanning en wat er vlak daarvoor gebeurde (drinken, spugen, schokken). Zonder verklaring is het transfer ziekenhuis.",
+      "controleren": [],
+      "bron": "LPA: Brief Resolved Unexplained Event (BRUE)"
+    },
+    {
+      "id": "rechterventrikelinfarct",
+      "titel": "Pijn op de borst en een lage bloeddruk",
+      "thema": "cardio",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/020-cardiogene-shock",
+        "protocollen/008-acuut-coronair-syndroom-acs"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 66 jaar, sinds een half uur drukkende pijn op de borst. Misselijk, zweet, voelt zich slap."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Acuut coronair syndroom (STEMI)",
+            "past": true
+          },
+          {
+            "tekst": "Cardiogene shock",
+            "past": true
+          },
+          {
+            "tekst": "Aortadissectie",
+            "past": true
+          },
+          {
+            "tekst": "Longembolie",
+            "past": true
+          },
+          {
+            "tekst": "Hyperventilatie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "c_hypo",
+            "c_perifeer",
+            "e_pijn"
+          ],
+          "ok": [
+            "c_brady",
+            "c_tachy",
+            "c_irreg",
+            "b_tachy"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2"
+          ],
+          "nuttig": [
+            "brancard",
+            "poct"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "mmt": "Geen MMT-criterium zolang vulling effect heeft. Herhaald vasoactieve medicatie nodig: dan wel."
+          }
+        },
+        "uitleg": "Pijn op de borst met zweten en slapte: verwacht een ACS, mogelijk met een shock. Monitor/defibrillator met 12-afleidingen-ECG mee."
+      },
+      "terPlaatse": "Een man zit bleek en bezweet op een keukenstoel, hand op zijn borst. Hij wil gaan liggen omdat hij zich licht in het hoofd voelt.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit onderuit, voelt zich licht in het hoofd.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustig.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek, klam.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Bleek, klam en licht in het hoofd bij pijn op de borst: zorgelijk."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 18/min, SpO2 96%. Auscultatie: vesiculair ademgeruis beiderzijds, geen crepitaties.",
+        "C": "Pols 56/min, regulair. RR 84/52. Bleek, klam, CRT 3 s. Gestuwde halsvenen.",
+        "D": "Alert, EMV 15.",
+        "E": "Geen oedeem. Temperatuur 36,7 °C."
+      },
+      "afwijkend": [
+        "C",
+        "E"
+      ],
+      "onderzoek": {
+        "ecg12": {
+          "uitkomst": "Sinusritme 56/min. ST-elevatie in II, III en aVF, III hoger dan II. Spiegelbeeldige ST-depressie in I en aVL.",
+          "belang": "kern"
+        },
+        "pijn": {
+          "uitkomst": "NRS 7, drukkend midden op de borst, straalt naar de kaak. Begon om 08.15 uur in rust.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Hoge bloeddruk en cholesterol. Gebruikt amlodipine en atorvastatine. Geen allergieën. Geen erectiepillen.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "situatie": "Je maakt ook een rechts ECG: ST-elevatie in V4R.",
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Inferieur STEMI met rechterventrikelinfarct",
+              "juist": true
+            },
+            {
+              "tekst": "Inferieur STEMI met acuut hartfalen en longoedeem",
+              "juist": false,
+              "feedback": "Zijn longen zijn droog (geen crepitaties). Gestuwde halsvenen, hypotensie en droge longen passen bij een rechterventrikelinfarct."
+            },
+            {
+              "tekst": "Vasovagale reactie door de pijn",
+              "juist": false,
+              "feedback": "Een vasovagale reactie verklaart geen ST-elevatie in II, III, aVF en V4R."
+            },
+            {
+              "tekst": "Hypovolemische shock door een maagbloeding",
+              "juist": false,
+              "feedback": "Er is geen bloedverlies, en de halsvenen zijn gestuwd in plaats van leeg."
+            }
+          ],
+          "uitleg": "Sluit bij een onderwandinfarct met 'droge' longen een rechterventrikelinfarct uit met een rechts ECG. ST-elevatie in V4R, hypotensie, gestuwde halsvenen en droge longen passen bij een rechterventrikelinfarct.",
+          "pagina": "protocollen/020-cardiogene-shock"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je met de hypotensie?",
+          "opties": [
+            {
+              "tekst": "Ringerlactaat 500 ml i.v., herhalen tot maximaal 1000 ml",
+              "juist": true
+            },
+            {
+              "tekst": "Ringerlactaat 500 ml i.v., eenmalig, zoals bij elke STEMI",
+              "juist": false,
+              "feedback": "Eenmalig 500 ml is voor een STEMI overig. Bij een inferieur STEMI met rechterventrikeluitbreiding mag je herhalen tot 1000 ml."
+            },
+            {
+              "tekst": "Furosemide i.v., want het hart pompt onvoldoende",
+              "juist": false,
+              "feedback": "Een rechterventrikelinfarct heeft juist vulling nodig. Er is geen longoedeem."
+            },
+            {
+              "tekst": "Geen vocht: bij een infarct geef je nooit extra vulling",
+              "juist": false,
+              "feedback": "Bij een rechterventrikelinfarct behandel je de hypotensie juist met extra vulling."
+            }
+          ],
+          "uitleg": "Cardiogene shock bij een STEMI inferior met rechterventrikeluitbreiding: ringerlactaat 500 ml i.v., herhalen op geleide van effect, maximaal 1000 ml. Bij een STEMI overig eenmalig 500 ml.",
+          "pagina": "protocollen/020-cardiogene-shock"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Geef je nitroglycerine tegen de pijn?",
+          "opties": [
+            {
+              "tekst": "Nee: hypotensie is een contra-indicatie",
+              "juist": true
+            },
+            {
+              "tekst": "Ja, 0,4 mg sublinguaal iedere 5 minuten, zolang hij pijn heeft",
+              "juist": false,
+              "feedback": "Nitroglycerine is gecontra-indiceerd bij hypotensie, en bij een rechterventrikelinfarct ben je er terughoudend mee."
+            },
+            {
+              "tekst": "Ja, maar alleen een halve dosis van 0,2 mg sublinguaal",
+              "juist": false,
+              "feedback": "Het LPA kent geen halve dosis. Bij hypotensie geef je geen nitroglycerine."
+            },
+            {
+              "tekst": "Nee, omdat nitroglycerine alleen werkt bij een anterior infarct",
+              "juist": false,
+              "feedback": "Nitroglycerine werkt niet alleen bij een anterior infarct. De reden is de hypotensie en het rechterventrikelinfarct."
+            }
+          ],
+          "uitleg": "Hypotensie is een contra-indicatie voor nitroglycerine. Wees bij een duidelijk rechterventrikelinfarct terughoudend met nitraten: ze verlagen de voorbelasting die de rechterkamer juist nodig heeft. Voor de pijn kun je volgens het ACS-protocol paracetamol of fentanyl overwegen.",
+          "pagina": "protocollen/020-cardiogene-shock"
+        }
+      ],
+      "nabespreking": "Bij een onderwandinfarct met hypotensie en droge longen maak je een rechts ECG. Een rechterventrikelinfarct heeft voorbelasting nodig: vullen tot maximaal 1000 ml en geen nitraten. De beste behandeling van de shock is de PCI: kondig hem aan bij het PCI-centrum en verlies geen tijd.",
+      "controleren": [
+        "De trombocytenaggregatieremmers en heparine volgen het ACS-protocol en verschillen per regio (ticagrelor, prasugrel of clopidogrel). Ze zitten daarom niet in deze inzet."
+      ],
+      "bron": "LPA: Cardiogene shock, Acuut Coronair Syndroom"
+    },
+    {
+      "id": "syncope-voetbal",
+      "titel": "Weggeraakt op het voetbalveld",
+      "thema": "cardio",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/068-syncope",
+        "ziektescripts/005-cardiogene-syncope"
+      ],
+      "melding": {
+        "urgentie": "A2",
+        "tekst": "Man, 34 jaar, viel tijdens een voetbalwedstrijd plots neer. Na een halve minuut was hij weer bij. Hij voelt zich nu goed en wil eigenlijk naar huis."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Cardiogene syncope (ritmestoornis)",
+            "past": true
+          },
+          {
+            "tekst": "Reflex syncope",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Convulsie",
+            "past": true
+          },
+          {
+            "tekst": "Hyperventilatie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [],
+          "ok": [
+            "e_letsel",
+            "c_tachy"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor"
+          ],
+          "nuttig": [
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {}
+        },
+        "uitleg": "Een wegraking tijdens inspanning: denk eerst aan een cardiogene oorzaak, ook al voelt hij zich nu weer goed. Neem de monitor mee voor een 12-afleidingen-ECG."
+      },
+      "terPlaatse": "Een man in voetbaltenue zit op de bank langs het veld. Hij praat en lacht een beetje beschaamd. Teamgenoten staan om hem heen.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit rechtop, praat normaal.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Rustig.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Normale kleur.",
+          "afwijkend": false
+        },
+        "zorgelijk": false,
+        "uitleg": "Nu niet zorgelijk. Bij een syncope gaat het om wat er gebeurde, niet om hoe hij er nu uitziet."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 16/min, SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds.",
+        "C": "Pols 72/min, regulair. RR 128/76. CRT < 2 s.",
+        "D": "Alert, EMV 15, volledig georiënteerd. Pupillen: isocoor, reageren op licht.",
+        "E": "Schaafwond op de knie. Geen tongbeet, niet incontinent."
+      },
+      "afwijkend": [
+        "E"
+      ],
+      "onderzoek": {
+        "ecg12": {
+          "uitkomst": "Sinusritme 72/min. QTc 520 ms. Verder geen afwijkingen.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Was aan het sprinten en viel zonder waarschuwing neer: 'Ik weet alleen dat ik op het gras lag.' Geen pijn op de borst vooraf. Gezond, geen medicatie. Zijn broer overleed op 35-jarige leeftijd plotseling tijdens het zwemmen.",
+          "belang": "kern"
+        },
+        "glucose": {
+          "uitkomst": "5,9 mmol/l.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Welke kenmerken wijzen hier op een cardiogene syncope?",
+          "opties": [
+            {
+              "tekst": "Inspanning, geen prodromen, familie en het ECG",
+              "juist": true
+            },
+            {
+              "tekst": "Geen: hij is jong, sportief en voelt zich weer goed",
+              "juist": false,
+              "feedback": "Leeftijd en conditie sluiten niets uit. Inspanning, geen prodromen, familie en ECG zijn allemaal hoog-risicokenmerken."
+            },
+            {
+              "tekst": "Alleen het ECG, de rest past bij een reflex syncope",
+              "juist": false,
+              "feedback": "Wegraken tijdens inspanning zonder prodromen en plotse hartdood < 40 jaar in de familie zijn zelf ook hoog-risicokenmerken."
+            },
+            {
+              "tekst": "Alleen de schaafwond: hij viel hard, dus zonder waarschuwing",
+              "juist": false,
+              "feedback": "Het gaat om geen of zeer korte prodromen, inspanning, familie en ECG. Een schaafwond zegt weinig."
+            }
+          ],
+          "uitleg": "Hoog risico op een cardiogene syncope: plots begin tijdens of direct na inspanning, geen of zeer korte (< 10 seconden) prodromen, familie-anamnese van plotse hartdood < 40 jaar, en elke ECG-afwijking, zoals een lang QT.",
+          "pagina": "protocollen/068-syncope"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Hij wil naar huis. Wat is je beleid?",
+          "opties": [
+            {
+              "tekst": "Transfer ziekenhuis om een cardiogene syncope uit te sluiten",
+              "juist": true
+            },
+            {
+              "tekst": "Thuis laten met het advies morgen naar de huisarts te gaan",
+              "juist": false,
+              "feedback": "Bij aanwijzingen voor een cardiogene syncope is het transfer ziekenhuis."
+            },
+            {
+              "tekst": "Transfer huisarts, omdat het een eerste wegraking is",
+              "juist": false,
+              "feedback": "Transfer huisarts is voor recidiverende reflex- of orthostatische syncope. Hier zijn hoog-risicokenmerken."
+            },
+            {
+              "tekst": "Thuis laten als het ECG na 10 minuten rust normaal is",
+              "juist": false,
+              "feedback": "Het lange QT verdwijnt niet door rust, en de anamnese alleen is al reden voor transfer ziekenhuis."
+            }
+          ],
+          "uitleg": "Bij aanwijzingen voor een cardiogene syncope vindt transfer naar het ziekenhuis plaats. Alleen bij een bekende ECG-afwijking kun je met de cardioloog overleggen of dat nodig is. Leg uit waarom: een volgende keer kan het een circulatiestilstand zijn.",
+          "pagina": "protocollen/068-syncope"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Wat past juist bij een reflex syncope?",
+          "opties": [
+            {
+              "tekst": "Eerst duizelig en warm worden na lang staan",
+              "juist": true
+            },
+            {
+              "tekst": "Plots wegraken direct na hartkloppingen",
+              "juist": false,
+              "feedback": "Plotse palpitaties direct gevolgd door een syncope zijn een hoog-risicokenmerk voor een cardiogene syncope."
+            },
+            {
+              "tekst": "Wegraken terwijl je zit of ligt",
+              "juist": false,
+              "feedback": "Plots ontstane klachten liggend of zittend passen bij een cardiogene syncope."
+            },
+            {
+              "tekst": "Wegraken met een afwijkend ECG en een bekende hartziekte",
+              "juist": false,
+              "feedback": "Elke ECG-afwijking en een structurele hartziekte zijn hoog-risicokenmerken."
+            }
+          ],
+          "uitleg": "Reflex- of orthostatische syncope: prodromen zoals duizeligheid, een warm gevoel, zweten en misselijkheid, bij lang staan of in drukke, warme ruimtes, bij pijn of nare prikkels, tijdens mictie of hoesten, of kort na opstaan. Geen structurele hartziekte en een normaal ECG.",
+          "pagina": "protocollen/068-syncope"
+        }
+      ],
+      "nabespreking": "Bij een syncope zie je meestal een patiënt die zich weer goed voelt. Je risicostratificatie (anamnese, voorgeschiedenis, onderzoek en ECG) bepaalt het beleid. Wegraken tijdens inspanning zonder prodromen, met plotse hartdood in de familie en een lang QT: transfer ziekenhuis, hoe goed hij er nu ook uitziet.",
+      "controleren": [],
+      "bron": "LPA: Syncope, ziektescript cardiogene syncope"
+    },
+    {
+      "id": "excited-delirium",
+      "titel": "Extreem onrustige man op straat",
+      "thema": "psych",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/028-excited-delirium-syndrome",
+        "protocollen/078-veiligheid"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Politie vraagt een ambulance. Man, ongeveer 30 jaar, rent schreeuwend over straat, heeft zijn shirt uitgetrokken en is niet tot rust te brengen. Vermoedelijk drugsgebruik. Politie is ter plaatse."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Excited delirium syndrome",
+            "past": true
+          },
+          {
+            "tekst": "Intoxicatie (stimulantia)",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true
+          },
+          {
+            "tekst": "Hyperthermie / hitteberoerte",
+            "past": true
+          },
+          {
+            "tekst": "Psychose",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "d_verward",
+            "c_tachy",
+            "e_koorts"
+          ],
+          "ok": [
+            "b_tachy",
+            "c_hyper",
+            "e_letsel"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor"
+          ],
+          "nuttig": [
+            "brancard",
+            "o2"
+          ]
+        },
+        "extra": {
+          "kern": [
+            "politie"
+          ],
+          "nuttig": [
+            "mmt",
+            "tweede"
+          ],
+          "redenen": {
+            "politie": "Hoort erbij: voor jullie veiligheid en om hem veilig te kunnen behandelen. De politie is er al.",
+            "mmt": "Goed te verdedigen: bij een paradoxale reactie op midazolam of als sedatie niet lukt, is aanvullende (MMT-)zorg geïndiceerd.",
+            "tweede": "Goed te verdedigen: extra handen om hem veilig te benaderen en te behandelen."
+          }
+        },
+        "uitleg": "Een extreem onrustige, ontklede man na vermoedelijk drugsgebruik: denk aan een excited delirium syndrome, een levensbedreigend beeld. Je eigen veiligheid gaat voor: benader hem samen met de politie."
+      },
+      "terPlaatse": "Twee agenten houden een bezwete, ontblote man op de grond in bedwang. Hij schreeuwt onverstaanbaar en blijft met grote kracht tegen hen in gaan. Zijn huid is rood en voelt heet aan.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Extreem onrustig, vecht tegen de agenten, onverstaanbaar.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Snel en hijgend.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Rood, bezweet, heet.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Extreme onrust met hyperthermie en uitputting: zeer zorgelijk, kans op plotse circulatiestilstand."
+      },
+      "abcde": {
+        "A": "Vrij, schreeuwt.",
+        "B": "AF 32/min. SpO2 niet betrouwbaar te meten door de onrust.",
+        "C": "Pols ongeveer 150/min (op de monitor zodra die even contact heeft). RR niet te meten.",
+        "D": "Ernstig verward, niet aanspreekbaar, reageert niet op opdrachten. Pupillen: wijd.",
+        "E": "Temperatuur 39,8 °C (tympanisch). Schaafwonden aan knieën en handen."
+      },
+      "afwijkend": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "onderzoek": {
+        "glucose": {
+          "uitkomst": "6,4 mmol/l.",
+          "belang": "kern"
+        },
+        "temp": {
+          "uitkomst": "39,8 °C.",
+          "belang": "nuttig"
+        },
+        "sample": {
+          "uitkomst": "Politie en een vriend: hij heeft vanavond veel cocaïne gebruikt. Verder niets bekend over ziektes of medicatie.",
+          "belang": "nuttig",
+          "hetero": true
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "De-escalatie lukt niet. Welke medicatie geef je, en hoe?",
+          "opties": [
+            {
+              "tekst": "Midazolam 10 mg intranasaal of i.m.",
+              "juist": true
+            },
+            {
+              "tekst": "Midazolam 5 mg i.m., eenmalig",
+              "juist": false,
+              "feedback": "De i.m.-dosering bij een excited delirium is 10 mg, te herhalen iedere 15 minuten op geleide van effect."
+            },
+            {
+              "tekst": "Midazolam 10 mg i.v. iedere 3 - 5 minuten",
+              "juist": false,
+              "feedback": "I.v. is 5 mg per keer. En een infuus prikken bij deze onrust is meestal niet veilig: intranasaal of i.m. eerst."
+            },
+            {
+              "tekst": "Geen medicatie: wachten tot hij uitgeput raakt",
+              "juist": false,
+              "feedback": "Directe toediening van midazolam is geïndiceerd bij een excited delirium. Uitputting kan juist leiden tot een circulatiestilstand."
+            }
+          ],
+          "uitleg": "Excited delirium: beperk prikkels, benader rustig en pas de-escalatie toe. Directe toediening van midazolam is geïndiceerd. Volwassene: 10 mg intranasaal (iedere 5 minuten), 10 mg i.m. (iedere 15 minuten) of 5 mg i.v. (iedere 3 - 5 minuten), herhalen op geleide van effect. Transfer ziekenhuis.",
+          "pagina": "protocollen/028-excited-delirium-syndrome"
+        },
+        {
+          "soort": "behandeling",
+          "situatie": "Na twee giften wordt hij juist onrustiger, krijgt schokkende spiertrekkingen en wordt agressiever.",
+          "vraag": "Wat doe je?",
+          "opties": [
+            {
+              "tekst": "Stoppen met midazolam en aanvullende (MMT-)zorg vragen",
+              "juist": true
+            },
+            {
+              "tekst": "Een derde en vierde gift midazolam tot hij rustig is",
+              "juist": false,
+              "feedback": "Bij een paradoxale reactie heeft meer midazolam geen effect. Aanvullende (MMT-)zorg is geïndiceerd."
+            },
+            {
+              "tekst": "Overstappen op midazolam i.v. in een dubbele dosis",
+              "juist": false,
+              "feedback": "Ook i.v. helpt meer midazolam niet bij een paradoxale reactie. Vraag aanvullende (MMT-)zorg."
+            },
+            {
+              "tekst": "Hem laten afvoeren door de politie naar het bureau",
+              "juist": false,
+              "feedback": "Een excited delirium is levensbedreigend: transfer ziekenhuis, niet het politiebureau."
+            }
+          ],
+          "uitleg": "Paradoxale reacties op midazolam zijn zeldzaam (< 1%), maar komen voor: onrust, agitatie, myoclonus, rigiditeit en agressie. Meer midazolam heeft dan geen effect. Aanvullende (MMT-)zorg is geïndiceerd.",
+          "pagina": "protocollen/028-excited-delirium-syndrome"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "De agenten houden hem in buikligging vast. Waar let je op?",
+          "opties": [
+            {
+              "tekst": "Zo snel mogelijk uit buikligging, en ademhaling en circulatie continu bewaken",
+              "juist": true
+            },
+            {
+              "tekst": "Buikligging aanhouden tot in de ambulance, dat is het veiligst voor iedereen",
+              "juist": false,
+              "feedback": "Buikligging met druk op de rug belemmert de ademhaling bij een uitgeputte patiënt. Draai hem zo snel als veilig kan."
+            },
+            {
+              "tekst": "Niets: de politie is verantwoordelijk zolang ze hem vasthouden",
+              "juist": false,
+              "feedback": "Jij bent verantwoordelijk voor zijn zorg. Een excited delirium kan plots leiden tot een circulatiestilstand."
+            },
+            {
+              "tekst": "Hem vastbinden op de brancard in buikligging",
+              "juist": false,
+              "feedback": "Ook op de brancard is buikligging met fixatie gevaarlijk. Bewaak ademhaling en circulatie."
+            }
+          ],
+          "uitleg": "Bij een excited delirium is het risico op een plotse circulatiestilstand groot, zeker bij fixatie in buikligging. Werk samen met de politie: zo kort mogelijk fixeren, uit buikligging zodra het veilig kan, en ademhaling en circulatie continu bewaken.",
+          "pagina": "protocollen/028-excited-delirium-syndrome"
+        }
+      ],
+      "nabespreking": "Een excited delirium is een medisch noodgeval, geen politiezaak. Benader veilig samen met de politie, beperk prikkels en geef direct midazolam (10 mg intranasaal of i.m.). Denk aan hyperthermie, hypoglykemie en het risico van fixatie in buikligging. Bij een paradoxale reactie geen extra midazolam maar aanvullende zorg.",
+      "controleren": [
+        "Het risico van buikligging staat niet letterlijk in het LPA-protocol. Het is wel algemeen geaccepteerd; controleer de regionale afspraken met de politie.",
+        "Of de MMT bij jullie esketamine voor sedatie bij zich heeft, verschilt per regio."
+      ],
+      "bron": "LPA: Excited delirium syndrome, Veiligheid"
+    },
+    {
+      "id": "icd-schokken",
+      "titel": "Zijn ICD blijft schokken",
+      "thema": "cardio",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/038-icd"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 61 jaar, heeft een ICD. Hij kreeg in 10 minuten 4 schokken en is in paniek. Hij is aanspreekbaar."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Terecht ICD-vuren bij ventrikeltachycardie",
+            "past": true
+          },
+          {
+            "tekst": "Onterecht ICD-vuren (bijv. bij atriumfibrilleren)",
+            "past": true
+          },
+          {
+            "tekst": "ICD- of leaddefect",
+            "past": true
+          },
+          {
+            "tekst": "Paniekaanval",
+            "past": false
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "c_tachy",
+            "c_irreg",
+            "d_verward"
+          ],
+          "ok": [
+            "b_tachy",
+            "e_pijn"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {}
+        },
+        "uitleg": "Herhaalde ICD-schokken bij een aanspreekbare patiënt: de vraag is of de ICD terecht vuurt. Neem de monitor mee om het ritme te zien, en de ICD-magneet (in de basisuitrusting of bij de monitor)."
+      },
+      "terPlaatse": "Een man zit op de bank en grijpt naar zijn borst. 'Daar komt er weer een!' Hij schokt even met zijn hele lichaam.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit, in paniek, praat.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Snel van angst.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Normale kleur, wat bezweet.",
+          "afwijkend": false
+        },
+        "zorgelijk": true,
+        "uitleg": "Hij is helder en heeft circulatie, maar herhaalde schokken zijn zorgelijk en zeer belastend."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 22/min, SpO2 97%. Auscultatie: vesiculair ademgeruis beiderzijds.",
+        "C": "Pols 160/min, irregulair. RR 118/76. Monitor: smalcomplex, irregulair, geen P-toppen, 150 - 170/min. Tijdens jullie aanwezigheid vuurt de ICD nog een keer, terwijl het ritme smalcomplex en irregulair blijft.",
+        "D": "Alert, angstig, EMV 15.",
+        "E": "ICD links onder het sleutelbeen. Geen letsel."
+      },
+      "afwijkend": [
+        "C",
+        "D"
+      ],
+      "onderzoek": {
+        "ecg12": {
+          "uitkomst": "Atriumfibrilleren met snelle ventrikelrespons, 160/min, smalle QRS-complexen. Geen VT.",
+          "belang": "kern"
+        },
+        "sample": {
+          "uitkomst": "Hartinfarct 5 jaar geleden, ICD sinds 3 jaar. Nooit eerder geschokt. Bekend met paroxismaal atriumfibrilleren, gebruikt metoprolol en apixaban. Heeft vandaag zijn metoprolol vergeten.",
+          "belang": "kern"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Vuurt de ICD terecht of onterecht?",
+          "opties": [
+            {
+              "tekst": "Onterecht: het ritme is snel atriumfibrilleren, geen VT of VF",
+              "juist": true
+            },
+            {
+              "tekst": "Terecht: een ICD vuurt alleen bij VT of VF",
+              "juist": false,
+              "feedback": "Een ICD kan ook vuren bij ritmes anders dan VT/VF, zoals een SVT, sinustachycardie of snel atriumfibrilleren."
+            },
+            {
+              "tekst": "Terecht, omdat hij bij bewustzijn is tijdens het schokken",
+              "juist": false,
+              "feedback": "Bij bewustzijn zijn maakt een schok terecht maar ongewenst, als het ritme een VT is. Hier is het AF."
+            },
+            {
+              "tekst": "Dat kun je pas in het ziekenhuis uitlezen, dus niet te zeggen",
+              "juist": false,
+              "feedback": "Op de monitor zie je dat de ICD vuurt bij een smalcomplex, irregulair ritme: dat is onterecht."
+            }
+          ],
+          "uitleg": "Onterechte ICD-therapie kan optreden bij ritmes anders dan VT/VF: SVT, sinustachycardie, recidiverende non-sustained VT, tachycardie met nieuw bundeltakblok of aberrantie, en device- of leadmalfunctie.",
+          "pagina": "protocollen/038-icd"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Wat doe je?",
+          "opties": [
+            {
+              "tekst": "Een magneet op de ICD plaatsen",
+              "juist": true
+            },
+            {
+              "tekst": "Amiodaron 300 mg i.v. om de ICD te laten stoppen",
+              "juist": false,
+              "feedback": "Amiodaron stopt de ICD niet. Bij onterecht vuren plaats je een magneet op de ICD."
+            },
+            {
+              "tekst": "Defibrilleren met 200 joule",
+              "juist": false,
+              "feedback": "Dit is geen VF. Bovendien plaats je defipads nooit op of binnen 8 cm van de ICD."
+            },
+            {
+              "tekst": "Niets: de ICD stopt vanzelf na een paar schokken",
+              "juist": false,
+              "feedback": "Een ICD die blijft vuren kan dat herhaald doen. Bij onterecht vuren plaats je een magneet."
+            }
+          ],
+          "uitleg": "ICD blijft vuren, onterecht: plaats een magneet op de ICD. Die schakelt de schoktherapie uit zolang de magneet erop ligt. Houd het ritme op de monitor in de gaten en zorg dat je kunt defibrilleren als er toch een VT of VF ontstaat.",
+          "pagina": "protocollen/038-icd"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Stel: het ritme was een VT en hij is bij bewustzijn. Wat dan?",
+          "opties": [
+            {
+              "tekst": "Terecht maar ongewenst: overweeg een magneet, transfer ziekenhuis",
+              "juist": true
+            },
+            {
+              "tekst": "Nooit een magneet: terecht vuren mag je niet onderbreken",
+              "juist": false,
+              "feedback": "Bij een patiënt die bij bewustzijn is, mag je een magneet overwegen. Transfer ziekenhuis."
+            },
+            {
+              "tekst": "Direct een magneet en daarna thuis laten met overleg cardioloog",
+              "juist": false,
+              "feedback": "Bij terecht vuren is het altijd transfer ziekenhuis. Overleg met de behandelaar is voor incidentele ICD-therapie."
+            },
+            {
+              "tekst": "Onmiddellijk transfer zonder verdere handelingen, want hij is unresponsive",
+              "juist": false,
+              "feedback": "Hij is bij bewustzijn. Onmiddellijk transfer zonder magneet is voor de unresponsive patiënt."
+            }
+          ],
+          "uitleg": "ICD blijft vuren, terecht: unresponsive: onmiddellijk transfer ziekenhuis. Bij bewustzijn: overweeg een magneet op de ICD en transfer ziekenhuis. Incidentele ICD-therapie: overleg met de behandelaar. Plaats defipads niet op of binnen 8 cm van een pacemaker of ICD.",
+          "pagina": "protocollen/038-icd"
+        }
+      ],
+      "nabespreking": "Bij herhaalde ICD-schokken kijk je eerst naar het ritme. Vuurt de ICD bij een ritme dat geen VT of VF is, dan is het onterecht: magneet erop. Is het terecht en is de patiënt bij bewustzijn, dan kun je een magneet overwegen. Houd met een magneet op de ICD je eigen defibrillator klaar.",
+      "controleren": [
+        "Waar de ICD-magneet in jullie wagen ligt en of die bij de monitor zit, verschilt per RAV."
+      ],
+      "bron": "LPA: ICD"
+    },
+    {
+      "id": "lvad-alarm",
+      "titel": "Het pompje piept",
+      "thema": "cardio",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/048-left-ventricular-assist-device-lvad"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 58 jaar, met een steunhart (LVAD). Zijn vrouw belt: de controller geeft een alarm en hij is suf en duizelig."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "LVAD-probleem met onvoldoende flow",
+            "past": true
+          },
+          {
+            "tekst": "Hypovolemie / dehydratie",
+            "past": true
+          },
+          {
+            "tekst": "Ritmestoornis",
+            "past": true
+          },
+          {
+            "tekst": "Beroerte",
+            "past": true
+          },
+          {
+            "tekst": "Hyperventilatie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "d_verward",
+            "c_perifeer"
+          ],
+          "ok": [
+            "d_emv",
+            "c_hypo",
+            "c_tachy",
+            "c_irreg"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor"
+          ],
+          "nuttig": [
+            "o2",
+            "brancard"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "mmt": "Niet standaard: behandel in overleg met het LVAD-centrum. Zij kunnen adviseren over vervoer of aanvullende zorg."
+          }
+        },
+        "uitleg": "Een LVAD-patiënt met een alarm en verminderd bewustzijn: de pomp is zijn circulatie. Het LVAD-centrum is je belangrijkste hulp: het nummer staat op de controller."
+      },
+      "terPlaatse": "Een man ligt op de bank, een tas met accu's en een controller naast zich. De controller piept en toont een geel alarmlampje. Zijn vrouw houdt een map met LVAD-informatie vast.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Ligt suf op de bank, reageert traag.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Rustig.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Bleek.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Suf en bleek met een alarmerende pomp: zorgelijk."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 20/min. SpO2 niet meetbaar. Auscultatie: vesiculair, een zoemend pompgeluid boven het hart.",
+        "C": "Radialispols niet voelbaar. RR niet meetbaar met de automatische meter. CRT 4 s. Monitor: sinusritme 96/min.",
+        "D": "Suf, EMV 14 (E3M6V5). Pupillen: isocoor, reageren op licht. Geen uitval.",
+        "E": "Driveline-insteek op de buik: schoon verband. Temperatuur 37,1 °C."
+      },
+      "afwijkend": [
+        "B",
+        "C",
+        "D"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Vrouw (hij is suf): LVAD sinds een jaar wegens hartfalen. Gebruikt onder meer acenocoumarol. Heeft sinds twee dagen diarree en drinkt weinig. Controller: alarm 'low flow'. Kabels en accu's zitten goed vast.",
+          "belang": "kern",
+          "hetero": true
+        },
+        "glucose": {
+          "uitkomst": "6,2 mmol/l.",
+          "belang": "nuttig"
+        },
+        "fast": {
+          "uitkomst": "Geen afwijkingen.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "diagnose",
+          "vraag": "Je voelt geen pols en de bloeddruk is niet meetbaar. Hoe beoordeel je zijn circulatie?",
+          "opties": [
+            {
+              "tekst": "Met de capillaire refill (en zijn bewustzijn)",
+              "juist": true
+            },
+            {
+              "tekst": "Niet: geen pols betekent een circulatiestilstand, dus start BLS",
+              "juist": false,
+              "feedback": "Bij een LVAD is de pols vaak niet voelbaar door de continue flow. Hij is aanspreekbaar: dit is geen circulatiestilstand."
+            },
+            {
+              "tekst": "Met de saturatiemeter: die werkt altijd bij een LVAD",
+              "juist": false,
+              "feedback": "Saturatie is bij een LVAD vaak niet meetbaar. De capillaire refill is een goede graadmeter."
+            },
+            {
+              "tekst": "Met een handmatige bloeddruk aan de pols",
+              "juist": false,
+              "feedback": "Ook een handmatige bloeddruk is vaak niet meetbaar. De capillaire refill is een goede graadmeter."
+            }
+          ],
+          "uitleg": "Bij een LVAD is de pols vaak niet voelbaar en zijn bloeddruk en saturatie mogelijk niet meetbaar. De capillaire refill is een goede graadmeter voor de circulatie.",
+          "pagina": "protocollen/048-left-ventricular-assist-device-lvad"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Wat doe je als eerste?",
+          "opties": [
+            {
+              "tekst": "LVAD-centrum bellen; flow, driveline, stroom en alarm checken",
+              "juist": true
+            },
+            {
+              "tekst": "De controller resetten door de accu's los te koppelen",
+              "juist": false,
+              "feedback": "Accu's tegelijk loskoppelen kan de pomp stoppen. Controleer de stroomtoevoer en overleg met het LVAD-centrum."
+            },
+            {
+              "tekst": "Direct vervoeren naar het dichtstbijzijnde ziekenhuis, zonder overleg",
+              "juist": false,
+              "feedback": "Behandel in overleg met het LVAD-centrum. Zij bepalen mee naar welk ziekenhuis hij moet (met ECMO-faciliteiten)."
+            },
+            {
+              "tekst": "De huisarts bellen voor advies over de pomp en de medicatie",
+              "juist": false,
+              "feedback": "Het LVAD-centrum is de deskundige. Het nummer staat op de controller."
+            }
+          ],
+          "uitleg": "Behandel in overleg met het LVAD-centrum en bel (indien aanwezig) het nummer op de controller. Controleer de flow, de driveline, de stroomtoevoer en het alarm.",
+          "pagina": "protocollen/048-left-ventricular-assist-device-lvad"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Het LVAD-centrum bevestigt onvoldoende flow, waarschijnlijk door ondervulling. Welke houding?",
+          "opties": [
+            {
+              "tekst": "Trendelenburg",
+              "juist": true
+            },
+            {
+              "tekst": "Halfzittend",
+              "juist": false,
+              "feedback": "Halfzittend verlaagt de vulling van het hart nog verder. Bij onvoldoende flow leg je hem in Trendelenburg."
+            },
+            {
+              "tekst": "Stabiele zijligging",
+              "juist": false,
+              "feedback": "Stabiele zijligging is voor een vrije luchtweg bij een verlaagd bewustzijn. Bij onvoldoende flow: Trendelenburg."
+            },
+            {
+              "tekst": "Zittend met de benen naar beneden",
+              "juist": false,
+              "feedback": "Dat verlaagt de terugstroom naar het hart. Bij onvoldoende flow: Trendelenburg."
+            }
+          ],
+          "uitleg": "Bij onvoldoende flow leg je de patiënt in Trendelenburg. Vervoer in overleg met het behandelcentrum naar een ziekenhuis met ECMO-faciliteiten, en handel naar de afspraken uit de advance care planning.",
+          "pagina": "protocollen/048-left-ventricular-assist-device-lvad"
+        }
+      ],
+      "nabespreking": "Een LVAD-patiënt heeft vaak geen voelbare pols en geen meetbare bloeddruk: beoordeel de circulatie op capillaire refill en bewustzijn. Bel het LVAD-centrum (nummer op de controller), controleer flow, driveline, stroom en alarm, en leg hem bij onvoldoende flow in Trendelenburg. Bij een reanimatie: geen mechanische thoraxcompressies.",
+      "controleren": [
+        "Of je ringerlactaat geeft bij ondervulling: het LVAD-protocol noemt geen vocht. Doe dat in overleg met het LVAD-centrum."
+      ],
+      "bron": "LPA: Left Ventricular Assist Device (LVAD)"
+    },
+    {
+      "id": "niet-reanimeren",
+      "titel": "Thuiszorg vindt haar levenloos",
+      "thema": "reanimatie",
+      "niveau": "basis",
+      "protocollen": [
+        "protocollen/063-reanimatie-besluitvorming",
+        "protocollen/054-overleden"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Thuiszorgmedewerker vindt een vrouw van 87 jaar levenloos in bed. Ze is gestart met reanimeren. De dochter is onderweg."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Circulatiestilstand",
+            "past": true
+          },
+          {
+            "tekst": "Natuurlijk overlijden",
+            "past": true
+          },
+          {
+            "tekst": "Niet-natuurlijk overlijden",
+            "past": true
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "b_brady",
+            "d_emv"
+          ],
+          "ok": [
+            "c_perifeer",
+            "e_koud"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "monitor",
+            "o2"
+          ],
+          "nuttig": [
+            "afzuig"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "politie": "Niet nodig bij een natuurlijke doodsoorzaak. Alleen bij twijfel over een natuurlijke dood schakel je politie en gemeentelijk lijkschouwer in."
+          }
+        },
+        "uitleg": "Een reanimatie die door een ander is gestart, neem je over. Ter plaatse beoordeel je of reanimatie zinvol is en of er een behandelbeperking is."
+      },
+      "terPlaatse": "In de slaapkamer geeft een thuiszorgmedewerker borstcompressies op een oudere vrouw in bed. Op het nachtkastje liggen medicijnen en een map 'Zorgdossier'. Op dat moment komt de dochter binnen met een document in haar hand.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Slap, geen reactie.",
+          "afwijkend": true
+        },
+        "ademarbeid": {
+          "tekst": "Geen ademhaling.",
+          "afwijkend": true
+        },
+        "huid": {
+          "tekst": "Bleek, lippen blauw.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Circulatiestilstand met lopende reanimatie."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "Geen ademhaling.",
+        "C": "Geen pulsaties. Monitor: asystolie.",
+        "D": "EMV 3. Pupillen: wijd, lichtstijf.",
+        "E": "Geen lijkvlekken, geen lijkstijfheid. Lichaam voelt nog warm. Geen letsel."
+      },
+      "afwijkend": [
+        "B",
+        "C",
+        "D"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Thuiszorg en dochter: ernstig hartfalen, in de palliatieve fase. De thuiszorg was er gisteravond om 22.00 uur nog. Het zorgdossier bevat een schriftelijke, door haar zelf ondertekende niet-reanimeerverklaring, ook opgenomen in het individueel behandelplan van de huisarts.",
+          "belang": "kern",
+          "hetero": true
+        }
+      },
+      "vragen": [
+        {
+          "soort": "beleid",
+          "vraag": "De dochter toont de schriftelijke niet-reanimeerverklaring. Wat doe je?",
+          "opties": [
+            {
+              "tekst": "Handelen volgens de verklaring: de reanimatie staken",
+              "juist": true
+            },
+            {
+              "tekst": "Doorgaan: een gestarte reanimatie mag je nooit meer staken",
+              "juist": false,
+              "feedback": "Een gestarte reanimatie neem je over, maar je handelt volgens een IBP of wilsverklaring zodra die er is."
+            },
+            {
+              "tekst": "Doorgaan tot de huisarts telefonisch toestemming geeft om te stoppen",
+              "juist": false,
+              "feedback": "Een schriftelijke wilsverklaring of IBP volg je. Overleg met de huisarts is alleen nodig bij twijfel, bijvoorbeeld over wilsbekwaamheid."
+            },
+            {
+              "tekst": "Doorgaan tot 20 minuten asystolie, dan pas stoppen",
+              "juist": false,
+              "feedback": "20 minuten asystolie is een staakcriterium als er geen behandelbeperking is. Hier is een wilsverklaring: die volg je."
+            }
+          ],
+          "uitleg": "Is reanimatie zinvol, maar is er een individueel behandelplan (IBP) of wilsverklaring, dan handel je daarnaar. Een niet-reanimeren tatoeage of penning geldt ook als behandelbeperking. Een reanimatie die door omstanders is gestart, neem je over tot je dat kunt beoordelen.",
+          "pagina": "protocollen/063-reanimatie-besluitvorming"
+        },
+        {
+          "soort": "beleid",
+          "vraag": "Ze is overleden. Wie schakel je in?",
+          "opties": [
+            {
+              "tekst": "De (huis)arts, volgens de regionale afspraken",
+              "juist": true
+            },
+            {
+              "tekst": "Politie en gemeentelijk lijkschouwer, dat moet bij elk overlijden thuis",
+              "juist": false,
+              "feedback": "Dat geldt alleen als je niet overtuigd bent van een natuurlijke doodsoorzaak."
+            },
+            {
+              "tekst": "Niemand: jullie stellen het overlijden vast en vullen de verklaring in",
+              "juist": false,
+              "feedback": "Een ambulanceverpleegkundige geeft geen verklaring van overlijden af. Je schakelt de (huis)arts in."
+            },
+            {
+              "tekst": "De uitvaartondernemer, die regelt de rest",
+              "juist": false,
+              "feedback": "Eerst moet een arts de schouw doen. Bij een natuurlijke dood is dat de (huis)arts."
+            }
+          ],
+          "uitleg": "Overtuiging natuurlijke doodsoorzaak: schakel de (huis)arts in volgens de regionale afspraken. Geen overtuiging van een natuurlijke doodsoorzaak: schakel gemeentelijk lijkschouwer en politie in.",
+          "pagina": "protocollen/054-overleden"
+        },
+        {
+          "soort": "kennis",
+          "vraag": "Wanneer is reanimatie zinloos volgens het LPA?",
+          "opties": [
+            {
+              "tekst": "Bij biologische dood, letaal letsel of > 15 minuten zonder BLS",
+              "juist": true
+            },
+            {
+              "tekst": "Bij iedereen boven de 85 jaar met een ernstige chronische ziekte",
+              "juist": false,
+              "feedback": "Leeftijd en ziekte maken reanimatie niet zinloos. Daarvoor is een IBP of wilsverklaring nodig."
+            },
+            {
+              "tekst": "Bij > 5 minuten stilstand zonder BLS, ongeacht de oorzaak",
+              "juist": false,
+              "feedback": "De grens is > 15 minuten zonder BLS, en niet bij hypothermie, een drenkeling of trauma met PEA."
+            },
+            {
+              "tekst": "Bij asystolie als eerste ritme, ook als er BLS werd gegeven",
+              "juist": false,
+              "feedback": "Asystolie alleen maakt een reanimatie niet zinloos. Kijk naar biologische dood, letaal letsel en tijd zonder BLS."
+            }
+          ],
+          "uitleg": "Reanimatie is zinloos bij verschijnselen van biologische dood (lijkstijfheid, lijkvlekken, ontbinding), letaal letsel, of een circulatiestilstand > 15 minuten zonder BLS, als er geen sprake is van hypothermie, een drenkeling of trauma met PEA.",
+          "pagina": "protocollen/063-reanimatie-besluitvorming"
+        }
+      ],
+      "nabespreking": "Neem een gestarte reanimatie over en beoordeel daarna: is reanimatie zinloos, en is er een IBP of wilsverklaring? Een schriftelijke niet-reanimeerverklaring volg je. Bij een natuurlijke dood schakel je de (huis)arts in; bij twijfel de gemeentelijk lijkschouwer en politie, en dan verander je niets aan de situatie. Neem tijd voor de dochter en de thuiszorgmedewerker.",
+      "controleren": [
+        "Of je de monitor laat aangesloten of de elektroden laat zitten tot de arts komt, verschilt per regio. Bij twijfel over een natuurlijke dood laat je medische hulpmiddelen altijd in situ."
+      ],
+      "bron": "LPA: Reanimatie (besluitvorming), Overleden"
+    },
+    {
+      "id": "duikongeval",
+      "titel": "Jeuk en tintelingen na een duik",
+      "thema": "omgeving",
+      "niveau": "gevorderd",
+      "protocollen": [
+        "protocollen/025-duikmedisch-incident",
+        "protocollen/045-keuze-ziekenhuis-non-trauma"
+      ],
+      "melding": {
+        "urgentie": "A1",
+        "tekst": "Man, 45 jaar, duiker. Een uur na een duik in de Oosterschelde jeuk, pijn in de schouders en tintelingen in beide benen. Hij is aanspreekbaar. Duikschool aan de kade."
+      },
+      "pat": {
+        "hypothesen": [
+          {
+            "tekst": "Decompressieziekte",
+            "past": true
+          },
+          {
+            "tekst": "Arteriële gasembolie",
+            "past": true
+          },
+          {
+            "tekst": "Pneumothorax",
+            "past": true
+          },
+          {
+            "tekst": "Hypothermie",
+            "past": true
+          },
+          {
+            "tekst": "Hyperventilatie",
+            "past": false
+          },
+          {
+            "tekst": "Beroerte",
+            "past": false
+          }
+        ],
+        "bevindingen": {
+          "kern": [
+            "d_uitval",
+            "e_pijn",
+            "e_huid"
+          ],
+          "ok": [
+            "b_tachy",
+            "e_koud",
+            "c_tachy"
+          ]
+        },
+        "materiaal": {
+          "kern": [
+            "basis",
+            "o2",
+            "monitor"
+          ],
+          "nuttig": [
+            "brancard",
+            "warmte"
+          ]
+        },
+        "extra": {
+          "kern": [],
+          "redenen": {
+            "mmt": "Geen MMT-criterium op dit moment. Belangrijker is vroeg overleg met een hyperbaar centrum."
+          }
+        },
+        "uitleg": "Klachten binnen 24 uur na een duik: denk aan decompressieziekte en gasembolie. Zuurstof FiO2 1,0 is de belangrijkste behandeling."
+      },
+      "terPlaatse": "Een man in een half uitgetrokken droogpak zit op een bankje bij de duikschool. Hij wrijft over zijn schouders en zegt dat zijn benen 'slapen'.",
+      "driehoek": {
+        "houding": {
+          "tekst": "Zit, praat, wrijft over zijn schouders.",
+          "afwijkend": false
+        },
+        "ademarbeid": {
+          "tekst": "Rustig.",
+          "afwijkend": false
+        },
+        "huid": {
+          "tekst": "Gemarmerde, rode vlekken op de borst.",
+          "afwijkend": true
+        },
+        "zorgelijk": true,
+        "uitleg": "Hij ziet er redelijk uit, maar tintelingen en huidafwijkingen na een duik zijn zorgelijk."
+      },
+      "abcde": {
+        "A": "Vrij.",
+        "B": "AF 18/min, SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds, symmetrisch.",
+        "C": "Pols 92/min, RR 134/84. CRT < 2 s.",
+        "D": "Alert, EMV 15. Pupillen: isocoor. Tintelingen en verminderd gevoel in beide benen, kracht normaal.",
+        "E": "Gemarmerde, jeukende huid op borst en buik. Gewrichtspijn in beide schouders. Temperatuur 36,2 °C."
+      },
+      "afwijkend": [
+        "D",
+        "E"
+      ],
+      "onderzoek": {
+        "sample": {
+          "uitkomst": "Duik naar 32 meter, 35 minuten. Moest snel opstijgen omdat zijn buddy lucht tekortkwam, de decompressiestop is overgeslagen. Gezond, geen medicatie. Duikcomputer bij zich.",
+          "belang": "kern"
+        },
+        "wervel": {
+          "uitkomst": "Geen drukpijn van de wervelkolom.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "36,2 °C.",
+          "belang": "nuttig"
+        }
+      },
+      "vragen": [
+        {
+          "soort": "behandeling",
+          "vraag": "Zijn saturatie is 99%. Geef je zuurstof?",
+          "opties": [
+            {
+              "tekst": "Ja, FiO2 1,0, ongeacht de saturatie",
+              "juist": true
+            },
+            {
+              "tekst": "Nee: bij een saturatie van 99% is zuurstof niet nodig",
+              "juist": false,
+              "feedback": "Zuurstof bij een duikincident is niet alleen tegen hypoxie. Je geeft FiO2 1,0, ongeacht de saturatie."
+            },
+            {
+              "tekst": "Ja, op geleide van een streefsaturatie van 94 - 98%",
+              "juist": false,
+              "feedback": "Bij een duikmedisch incident bouw je de zuurstof niet af op de saturatie: FiO2 1,0."
+            },
+            {
+              "tekst": "Alleen als de tintelingen erger worden",
+              "juist": false,
+              "feedback": "Bij klachten < 24 uur na en gerelateerd aan een duik geef je direct FiO2 1,0."
+            }
+          ],
+          "uitleg": "Klachten < 24 uur na en gerelateerd aan een duik: zuurstof FiO2 1,0. Bouw niet af op geleide van de saturatie: zuurstof is hier niet uitsluitend ter voorkoming of behandeling van hypoxie.",
+          "pagina": "protocollen/025-duikmedisch-incident"
+        },
+        {
+          "soort": "behandeling",
+          "vraag": "Hoeveel vocht geef je?",
+          "opties": [
+            {
+              "tekst": "Ringerlactaat 1000 ml i.v.",
+              "juist": true
+            },
+            {
+              "tekst": "Ringerlactaat 500 ml i.v.",
+              "juist": false,
+              "feedback": "500 ml is voor een duikincident zonder decompressieziekte of gasembolie. Bij decompressieziekte geef je 1000 ml."
+            },
+            {
+              "tekst": "Geen vocht: dat verergert de gasbellen",
+              "juist": false,
+              "feedback": "Bij decompressieziekte of gasembolie geeft het protocol juist ringerlactaat 1000 ml."
+            },
+            {
+              "tekst": "Ringerlactaat 10 ml/kg, maximaal 3 keer",
+              "juist": false,
+              "feedback": "10 ml/kg is de kinderdosering. Een volwassene met decompressieziekte krijgt 1000 ml."
+            }
+          ],
+          "uitleg": "Decompressieziekte of gasembolie: ringerlactaat volwassene 1000 ml i.v. (kind 10 ml/kg, 3 keer herhalen op geleide van effect). Zonder decompressieziekte of gasembolie: 500 ml.",
+          "pagina": "protocollen/025-duikmedisch-incident"
+        },
+        {
+          "soort": "ziekenhuis",
+          "vraag": "Hoe en waar vervoer je hem?",
+          "opties": [
+            {
+              "tekst": "Horizontaal, met duikcomputer, na overleg met een hyperbaar centrum",
+              "juist": true
+            },
+            {
+              "tekst": "Halfzittend naar het dichtstbijzijnde ziekenhuis",
+              "juist": false,
+              "feedback": "Vervoer horizontaal. Bij een goede respons op zuurstof heeft een hyperbaar centrum de voorkeur."
+            },
+            {
+              "tekst": "Horizontaal naar het dichtstbijzijnde ziekenhuis, de duikcomputer blijft bij de duikschool",
+              "juist": false,
+              "feedback": "Neem de duikcomputer mee en overleg laagdrempelig met een hyperbaar centrum."
+            },
+            {
+              "tekst": "Laten uitrusten en na een uur opnieuw beoordelen",
+              "juist": false,
+              "feedback": "Bij klachten na een duik is het transfer ziekenhuis, en overweeg een hyperbaar centrum."
+            }
+          ],
+          "uitleg": "Transfer ziekenhuis, overweeg een hyperbaar centrum (24/7 hyperbare geneeskunde) en overleg daar laagdrempelig mee. Noteer het duikprofiel (diepte, tijd, bijzonderheden), neem de duikcomputer mee en vervoer in horizontale positie.",
+          "pagina": "protocollen/025-duikmedisch-incident"
+        }
+      ],
+      "nabespreking": "Klachten binnen 24 uur na een duik zijn een duikincident tot het tegendeel bewezen is. FiO2 1,0 ongeacht de saturatie, ringerlactaat 1000 ml bij decompressieziekte of gasembolie, horizontaal vervoeren en vroeg overleg met een hyperbaar centrum. Sluit een (spannings)pneumothorax uit en houd hem warm.",
+      "controleren": [
+        "Welk hyperbaar centrum je belt en of vervoer per helikopter (op lage hoogte) een optie is, hangt af van je regio."
+      ],
+      "bron": "LPA: Duikmedisch incident, Keuze ziekenhuis non-trauma"
+    }
+  ]
+}

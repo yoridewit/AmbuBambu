@@ -5,6 +5,7 @@ import cardio from "../../content/inzetten/cardio-respiratoir.json";
 import intern from "../../content/inzetten/intern-neuro.json";
 import trauma from "../../content/inzetten/trauma-omgeving.json";
 import kind from "../../content/inzetten/kind-obstetrie.json";
+import aanvulling from "../../content/inzetten/aanvulling.json";
 
 export type Letter = "A" | "B" | "C" | "D" | "E";
 export const LETTERS: Letter[] = ["A", "B", "C", "D", "E"];
@@ -160,7 +161,7 @@ export const ONDERZOEK: { id: string; label: string; min: number; groep: "abcde"
 export const ONDERZOEK_LABEL = Object.fromEntries(ONDERZOEK.map((m) => [m.id, m.label]));
 
 type Bestand = { inzetten: Inzet[] };
-export const INZETTEN: Inzet[] = [cardio, intern, trauma, kind].flatMap((b) => (b as unknown as Bestand).inzetten);
+export const INZETTEN: Inzet[] = [cardio, intern, trauma, kind, aanvulling].flatMap((b) => (b as unknown as Bestand).inzetten);
 
 export const inzetKey = (id: string) => `inzet:${id}`;
 
