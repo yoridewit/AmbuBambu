@@ -3012,7 +3012,8 @@
         },
         "sample": {
           "uitkomst": "Vriendin: getraind, gezond. Geen medicatie, geen drugs. Ze dronk bij elke drankpost een bekertje water, 'niet overdreven veel'. Had de laatste kilometers al dorst en hoofdpijn.",
-          "belang": "nuttig"
+          "belang": "nuttig",
+          "hetero": true
         },
         "ecg12": {
           "uitkomst": "Sinustachycardie 148/min, verder geen afwijkingen.",

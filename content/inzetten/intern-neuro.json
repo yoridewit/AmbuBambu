@@ -1401,8 +1401,9 @@
           "belang": "kern"
         },
         "sample": {
-          "uitkomst": "Ziekte van Addison sinds 6 jaar. Gebruikt hydrocortison 3 keer per dag en fludrocortison. Sinds twee dagen buikgriep, kan sinds gisteren haar tabletten niet binnenhouden. Geen allergieën. SOS-pas: 'Bij braken of shock: 100 mg hydrocortison i.m. of i.v.'",
-          "belang": "kern"
+          "uitkomst": "Partner en SOS-pas (zij is te suf om betrouwbaar te antwoorden): ziekte van Addison sinds 6 jaar. Gebruikt hydrocortison 3 keer per dag en fludrocortison. Sinds twee dagen buikgriep, kan sinds gisteren haar tabletten niet binnenhouden. Geen allergieën. SOS-pas: 'Bij braken of shock: 100 mg hydrocortison i.m. of i.v.'",
+          "belang": "kern",
+          "hetero": true
         },
         "buik": {
           "uitkomst": "Diffuus gevoelig, geen défense, levendige darmgeluiden.",

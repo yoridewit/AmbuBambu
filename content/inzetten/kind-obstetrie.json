@@ -1002,7 +1002,8 @@
         },
         "sample": {
           "uitkomst": "Partner: thuisbevalling 5 dagen geleden zonder problemen. Sinds gisteren hoofdpijn die niet wegging met paracetamol, vanochtend 'sterretjes' zien en pijn bovenin de buik. Geen epilepsie, geen medicatie behalve paracetamol.",
-          "belang": "kern"
+          "belang": "nuttig",
+          "hetero": true
         },
         "temp": {
           "uitkomst": "37,4 °C.",
@@ -1624,8 +1625,9 @@
           "belang": "nuttig"
         },
         "sample": {
-          "uitkomst": "Gezond kind, geen medicatie. Hij speelde alleen in de tuin, moeder miste hem ongeveer 10 minuten. Vader begon direct met compressies, maar gaf geen beademingen.",
-          "belang": "nuttig"
+          "uitkomst": "Moeder: gezond kind, geen medicatie. Hij speelde alleen in de tuin, ze miste hem ongeveer 10 minuten. Vader begon direct met compressies, maar gaf geen beademingen.",
+          "belang": "nuttig",
+          "hetero": true
         }
       },
       "vragen": [

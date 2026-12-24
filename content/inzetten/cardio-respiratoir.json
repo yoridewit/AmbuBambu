@@ -1268,7 +1268,8 @@
         },
         "sample": {
           "uitkomst": "Vriend: had na de dubbel al wat pijn op de borst, 'dacht dat het spierpijn was'. Hoge bloeddruk, gebruikt een plaspil. Geen allergieën. Geen wilsverklaring bekend.",
-          "belang": "nuttig"
+          "belang": "nuttig",
+          "hetero": true
         }
       },
       "vragen": [
