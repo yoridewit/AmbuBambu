@@ -327,8 +327,9 @@
           "belang": "kern"
         },
         "sample": {
-          "uitkomst": "Vorige maand een urineweginfectie. Normaal helder en zelfstandig. Gebruikt amlodipine. Geen immunosuppressiva.",
-          "belang": "kern"
+          "uitkomst": "Thuiszorgmedewerker: vorige maand een urineweginfectie. Normaal helder en zelfstandig. Gebruikt amlodipine. Geen immunosuppressiva.",
+          "belang": "kern",
+          "hetero": true
         },
         "buik": {
           "uitkomst": "Drukpijn suprapubisch, buik verder soepel.",
@@ -526,8 +527,9 @@
           "belang": "kern"
         },
         "sample": {
-          "uitkomst": "Diabetes type 1. Insuline: Tresiba (langwerkend) en NovoRapid. Vanavond gesport en weinig gegeten.",
-          "belang": "kern"
+          "uitkomst": "Partner: diabetes type 1. Insuline: Tresiba (langwerkend) en NovoRapid. Vanavond gesport en weinig gegeten.",
+          "belang": "kern",
+          "hetero": true
         },
         "fast": {
           "uitkomst": "Niet goed te beoordelen door onrust, geen duidelijke asymmetrie.",
@@ -966,8 +968,9 @@
           "belang": "kern"
         },
         "sample": {
-          "uitkomst": "Laatst normaal gezien om 07:50 uur (40 minuten geleden). Atriumfibrilleren, gebruikt apixaban. Woog 82 kg.",
-          "belang": "kern"
+          "uitkomst": "Zijn vrouw: laatst normaal gezien om 07:50 uur (40 minuten geleden). Atriumfibrilleren, gebruikt apixaban. Woog 82 kg.",
+          "belang": "kern",
+          "hetero": true
         },
         "ecg12": {
           "uitkomst": "Atriumfibrilleren 88/min, geen ischemie.",
@@ -1198,8 +1201,9 @@
           "belang": "kern"
         },
         "sample": {
-          "uitkomst": "SOS-kaart in de portemonnee: epilepsie, gebruikt levetiracetam. Omstander: het schokken duurt al minstens 8 minuten.",
-          "belang": "kern"
+          "uitkomst": "SOS-kaart in de portemonnee: epilepsie, gebruikt levetiracetam. Omstander: het schokken duurt al minstens 8 minuten. Hijzelf kan nu niets vertellen; allergieën en medicatietrouw zijn onbekend.",
+          "belang": "nuttig",
+          "hetero": true
         },
         "temp": {
           "uitkomst": "37,6 °C.",

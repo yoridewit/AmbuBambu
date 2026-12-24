@@ -14,6 +14,7 @@ import {
   LETTER_NAAM,
   ONDERZOEK,
   ONDERZOEK_LABEL,
+  onderzoekLabel,
   ZIJDEN,
   hypotheseSuggesties,
   inzetKey,
@@ -471,7 +472,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                       {ONDERZOEK.filter((o) => o.groep === g).map((o) => (
                         <Chip key={o.id} aan={onderzoek.includes(o.id)} onClick={() => setOnderzoek(toggle(onderzoek, o.id))}>
                           {o.letter && <span className="mr-1 opacity-60">{o.letter}</span>}
-                          {o.label}
+                          {onderzoekLabel(inzet, o.id)}
                         </Chip>
                       ))}
                     </div>
@@ -496,7 +497,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                   return (
                     <li key={id} className={`rounded-xl border-l-4 bg-slate-50 p-3 text-sm ${badge.rand} ${r ? "" : "text-slate-400"}`}>
                       <div className="mb-1 flex items-center justify-between gap-2">
-                        <b className="text-slate-700">{ONDERZOEK_LABEL[id]}</b>
+                        <b className="text-slate-700">{onderzoekLabel(inzet, id)}</b>
                         <span className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-semibold ${badge.c}`}>{badge.t}</span>
                       </div>
                       {r ? r.uitkomst : "Geen bijzonderheden."}
@@ -505,7 +506,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 })}
                 {ond.gemist.length > 0 ? (
                   <li className="rounded-xl border-l-4 border-ambu-rood bg-red-50 p-3 text-sm text-red-900">
-                    <b>❌ Gemist (essentieel):</b> {ond.gemist.map((id) => ONDERZOEK_LABEL[id]).join(", ")}. De uitkomst zie je in de nabespreking.
+                    <b>❌ Gemist (essentieel):</b> {ond.gemist.map((id) => onderzoekLabel(inzet, id)).join(", ")}. De uitkomst zie je in de nabespreking.
                   </li>
                 ) : (
                   <li className="rounded-xl bg-green-50 p-3 text-sm text-green-900">✅ Je hebt al het essentiële onderzoek gedaan.</li>
@@ -638,10 +639,10 @@ function BevindingenTotDusver({
             <ul className="space-y-1">
               {metUitkomst.map((id) => (
                 <li key={id}>
-                  <b>{ONDERZOEK_LABEL[id]}:</b> {inzet.onderzoek[id].uitkomst}
+                  <b>{onderzoekLabel(inzet, id)}:</b> {inzet.onderzoek[id].uitkomst}
                 </li>
               ))}
-              {zonderUitkomst.length > 0 && <li className="text-slate-500">Geen bijzonderheden: {zonderUitkomst.map((id) => ONDERZOEK_LABEL[id]).join(", ")}.</li>}
+              {zonderUitkomst.length > 0 && <li className="text-slate-500">Geen bijzonderheden: {zonderUitkomst.map((id) => onderzoekLabel(inzet, id)).join(", ")}.</li>}
             </ul>
           </div>
         )}
@@ -1019,13 +1020,13 @@ function Nabespreking({
               <ul className="ml-5 mt-1 list-disc space-y-1">
                 {ond.gemist.map((id) => (
                   <li key={id}>
-                    <b>{ONDERZOEK_LABEL[id]}</b>: {inzet.onderzoek[id].uitkomst}
+                    <b>{onderzoekLabel(inzet, id)}</b>: {inzet.onderzoek[id].uitkomst}
                   </li>
                 ))}
               </ul>
             </li>
           )}
-          {ond.overbodig.length > 0 && <li>➖ Voegde hier weinig toe: {ond.overbodig.map((x) => ONDERZOEK_LABEL[x]).join(", ")}.</li>}
+          {ond.overbodig.length > 0 && <li>➖ Voegde hier weinig toe: {ond.overbodig.map((x) => onderzoekLabel(inzet, x)).join(", ")}.</li>}
           {gemisteHyp.length + nietVerwacht.length + pat.vergeten.length + ond.gemist.length === 0 && <li>✅ Je inschatting vooraf klopte goed met wat je aantrof.</li>}
         </ul>
         <p className="mt-2 rounded-xl bg-slate-50 p-3 text-sm text-slate-700">{inzet.pat.uitleg}</p>

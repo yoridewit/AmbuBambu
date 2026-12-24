@@ -61,6 +61,10 @@ Lokaal met de Vercel CLI kan ook: `npm i -g vercel`, dan `vercel dev`.
 
 Kaarten hebben een vaste ID op basis van hun inhoud. Pas je een protocol aan, dan begint die kaart opnieuw; de rest van je voortgang blijft staan.
 
+### Anamnese als de patiënt niet kan antwoorden
+
+Kan de patiënt in een inzet zelf niet (betrouwbaar) antwoorden, zet dan `"hetero": true` bij `onderzoek.sample`. De keuze heet dan heteroanamnese. Noem in de uitkomst van wie of waaruit de informatie komt, en geef `"belang": "kern"` alleen als die informatie je werkdiagnose of beleid verandert.
+
 ## Techniek
 
 Next.js 16 (App Router, statisch gegenereerd), Tailwind CSS 4, Firebase Auth + Firestore, react-markdown. Slimme herhaling: een vereenvoudigde SM-2 (`src/lib/srs.ts`).
