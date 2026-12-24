@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useProgress, XP } from "@/lib/progress";
+import { useFeedbackPlek } from "@/lib/feedback";
 import { THEMA, PAGE, pageHref } from "@/lib/data";
 import type { Casus } from "@/lib/types";
 
@@ -63,6 +64,7 @@ export function CasusSpeler({ casus }: { casus: Casus }) {
   }, [stap, casus]);
 
   const s = stap >= 0 ? casus.stappen[stap] : null;
+  useFeedbackPlek(`Casus: ${casus.titel} · ${klaar ? "afsluiting" : s ? `stap ${stap + 1}` : "melding"}`);
 
   function kies(idx: number) {
     if (gekozen !== null || !s) return;

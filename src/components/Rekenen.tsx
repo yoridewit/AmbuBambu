@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { maakOpgave, controleer, fmt, type RekenOpgave } from "@/lib/rekenen";
 import { useProgress, XP } from "@/lib/progress";
+import { useFeedbackPlek } from "@/lib/feedback";
 import { pageHref } from "@/lib/data";
 
 export function Rekenen() {
@@ -12,6 +13,7 @@ export function Rekenen() {
   const [res, setRes] = useState<null | boolean>(null);
   const [reeks, setReeks] = useState(0);
   const ref = useRef<HTMLInputElement>(null);
+  useFeedbackPlek(o ? `Rekentrainer: ${o.dose.med}, ${o.dose.line} (${fmt(o.gewicht)} kg)` : "Rekentrainer");
 
   useEffect(() => setO(maakOpgave()), []);
 

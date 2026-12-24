@@ -159,6 +159,10 @@ export function Dashboard() {
           ))}
         </div>
       </section>
+
+      <Link href="/feedback" className="block rounded-xl bg-white p-4 text-center text-sm shadow-sm hover:bg-slate-50">
+        💬 Iets gezien dat niet klopt, of een idee? <b>Geef feedback</b>
+      </Link>
     </div>
   );
 }

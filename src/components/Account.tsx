@@ -1,10 +1,13 @@
 "use client";
+import Link from "next/link";
 import { useState } from "react";
+import { useIsAdmin } from "@/lib/feedback";
 import { fb } from "@/lib/firebase";
 import { useProgress, levelInfo, rang } from "@/lib/progress";
 
 export function Account() {
   const { user, syncing, firebaseEnabled, progress, setDagdoel, reset } = useProgress();
+  const admin = useIsAdmin();
   const [email, setEmail] = useState("");
   const [pw, setPw] = useState("");
   const [fout, setFout] = useState<string | null>(null);
@@ -55,8 +58,14 @@ export function Account() {
         <div className="space-y-3 rounded-2xl bg-white p-5 shadow-sm">
           <p>
             Ingelogd als <b>{user.displayName ?? user.email}</b>
+            {admin && <span className="ml-2 rounded-full bg-ambu-geel px-2 py-0.5 text-xs font-semibold">🔑 admin</span>}
           </p>
           <p className="text-sm text-slate-500">{syncing ? "⏳ Synchroniseren…" : "✅ Je voortgang wordt in je account bewaard."}</p>
+          {admin && (
+            <Link href="/admin/feedback" className="block font-semibold text-blue-700 underline">
+              Feedback van testers bekijken
+            </Link>
+          )}
           <button onClick={logout} disabled={bezig} className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
             Uitloggen
           </button>
