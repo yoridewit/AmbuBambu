@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { SOORTEN, useIsAdmin, verwijderFeedback, volgFeedback, zetStatus, type Feedback, type Status } from "@/lib/feedback";
+import { SOORTEN, feedbackAlsTekst, useIsAdmin, verwijderFeedback, volgFeedback, zetStatus, type Feedback, type Status } from "@/lib/feedback";
 
 export function FeedbackOverzicht() {
   const admin = useIsAdmin();
@@ -22,6 +22,7 @@ function Lijst() {
   const [lijst, setLijst] = useState<Feedback[] | null>(null);
   const [tab, setTab] = useState<Status>("nieuw");
   const [fout, setFout] = useState<string | null>(null);
+  const [gekopieerd, setGekopieerd] = useState(false);
 
   useEffect(
     () =>
@@ -39,6 +40,17 @@ function Lijst() {
       setFout("Bijwerken is niet gelukt.");
     });
   };
+  async function kopieer() {
+    setFout(null);
+    try {
+      await navigator.clipboard.writeText(feedbackAlsTekst(zichtbaar));
+      setGekopieerd(true);
+      setTimeout(() => setGekopieerd(false), 2500);
+    } catch (e) {
+      console.error("[feedback] kopiëren mislukt", e);
+      setFout("Kopiëren is niet gelukt. Geeft je browser toegang tot het klembord?");
+    }
+  }
   const aantal = (s: Status) => lijst?.filter((f) => f.status === s).length ?? 0;
   const zichtbaar = lijst?.filter((f) => f.status === tab) ?? [];
 
@@ -52,6 +64,14 @@ function Lijst() {
           </button>
         ))}
       </div>
+      {zichtbaar.length > 0 && (
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <button onClick={kopieer} className="rounded-xl bg-ambu-groen px-4 py-2 text-sm font-semibold text-white">
+            <span aria-live="polite">{gekopieerd ? "✓ Gekopieerd" : `📋 Kopieer naar klembord (${zichtbaar.length})`}</span>
+          </button>
+          <span className="text-xs text-slate-500">Alles in deze lijst, zonder e-mailadressen.</span>
+        </div>
+      )}
       {fout && (
         <p role="alert" className="text-sm text-red-600">
           {fout}
