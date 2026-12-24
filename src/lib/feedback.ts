@@ -103,6 +103,17 @@ export function volgFeedback(onData: (f: Feedback[]) => void, onFout: (e: Error)
   };
 }
 
+/** Feedback als platte tekst om in een AI-chatbot te plakken. Bewust zonder e-mailadressen van testers. */
+export function feedbackAlsTekst(lijst: Feedback[]) {
+  const berichten = lijst.map((f, i) => {
+    const soort = SOORTEN.find((s) => s.id === f.soort)?.label ?? f.soort;
+    const datum = f.gemaakt?.toLocaleString("nl-NL", { dateStyle: "medium", timeStyle: "short" }) ?? "onbekend";
+    const waar = f.plek ? `${f.plek} (${f.pad})` : f.pad === "/feedback" ? "algemeen" : f.pad;
+    return `## ${i + 1}. ${soort}\nDatum: ${datum}\nWaar: ${waar}\n\n${f.tekst}`;
+  });
+  return [`# Feedback van testers op AmbuBambu, een leerwebsite voor het Landelijk Protocol Ambulancezorg (${lijst.length})`, ...berichten].join("\n\n");
+}
+
 /* ---------- rol ---------- */
 
 /**
