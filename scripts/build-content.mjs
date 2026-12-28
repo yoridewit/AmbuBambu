@@ -112,6 +112,8 @@ if (fs.existsSync(imgDir)) {
 
 function rewriteLinks(md, fromAbs, page) {
   const fromDir = path.dirname(fromAbs);
+  // kapotte doi-link uit de export: [doi:URL">URL">doi:URL](<doi:<a href=>)
+  md = md.replace(/\[(?:doi:)?(https?:\/\/[^\s"\]]+)">[^\]]*\]\(<doi:<a href=>\)/g, "[doi:$1]($1)");
   return md.replace(/(!?)\[([^\]]*)\]\(<([^>]+)>\)/g, (all, bang, text, target) => {
     const abs = path.resolve(fromDir, target);
     if (bang) {

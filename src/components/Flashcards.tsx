@@ -223,9 +223,9 @@ function shuffle<T>(a: T[]) {
 
 export function Select({ label, value, onChange, options }: { label: string; value: string; onChange: (v: string) => void; options: [string, string][] }) {
   return (
-    <label className="flex flex-col gap-1 text-xs font-semibold text-slate-500">
+    <label className="flex min-w-0 flex-col gap-1 text-xs font-semibold text-slate-500">
       {label}
-      <select value={value} onChange={(e) => onChange(e.target.value)} className="rounded-lg border border-slate-200 bg-white px-2 py-2 text-sm font-normal text-slate-900">
+      <select value={value} onChange={(e) => onChange(e.target.value)} className="w-full min-w-0 rounded-lg border border-slate-200 bg-white px-2 py-2 text-sm font-normal text-slate-900">
         {options.map(([v, l]) => (
           <option key={v} value={v}>
             {l}

@@ -44,7 +44,7 @@ export default async function Page({ params }: { params: Promise<{ cat: string; 
         <Link href="/naslag">Naslag</Link> › <Link href={`/naslag/${p.cat}`}>{catLabel}</Link>
       </div>
       <header>
-        <h1 className="text-2xl font-extrabold sm:text-3xl">{p.title}</h1>
+        <h1 className="break-words text-2xl font-extrabold sm:text-3xl">{p.title}</h1>
         <div className="mt-2 flex flex-wrap gap-2 text-xs">
           {thema && (
             <span className="rounded-full px-2 py-0.5 font-semibold text-white" style={{ background: thema.kleur }}>

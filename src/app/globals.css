@@ -27,6 +27,8 @@ body {
 /* Markdown uit de LPA */
 .md {
   line-height: 1.6;
+  /* lange links en woorden afbreken, zodat de pagina op een telefoon niet breder wordt */
+  overflow-wrap: anywhere;
 }
 .md h2 {
   font-size: 1.15rem;
@@ -81,6 +83,8 @@ body {
   font-size: 0.92rem;
   display: block;
   overflow-x: auto;
+  /* in tabellen geen woorden middenin afbreken; die kun je opzij scrollen */
+  overflow-wrap: normal;
 }
 .md th,
 .md td {
