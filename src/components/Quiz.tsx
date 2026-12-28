@@ -10,6 +10,8 @@ import { useProgress, XP } from "@/lib/progress";
 import { useFeedbackPlek } from "@/lib/feedback";
 import type { QuizVraag } from "@/lib/types";
 import { Select } from "./Flashcards";
+import { Keuze } from "./Keuze";
+import { Icon, Uitslag } from "./Icon";
 
 const RONDE = 10;
 const SNEL_SEC = 60;
@@ -109,17 +111,17 @@ export function Quiz() {
     return (
       <div className="space-y-5">
         <div className="flex items-center">
-          <h1 className="text-2xl font-extrabold">❓ Quiz</h1>
-          <Link href="/rekenen" className="ml-auto rounded-xl bg-white px-3 py-1.5 text-sm font-semibold shadow-sm">
-            🧮 Rekentrainer
+          <h1 className="text-2xl font-extrabold">Quiz</h1>
+          <Link href="/rekenen" className="ml-auto rounded-xl bg-white px-3 py-1.5 text-sm font-semibold kaart">
+            Rekentrainer
           </Link>
         </div>
         <div className="flex gap-2">
           <Tab on={!snel} onClick={() => setSnel(false)}>
-            🎯 Normale ronde
+            Normale ronde
           </Tab>
           <Tab on={snel} onClick={() => setSnel(true)}>
-            ⚡ Snelronde doseringen
+            Snelronde doseringen
           </Tab>
         </div>
         <p className="text-sm text-slate-600">
@@ -127,7 +129,7 @@ export function Quiz() {
             ? `Zoveel mogelijk doseringen goed in ${SNEL_SEC} seconden. Drie goed op rij geeft een combo-bonus. Je record: ${record}.`
             : `${RONDE} vragen met uitleg. Vragen worden automatisch gemaakt uit de LPA, plus eigen vragen over klinisch redeneren.`}
         </p>
-        <div className="grid gap-3 rounded-2xl bg-white p-4 shadow-sm sm:grid-cols-3">
+        <div className="grid gap-3 rounded-2xl bg-white p-4 kaart sm:grid-cols-3">
           {!snel && (
             <Select
               label="Soort vragen"
@@ -145,7 +147,7 @@ export function Quiz() {
           <Select label="Thema" value={thema} onChange={setThema} options={[["", "Alle thema's"], ...THEMAS.slice(0, 12).map((t) => [t.key, t.label] as [string, string])]} />
           <Select label="Protocol" value={pageId} onChange={setPageId} options={[["", "Alle protocollen"], ...PROTOCOLS.map((p) => [p.id, p.title] as [string, string])]} />
         </div>
-        <button onClick={start} className="rounded-xl bg-ambu-groen px-6 py-3 text-lg font-bold text-white shadow hover:brightness-110">
+        <button onClick={start} className="rounded-full bg-ambu-blauw px-6 py-3 text-lg font-bold text-white kaart hover:brightness-110">
           Start {snel ? "snelronde" : "quiz"}
         </button>
       </div>
@@ -155,12 +157,12 @@ export function Quiz() {
   // ---------- klaar ----------
   if (klaar) {
     return (
-      <div className="pop mx-auto max-w-md space-y-4 rounded-2xl bg-white p-8 text-center shadow">
-        <div className="text-5xl">{snel ? "⚡" : score >= RONDE * 0.8 ? "🏆" : score >= RONDE * 0.5 ? "👍" : "📚"}</div>
+      <div className="pop mx-auto max-w-md space-y-4 rounded-2xl bg-white p-8 text-center kaart">
+        <Uitslag goed={snel ? score > 0 : score >= RONDE * 0.5} />
         <h2 className="text-xl font-extrabold">{snel ? `${score} punten!` : `${score} van de ${RONDE} goed`}</h2>
-        {snel && <p className="text-sm text-slate-500">{score >= record && score > 0 ? "Nieuw record! 🎉" : `Record: ${record}`}</p>}
+        {snel && <p className="text-sm text-slate-500">{score >= record && score > 0 ? "Nieuw record!" : `Record: ${record}`}</p>}
         <div className="flex justify-center gap-3">
-          <button onClick={start} className="rounded-xl bg-ambu-groen px-4 py-2 font-semibold text-white">
+          <button onClick={start} className="rounded-full bg-ambu-blauw px-4 py-2 font-semibold text-white">
             Nog een ronde
           </button>
           <button onClick={() => setKlaar(false)} className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
@@ -193,7 +195,7 @@ export function Quiz() {
             if (timer.current) clearInterval(timer.current);
           }}
         >
-          ✕ Stop
+          <Icon naam="kruis" size={14} /> Stop
         </button>
         {snel ? (
           <>
@@ -201,13 +203,13 @@ export function Quiz() {
               <div className={`h-full transition-all ${tijd < 10 ? "bg-red-500" : "bg-ambu-geel"}`} style={{ width: `${(tijd / SNEL_SEC) * 100}%` }} />
             </div>
             <span className="tabular-nums font-bold">{tijd}s</span>
-            <span className="font-bold text-ambu-groen">⭐ {score}</span>
-            {combo >= 3 && <span className="pop rounded-full bg-orange-500 px-2 text-xs font-bold text-white">combo x{Math.min(3, 1 + Math.floor(combo / 3))}</span>}
+            <span className="font-bold text-ambu-blauw">{score} pt</span>
+            {combo >= 3 && <span className="pop rounded-full bg-ambu-rood px-2 text-xs font-bold text-white">combo x{Math.min(3, 1 + Math.floor(combo / 3))}</span>}
           </>
         ) : (
           <>
             <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-200">
-              <div className="h-full bg-ambu-groen transition-all" style={{ width: `${((nr - 1) / RONDE) * 100}%` }} />
+              <div className="h-full bg-ambu-blauw transition-all" style={{ width: `${((nr - 1) / RONDE) * 100}%` }} />
             </div>
             <span className="tabular-nums">
               {nr}/{RONDE}
@@ -216,45 +218,36 @@ export function Quiz() {
         )}
       </div>
 
-      <div key={vraag.id + nr} className="pop rounded-2xl bg-white p-5 shadow-md">
+      <div key={vraag.id + nr} className="pop rounded-2xl bg-white p-5 kaart">
         <div className="md text-[17px]">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>{vraag.vraag}</ReactMarkdown>
         </div>
-        <div className="mt-4 grid gap-2">
+        <div className="mt-4 grid gap-3 pr-1">
           {vraag.opties.map((o, i) => {
             const isJuist = i === vraag.juist;
-            const style =
-              gekozen === null
-                ? "bg-slate-50 hover:bg-ambu-geel/40 border-slate-200"
-                : isJuist
-                  ? "bg-green-100 border-green-500"
-                  : i === gekozen
-                    ? "bg-red-100 border-red-400 shake"
-                    : "bg-slate-50 border-slate-200 opacity-60";
             return (
-              <button key={i} onClick={() => kies(i)} className={`rounded-xl border-2 px-4 py-3 text-left transition ${style}`}>
-                <span className="mr-2 font-bold text-slate-400">{"ABCD"[i]}</span>
+              <Keuze key={i} beantwoord={gekozen !== null} juist={isJuist} gekozen={i === gekozen} onClick={() => kies(i)} className={gekozen === i && !isJuist ? "shake" : ""}>
                 {o}
-              </button>
+              </Keuze>
             );
           })}
         </div>
         {gekozen !== null && !snel && (
           <div className={`mt-4 rounded-xl p-4 text-sm ${ok ? "bg-green-50" : "bg-red-50"}`}>
-            <p className="mb-1 font-bold">{ok ? "✅ Goed!" : "❌ Helaas"}</p>
+            <p className="mb-1 font-bold">{ok ? <span className="text-green-800">Juist</span> : <span className="text-ambu-rood">Niet juist</span>}</p>
             <div className="md">
               <ReactMarkdown remarkPlugins={[remarkGfm]}>{vraag.uitleg}</ReactMarkdown>
             </div>
             {vraag.pagina && PAGE[vraag.pagina] && (
               <Link href={pageHref(vraag.pagina)} target="_blank" className="mt-2 inline-block text-xs text-blue-700 underline">
-                📖 {PAGE[vraag.pagina].title}
+                <Icon naam="boek" size={14} /> {PAGE[vraag.pagina].title}
               </Link>
             )}
           </div>
         )}
       </div>
       {gekozen !== null && !snel && (
-        <button onClick={verder} className="w-full rounded-xl bg-ambu-donker py-3 font-bold text-white">
+        <button onClick={verder} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">
           {nr >= RONDE ? "Bekijk resultaat" : "Volgende vraag →"}
         </button>
       )}
@@ -264,7 +257,7 @@ export function Quiz() {
 
 function Tab({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
-    <button onClick={onClick} className={`rounded-xl px-4 py-2 text-sm font-semibold ${on ? "bg-ambu-donker text-white" : "bg-white shadow-sm"}`}>
+    <button onClick={onClick} className={`rounded-xl px-4 py-2 text-sm font-semibold ${on ? "bg-ambu-blauw text-white" : "bg-white kaart"}`}>
       {children}
     </button>
   );

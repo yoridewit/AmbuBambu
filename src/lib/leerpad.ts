@@ -124,10 +124,10 @@ export function groepen(): Groep[] {
     if (paginas.length) out.push({ key: t.key, label: t.label, kleur: t.kleur, paginas });
   }
   const extra: [string, string, string][] = [
-    ["medicatie", "Medicatie", "#16a34a"],
-    ["redeneerhulpen", "Redeneerhulpen", "#eab308"],
-    ["ziektescripts", "Ziektescripts", "#0891b2"],
-    ["verrichtingen", "Verrichtingen", "#475569"],
+    ["medicatie", "Medicatie", "#1f479d"],
+    ["redeneerhulpen", "Redeneerhulpen", "#1f479d"],
+    ["ziektescripts", "Ziektescripts", "#1f479d"],
+    ["verrichtingen", "Verrichtingen", "#1f479d"],
   ];
   for (const [cat, label, kleur] of extra) {
     const paginas = INDEX.filter((p) => p.cat === cat && metKaarten.has(p.id)).sort((a, b) => a.nr - b.nr);

@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { MAX_TEKST, SOORTEN, stuurFeedback, useHuidigePlek, useIsAdmin, type Soort } from "@/lib/feedback";
 import { useProgress } from "@/lib/progress";
+import { Icon, Uitslag } from "./Icon";
 
 /** Knop in de navigatie, dus op elk scherm. Opent een venster over de pagina heen: een lopende inzet blijft staan. */
 export function FeedbackKnop({ className, children }: { className: string; children: React.ReactNode }) {
@@ -33,9 +34,9 @@ export function FeedbackKnop({ className, children }: { className: string; child
         {open && (
           <div className="p-5">
             <div className="mb-3 flex items-center">
-              <h2 className="text-lg font-extrabold">💬 Feedback</h2>
+              <h2 className="text-lg font-extrabold">Feedback</h2>
               <button type="button" onClick={() => ref.current?.close()} aria-label="Sluiten" className="ml-auto grid h-8 w-8 place-items-center rounded-full bg-slate-100">
-                ✕
+                <Icon naam="kruis" size={16} />
               </button>
             </div>
             <FeedbackFormulier pad={pad} plek={plek} />
@@ -89,7 +90,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
     }
   }
 
-  if (!firebaseEnabled) return <p className="rounded-xl bg-orange-50 p-3 text-sm text-orange-900">Feedback werkt pas als Firebase is gekoppeld. Zie de README.</p>;
+  if (!firebaseEnabled) return <p className="rounded-xl bg-ambu-geel/25 p-3 text-sm text-ambu-donker">Feedback werkt pas als Firebase is gekoppeld. Zie de README.</p>;
   if (!user)
     return (
       <div className="space-y-3">
@@ -97,7 +98,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
         <Link
           href="/account"
           onClick={(e) => e.currentTarget.closest("dialog")?.close()}
-          className="block w-full rounded-xl bg-ambu-groen py-3 text-center font-bold text-white"
+          className="block w-full rounded-full bg-ambu-blauw py-3 text-center font-bold text-white"
         >
           Inloggen of account maken
         </Link>
@@ -106,7 +107,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
   if (status === "verstuurd")
     return (
       <div className="space-y-3 text-center" role="status">
-        <div className="text-4xl">🙏</div>
+        <Uitslag goed />
         <p className="font-bold">Bedankt, je feedback is verstuurd!</p>
         <button type="button" onClick={() => setStatus("invullen")} className="rounded-xl bg-slate-100 px-4 py-2 text-sm font-semibold">
           Nog iets doorgeven
@@ -122,9 +123,9 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
             type="button"
             aria-pressed={soort === s.id}
             onClick={() => setSoort(s.id)}
-            className={`rounded-full border-2 px-3 py-1.5 text-sm font-semibold ${soort === s.id ? "border-ambu-groen bg-ambu-groen text-white" : "border-slate-200 bg-white"}`}
+            className={`rounded-full border-2 px-3 py-1.5 text-sm font-semibold ${soort === s.id ? "border-ambu-blauw bg-ambu-blauw text-white" : "border-slate-200 bg-white"}`}
           >
-            {s.emoji} {s.label}
+            {s.label}
           </button>
         ))}
       </div>
@@ -136,11 +137,11 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
         rows={5}
         aria-label="Je feedback"
         placeholder="Wat klopt er niet, of wat kan beter?"
-        className="w-full rounded-xl border-2 border-slate-200 px-3 py-2 outline-none focus:border-ambu-groen"
+        className="w-full rounded-xl border-2 border-slate-200 px-3 py-2 outline-none focus:border-ambu-blauw"
       />
       {plek && (
         <p className="rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-600">
-          📍 Gaat mee: <b>{plek}</b>
+          Gaat mee: <b>{plek}</b>
         </p>
       )}
       <p className="text-xs text-slate-500">
@@ -151,7 +152,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
           {fout}
         </p>
       )}
-      <button disabled={!tekst.trim() || status === "bezig"} className="w-full rounded-xl bg-ambu-groen py-3 font-bold text-white disabled:opacity-50">
+      <button disabled={!tekst.trim() || status === "bezig"} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white disabled:opacity-50">
         {status === "bezig" ? "Versturen…" : "Verstuur"}
       </button>
     </form>
@@ -163,16 +164,16 @@ export function FeedbackPagina() {
   const admin = useIsAdmin();
   return (
     <div className="mx-auto max-w-lg space-y-4">
-      <h1 className="text-2xl font-extrabold">💬 Feedback</h1>
+      <h1 className="text-2xl font-extrabold">Feedback</h1>
       <p className="text-sm text-slate-600">
         Wat vind je van AmbuBambu? Gaat het over een bepaalde inzet of vraag, gebruik dan de knop <b>Feedback</b> in het menu op dat scherm. Dan zien we meteen waar het over gaat.
       </p>
       {admin && (
         <Link href="/admin/feedback" className="block rounded-xl bg-ambu-geel p-3 text-sm font-semibold">
-          🔑 Alle feedback bekijken →
+          Alle feedback bekijken →
         </Link>
       )}
-      <div className="rounded-2xl bg-white p-5 shadow-sm">
+      <div className="rounded-2xl bg-white p-5 kaart">
         <FeedbackFormulier pad="/feedback" plek="" />
       </div>
     </div>
