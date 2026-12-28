@@ -8,7 +8,7 @@ import { afleiders, cardsVoor, maskeer, STAPEL, status, teLeren, volgende } from
 import { CARD_TYPES, pageHref } from "@/lib/data";
 import type { Card } from "@/lib/types";
 import { Keuze } from "./Keuze";
-import { Icon, Uitslag } from "./Icon";
+import { Uitslag } from "./Icon";
 
 type Fase = "intro" | "oefenen" | "klaar";
 
