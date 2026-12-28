@@ -7,26 +7,26 @@ import profielenBestand from "../../content/rav-profielen.json";
  * Casussen (content/inzetten/*.json) verwijzen alleen naar deze functie-id's in pat.materiaal.
  * Een RAV-profiel (content/rav-profielen.json) is optioneel: het vertaalt de eigen tassen van een RAV naar deze functies.
  */
-export type Functie = { id: string; label: string; emoji: string; /** staat bij elke inzet al aan */ standaard?: boolean };
+export type Functie = { id: string; label: string; /** staat bij elke inzet al aan */ standaard?: boolean };
 
 export const FUNCTIES: Functie[] = [
-  { id: "basis", label: "Basisuitrusting: luchtweg, beademingsballon, medicatie, infuus, glucosemeter", emoji: "🧰", standaard: true },
-  { id: "monitor", label: "Monitoring en defibrillatie", emoji: "📈" },
-  { id: "o2", label: "Zuurstoftoediening", emoji: "🫁" },
-  { id: "afzuig", label: "Uitzuigen", emoji: "🌀" },
-  { id: "vernevel", label: "Vernevelen", emoji: "💨" },
-  { id: "cpap", label: "CPAP / non-invasieve beademing", emoji: "😷" },
-  { id: "perfusor", label: "Continue medicatietoediening (spuitpomp)", emoji: "💉" },
-  { id: "poct", label: "Point-of-care-lab (bijv. troponine)", emoji: "🧪" },
-  { id: "kind", label: "Kindermaterialen (kleine maten, kinderdoseringen)", emoji: "🧸" },
-  { id: "bevalling", label: "Bevalling en opvang pasgeborene", emoji: "👶" },
-  { id: "wond", label: "Bloedingscontrole en wondzorg (drukverband, tourniquet, brandwonden)", emoji: "🩹" },
-  { id: "bekken", label: "Bekkenstabilisatie", emoji: "🦴" },
-  { id: "spalk", label: "Spalken van ledematen", emoji: "🦵" },
-  { id: "schep", label: "Verplaatsen zonder te draaien (schepbrancard)", emoji: "🥄" },
-  { id: "wervelkolom", label: "Wervelkolomimmobilisatie (vacuümmatras)", emoji: "🛏️" },
-  { id: "brancard", label: "Vervoer naar de wagen (brancard, draagstoel)", emoji: "🛒" },
-  { id: "warmte", label: "Warmtebehoud en isolatie", emoji: "🧣" },
+  { id: "basis", label: "Basisuitrusting: luchtweg, beademingsballon, medicatie, infuus, glucosemeter", standaard: true },
+  { id: "monitor", label: "Monitoring en defibrillatie" },
+  { id: "o2", label: "Zuurstoftoediening" },
+  { id: "afzuig", label: "Uitzuigen" },
+  { id: "vernevel", label: "Vernevelen" },
+  { id: "cpap", label: "CPAP / non-invasieve beademing" },
+  { id: "perfusor", label: "Continue medicatietoediening (spuitpomp)" },
+  { id: "poct", label: "Point-of-care-lab (bijv. troponine)" },
+  { id: "kind", label: "Kindermaterialen (kleine maten, kinderdoseringen)" },
+  { id: "bevalling", label: "Bevalling en opvang pasgeborene" },
+  { id: "wond", label: "Bloedingscontrole en wondzorg (drukverband, tourniquet, brandwonden)" },
+  { id: "bekken", label: "Bekkenstabilisatie" },
+  { id: "spalk", label: "Spalken van ledematen" },
+  { id: "schep", label: "Verplaatsen zonder te draaien (schepbrancard)" },
+  { id: "wervelkolom", label: "Wervelkolomimmobilisatie (vacuümmatras)" },
+  { id: "brancard", label: "Vervoer naar de wagen (brancard, draagstoel)" },
+  { id: "warmte", label: "Warmtebehoud en isolatie" },
 ];
 export const FUNCTIE_LABEL: Record<string, string> = Object.fromEntries(FUNCTIES.map((f) => [f.id, f.label]));
 export const STANDAARD_FUNCTIES = FUNCTIES.filter((f) => f.standaard).map((f) => f.id);
@@ -36,23 +36,23 @@ const OUDE_ID: Record<string, string> = { tas: "basis", troponine: "poct", verlo
 
 /* ---------- optionele RAV-profielen ---------- */
 
-export type RavTas = { id: string; naam: string; emoji?: string; /** functie-id's die deze tas dekt */ functies: string[]; /** staat bij elke inzet al aan */ standaard?: boolean };
+export type RavTas = { id: string; naam: string; /** functie-id's die deze tas dekt */ functies: string[]; /** staat bij elke inzet al aan */ standaard?: boolean };
 export type RavProfiel = { id: string; naam: string; /** fictief voorbeeld, geen echte RAV */ voorbeeld?: boolean; tassen: RavTas[] };
 
 export const RAV_PROFIELEN: RavProfiel[] = (profielenBestand as { profielen: RavProfiel[] }).profielen;
 export const ravProfiel = (id: string | null | undefined) => RAV_PROFIELEN.find((p) => p.id === id) ?? null;
 
 /** één keuze in de stap "wat neem je mee": een functie, of (met RAV-profiel) een tas die een of meer functies dekt */
-export type MateriaalKeuze = { id: string; label: string; emoji: string; functies: string[]; standaard?: boolean };
+export type MateriaalKeuze = { id: string; label: string; functies: string[]; standaard?: boolean };
 
 const tasId = (id: string) => `tas:${id}`;
 
 /** de keuzes die je ziet: zonder profiel alle functies; met profiel de tassen plus losse functies die in geen tas zitten */
 export function materiaalKeuzes(profiel: RavProfiel | null): MateriaalKeuze[] {
   const losse = (skip: Set<string>) =>
-    FUNCTIES.filter((f) => !skip.has(f.id)).map((f) => ({ id: f.id, label: f.label, emoji: f.emoji, functies: [f.id], standaard: f.standaard }));
+    FUNCTIES.filter((f) => !skip.has(f.id)).map((f) => ({ id: f.id, label: f.label, functies: [f.id], standaard: f.standaard }));
   if (!profiel) return losse(new Set());
-  const tassen = profiel.tassen.map((t) => ({ id: tasId(t.id), label: t.naam, emoji: t.emoji ?? "🎒", functies: t.functies, standaard: t.standaard }));
+  const tassen = profiel.tassen.map((t) => ({ id: tasId(t.id), label: t.naam, functies: t.functies, standaard: t.standaard }));
   return [...tassen, ...losse(new Set(profiel.tassen.flatMap((t) => t.functies)))];
 }
 

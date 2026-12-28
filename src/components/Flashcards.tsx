@@ -8,6 +8,7 @@ import { CARDS, CARD_TYPES, PAGE, THEMA, THEMAS, PROTOCOLS, pageHref } from "@/l
 import { useProgress } from "@/lib/progress";
 import { isDue, previewInterval, type Rating } from "@/lib/srs";
 import type { Card } from "@/lib/types";
+import { Icon, Uitslag } from "./Icon";
 
 
 export function Flashcards() {
@@ -79,7 +80,7 @@ export function Flashcards() {
           Hier herhaal je kaarten die je in het <Link href="/leerpad" className="font-semibold text-ambu-blauw underline">Leerpad</Link> al hebt geleerd. Je haalt
           het antwoord nu uit je hoofd. Kaarten die je lastig vindt komen snel terug, kaarten die je goed kent pas na dagen of weken.
         </p>
-        <div className="grid gap-3 rounded-2xl bg-white p-4 shadow-sm sm:grid-cols-3">
+        <div className="grid gap-3 rounded-2xl bg-white p-4 kaart sm:grid-cols-3">
           <Select label="Thema" value={thema} onChange={setThema} options={[["", "Alle thema's"], ...THEMAS.map((t) => [t.key, t.label] as [string, string])]} />
           <Select label="Soort" value={type} onChange={setType} options={[["", "Alle soorten"], ...Object.entries(CARD_TYPES)]} />
           <Select
@@ -98,14 +99,14 @@ export function Flashcards() {
           <button
             onClick={() => start(false)}
             disabled={!dueCards.length}
-            className="rounded-xl bg-ambu-groen px-5 py-3 font-bold text-white shadow hover:brightness-110 disabled:opacity-40"
+            className="rounded-full bg-ambu-blauw px-5 py-3 font-bold text-white kaart hover:brightness-110 disabled:opacity-40"
           >
             Herhaal ({dueCards.length})
           </button>
-          <Link href="/leerpad" className="rounded-xl bg-ambu-geel px-5 py-3 font-bold shadow-sm">
-            🧭 Nieuwe kaarten leren
+          <Link href="/leerpad" className="rounded-full bg-ambu-blauw text-white px-5 py-3 font-bold kaart">
+            Nieuwe kaarten leren
           </Link>
-          <button onClick={() => start(true)} disabled={!pool.length} className="rounded-xl bg-white px-5 py-3 font-semibold shadow-sm hover:bg-slate-50 disabled:opacity-40">
+          <button onClick={() => start(true)} disabled={!pool.length} className="rounded-xl bg-white px-5 py-3 font-semibold kaart hover:bg-slate-50 disabled:opacity-40">
             Vrij oefenen (alles)
           </button>
         </div>
@@ -113,7 +114,7 @@ export function Flashcards() {
           <p className="rounded-xl bg-ambu-geel/40 p-3 text-sm">
             {pool.length - newCards.length === 0
               ? "Je hebt hier nog geen kaarten geleerd. Begin in het Leerpad: eerst lezen, dan meerkeuze."
-              : "🎉 Niets te herhalen in deze selectie. Kom later terug, of leer nieuwe kaarten in het Leerpad."}
+              : "Niets te herhalen in deze selectie. Kom later terug, of leer nieuwe kaarten in het Leerpad."}
           </p>
         )}
       </div>
@@ -123,14 +124,14 @@ export function Flashcards() {
   // ---------- klaar ----------
   if (!current) {
     return (
-      <div className="pop mx-auto max-w-md space-y-4 rounded-2xl bg-white p-8 text-center shadow">
-        <div className="text-5xl">🏁</div>
+      <div className="pop mx-auto max-w-md space-y-4 rounded-2xl bg-white p-8 text-center kaart">
+        <Uitslag goed />
         <h2 className="text-xl font-extrabold">Sessie klaar!</h2>
         <p className="text-slate-600">
           {done} kaarten beoordeeld, waarvan {goed} goed ({done ? Math.round((goed / done) * 100) : 0}%).
         </p>
         <div className="flex justify-center gap-3">
-          <button onClick={() => setQueue(null)} className="rounded-xl bg-ambu-groen px-4 py-2 font-semibold text-white">
+          <button onClick={() => setQueue(null)} className="rounded-full bg-ambu-blauw px-4 py-2 font-semibold text-white">
             Nieuwe sessie
           </button>
           <Link href="/" className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
@@ -149,35 +150,35 @@ export function Flashcards() {
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="flex items-center gap-3 text-sm text-slate-500">
         <button onClick={() => setQueue(null)} className="hover:text-slate-800">
-          ✕ Stop
+          <Icon naam="kruis" size={14} /> Stop
         </button>
         <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-200">
-          <div className="h-full bg-ambu-groen transition-all" style={{ width: `${(done / (done + queue.length)) * 100}%` }} />
+          <div className="h-full bg-ambu-blauw transition-all" style={{ width: `${(done / (done + queue.length)) * 100}%` }} />
         </div>
         <span className="tabular-nums">{queue.length} te gaan</span>
       </div>
 
-      <div key={current.id + done} className="pop rounded-2xl bg-white shadow-md">
+      <div key={current.id + done} className="pop rounded-2xl bg-white kaart">
         <div className="flex flex-wrap items-center gap-2 border-b border-slate-100 px-5 py-2.5 text-xs">
           {th && (
-            <span className="rounded-full px-2 py-0.5 font-semibold text-white" style={{ background: th.kleur }}>
+            <span className="rounded-full bg-ambu-blauw/10 px-2 py-0.5 font-semibold text-ambu-blauw">
               {th.label}
             </span>
           )}
           <span className="rounded-full bg-slate-100 px-2 py-0.5">{CARD_TYPES[current.type] ?? current.type}</span>
           {!state && <span className="rounded-full bg-ambu-geel px-2 py-0.5 font-semibold">Nieuw</span>}
-          {current.controleren && <span className="rounded-full bg-orange-100 px-2 py-0.5 text-orange-800">zelf samengesteld: controleer</span>}
+          {current.controleren && <span className="rounded-full bg-ambu-geel/40 px-2 py-0.5 text-ambu-donker">zelf samengesteld: controleer</span>}
         </div>
         <div className="md min-h-32 px-5 py-5 text-[17px]">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>{current.front}</ReactMarkdown>
         </div>
         {flipped ? (
-          <div className="md border-t-2 border-dashed border-ambu-groen/30 bg-ambu-groen/5 px-5 py-5">
+          <div className="md border-t-2 border-dashed border-ambu-blauw/30 bg-ambu-blauw/5 px-5 py-5">
             <ReactMarkdown remarkPlugins={[remarkGfm]}>{current.back}</ReactMarkdown>
             {page && (
               <p className="mt-3 text-xs">
                 <Link href={pageHref(page.id)} target="_blank">
-                  📖 {page.title} openen
+                  <Icon naam="boek" size={14} /> {page.title} openen
                 </Link>
                 {current.bron && <span className="text-slate-500"> · bron: {current.bron}</span>}
               </p>
@@ -187,7 +188,7 @@ export function Flashcards() {
       </div>
 
       {!flipped ? (
-        <button onClick={() => setFlipped(true)} className="w-full rounded-xl bg-ambu-donker py-4 text-lg font-bold text-white shadow hover:brightness-125">
+        <button onClick={() => setFlipped(true)} className="w-full rounded-full bg-ambu-blauw py-4 text-lg font-bold text-white kaart hover:brightness-125">
           Toon antwoord <span className="text-xs font-normal opacity-60">(spatie)</span>
         </button>
       ) : (
@@ -195,12 +196,12 @@ export function Flashcards() {
           {(
             [
               [0, "Opnieuw", "bg-red-500"],
-              [1, "Moeilijk", "bg-orange-400"],
-              [2, "Goed", "bg-ambu-groen"],
-              [3, "Makkelijk", "bg-sky-500"],
+              [1, "Moeilijk", "bg-ambu-geel"],
+              [2, "Goed", "bg-ambu-blauw"],
+              [3, "Makkelijk", "bg-ambu-blauw"],
             ] as [Rating, string, string][]
           ).map(([r, l, c]) => (
-            <button key={r} onClick={() => rate(r)} className={`${c} rounded-xl py-3 text-white shadow hover:brightness-110`}>
+            <button key={r} onClick={() => rate(r)} className={`${c} rounded-xl py-3 text-white kaart hover:brightness-110`}>
               <div className="font-bold">{l}</div>
               <div className="text-[11px] opacity-80">{previewInterval(state, r)}</div>
             </button>
@@ -238,7 +239,7 @@ export function Select({ label, value, onChange, options }: { label: string; val
 
 function Info({ n, label }: { n: number; label: string }) {
   return (
-    <div className="rounded-2xl bg-white p-4 shadow-sm">
+    <div className="rounded-2xl bg-white p-4 kaart">
       <div className="text-3xl font-extrabold text-ambu-donker">{n}</div>
       <div className="text-xs text-slate-500">{label}</div>
     </div>

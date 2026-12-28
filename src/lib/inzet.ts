@@ -70,11 +70,11 @@ export type Inzet = {
 /** materiaal is functioneel en RAV-onafhankelijk: zie ./materiaal.ts */
 export { FUNCTIES, FUNCTIE_LABEL } from "./materiaal";
 
-export const EXTRA: { id: string; label: string; emoji: string }[] = [
-  { id: "mmt", label: "MMT", emoji: "🚁" },
-  { id: "politie", label: "Politie", emoji: "🚓" },
-  { id: "brandweer", label: "Brandweer", emoji: "🚒" },
-  { id: "tweede", label: "Tweede ambulance", emoji: "🚑" },
+export const EXTRA: { id: string; label: string }[] = [
+  { id: "mmt", label: "MMT" },
+  { id: "politie", label: "Politie" },
+  { id: "brandweer", label: "Brandweer" },
+  { id: "tweede", label: "Tweede ambulance" },
 ];
 export const EXTRA_LABEL = Object.fromEntries(EXTRA.map((m) => [m.id, m.label]));
 
@@ -202,7 +202,7 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
   const vergeten = m.kern.filter((x) => !k.materiaal.includes(x));
   const afgeraden = k.materiaal.filter((x) => m.afgeraden?.[x]);
   // extra gesjouwd: een keuze (functie of tas) waarvan geen enkele functie nodig of te verdedigen is
-  const keuzes = k.materiaalKeuzes ?? k.materiaal.map((x) => ({ id: x, label: x, emoji: "", functies: [x], standaard: FUNCTIES.find((f) => f.id === x)?.standaard }));
+  const keuzes = k.materiaalKeuzes ?? k.materiaal.map((x) => ({ id: x, label: x, functies: [x], standaard: FUNCTIES.find((f) => f.id === x)?.standaard }));
   const bruikbaar = (x: string) => m.kern.includes(x) || (m.nuttig ?? []).includes(x) || !!m.afgeraden?.[x];
   const overbodigMat = keuzes.filter((c) => !c.standaard && !c.functies.some(bruikbaar)).map((c) => c.id);
   const mat = clamp((m.kern.length - vergeten.length) / Math.max(1, m.kern.length) - 0.15 * afgeraden.length - 0.05 * overbodigMat.length);
@@ -371,10 +371,10 @@ export function matchHypothese(inzet: Inzet, tekst: string): number {
 }
 
 export type Zijde = "houding" | "ademarbeid" | "huid";
-export const ZIJDEN: { id: Zijde; label: string; sub: string; emoji: string }[] = [
-  { id: "houding", label: "Appearance", sub: "houding en indruk", emoji: "🧍" },
-  { id: "ademarbeid", label: "Work of breathing", sub: "ademarbeid", emoji: "🫁" },
-  { id: "huid", label: "Circulation to skin", sub: "huidskleur", emoji: "🖐️" },
+export const ZIJDEN: { id: Zijde; label: string; sub: string }[] = [
+  { id: "houding", label: "Appearance", sub: "houding en indruk" },
+  { id: "ademarbeid", label: "Work of breathing", sub: "ademarbeid" },
+  { id: "huid", label: "Circulation to skin", sub: "huidskleur" },
 ];
 
 /* ---------- samenvatting van de bevindingen tot dusver ---------- */

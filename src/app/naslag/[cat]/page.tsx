@@ -18,13 +18,13 @@ export default async function Page({ params }: { params: Promise<{ cat: string }
         ← Naslag
       </Link>
       <h1 className="text-2xl font-extrabold">{c.label}</h1>
-      <ul className="divide-y divide-slate-100 rounded-2xl bg-white shadow-sm">
+      <ul className="divide-y divide-slate-100 rounded-2xl bg-white kaart">
         {pages.map((p) => (
           <li key={p.id}>
             <Link href={`/naslag/${p.cat}/${p.slug}`} className="flex items-center gap-3 px-4 py-2.5 hover:bg-slate-50">
               <MasteryDot id={p.id} />
               <span className="flex-1">{p.title}</span>
-              {p.regionaal && <span className="rounded bg-sky-100 px-1.5 text-[10px] text-sky-800">regionaal</span>}
+              {p.regionaal && <span className="rounded bg-ambu-blauw/10 px-1.5 text-[10px] text-ambu-blauw">regionaal</span>}
               {p.datum && <span className="hidden text-xs text-slate-400 sm:inline">{p.datum}</span>}
             </Link>
           </li>

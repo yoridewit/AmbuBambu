@@ -194,6 +194,7 @@ function addCard(c) {
     weggelaten++;
     return;
   }
+  c.front = c.front.replace(/(\p{Extended_Pictographic}|[\u2753\u26d4\u26a0])\uFE0F?\s*/gu, "");
   c.id = c.type + "-" + hash(c.pageId + "|" + c.key);
   delete c.key;
   if (cards.some((x) => x.id === c.id)) return;

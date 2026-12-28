@@ -47,12 +47,12 @@ export default async function Page({ params }: { params: Promise<{ cat: string; 
         <h1 className="break-words text-2xl font-extrabold sm:text-3xl">{p.title}</h1>
         <div className="mt-2 flex flex-wrap gap-2 text-xs">
           {thema && (
-            <span className="rounded-full px-2 py-0.5 font-semibold text-white" style={{ background: thema.kleur }}>
+            <span className="rounded-full bg-ambu-blauw/10 px-2 py-0.5 font-semibold text-ambu-blauw">
               {thema.label}
             </span>
           )}
           {p.set !== "HC" && <span className="rounded-full bg-slate-200 px-2 py-0.5">LPA-{p.set}</span>}
-          {p.regionaal && <span className="rounded-full bg-sky-100 px-2 py-0.5 text-sky-800">landelijk + regionaal (IJsselland)</span>}
+          {p.regionaal && <span className="rounded-full bg-ambu-blauw/10 px-2 py-0.5 text-ambu-blauw">landelijk + regionaal (IJsselland)</span>}
           {p.revisie && (
             <span className="rounded-full bg-slate-100 px-2 py-0.5 text-slate-600">
               revisie #{p.revisie} · {p.datum}
@@ -63,20 +63,20 @@ export default async function Page({ params }: { params: Promise<{ cat: string; 
 
       <PageTools id={p.id} isProtocol={isProtocol} />
 
-      <section className="rounded-2xl bg-white p-5 shadow-sm">
+      <section className="rounded-2xl bg-white p-5 kaart">
         <Markdown>{p.body}</Markdown>
       </section>
 
       {p.toelichting && (
-        <section className="rounded-2xl bg-white p-5 shadow-sm">
-          <h2 className="mb-2 text-lg font-bold">💡 Toelichting</h2>
+        <section className="rounded-2xl bg-white p-5 kaart">
+          <h2 className="mb-2 text-lg font-bold">Toelichting</h2>
           <Markdown>{p.toelichting}</Markdown>
         </section>
       )}
 
       {meds.length > 0 && (
-        <section className="rounded-2xl bg-white p-5 shadow-sm">
-          <h2 className="mb-2 text-lg font-bold">💊 Medicatie in dit protocol</h2>
+        <section className="rounded-2xl bg-white p-5 kaart">
+          <h2 className="mb-2 text-lg font-bold">Medicatie in dit protocol</h2>
           <div className="space-y-2">
             {meds.map((m) => (
               <details key={m.id} className="rounded-xl border border-slate-200 px-4 py-2">
@@ -92,11 +92,11 @@ export default async function Page({ params }: { params: Promise<{ cat: string; 
       )}
 
       {vlpa && (
-        <section className="rounded-2xl bg-white p-5 shadow-sm">
-          <h2 className="mb-1 text-lg font-bold">📚 Waarom? Verantwoording (VLPA)</h2>
+        <section className="rounded-2xl bg-white p-5 kaart">
+          <h2 className="mb-1 text-lg font-bold">Waarom? Verantwoording (VLPA)</h2>
           <p className="mb-2 text-xs text-slate-500">De onderbouwing en bronnen achter dit protocol.</p>
           <details>
-            <summary className="cursor-pointer text-sm font-semibold text-ambu-groen">Toon verantwoording</summary>
+            <summary className="cursor-pointer text-sm font-semibold text-ambu-blauw">Toon verantwoording</summary>
             <Markdown className="mt-3 text-sm">{vlpa.body + (vlpa.toelichting ? "\n\n" + vlpa.toelichting : "")}</Markdown>
           </details>
         </section>
@@ -104,10 +104,10 @@ export default async function Page({ params }: { params: Promise<{ cat: string; 
 
       {(verr.length > 0 || redeneer.length > 0 || gebruiktIn.length > 0 || protocolVanVlpa) && (
         <section className="grid gap-4 sm:grid-cols-2">
-          {verr.length > 0 && <LinkList title="🛠️ Verrichtingen" items={verr} />}
-          {redeneer.length > 0 && <LinkList title="🧭 Redeneerhulpen" items={redeneer} />}
-          {gebruiktIn.length > 0 && <LinkList title="📋 Gebruikt in protocollen" items={gebruiktIn} />}
-          {protocolVanVlpa && <LinkList title="📋 Bijbehorend protocol" items={[protocolVanVlpa]} />}
+          {verr.length > 0 && <LinkList title="Verrichtingen" items={verr} />}
+          {redeneer.length > 0 && <LinkList title="Redeneerhulpen" items={redeneer} />}
+          {gebruiktIn.length > 0 && <LinkList title="Gebruikt in protocollen" items={gebruiktIn} />}
+          {protocolVanVlpa && <LinkList title="Bijbehorend protocol" items={[protocolVanVlpa]} />}
         </section>
       )}
     </article>
@@ -116,7 +116,7 @@ export default async function Page({ params }: { params: Promise<{ cat: string; 
 
 function LinkList({ title, items }: { title: string; items: P[] }) {
   return (
-    <div className="rounded-2xl bg-white p-5 shadow-sm">
+    <div className="rounded-2xl bg-white p-5 kaart">
       <h2 className="mb-2 font-bold">{title}</h2>
       <ul className="space-y-1 text-sm">
         {items.map((i) => (
