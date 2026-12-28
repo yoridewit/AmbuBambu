@@ -27,12 +27,12 @@ export function PageTools({ id, isProtocol }: { id: string; isProtocol: boolean 
       </div>
       <div className="flex flex-wrap gap-2">
         {inzet && (
-          <Link href={`/inzet/${inzet.id}`} className="rounded-full bg-ambu-blauw px-3 py-2 text-sm font-semibold text-white">
+          <Link href={`/inzet/${inzet.id}`} className="knop bg-ambu-blauw px-3 py-2 text-sm font-semibold text-white">
             Oefen in een inzet
           </Link>
         )}
         {isProtocol && (
-          <Link href={`/quiz?p=${encodeURIComponent(id)}`} className="rounded-full bg-ambu-blauw text-white px-3 py-2 text-sm font-semibold">
+          <Link href={`/quiz?p=${encodeURIComponent(id)}`} className="knop bg-ambu-blauw text-white px-3 py-2 text-sm font-semibold">
             Quiz
           </Link>
         )}

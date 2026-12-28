@@ -37,7 +37,7 @@ export function Dashboard() {
       </div>
 
       {next && (
-        <Link href={`/inzet/${next.id}`} className="group relative block overflow-hidden rounded-[1.625rem] bg-ambu-blauw p-5 text-white sm:p-7">
+        <Link href={`/inzet/${next.id}`} className="kaart group relative block overflow-hidden rounded-[1.625rem] bg-ambu-blauw p-5 text-white sm:p-7">
           {/* twee ambulancestrepen in de hoek */}
           <svg aria-hidden="true" viewBox="0 0 100 100" className="absolute top-0 right-0 h-28 w-28">
             <path d="M50 0H72L100 28V50Z" fill="#d5281b" />
@@ -80,7 +80,7 @@ export function Dashboard() {
         </Link>
       )}
 
-      <section className="grid gap-1 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <Action href="/casussen" icon="ambu" vorm="rounded-full" title="Alle inzetten" sub="Kies zelf een casus" />
         <Action href="/naslag" icon="boek" vorm="rounded-full rounded-br-md" title="Naslag" sub="Protocollen en theorie" />
         <Action href="/quiz?snel=1" icon="klok" vorm="rounded-2xl" title="Snelronde" sub="60 seconden doseringen" />
@@ -170,7 +170,7 @@ export function Dashboard() {
 
 function Action({ href, icon, vorm, title, sub }: { href: string; icon: IconNaam; vorm: string; title: string; sub: string }) {
   return (
-    <Link href={href} className="group flex items-center gap-3 rounded-2xl p-2 hover:bg-ambu-blauw/5">
+    <Link href={href} className="kaart group flex items-center gap-3 rounded-2xl bg-white p-2.5 hover:bg-ambu-blauw/5">
       <span className={`grid h-12 w-12 shrink-0 place-items-center bg-ambu-blauw/10 text-ambu-blauw ${vorm}`}>
         <Icon naam={icon} size={24} />
       </span>

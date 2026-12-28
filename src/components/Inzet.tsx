@@ -66,7 +66,7 @@ function toggle<T>(lijst: T[], x: T) {
 function Chip({ aan, onClick, children, kleur = "groen" }: { aan: boolean; onClick: () => void; children: React.ReactNode; kleur?: "groen" | "geel" }) {
   const on = kleur === "groen" ? "border-ambu-blauw bg-ambu-blauw text-white" : "border-ambu-donker bg-ambu-geel text-ambu-donker";
   return (
-    <button onClick={onClick} className={`rounded-full border-2 px-3 py-1.5 text-sm font-semibold transition ${aan ? on : "border-slate-200 bg-white hover:border-slate-400"}`}>
+    <button onClick={onClick} className={`rounded-full border-2 px-3 py-1.5 text-sm font-semibold transition ${aan ? on : "border-ambu-donker bg-white hover:bg-ambu-blauw/5"}`}>
       {children}
     </button>
   );
@@ -340,7 +340,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       </div>
 
       {fase === "melding" && (
-        <button onClick={() => setFase("pat")} className="w-full rounded-full bg-ambu-blauw text-white py-4 text-lg font-extrabold kaart hover:brightness-105">
+        <button onClick={() => setFase("pat")} className="w-full knop bg-ambu-blauw text-white py-4 text-lg font-extrabold hover:brightness-105">
           Onderweg: PAP
         </button>
       )}
@@ -402,7 +402,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               setFase("terplaatse");
               window.scrollTo({ top: 0 });
             }}
-            className="w-full rounded-full bg-ambu-blauw text-white py-4 text-lg font-extrabold kaart hover:brightness-105"
+            className="w-full knop bg-ambu-blauw text-white py-4 text-lg font-extrabold hover:brightness-105"
           >
             Aankomst patiënt
           </button>
@@ -477,7 +477,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                     </div>
                   </div>
                 ))}
-                <button onClick={() => setOnderzocht(true)} className="mt-2 w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">
+                <button onClick={() => setOnderzocht(true)} className="mt-2 w-full knop bg-ambu-blauw py-3 font-bold text-white">
                   {onderzoek.length ? `Uitvoeren (${onderzoek.length})` : "Geen aanvullend onderzoek"}
                 </button>
               </>
@@ -524,7 +524,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 setFase("vragen");
                 window.scrollTo({ top: 0 });
               }}
-              className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white"
+              className="w-full knop bg-ambu-blauw py-3 font-bold text-white"
             >
               Naar je besluiten →
             </button>
@@ -719,7 +719,7 @@ function PatDriehoek({
           <button
             disabled={ZIJDEN.some((z) => zijden[z.id] === undefined)}
             onClick={() => setZorg(false)}
-            className="rounded-full bg-ambu-blauw py-3 font-bold text-white disabled:opacity-40"
+            className="knop bg-ambu-blauw py-3 font-bold text-white disabled:opacity-40"
           >
             Niet zorgelijk
           </button>
@@ -805,7 +805,7 @@ function HypotheseInvoer({
           placeholder="Bijv. acuut coronair syndroom"
           autoComplete="off"
           enterKeyHint="done"
-          className="w-full rounded-xl border-2 border-slate-200 px-3 py-2 outline-none focus:border-ambu-blauw"
+          className="w-full rounded-xl border-2 border-ambu-donker px-3 py-2 outline-none focus:border-ambu-blauw"
         />
         {sugg.length > 0 && (
           <ul className="absolute z-10 mt-1 w-full overflow-hidden rounded-xl border border-slate-200 bg-white kaart">
@@ -932,7 +932,7 @@ function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: 
               </Link>
             )}
           </div>
-          <button onClick={verder} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">
+          <button onClick={verder} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
             {idx + 1 >= inzet.vragen.length ? "Naar de nabespreking" : "Verder →"}
           </button>
         </>
@@ -1063,10 +1063,10 @@ function Nabespreking({
       </div>
       <p className="text-center text-xs text-slate-400">Bron: {inzet.bron}</p>
       <div className="flex justify-center gap-3 pt-1">
-        <button onClick={opnieuw} className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
+        <button onClick={opnieuw} className="knop bg-white px-4 py-2 font-semibold">
           Opnieuw
         </button>
-        <Link href="/casussen" className="rounded-full bg-ambu-blauw px-4 py-2 font-semibold text-white">
+        <Link href="/casussen" className="knop bg-ambu-blauw px-4 py-2 font-semibold text-white">
           Volgende inzet
         </Link>
       </div>

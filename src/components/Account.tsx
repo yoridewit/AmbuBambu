@@ -66,21 +66,21 @@ export function Account() {
               Feedback van testers bekijken
             </Link>
           )}
-          <button onClick={logout} disabled={bezig} className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
+          <button onClick={logout} disabled={bezig} className="knop bg-white px-4 py-2 font-semibold">
             Uitloggen
           </button>
         </div>
       ) : (
         <div className="space-y-4 rounded-2xl bg-white p-5 kaart">
           <p className="text-sm text-slate-600">Log in om je voortgang op al je apparaten te bewaren. Wat je al in deze browser hebt gedaan, wordt samengevoegd.</p>
-          <button onClick={google} disabled={bezig} className="w-full rounded-xl border-2 border-slate-200 py-3 font-semibold hover:bg-slate-50">
+          <button onClick={google} disabled={bezig} className="w-full rounded-xl border-2 border-ambu-donker py-3 font-semibold hover:bg-slate-50">
             Inloggen met Google
           </button>
           <div className="text-center text-xs text-slate-400">of met e-mail</div>
-          <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" placeholder="e-mailadres" className="w-full rounded-xl border-2 border-slate-200 px-3 py-2" />
-          <input value={pw} onChange={(e) => setPw(e.target.value)} type="password" placeholder="wachtwoord (min. 6 tekens)" className="w-full rounded-xl border-2 border-slate-200 px-3 py-2" />
+          <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" placeholder="e-mailadres" className="w-full rounded-xl border-2 border-ambu-donker px-3 py-2" />
+          <input value={pw} onChange={(e) => setPw(e.target.value)} type="password" placeholder="wachtwoord (min. 6 tekens)" className="w-full rounded-xl border-2 border-ambu-donker px-3 py-2" />
           <div className="flex gap-2">
-            <button onClick={() => login(false)} disabled={bezig} className="flex-1 rounded-full bg-ambu-blauw py-2 font-semibold text-white">
+            <button onClick={() => login(false)} disabled={bezig} className="flex-1 knop bg-ambu-blauw py-2 font-semibold text-white">
               Inloggen
             </button>
             <button onClick={() => login(true)} disabled={bezig} className="flex-1 rounded-xl bg-slate-100 py-2 font-semibold">
