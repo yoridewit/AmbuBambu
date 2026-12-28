@@ -99,11 +99,11 @@ export function Flashcards() {
           <button
             onClick={() => start(false)}
             disabled={!dueCards.length}
-            className="rounded-full bg-ambu-blauw px-5 py-3 font-bold text-white kaart hover:brightness-110 disabled:opacity-40"
+            className="knop bg-ambu-blauw px-5 py-3 font-bold text-white hover:brightness-110 disabled:opacity-40"
           >
             Herhaal ({dueCards.length})
           </button>
-          <Link href="/leerpad" className="rounded-full bg-ambu-blauw text-white px-5 py-3 font-bold kaart">
+          <Link href="/leerpad" className="knop bg-ambu-blauw text-white px-5 py-3 font-bold">
             Nieuwe kaarten leren
           </Link>
           <button onClick={() => start(true)} disabled={!pool.length} className="rounded-xl bg-white px-5 py-3 font-semibold kaart hover:bg-slate-50 disabled:opacity-40">
@@ -131,10 +131,10 @@ export function Flashcards() {
           {done} kaarten beoordeeld, waarvan {goed} goed ({done ? Math.round((goed / done) * 100) : 0}%).
         </p>
         <div className="flex justify-center gap-3">
-          <button onClick={() => setQueue(null)} className="rounded-full bg-ambu-blauw px-4 py-2 font-semibold text-white">
+          <button onClick={() => setQueue(null)} className="knop bg-ambu-blauw px-4 py-2 font-semibold text-white">
             Nieuwe sessie
           </button>
-          <Link href="/" className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
+          <Link href="/" className="knop bg-white px-4 py-2 font-semibold">
             Naar dashboard
           </Link>
         </div>
@@ -188,7 +188,7 @@ export function Flashcards() {
       </div>
 
       {!flipped ? (
-        <button onClick={() => setFlipped(true)} className="w-full rounded-full bg-ambu-blauw py-4 text-lg font-bold text-white kaart hover:brightness-125">
+        <button onClick={() => setFlipped(true)} className="w-full knop bg-ambu-blauw py-4 text-lg font-bold text-white hover:brightness-125">
           Toon antwoord <span className="text-xs font-normal opacity-60">(spatie)</span>
         </button>
       ) : (

@@ -65,14 +65,14 @@ export function Rekenen() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               disabled={res !== null}
-              className="w-full rounded-xl border-2 border-slate-200 px-3 py-2 text-lg outline-none focus:border-ambu-blauw"
+              className="w-full rounded-xl border-2 border-ambu-donker px-3 py-2 text-lg outline-none focus:border-ambu-blauw"
               placeholder="bijv. 1,8"
             />
             <span className="self-center font-semibold">{o.eenheid}</span>
           </div>
         </label>
         {res === null ? (
-          <button className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">Controleer</button>
+          <button className="w-full knop bg-ambu-blauw py-3 font-bold text-white">Controleer</button>
         ) : (
           <div className={`rounded-xl p-4 text-sm ${res ? "bg-green-50" : "bg-red-50 shake"}`}>
             <p className="font-bold">{res ? <span className="text-green-800">Goed gerekend</span> : <span className="text-ambu-rood">Niet juist</span>}</p>
@@ -87,7 +87,7 @@ export function Rekenen() {
         )}
       </form>
       {res !== null && (
-        <button onClick={volgende} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">
+        <button onClick={volgende} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
           Volgende som →
         </button>
       )}

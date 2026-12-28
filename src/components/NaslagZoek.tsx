@@ -28,7 +28,7 @@ export function NaslagZoek() {
         value={q}
         onChange={(e) => setQ(e.target.value)}
         placeholder="Zoek protocol, medicijn, verrichting…"
-        className="w-full rounded-xl border-2 border-slate-200 bg-white px-4 py-3 outline-none focus:border-ambu-blauw"
+        className="w-full rounded-xl border-2 border-ambu-donker bg-white px-4 py-3 outline-none focus:border-ambu-blauw"
       />
       {res.length > 0 && (
         <ul className="mt-2 divide-y divide-slate-100 rounded-xl bg-white kaart">

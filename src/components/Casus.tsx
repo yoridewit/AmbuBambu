@@ -128,17 +128,17 @@ export function CasusSpeler({ casus }: { casus: Casus }) {
                 setGoed(0);
                 setKlaar(false);
               }}
-              className="rounded-xl bg-slate-100 px-4 py-2 font-semibold"
+              className="knop bg-white px-4 py-2 font-semibold"
             >
               Opnieuw
             </button>
-            <Link href="/casussen" className="rounded-full bg-ambu-blauw px-4 py-2 font-semibold text-white">
+            <Link href="/casussen" className="knop bg-ambu-blauw px-4 py-2 font-semibold text-white">
               Volgende casus
             </Link>
           </div>
         </div>
       ) : stap < 0 ? (
-        <button onClick={() => setStap(0)} className="w-full rounded-full bg-ambu-blauw text-white py-4 text-lg font-extrabold kaart hover:brightness-105">
+        <button onClick={() => setStap(0)} className="w-full knop bg-ambu-blauw text-white py-4 text-lg font-extrabold hover:brightness-105">
           Aanrijden!
         </button>
       ) : (
@@ -165,7 +165,7 @@ export function CasusSpeler({ casus }: { casus: Casus }) {
                   <p className="mb-1 font-bold">{s.opties[gekozen].juist ? <span className="text-green-800">Juist</span> : <span className="text-ambu-rood">Niet de beste keuze</span>}</p>
                   <p>{s.uitleg}</p>
                 </div>
-                <button onClick={verder} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">
+                <button onClick={verder} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
                   {stap + 1 >= casus.stappen.length ? "Afronden" : "Verder →"}
                 </button>
               </>

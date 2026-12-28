@@ -98,7 +98,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
         <Link
           href="/account"
           onClick={(e) => e.currentTarget.closest("dialog")?.close()}
-          className="block w-full rounded-full bg-ambu-blauw py-3 text-center font-bold text-white"
+          className="block w-full knop bg-ambu-blauw py-3 text-center font-bold text-white"
         >
           Inloggen of account maken
         </Link>
@@ -109,7 +109,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
       <div className="space-y-3 text-center" role="status">
         <Uitslag goed />
         <p className="font-bold">Bedankt, je feedback is verstuurd!</p>
-        <button type="button" onClick={() => setStatus("invullen")} className="rounded-xl bg-slate-100 px-4 py-2 text-sm font-semibold">
+        <button type="button" onClick={() => setStatus("invullen")} className="knop bg-white px-4 py-2 text-sm font-semibold">
           Nog iets doorgeven
         </button>
       </div>
@@ -123,7 +123,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
             type="button"
             aria-pressed={soort === s.id}
             onClick={() => setSoort(s.id)}
-            className={`rounded-full border-2 px-3 py-1.5 text-sm font-semibold ${soort === s.id ? "border-ambu-blauw bg-ambu-blauw text-white" : "border-slate-200 bg-white"}`}
+            className={`rounded-full border-2 px-3 py-1.5 text-sm font-semibold ${soort === s.id ? "border-ambu-blauw bg-ambu-blauw text-white" : "border-ambu-donker bg-white"}`}
           >
             {s.label}
           </button>
@@ -137,7 +137,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
         rows={5}
         aria-label="Je feedback"
         placeholder="Wat klopt er niet, of wat kan beter?"
-        className="w-full rounded-xl border-2 border-slate-200 px-3 py-2 outline-none focus:border-ambu-blauw"
+        className="w-full rounded-xl border-2 border-ambu-donker px-3 py-2 outline-none focus:border-ambu-blauw"
       />
       {plek && (
         <p className="rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-600">
@@ -152,7 +152,7 @@ function FeedbackFormulier({ pad, plek }: { pad: string; plek: string }) {
           {fout}
         </p>
       )}
-      <button disabled={!tekst.trim() || status === "bezig"} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white disabled:opacity-50">
+      <button disabled={!tekst.trim() || status === "bezig"} className="w-full knop bg-ambu-blauw py-3 font-bold text-white disabled:opacity-50">
         {status === "bezig" ? "Versturen…" : "Verstuur"}
       </button>
     </form>

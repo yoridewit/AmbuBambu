@@ -147,7 +147,7 @@ export function Quiz() {
           <Select label="Thema" value={thema} onChange={setThema} options={[["", "Alle thema's"], ...THEMAS.slice(0, 12).map((t) => [t.key, t.label] as [string, string])]} />
           <Select label="Protocol" value={pageId} onChange={setPageId} options={[["", "Alle protocollen"], ...PROTOCOLS.map((p) => [p.id, p.title] as [string, string])]} />
         </div>
-        <button onClick={start} className="rounded-full bg-ambu-blauw px-6 py-3 text-lg font-bold text-white kaart hover:brightness-110">
+        <button onClick={start} className="knop bg-ambu-blauw px-6 py-3 text-lg font-bold text-white hover:brightness-110">
           Start {snel ? "snelronde" : "quiz"}
         </button>
       </div>
@@ -162,10 +162,10 @@ export function Quiz() {
         <h2 className="text-xl font-extrabold">{snel ? `${score} punten!` : `${score} van de ${RONDE} goed`}</h2>
         {snel && <p className="text-sm text-slate-500">{score >= record && score > 0 ? "Nieuw record!" : `Record: ${record}`}</p>}
         <div className="flex justify-center gap-3">
-          <button onClick={start} className="rounded-full bg-ambu-blauw px-4 py-2 font-semibold text-white">
+          <button onClick={start} className="knop bg-ambu-blauw px-4 py-2 font-semibold text-white">
             Nog een ronde
           </button>
-          <button onClick={() => setKlaar(false)} className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
+          <button onClick={() => setKlaar(false)} className="knop bg-white px-4 py-2 font-semibold">
             Instellingen
           </button>
         </div>
@@ -177,7 +177,7 @@ export function Quiz() {
     return (
       <div className="space-y-3">
         <p>Er konden geen vragen gemaakt worden voor deze selectie.</p>
-        <button onClick={() => setRunning(false)} className="rounded-xl bg-slate-100 px-4 py-2">
+        <button onClick={() => setRunning(false)} className="knop bg-white px-4 py-2">
           Terug
         </button>
       </div>
@@ -247,7 +247,7 @@ export function Quiz() {
         )}
       </div>
       {gekozen !== null && !snel && (
-        <button onClick={verder} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">
+        <button onClick={verder} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
           {nr >= RONDE ? "Bekijk resultaat" : "Volgende vraag →"}
         </button>
       )}

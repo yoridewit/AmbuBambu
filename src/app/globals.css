@@ -21,8 +21,21 @@ body {
   color: #14214a;
 }
 
-.kaart {
-  border: 1.5px solid var(--color-lijn);
+/* dezelfde stevige rand met schaduw als de meerkeuze-antwoorden */
+.kaart,
+.knop {
+  border: 2px solid var(--color-ambu-donker);
+  box-shadow: 4px 4px 0 var(--color-ambu-donker);
+}
+.knop {
+  border-radius: 0.875rem;
+}
+.knop:active {
+  translate: 2px 2px;
+  box-shadow: 2px 2px 0 var(--color-ambu-donker);
+}
+.knop:disabled {
+  translate: none;
 }
 
 /* meerkeuze-antwoorden */

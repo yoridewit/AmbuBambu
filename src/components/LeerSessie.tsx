@@ -119,7 +119,7 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
               if (!progress.gelezen[pageId]) markGelezen(pageId);
               startStapel();
             }}
-            className="w-full rounded-full bg-ambu-blauw py-4 text-lg font-bold text-white kaart hover:brightness-110"
+            className="w-full knop bg-ambu-blauw py-4 text-lg font-bold text-white hover:brightness-110"
           >
             Gelezen, start met oefenen →
           </button>
@@ -134,7 +134,7 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
               : `Klaar voor een stapel van max. ${STAPEL} kaarten? ${totaal - st.geleerd} kaarten te gaan.`}
           </p>
           {st.geleerd < totaal && (
-            <button onClick={startStapel} className="rounded-full bg-ambu-blauw px-6 py-3 font-bold text-white">
+            <button onClick={startStapel} className="knop bg-ambu-blauw px-6 py-3 font-bold text-white">
               Start stapel
             </button>
           )}
@@ -167,7 +167,7 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
                 gekozen === null ? (
                   <div className="space-y-2">
                     <p className="text-sm text-slate-500">Bedenk het antwoord en bekijk het dan.</p>
-                    <button onClick={() => setGekozen(-1)} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">
+                    <button onClick={() => setGekozen(-1)} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
                       Toon antwoord
                     </button>
                   </div>
@@ -181,7 +181,7 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
                         <button onClick={() => antwoord(false, -2)} className="rounded-xl bg-red-500 py-2 font-semibold text-white">
                           Nog niet
                         </button>
-                        <button onClick={() => antwoord(true, -3)} className="rounded-full bg-ambu-blauw py-2 font-semibold text-white">
+                        <button onClick={() => antwoord(true, -3)} className="knop bg-ambu-blauw py-2 font-semibold text-white">
                           Wist ik
                         </button>
                       </div>
@@ -206,7 +206,7 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
             )}
           </div>
           {gekozen !== null && gekozen !== -1 && (
-            <button onClick={verder} className="w-full rounded-full bg-ambu-blauw py-3 font-bold text-white">
+            <button onClick={verder} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
               Verder →
             </button>
           )}
@@ -233,16 +233,16 @@ function Klaar({ pageId, goed, beurten, opnieuw }: { pageId: string; goed: numbe
       </p>
       <div className="flex flex-wrap justify-center gap-2">
         {st.status !== "klaar" && (
-          <button onClick={opnieuw} className="rounded-full bg-ambu-blauw px-4 py-2 font-semibold text-white">
+          <button onClick={opnieuw} className="knop bg-ambu-blauw px-4 py-2 font-semibold text-white">
             Volgende stapel
           </button>
         )}
         {next && next.id !== pageId && (
-          <Link href={`/leerpad/${next.cat}/${next.slug}`} className="rounded-full bg-ambu-blauw text-white px-4 py-2 font-semibold">
+          <Link href={`/leerpad/${next.cat}/${next.slug}`} className="knop bg-ambu-blauw text-white px-4 py-2 font-semibold">
             Verder: {next.title}
           </Link>
         )}
-        <Link href="/leerpad" className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
+        <Link href="/leerpad" className="knop bg-white px-4 py-2 font-semibold">
           Leerpad
         </Link>
       </div>
