@@ -81,10 +81,10 @@ export function Dashboard() {
       )}
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <Action href="/casussen" icon="ambu" vorm="rounded-full" title="Alle inzetten" sub="Kies zelf een casus" />
-        <Action href="/naslag" icon="boek" vorm="rounded-full rounded-br-md" title="Naslag" sub="Protocollen en theorie" />
-        <Action href="/quiz?snel=1" icon="klok" vorm="rounded-2xl" title="Snelronde" sub="60 seconden doseringen" />
-        <Action href="/rekenen" icon="ampul" vorm="rounded-full rounded-tl-md" title="Rekentrainer" sub="mg/kg bij kinderen" />
+        <Action href="/casussen" icon="ambu" title="Alle inzetten" sub="Kies zelf een casus" />
+        <Action href="/quiz" icon="quiz" title="Quiz" sub="10 vragen met uitleg" />
+        <Action href="/quiz?snel=1" icon="klok" title="Snelronde" sub="60 seconden doseringen" />
+        <Action href="/naslag" icon="boek" title="Naslag" sub="Protocollen en theorie" />
       </section>
 
       <section className="rounded-2xl bg-white p-5 kaart">
@@ -168,10 +168,10 @@ export function Dashboard() {
   );
 }
 
-function Action({ href, icon, vorm, title, sub }: { href: string; icon: IconNaam; vorm: string; title: string; sub: string }) {
+function Action({ href, icon, title, sub }: { href: string; icon: IconNaam; title: string; sub: string }) {
   return (
     <Link href={href} className="kaart group flex items-center gap-3 rounded-2xl bg-white p-2.5 hover:bg-ambu-blauw/5">
-      <span className={`grid h-12 w-12 shrink-0 place-items-center bg-ambu-blauw/10 text-ambu-blauw ${vorm}`}>
+      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-ambu-blauw/10 text-ambu-blauw">
         <Icon naam={icon} size={24} />
       </span>
       <span>
