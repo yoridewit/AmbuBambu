@@ -13,7 +13,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ cat: string; slug: string }> }) {
   const { cat, slug } = await params;
   const p = getPage(`${cat}/${slug}`);
-  return { title: p ? `${p.title} · AmbuBambu` : "AmbuBambu" };
+  return { title: p ? `${p.title} · Ambuddy` : "Ambuddy" };
 }
 
 const href = (p: P) => `/naslag/${p.cat}/${p.slug}`;

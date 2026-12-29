@@ -1,4 +1,4 @@
-# 🚑 AmbuBambu: LPA leren
+# 🚑 Ambuddy: LPA leren
 
 Een leerwebsite voor het **Landelijk Protocol Ambulancezorg (LPA)**, gemaakt voor de opleiding ambulanceverpleegkundige.
 

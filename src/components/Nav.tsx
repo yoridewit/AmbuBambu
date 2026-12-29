@@ -24,7 +24,7 @@ export function Nav() {
         <div className="mx-auto flex max-w-5xl items-center gap-4 px-4 py-2.5">
           <div className="flex items-start">
             <Link href="/" className="text-xl font-bold tracking-tight text-ambu-donker">
-              ambu<span className="text-ambu-blauw">bambu</span>
+              am<span className="text-ambu-blauw">buddy</span>
             </Link>
             {/* ruime klikzone om het kleine label */}
             <Link href="/beta" title="Dit is een beta: lees wat dat betekent" className="-my-2.5 pt-2.5 pr-3 pb-5 pl-0.5 text-xs leading-4 font-semibold text-ambu-blauw hover:underline">

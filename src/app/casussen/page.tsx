@@ -3,7 +3,7 @@ import { INZETTEN } from "@/lib/inzet";
 import { CasusLijst } from "@/components/Casus";
 import { InzetLijst } from "@/components/Inzet";
 
-export const metadata = { title: "Casussen · AmbuBambu" };
+export const metadata = { title: "Casussen · Ambuddy" };
 
 export default function Page() {
   return (

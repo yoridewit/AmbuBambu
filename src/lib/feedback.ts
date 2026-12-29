@@ -111,7 +111,7 @@ export function feedbackAlsTekst(lijst: Feedback[]) {
     const waar = f.plek ? `${f.plek} (${f.pad})` : f.pad === "/feedback" ? "algemeen" : f.pad;
     return `## ${i + 1}. ${soort}\nDatum: ${datum}\nWaar: ${waar}\n\n${f.tekst}`;
   });
-  return [`# Feedback van testers op AmbuBambu, een leerwebsite voor het Landelijk Protocol Ambulancezorg (${lijst.length})`, ...berichten].join("\n\n");
+  return [`# Feedback van testers op Ambuddy, een leerwebsite voor het Landelijk Protocol Ambulancezorg (${lijst.length})`, ...berichten].join("\n\n");
 }
 
 /* ---------- rol ---------- */

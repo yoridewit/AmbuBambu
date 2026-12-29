@@ -3,7 +3,7 @@ import { CATEGORIES } from "@/lib/content-server";
 import { NaslagZoek } from "@/components/NaslagZoek";
 import { Icon, type IconNaam } from "@/components/Icon";
 
-export const metadata = { title: "Naslag · AmbuBambu" };
+export const metadata = { title: "Naslag · Ambuddy" };
 
 const ICONS: Record<string, IconNaam> = {
   protocollen: "lijst",

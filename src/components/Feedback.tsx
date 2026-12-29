@@ -166,7 +166,7 @@ export function FeedbackPagina() {
     <div className="mx-auto max-w-lg space-y-4">
       <h1 className="text-2xl font-extrabold">Feedback</h1>
       <p className="text-sm text-slate-600">
-        Wat vind je van AmbuBambu? Gaat het over een bepaalde inzet of vraag, gebruik dan de knop <b>Feedback</b> in het menu op dat scherm. Dan zien we meteen waar het over gaat.
+        Wat vind je van Ambuddy? Gaat het over een bepaalde inzet of vraag, gebruik dan de knop <b>Feedback</b> in het menu op dat scherm. Dan zien we meteen waar het over gaat.
       </p>
       {admin && (
         <Link href="/admin/feedback" className="block rounded-xl bg-ambu-geel p-3 text-sm font-semibold">

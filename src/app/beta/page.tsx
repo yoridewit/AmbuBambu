@@ -1,12 +1,12 @@
 import Link from "next/link";
 
-export const metadata = { title: "Beta · AmbuBambu" };
+export const metadata = { title: "Beta · Ambuddy" };
 
 export default function Page() {
   return (
     <div className="mx-auto max-w-lg space-y-4">
       <h1 className="text-2xl font-extrabold">Dit is een beta</h1>
-      <p>AmbuBambu is nog in ontwikkeling. Je kunt alles al gebruiken, maar er kunnen nog fouten in zitten.</p>
+      <p>Ambuddy is nog in ontwikkeling. Je kunt alles al gebruiken, maar er kunnen nog fouten in zitten.</p>
 
       <section className="space-y-2 rounded-2xl bg-white p-5 kaart">
         <h2 className="font-bold">Controleer wat je leert</h2>
@@ -14,7 +14,7 @@ export default function Page() {
           De inzetten, casussen en quizvragen zijn zelf samengesteld op basis van het Landelijk Protocol Ambulancezorg. Een vraag, antwoord of dosering kan dus onjuist of onvolledig zijn.
         </p>
         <p className="text-sm">
-          Gebruik AmbuBambu alleen om te leren. Raadpleeg in de praktijk altijd de officiële Ambulancezorg-app.
+          Gebruik Ambuddy alleen om te leren. Raadpleeg in de praktijk altijd de officiële Ambulancezorg-app.
         </p>
       </section>
 
