@@ -7,6 +7,7 @@ import { pageMastery, themaMastery, totalMastery, masteryColor } from "@/lib/mas
 import { INZETTEN, inzetKey, volgendeInzet } from "@/lib/inzet";
 import { dayKey, addDays } from "@/lib/dates";
 import { Ring, Bar } from "./Ring";
+import { Icon, type IconNaam } from "./Icon";
 
 export function Dashboard() {
   const { progress, ready, user, firebaseEnabled } = useProgress();
@@ -28,65 +29,65 @@ export function Dashboard() {
 
   return (
     <div className="space-y-6">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+        <h1 className="text-xl font-bold">{user ? `Hoi ${user.displayName?.split(" ")[0] ?? ""}!` : "Welkom!"}</h1>
+        <p className="text-sm font-semibold text-slate-500">
+          Level {lv.level} · {rang(lv.level)}
+        </p>
+      </div>
+
       {next && (
-        <Link
-          href={`/inzet/${next.id}`}
-          className="group block overflow-hidden rounded-2xl bg-ambu-geel p-5 shadow-md transition hover:-translate-y-0.5 hover:shadow-lg sm:p-6"
-        >
-          <div className="flex items-center gap-4">
-            <span className="text-5xl transition group-hover:scale-110">🚨</span>
-            <div className="flex-1">
-              <div className="text-xs font-bold uppercase tracking-wide text-ambu-donker/70">Verder leren · volgende inzet</div>
-              <div className="mt-0.5 text-xl font-extrabold text-ambu-donker">{next.titel}</div>
-              <p className="mt-1 line-clamp-2 text-sm text-ambu-donker/80">
-                <b>{next.melding.urgentie}</b> · {next.melding.tekst}
-              </p>
-              <p className="mt-2 text-xs text-ambu-donker/60">
-                {THEMA[next.thema]?.label} · {next.niveau} · {gedaan} van {INZETTEN.length} inzetten gedaan
-              </p>
-            </div>
-            <span className="hidden rounded-xl bg-ambu-donker px-4 py-3 font-bold text-white sm:block">Start →</span>
+        <Link href={`/inzet/${next.id}`} className="kaart group relative block overflow-hidden rounded-[1.625rem] bg-ambu-blauw p-5 text-white sm:p-7">
+          {/* twee ambulancestrepen in de hoek */}
+          <svg aria-hidden="true" viewBox="0 0 100 100" className="absolute top-0 right-0 h-28 w-28">
+            <path d="M50 0H72L100 28V50Z" fill="#d5281b" />
+            <path d="M16 0H38L100 62V84Z" fill="#f6ea2d" />
+          </svg>
+          <div className="flex items-center gap-2 text-sm font-semibold">
+            <span className="rounded-lg bg-ambu-rood px-2 py-0.5 font-bold">{next.melding.urgentie}</span>
+            Volgende inzet
           </div>
+          <h2 className="mt-9 text-2xl leading-tight font-bold sm:mt-4 sm:max-w-2xl sm:text-3xl">{next.titel}</h2>
+          <p className="mt-2 line-clamp-2 max-w-2xl text-[15px] text-white/85">{next.melding.tekst}</p>
+          <p className="mt-2 text-xs text-white/70">
+            {THEMA[next.thema]?.label} · {next.niveau} · {gedaan} van {INZETTEN.length} inzetten gedaan
+          </p>
+          <span className="mt-4 flex h-12 items-center justify-center rounded-full bg-white font-bold text-ambu-blauw group-hover:bg-ambu-geel group-hover:text-ambu-donker sm:w-60">
+            Start de inzet
+          </span>
         </Link>
       )}
 
-      <section className="relative overflow-hidden rounded-2xl bg-ambu-donker p-5 text-white shadow-lg sm:p-7">
-        <div className="battenburg absolute inset-x-0 bottom-0 h-2 opacity-90" />
-        <div className="flex flex-wrap items-center gap-6">
+      <div className="space-y-1.5">
+        <div className="flex items-center gap-3 text-sm">
+          <span>Dagdoel</span>
           <div className="flex-1">
-            <p className="text-sm text-white/70">{user ? `Hoi ${user.displayName?.split(" ")[0] ?? ""}!` : "Welkom!"}</p>
-            <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">
-              Level {lv.level} · <span className="text-ambu-geel">{rang(lv.level)}</span>
-            </h1>
-            <div className="mt-3 max-w-sm">
-              <Bar pct={lv.pct} color="#ffe500" />
-              <p className="mt-1 text-xs text-white/60">
-                {progress.xp - lv.from} / {lv.to - lv.from} punten naar level {lv.level + 1}
-              </p>
-            </div>
+            <Bar pct={Math.min(1, vandaag / progress.dagdoel)} color="#1f479d" />
           </div>
-          <div className="flex gap-5 text-center">
-            <Stat big={`🔥 ${progress.streak.current}`} small={`streak · record ${progress.streak.best}`} />
-            <Stat big={`${vandaag}/${progress.dagdoel}`} small="dagdoel" />
-            <Stat big={`${Math.round(tot.pct * 100)}%`} small="LPA beheerst" />
-          </div>
+          <b>
+            {vandaag}/{progress.dagdoel}
+          </b>
         </div>
-      </section>
+        <p className="text-xs text-slate-500">
+          {progress.streak.current} dagen op rij (record {progress.streak.best}) · {Math.round(tot.pct * 100)}% LPA beheerst · {progress.xp - lv.from}/{lv.to - lv.from} punten naar level{" "}
+          {lv.level + 1}
+        </p>
+      </div>
 
       {!user && firebaseEnabled && (
-        <Link href="/account" className="block rounded-xl border border-ambu-groen/30 bg-ambu-groen/5 p-3 text-sm text-ambu-groen">
-          💾 Je voortgang staat nu alleen in deze browser. <b>Log in</b> om hem op al je apparaten te bewaren.
+        <Link href="/account" className="block rounded-xl border border-ambu-blauw/30 bg-ambu-blauw/5 p-3 text-sm text-ambu-blauw">
+          Je voortgang staat nu alleen in deze browser. <b>Log in</b> om hem op al je apparaten te bewaren.
         </Link>
       )}
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <Action href="/casussen" emoji="🚑" title="Alle inzetten" sub="Kies zelf een casus" />
-        <Action href="/naslag" emoji="📖" title="Naslag" sub="Protocollen en theorie" />
-        <Action href="/quiz?snel=1" emoji="⚡" title="Snelronde" sub="60 seconden doseringen" />
-        <Action href="/rekenen" emoji="🧮" title="Rekentrainer" sub="mg/kg bij kinderen" />
+        <Action href="/casussen" icon="ambu" title="Alle inzetten" sub="Kies zelf een casus" />
+        <Action href="/quiz" icon="quiz" title="Quiz" sub="10 vragen met uitleg" />
+        <Action href="/quiz?snel=1" icon="klok" title="Snelronde" sub="60 seconden doseringen" />
+        <Action href="/naslag" icon="boek" title="Naslag" sub="Protocollen en theorie" />
       </section>
 
-      <section className="rounded-2xl bg-white p-5 shadow-sm">
+      <section className="rounded-2xl bg-white p-5 kaart">
         <h2 className="mb-3 font-bold">Laatste 14 dagen</h2>
         <div className="flex gap-1.5">
           {week.map((d) => {
@@ -95,7 +96,7 @@ export function Dashboard() {
             return (
               <div key={d} className="flex flex-1 flex-col items-center gap-1" title={`${d}: ${n} activiteiten`}>
                 <div className="flex h-16 w-full items-end overflow-hidden rounded-md bg-slate-100">
-                  <div className="w-full rounded-md" style={{ height: `${Math.max(n ? 8 : 0, pct * 100)}%`, background: pct >= 1 ? "#0f9b8e" : "#ffe500" }} />
+                  <div className="w-full rounded-md" style={{ height: `${Math.max(n ? 8 : 0, pct * 100)}%`, background: pct >= 1 ? "#1f479d" : "#8aa0d6" }} />
                 </div>
                 <span className="text-[10px] text-slate-400">{d.slice(8)}</span>
               </div>
@@ -104,7 +105,7 @@ export function Dashboard() {
         </div>
       </section>
 
-      <section className="rounded-2xl bg-white p-5 shadow-sm">
+      <section className="rounded-2xl bg-white p-5 kaart">
         <h2 className="mb-4 font-bold">Beheersing per thema</h2>
         <div className="grid grid-cols-3 gap-4 sm:grid-cols-4 lg:grid-cols-6">
           {THEMAS.filter((t) => t.key !== "overig").map((t) => {
@@ -124,8 +125,8 @@ export function Dashboard() {
       </section>
 
       {zwakste.length > 0 && (
-        <section className="rounded-2xl bg-white p-5 shadow-sm">
-          <h2 className="mb-3 font-bold">Hier zitten je gaten 🎯</h2>
+        <section className="rounded-2xl bg-white p-5 kaart">
+          <h2 className="mb-3 font-bold">Hier zitten je gaten</h2>
           <ul className="space-y-2">
             {zwakste.map(({ p, m, inzet }) => (
               <li key={p.id} className="flex items-center gap-3">
@@ -147,7 +148,7 @@ export function Dashboard() {
         </section>
       )}
 
-      <section className="rounded-2xl bg-white p-5 shadow-sm">
+      <section className="rounded-2xl bg-white p-5 kaart">
         <h2 className="mb-3 font-bold">Alle protocollen</h2>
         <div className="grid grid-cols-1 gap-x-6 gap-y-1.5 sm:grid-cols-2">
           {protos.map(({ p, m }) => (
@@ -160,32 +161,22 @@ export function Dashboard() {
         </div>
       </section>
 
-      <Link href="/feedback" className="block rounded-xl bg-white p-4 text-center text-sm shadow-sm hover:bg-slate-50">
-        💬 Iets gezien dat niet klopt, of een idee? <b>Geef feedback</b>
+      <Link href="/feedback" className="block rounded-xl bg-white p-4 text-center text-sm kaart hover:bg-slate-50">
+        Iets gezien dat niet klopt, of een idee? <b>Geef feedback</b>
       </Link>
     </div>
   );
 }
 
-function Stat({ big, small }: { big: string; small: string }) {
+function Action({ href, icon, title, sub }: { href: string; icon: IconNaam; title: string; sub: string }) {
   return (
-    <div>
-      <div className="text-2xl font-extrabold">{big}</div>
-      <div className="text-[11px] text-white/60">{small}</div>
-    </div>
-  );
-}
-
-function Action({ href, emoji, title, sub, hot }: { href: string; emoji: string; title: string; sub: string; hot?: boolean }) {
-  return (
-    <Link
-      href={href}
-      className={`group flex items-center gap-3 rounded-2xl p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md ${hot ? "bg-ambu-geel" : "bg-white"}`}
-    >
-      <span className="text-3xl transition group-hover:scale-110">{emoji}</span>
+    <Link href={href} className="kaart group flex items-center gap-3 rounded-2xl bg-white p-2.5 hover:bg-ambu-blauw/5">
+      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-ambu-blauw/10 text-ambu-blauw">
+        <Icon naam={icon} size={24} />
+      </span>
       <span>
         <span className="block font-bold">{title}</span>
-        <span className="block text-xs text-slate-600">{sub}</span>
+        <span className="block text-sm text-slate-500">{sub}</span>
       </span>
     </Link>
   );

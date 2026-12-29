@@ -124,6 +124,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -254,7 +255,16 @@
       ],
       "nabespreking": "De kern van deze inzet: snel een 12-afleidingen-ECG (binnen 10 minuten na aankomst), STEMI herkennen, antistolling starten en zonder omweg naar het PCI-centrum. Laat de aortadissectie niet uit beeld verdwijnen (RR links en rechts, scheurende pijn naar de rug). Leerboek H42: wees voorzichtig met nitroglycerine bij een (onbekende) aortaklepstenose; de daling van de preload kan dan een collaps geven.",
       "controleren": [
-        "Keuze P2Y12-remmer (prasugrel of ticagrelor) verschilt per regio; jouw regio (IJsselland) gebruikt ticagrelor."
+        {
+          "tekst": "Keuze P2Y12-remmer (prasugrel of ticagrelor) verschilt per regio; jouw regio (IJsselland) gebruikt ticagrelor. Het leerboek geeft geen voorkeur.",
+          "citaten": [
+            {
+              "citaat": "In dit kader ontvangen patiënten acetylsalicylzuur en een trombocytenaggregatieremmer (bijvoorbeeld ticagrelor, clopidogrel of prasugrel).",
+              "bron": "h42",
+              "plek": "par. 42.11"
+            }
+          ]
+        }
       ],
       "bron": "LPA 11: Acuut Coronair Syndroom, medicatie nitroglycerine"
     },
@@ -384,6 +394,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -606,6 +617,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -817,6 +829,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "SVT met een instabiele circulatie",
+              "juist": true
+            },
+            {
+              "tekst": "Sinustachycardie door een paniekaanval",
+              "juist": false,
+              "feedback": "Een plots begonnen ritme van 196/min zonder zichtbare P-toppen, met een RR van 85/55, past niet bij paniek."
+            },
+            {
+              "tekst": "Ventrikeltachycardie met instabiele circulatie",
+              "juist": false,
+              "feedback": "De QRS-complexen zijn smal. Een ventrikeltachycardie is meestal breed."
+            },
+            {
+              "tekst": "Atriumfibrilleren met een snelle volgrespons",
+              "juist": false,
+              "feedback": "Atriumfibrilleren is irregulair, dit ritme is regulair."
+            }
+          ],
+          "uitleg": "Een plotselinge, regulaire smalcomplextachycardie van 196/min zonder zichtbare P-toppen is een SVT. Met een RR van 85/55, bleekheid en zweten is de circulatie instabiel. Je gaat verder met het protocol Tachycardie volwassene.",
+          "pagina": "protocollen/070-tachycardie-volwassene"
+        },
         {
           "soort": "diagnose",
           "vraag": "In welke tak van het protocol Tachycardie volwassene zit je?",
@@ -1043,6 +1083,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Exacerbatie COPD",
+              "juist": true
+            },
+            {
+              "tekst": "Acuut hartfalen met longoedeem",
+              "juist": false,
+              "feedback": "Je hoort piepen en geen crepitaties, en er is geen oedeem. Zijn voorgeschiedenis wijst ook op COPD."
+            },
+            {
+              "tekst": "Pneumonie als belangrijkste oorzaak",
+              "juist": false,
+              "feedback": "Een luchtweginfectie kan de uitlokker zijn, maar het diffuse piepen en het verlengde expirium passen bij een exacerbatie."
+            },
+            {
+              "tekst": "Hyperventilatie door angst",
+              "juist": false,
+              "feedback": "Een saturatie van 84% en gebruik van hulpademhalingsspieren passen niet bij hyperventilatie door angst."
+            }
+          ],
+          "uitleg": "Bekend met COPD, al twee dagen benauwder met groen slijm, een verlengd expirium en diffuus piepen: een exacerbatie COPD, waarschijnlijk door een luchtweginfectie. Je gaat verder met het protocol Exacerbatie astma / COPD.",
+          "pagina": "protocollen/027-exacerbatie-astma-copd"
+        },
         {
           "soort": "kennis",
           "vraag": "Op welke saturatie titreer je de zuurstof bij deze patiënt?",
@@ -1386,7 +1454,16 @@
       ],
       "nabespreking": "De AED-periode telt mee: schokken op maximaal vermogen, en tel de AED-schokken mee voor amiodaron (na de 3e en de 5e defibrillatie). Adrenaline bij VF/VT pas in het 3e blok, bij PEA/asystolie zo snel mogelijk. Na ROSC: niet blijven hyperoxygeneren, normale EtCO2, 12-afleidingen-ECG, glucose, en bij een cardiale oorzaak overleg met het PCI-centrum.",
       "controleren": [
-        "Of je na ROSC eerst stabiliseert ter plaatse of direct vertrekt, en welke streefsaturatie je regio aanhoudt (vaak 94 - 98%): het LPA noemt geen getal.",
+        {
+          "tekst": "Of je na ROSC eerst stabiliseert ter plaatse of direct vertrekt, en welke streefsaturatie je regio aanhoudt: het LPA noemt geen getal, het leerboek wel.",
+          "citaten": [
+            {
+              "citaat": "Na ROSC wil je bij een patiënt hyperoxie en hypoxemie voorkomen. … Het doel van het zuurstofbeleid is een zuurstofverzadiging van 94–98 %.",
+              "bron": "h45",
+              "plek": "par. 45.5"
+            }
+          ]
+        },
         "Of een tweede eenheid standaard meekomt bij een reanimatiemelding, verschilt per regio."
       ],
       "bron": "LPA: Reanimatie volwassene, Post-reanimatie behandeling bij ROSC"

@@ -5,10 +5,10 @@ import { fb } from "./firebase";
 import { useProgress } from "./progress";
 
 export const SOORTEN = [
-  { id: "inhoud", label: "Fout in de inhoud", emoji: "🩺" },
-  { id: "bug", label: "Werkt niet goed", emoji: "🐞" },
-  { id: "idee", label: "Idee", emoji: "💡" },
-  { id: "anders", label: "Anders", emoji: "💬" },
+  { id: "inhoud", label: "Fout in de inhoud" },
+  { id: "bug", label: "Werkt niet goed" },
+  { id: "idee", label: "Idee" },
+  { id: "anders", label: "Anders" },
 ] as const;
 export type Soort = (typeof SOORTEN)[number]["id"];
 export type Status = "nieuw" | "afgehandeld";

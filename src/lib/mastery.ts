@@ -58,8 +58,8 @@ export function totalMastery(p: Progress): Mastery {
 
 export function masteryColor(pct: number) {
   if (pct >= 0.8) return "#16a34a";
-  if (pct >= 0.5) return "#84cc16";
-  if (pct >= 0.25) return "#f59e0b";
-  if (pct > 0) return "#ef4444";
+  if (pct >= 0.5) return "#1f479d";
+  if (pct >= 0.25) return "#8aa0d6";
+  if (pct > 0) return "#d5281b";
   return "#cbd5e1";
 }

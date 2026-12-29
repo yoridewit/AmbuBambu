@@ -105,7 +105,7 @@ function ziekteVraag(): QuizVraag | null {
   if (woorden.some((w) => plat(txt).includes(w)) || txt.length < 40 || /\?/.test(z.secties[key].split("\n")[0])) return null;
   return build(
     `zs-${z.id}`,
-    `🧠 Welk ziektebeeld past het best bij deze presentatie?\n\n> ${txt.replace(/\n/g, "\n> ")}`,
+    `Welk ziektebeeld past het best bij deze presentatie?\n\n> ${txt.replace(/\n/g, "\n> ")}`,
     z.title,
     pool.filter((x) => x.id !== z.id).map((x) => x.title),
     `Dit is het ziektescript **${z.title}**. Vergelijk de mechanismen en het tijdsaspect met de afleiders.`,
@@ -122,7 +122,7 @@ function medKennisVraag(): QuizVraag | null {
   const wat = /contra/.test(c.front) ? "contra-indicatie(s)" : "eigenschappen";
   return build(
     `mk-${c.id}`,
-    `💊 Bij welk medicijn horen deze ${wat}?\n\n${c.back}`,
+    `Bij welk medicijn horen deze ${wat}?\n\n${c.back}`,
     naam,
     uniq(pool.map((x) => PAGE[x.pageId]?.title ?? "")).filter((n) => n !== naam),
     `Dit zijn de ${wat} van **${naam}**.`,

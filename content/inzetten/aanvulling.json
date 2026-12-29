@@ -108,6 +108,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Corpus alienum met een niet-effectieve hoest",
+              "juist": true
+            },
+            {
+              "tekst": "Corpus alienum met een effectieve hoest",
+              "juist": false,
+              "feedback": "Ze hoest stil, zonder stemgeluid, en haar saturatie is 82%. Deze hoest is niet effectief."
+            },
+            {
+              "tekst": "Anafylaxie door iets wat ze heeft gegeten",
+              "juist": false,
+              "feedback": "Er is geen zwelling van lippen of gezicht en er zijn geen huidafwijkingen. Het begon direct bij het verslikken."
+            },
+            {
+              "tekst": "Laryngitis subglottica met ernstige stridor",
+              "juist": false,
+              "feedback": "Er is geen blafhoest en het begon plots tijdens het eten."
+            }
+          ],
+          "uitleg": "Plots begonnen tijdens het eten, een stille hoest en nauwelijks ademgeruis: een corpus alienum dat de luchtweg bijna afsluit. In het protocol Corpus alienum bepalen het bewustzijn en de kracht van de hoest wat je doet.",
+          "pagina": "protocollen/023-corpus-alienum"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Ze is alert, maar de hoest is niet effectief. Wat doe je?",
           "opties": [
@@ -311,6 +339,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Supraventriculaire tachycardie (SVT)",
+              "juist": true
+            },
+            {
+              "tekst": "Sinustachycardie door dehydratie",
+              "juist": false,
+              "feedback": "De fontanel is niet ingezonken en er is geen diarree. Een regelmatig ritme van 270/min zonder zichtbare P-toppen past beter bij een SVT."
+            },
+            {
+              "tekst": "Sinustachycardie door een sepsis",
+              "juist": false,
+              "feedback": "Hij heeft geen koorts en is alert. Houd sepsis in je achterhoofd, maar dit ritme past beter bij een SVT."
+            },
+            {
+              "tekst": "Bronchiolitis met een snelle hartslag",
+              "juist": false,
+              "feedback": "Er zijn geen intrekkingen of crepitaties en de saturatie is 97%. Het probleem zit in de C."
+            }
+          ],
+          "uitleg": "Een regelmatige smalcomplextachycardie van 270/min zonder zichtbare P-toppen, zonder koorts of vochtverlies als verklaring, past bij een SVT. Je gaat verder met het protocol Tachycardie kind.",
+          "pagina": "protocollen/069-tachycardie-kind"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Hij is responsive. Welke behandeling van het ritme start je?",
           "opties": [
@@ -395,7 +451,26 @@
       ],
       "nabespreking": "Een SVT bij een zuigeling is meestal smalcomplex en wordt lang goed verdragen. Het LPA behandelt die in de ambulance niet: monitor en vervoer. Pas als het kind instabiel en unresponsive wordt, cardioverteer je (1, 2, 4 joule/kg). Houd sepsis en dehydratie in je differentiaaldiagnose: een sinustachycardie bij een zuigeling kan ook boven de 200 komen.",
       "controleren": [
-        "Vagale manoeuvres (bijvoorbeeld ijswater op het gezicht) bij een stabiele zuigeling staan niet in het LPA. Bespreek met je praktijkbegeleider of je regio daar afspraken over heeft."
+        {
+          "tekst": "Vagale manoeuvres bij een stabiele zuigeling staan niet in het LPA, en in het leerboek (H22 en H24 t/m H60) zijn ze ook niet gevonden. Ze komen uit andere richtlijnen. Het idee: je prikkelt de nervus vagus, die de geleiding in de AV-knoop remt, waardoor de tachycardie kan stoppen. Doe dit niet op eigen initiatief: bespreek met je praktijkbegeleider of je regio er afspraken over heeft. Druk nooit op de ogen: het leerboek waarschuwt daarvoor in de uitleg over de luchtweg van een pasgeborene.",
+          "citaten": [
+            {
+              "parafrase": "Europese richtlijn: overweeg bij een smalcomplex-SVT zonder gedecompenseerd circulatoir falen een vagale manoeuvre, zoals een aangepaste valsalvamanoeuvre (persen, dus niet uitvoerbaar op verzoek bij een baby) of een ijspakking op het gezicht",
+              "bron": "ercpls",
+              "plek": "p. 11"
+            },
+            {
+              "parafrase": "Nederlandse aanbeveling voor pasgeborenen: uitzuigen, of de duikreflex uitlokken met een natte doek met ijs op het bovenste deel van het gezicht. Maximaal 5 seconden en onder ECG-bewaking, want er is kans op 'brandwonden' door de kou en vetnecrose. In de commentaren bij de aanbeveling zijn kindercardiologen het niet eens over het gebruik van ijs",
+              "bron": "n3svt",
+              "plek": "pp. 27-28"
+            },
+            {
+              "citaat": "Vermijd hierbij druk op de oogbollen bij het te hoog plaatsen van de duimen: dit kan leiden tot vagale prikkeling (en daarmee verergering van de bradycardie) alsmede oogbeschadigingen.",
+              "bron": "h32",
+              "plek": "par. 32.4.1"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Tachycardie kind, medicatie amiodaron"
     },
@@ -507,6 +582,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Brief Resolved Unexplained Event (BRUE)",
+              "juist": true
+            },
+            {
+              "tekst": "Convulsie, nu in de postictale fase",
+              "juist": false,
+              "feedback": "Er waren geen schokken en ze was na het optillen direct weer de oude. Een postictale fase zie je niet."
+            },
+            {
+              "tekst": "Reflux of verslikking tijdens de slaap",
+              "juist": false,
+              "feedback": "Ze had niet gespuugd en niet net gedronken. Je hebt er dus geen aanwijzing voor."
+            },
+            {
+              "tekst": "Sepsis met een korte ademstilstand",
+              "juist": false,
+              "feedback": "Haar temperatuur is 37,0 °C en ze is alert, roze en huilt krachtig. Er is nu geen aanwijzing voor een infectie."
+            }
+          ],
+          "uitleg": "Een zuigeling met een schrikwekkend incident, waarvoor je in de anamnese en het onderzoek geen verklaring vindt: denk aan een BRUE. Of het echt een BRUE is, toets je in de volgende vraag aan de criteria van het protocol.",
+          "pagina": "protocollen/019-brief-resolved-unexplained-event-brue"
+        },
         {
           "soort": "diagnose",
           "vraag": "Voldoet dit aan de BRUE-criteria?",
@@ -706,6 +809,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "situatie": "Je maakt ook een rechts ECG: ST-elevatie in V4R.",
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
@@ -789,7 +893,16 @@
       ],
       "nabespreking": "Bij een onderwandinfarct met hypotensie en droge longen maak je een rechts ECG. Een rechterventrikelinfarct heeft voorbelasting nodig: vullen tot maximaal 1000 ml en geen nitraten. De beste behandeling van de shock is de PCI: kondig hem aan bij het PCI-centrum en verlies geen tijd.",
       "controleren": [
-        "De trombocytenaggregatieremmers en heparine volgen het ACS-protocol en verschillen per regio (ticagrelor, prasugrel of clopidogrel). Ze zitten daarom niet in deze inzet."
+        {
+          "tekst": "De trombocytenaggregatieremmers en heparine volgen het ACS-protocol en verschillen per regio. Ze zitten daarom niet in deze inzet. Het leerboek noemt dezelfde drie middelen, zonder voorkeur.",
+          "citaten": [
+            {
+              "citaat": "In dit kader ontvangen patiënten acetylsalicylzuur en een trombocytenaggregatieremmer (bijvoorbeeld ticagrelor, clopidogrel of prasugrel).",
+              "bron": "h42",
+              "plek": "par. 42.11"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Cardiogene shock, Acuut Coronair Syndroom"
     },
@@ -893,6 +1006,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Syncope, verdenking cardiogene oorzaak",
+              "juist": true
+            },
+            {
+              "tekst": "Syncope, waarschijnlijk een reflex syncope",
+              "juist": false,
+              "feedback": "Daarvoor moet je eerst de kenmerken met een hoog risico uitsluiten, en die zijn er hier."
+            },
+            {
+              "tekst": "Convulsie, inmiddels volledig hersteld",
+              "juist": false,
+              "feedback": "Er is geen tongbeet of incontinentie en hij was binnen een halve minuut weer helder. Dat past beter bij een syncope."
+            },
+            {
+              "tekst": "Hypoglykemie door de inspanning",
+              "juist": false,
+              "feedback": "Zijn glucose is 5,9 mmol/l."
+            }
+          ],
+          "uitleg": "Een kort bewustzijnsverlies met snel en volledig herstel is een syncope. In het protocol Syncope schat je daarna het risico op een cardiogene oorzaak in. In de volgende vraag benoem je de kenmerken die daar hier op wijzen.",
+          "pagina": "protocollen/068-syncope"
+        },
         {
           "soort": "diagnose",
           "vraag": "Welke kenmerken wijzen hier op een cardiogene syncope?",
@@ -1104,6 +1245,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Excited delirium syndrome",
+              "juist": true
+            },
+            {
+              "tekst": "Hypoglykemie met agressief gedrag",
+              "juist": false,
+              "feedback": "Zijn glucose is 6,4 mmol/l. Goed om uit te sluiten, maar het is hier niet de oorzaak."
+            },
+            {
+              "tekst": "Acute psychose zonder lichamelijke oorzaak",
+              "juist": false,
+              "feedback": "Een temperatuur van 39,8 °C, een pols van 150/min en veel cocaïne wijzen op een lichamelijk noodgeval."
+            },
+            {
+              "tekst": "Hitteberoerte door inspanning",
+              "juist": false,
+              "feedback": "De hyperthermie hoort hier bij het beeld. De extreme onrust, de kracht en de cocaïne wijzen op een excited delirium."
+            }
+          ],
+          "uitleg": "Extreme onrust en kracht, ernstige verwardheid, hyperthermie en tachycardie na cocaïnegebruik: een excited delirium syndrome. Dit is een medisch noodgeval. Je gaat verder met het gelijknamige protocol.",
+          "pagina": "protocollen/028-excited-delirium-syndrome"
+        },
+        {
           "soort": "behandeling",
           "vraag": "De-escalatie lukt niet. Welke medicatie geef je, en hoe?",
           "opties": [
@@ -1188,7 +1357,16 @@
       ],
       "nabespreking": "Een excited delirium is een medisch noodgeval, geen politiezaak. Benader veilig samen met de politie, beperk prikkels en geef direct midazolam (10 mg intranasaal of i.m.). Denk aan hyperthermie, hypoglykemie en het risico van fixatie in buikligging. Bij een paradoxale reactie geen extra midazolam maar aanvullende zorg.",
       "controleren": [
-        "Het risico van buikligging staat niet letterlijk in het LPA-protocol. Het is wel algemeen geaccepteerd; controleer de regionale afspraken met de politie.",
+        {
+          "tekst": "Het risico van buikligging staat niet letterlijk in het LPA-protocol en is ook niet in het leerboek gevonden. Het is wel algemeen geaccepteerd; controleer de regionale afspraken met de politie. Het boek beschrijft wel waarom een worsteling gevaarlijk is.",
+          "citaten": [
+            {
+              "citaat": "Een vechtpartij met de politie of hulpverleners kan de opwinding verergeren en het hart extreem belasten.",
+              "bron": "h46",
+              "plek": "par. 46.4.1"
+            }
+          ]
+        },
         "Of de MMT bij jullie esketamine voor sedatie bij zich heeft, verschilt per regio."
       ],
       "bron": "LPA: Excited delirium syndrome, Veiligheid"
@@ -1678,6 +1856,34 @@
       },
       "vragen": [
         {
+          "soort": "protocol",
+          "tussenstap": true,
+          "vraag": "Welk protocol ga je in?",
+          "opties": [
+            {
+              "tekst": "Reanimatie (besluitvorming)",
+              "juist": true
+            },
+            {
+              "tekst": "Reanimatie volwassene",
+              "juist": false,
+              "feedback": "De gestarte reanimatie neem je wel over, maar of je doorgaat beslis je met het protocol Reanimatie (besluitvorming)."
+            },
+            {
+              "tekst": "Overleden",
+              "juist": false,
+              "feedback": "Er zijn geen verschijnselen van biologische dood, zoals lijkstijfheid. Dat protocol komt pas als je besluit om niet verder te gaan."
+            },
+            {
+              "tekst": "Post-reanimatie behandeling bij ROSC",
+              "juist": false,
+              "feedback": "Er is geen ROSC: ze heeft geen pulsaties en de monitor toont asystolie."
+            }
+          ],
+          "uitleg": "Er is een circulatiestilstand en de reanimatie is al gestart. Voordat je het protocol Reanimatie volwassene volledig uitvoert, beoordeel je of reanimatie zinvol is en of er een behandelplan of wilsverklaring is.",
+          "pagina": "protocollen/063-reanimatie-besluitvorming"
+        },
+        {
           "soort": "beleid",
           "vraag": "De dochter toont de schriftelijke niet-reanimeerverklaring. Wat doe je?",
           "opties": [
@@ -1880,6 +2086,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Decompressieziekte",
+              "juist": true
+            },
+            {
+              "tekst": "Arteriële gasembolie door barotrauma",
+              "juist": false,
+              "feedback": "Die geeft klachten tijdens of kort (< 10 minuten) na het opstijgen. Hij kreeg ze na een uur, met jeuk en gewrichtspijn."
+            },
+            {
+              "tekst": "Pneumothorax door het snelle opstijgen",
+              "juist": false,
+              "feedback": "Hij is niet benauwd, het ademgeruis is symmetrisch en de saturatie is 99%."
+            },
+            {
+              "tekst": "Hypothermie door het koude water",
+              "juist": false,
+              "feedback": "Zijn temperatuur is 36,2 °C, en dit verklaart de huidafwijkingen en tintelingen niet."
+            }
+          ],
+          "uitleg": "Jeuk, een gemarmerde huid, gewrichtspijn en tintelingen in de uren na een diepe duik met een overgeslagen decompressiestop passen bij decompressieziekte. Klachten binnen 24 uur na een duik: je gaat verder met het protocol Duikmedisch incident.",
+          "pagina": "protocollen/025-duikmedisch-incident"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Zijn saturatie is 99%. Geef je zuurstof?",
           "opties": [
@@ -1963,7 +2197,21 @@
       ],
       "nabespreking": "Klachten binnen 24 uur na een duik zijn een duikincident tot het tegendeel bewezen is. FiO2 1,0 ongeacht de saturatie, ringerlactaat 1000 ml bij decompressieziekte of gasembolie, horizontaal vervoeren en vroeg overleg met een hyperbaar centrum. Sluit een (spannings)pneumothorax uit en houd hem warm.",
       "controleren": [
-        "Welk hyperbaar centrum je belt en of vervoer per helikopter (op lage hoogte) een optie is, hangt af van je regio."
+        {
+          "tekst": "Welk hyperbaar centrum je belt en of vervoer per helikopter (op lage hoogte) een optie is, hangt af van je regio. Het leerboek noemt overleg met de duikerarts in Den Helder.",
+          "citaten": [
+            {
+              "citaat": "Laagdrempelig overleg met een duikerarts van het duikmedisch centrum in Den Helder kan noodzakelijk zijn.",
+              "bron": "h39",
+              "plek": "par. 39.14"
+            },
+            {
+              "citaat": "Snelle recompressie in een hyperbare kamer is prioriteit.",
+              "bron": "h39",
+              "plek": "par. 39.14.2"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Duikmedisch incident, Keuze ziekenhuis non-trauma"
     }

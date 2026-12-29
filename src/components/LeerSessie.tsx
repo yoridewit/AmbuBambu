@@ -7,6 +7,8 @@ import { useProgress, MC_NODIG } from "@/lib/progress";
 import { afleiders, cardsVoor, maskeer, STAPEL, status, teLeren, volgende } from "@/lib/leerpad";
 import { CARD_TYPES, pageHref } from "@/lib/data";
 import type { Card } from "@/lib/types";
+import { Keuze } from "./Keuze";
+import { Uitslag } from "./Icon";
 
 type Fase = "intro" | "oefenen" | "klaar";
 
@@ -99,7 +101,7 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
             {st.geleerd}/{totaal} kaarten geleerd · <Link href={pageHref(pageId)}>naslag</Link>
           </p>
         </div>
-        <div className="flex gap-1 rounded-xl bg-white p-1 text-sm shadow-sm">
+        <div className="flex gap-1 rounded-xl bg-white p-1 text-sm kaart">
           <Stap on={effectieveFase === "intro"} n={1} onClick={() => setFase("intro")}>
             Lezen
           </Stap>
@@ -117,7 +119,7 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
               if (!progress.gelezen[pageId]) markGelezen(pageId);
               startStapel();
             }}
-            className="w-full rounded-xl bg-ambu-groen py-4 text-lg font-bold text-white shadow hover:brightness-110"
+            className="w-full knop bg-ambu-blauw py-4 text-lg font-bold text-white hover:brightness-110"
           >
             Gelezen, start met oefenen →
           </button>
@@ -125,14 +127,14 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
       )}
 
       {effectieveFase === "oefenen" && !queue.length && (
-        <div className="space-y-3 rounded-2xl bg-white p-6 text-center shadow">
+        <div className="space-y-3 rounded-2xl bg-white p-6 text-center kaart">
           <p>
             {st.geleerd === totaal
               ? "Je hebt alle kaarten van dit onderwerp geleerd. Ze komen terug bij Herhalen."
               : `Klaar voor een stapel van max. ${STAPEL} kaarten? ${totaal - st.geleerd} kaarten te gaan.`}
           </p>
           {st.geleerd < totaal && (
-            <button onClick={startStapel} className="rounded-xl bg-ambu-groen px-6 py-3 font-bold text-white">
+            <button onClick={startStapel} className="knop bg-ambu-blauw px-6 py-3 font-bold text-white">
               Start stapel
             </button>
           )}
@@ -143,13 +145,13 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
         <>
           <div className="flex items-center gap-3 text-sm text-slate-500">
             <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-200">
-              <div className="h-full bg-ambu-groen transition-all" style={{ width: `${(beurten / Math.max(1, beurten + queue.length)) * 100}%` }} />
+              <div className="h-full bg-ambu-blauw transition-all" style={{ width: `${(beurten / Math.max(1, beurten + queue.length)) * 100}%` }} />
             </div>
             <span>
               {queue.length} te gaan · stapel van {uitStapel}
             </span>
           </div>
-          <div key={current.id + beurten} className="pop rounded-2xl bg-white shadow-md">
+          <div key={current.id + beurten} className="pop rounded-2xl bg-white kaart">
             <div className="flex items-center gap-2 border-b border-slate-100 px-5 py-2 text-xs">
               <span className="rounded-full bg-slate-100 px-2 py-0.5">{CARD_TYPES[current.type] ?? current.type}</span>
               <span className="text-slate-400">
@@ -160,12 +162,12 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
             <div className="px-5 py-4 text-[17px]">
               <Md>{current.front}</Md>
             </div>
-            <div className="grid gap-2 px-5 pb-5">
+            <div className="grid gap-3 pr-6 pb-5 pl-5">
               {vraag.open ? (
                 gekozen === null ? (
                   <div className="space-y-2">
                     <p className="text-sm text-slate-500">Bedenk het antwoord en bekijk het dan.</p>
-                    <button onClick={() => setGekozen(-1)} className="w-full rounded-xl bg-ambu-donker py-3 font-bold text-white">
+                    <button onClick={() => setGekozen(-1)} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
                       Toon antwoord
                     </button>
                   </div>
@@ -176,10 +178,10 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
                     </div>
                     {gekozen === -1 && (
                       <div className="grid grid-cols-2 gap-2">
-                        <button onClick={() => antwoord(false, -2)} className="rounded-xl bg-red-500 py-2 font-semibold text-white">
+                        <button onClick={() => antwoord(false, -2)} className="knop bg-red-500 py-2 font-semibold text-white">
                           Nog niet
                         </button>
-                        <button onClick={() => antwoord(true, -3)} className="rounded-xl bg-ambu-groen py-2 font-semibold text-white">
+                        <button onClick={() => antwoord(true, -3)} className="knop bg-ambu-blauw py-2 font-semibold text-white">
                           Wist ik
                         </button>
                       </div>
@@ -189,30 +191,22 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
               ) : (
                 vraag.opties.map((o, i) => {
                   const isJuist = i === vraag.juist;
-                  const style =
-                    gekozen === null
-                      ? "bg-slate-50 hover:bg-ambu-geel/40 border-slate-200"
-                      : isJuist
-                        ? "bg-green-100 border-green-500"
-                        : i === gekozen
-                          ? "bg-red-100 border-red-400 shake"
-                          : "bg-slate-50 border-slate-200 opacity-50";
                   return (
-                    <button key={i} onClick={() => antwoord(isJuist, i)} className={`rounded-xl border-2 px-4 py-2 text-left text-sm transition ${style}`}>
+                    <Keuze key={i} beantwoord={gekozen !== null} juist={isJuist} gekozen={i === gekozen} onClick={() => antwoord(isJuist, i)} className={`text-sm ${gekozen === i && !isJuist ? "shake" : ""}`}>
                       <Md>{maskeer(current, o)}</Md>
-                    </button>
+                    </Keuze>
                   );
                 })
               )}
             </div>
             {gekozen !== null && gekozen !== -1 && (
               <div className="border-t border-slate-100 px-5 py-3 text-sm">
-                {uitkomst === "weg" ? "🎉 Geleerd! Deze kaart komt terug bij Herhalen." : uitkomst === "achteraan" ? "✅ Goed! Nog één keer, dan zit hij erin." : "❌ Geen probleem, deze komt zo terug."}
+                {uitkomst === "weg" ? "Geleerd! Deze kaart komt terug bij Herhalen." : uitkomst === "achteraan" ? "Goed! Nog één keer, dan zit hij erin." : "Geen probleem, deze komt zo terug."}
               </div>
             )}
           </div>
           {gekozen !== null && gekozen !== -1 && (
-            <button onClick={verder} className="w-full rounded-xl bg-ambu-donker py-3 font-bold text-white">
+            <button onClick={verder} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
               Verder →
             </button>
           )}
@@ -231,24 +225,24 @@ function Klaar({ pageId, goed, beurten, opnieuw }: { pageId: string; goed: numbe
   const st = status(pageId, progress);
   const next = volgende(progress);
   return (
-    <div className="pop space-y-3 rounded-2xl bg-white p-6 text-center shadow">
-      <div className="text-5xl">{st.status === "klaar" ? "🏅" : "💪"}</div>
+    <div className="pop space-y-3 rounded-2xl bg-white p-6 text-center kaart">
+      <Uitslag goed />
       <h2 className="text-xl font-extrabold">Stapel klaar!</h2>
       <p className="text-sm text-slate-600">
         {goed} van de {beurten} antwoorden goed. {st.geleerd}/{st.totaal} kaarten van dit onderwerp geleerd.
       </p>
       <div className="flex flex-wrap justify-center gap-2">
         {st.status !== "klaar" && (
-          <button onClick={opnieuw} className="rounded-xl bg-ambu-groen px-4 py-2 font-semibold text-white">
+          <button onClick={opnieuw} className="knop bg-ambu-blauw px-4 py-2 font-semibold text-white">
             Volgende stapel
           </button>
         )}
         {next && next.id !== pageId && (
-          <Link href={`/leerpad/${next.cat}/${next.slug}`} className="rounded-xl bg-ambu-geel px-4 py-2 font-semibold">
+          <Link href={`/leerpad/${next.cat}/${next.slug}`} className="knop bg-ambu-blauw text-white px-4 py-2 font-semibold">
             Verder: {next.title}
           </Link>
         )}
-        <Link href="/leerpad" className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
+        <Link href="/leerpad" className="knop bg-white px-4 py-2 font-semibold">
           Leerpad
         </Link>
       </div>
@@ -258,7 +252,7 @@ function Klaar({ pageId, goed, beurten, opnieuw }: { pageId: string; goed: numbe
 
 function Stap({ on, n, onClick, children }: { on: boolean; n: number; onClick: () => void; children: React.ReactNode }) {
   return (
-    <button onClick={onClick} className={`rounded-lg px-3 py-1.5 font-semibold ${on ? "bg-ambu-donker text-white" : "text-slate-500"}`}>
+    <button onClick={onClick} className={`rounded-lg px-3 py-1.5 font-semibold ${on ? "bg-ambu-blauw text-white" : "text-slate-500"}`}>
       {n}. {children}
     </button>
   );

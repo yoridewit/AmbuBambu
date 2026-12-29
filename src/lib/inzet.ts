@@ -1,6 +1,7 @@
 import { pageMastery } from "./mastery";
 import { FUNCTIES, type MateriaalKeuze } from "./materiaal";
 import type { Progress } from "./types";
+import type { Controlepunt } from "./bronnen";
 import cardio from "../../content/inzetten/cardio-respiratoir.json";
 import intern from "../../content/inzetten/intern-neuro.json";
 import trauma from "../../content/inzetten/trauma-omgeving.json";
@@ -20,8 +21,10 @@ export const LETTER_NAAM: Record<Letter, string> = {
 export type Optie = { tekst: string; juist: boolean; feedback?: string };
 
 export type InzetVraag = {
-  soort: "diagnose" | "behandeling" | "kennis" | "ziekenhuis" | "beleid";
+  soort: "diagnose" | "protocol" | "behandeling" | "kennis" | "ziekenhuis" | "beleid";
   vraag: string;
+  /** hier kies je zelf je werkdiagnose of protocol; de hintknop naar het protocol verschijnt pas bij de vragen erna */
+  tussenstap?: boolean;
   /** extra situatie-informatie vóór de vraag (optioneel) */
   situatie?: string;
   opties: Optie[];
@@ -63,18 +66,18 @@ export type Inzet = {
   vragen: InzetVraag[];
   nabespreking: string;
   /** punten die Yori nog moet controleren (onzeker of regionaal) */
-  controleren?: string[];
+  controleren?: Controlepunt[];
   bron: string;
 };
 
 /** materiaal is functioneel en RAV-onafhankelijk: zie ./materiaal.ts */
 export { FUNCTIES, FUNCTIE_LABEL } from "./materiaal";
 
-export const EXTRA: { id: string; label: string; emoji: string }[] = [
-  { id: "mmt", label: "MMT", emoji: "🚁" },
-  { id: "politie", label: "Politie", emoji: "🚓" },
-  { id: "brandweer", label: "Brandweer", emoji: "🚒" },
-  { id: "tweede", label: "Tweede ambulance", emoji: "🚑" },
+export const EXTRA: { id: string; label: string }[] = [
+  { id: "mmt", label: "MMT" },
+  { id: "politie", label: "Politie" },
+  { id: "brandweer", label: "Brandweer" },
+  { id: "tweede", label: "Tweede ambulance" },
 ];
 export const EXTRA_LABEL = Object.fromEntries(EXTRA.map((m) => [m.id, m.label]));
 
@@ -202,7 +205,7 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
   const vergeten = m.kern.filter((x) => !k.materiaal.includes(x));
   const afgeraden = k.materiaal.filter((x) => m.afgeraden?.[x]);
   // extra gesjouwd: een keuze (functie of tas) waarvan geen enkele functie nodig of te verdedigen is
-  const keuzes = k.materiaalKeuzes ?? k.materiaal.map((x) => ({ id: x, label: x, emoji: "", functies: [x], standaard: FUNCTIES.find((f) => f.id === x)?.standaard }));
+  const keuzes = k.materiaalKeuzes ?? k.materiaal.map((x) => ({ id: x, label: x, functies: [x], standaard: FUNCTIES.find((f) => f.id === x)?.standaard }));
   const bruikbaar = (x: string) => m.kern.includes(x) || (m.nuttig ?? []).includes(x) || !!m.afgeraden?.[x];
   const overbodigMat = keuzes.filter((c) => !c.standaard && !c.functies.some(bruikbaar)).map((c) => c.id);
   const mat = clamp((m.kern.length - vergeten.length) / Math.max(1, m.kern.length) - 0.15 * afgeraden.length - 0.05 * overbodigMat.length);
@@ -370,11 +373,21 @@ export function matchHypothese(inzet: Inzet, tekst: string): number {
   return kandidaten.length === 1 ? kandidaten[0].i : -1;
 }
 
+/**
+ * protocol voor de hintknop bij een vraag, of null zolang je het protocol nog zelf moet kiezen.
+ * Hoort de vraag bij een andere pagina (bijv. medicatie), dan is de hint het hoofdprotocol van de inzet.
+ */
+export function hintPagina(inzet: Inzet, idx: number): string | null {
+  if (inzet.vragen.slice(idx).some((v) => v.tussenstap)) return null;
+  const { pagina } = inzet.vragen[idx];
+  return pagina.startsWith("protocollen/") ? pagina : (inzet.protocollen.find((p) => p.startsWith("protocollen/")) ?? null);
+}
+
 export type Zijde = "houding" | "ademarbeid" | "huid";
-export const ZIJDEN: { id: Zijde; label: string; sub: string; emoji: string }[] = [
-  { id: "houding", label: "Appearance", sub: "houding en indruk", emoji: "🧍" },
-  { id: "ademarbeid", label: "Work of breathing", sub: "ademarbeid", emoji: "🫁" },
-  { id: "huid", label: "Circulation to skin", sub: "huidskleur", emoji: "🖐️" },
+export const ZIJDEN: { id: Zijde; label: string; sub: string }[] = [
+  { id: "houding", label: "Appearance", sub: "houding en indruk" },
+  { id: "ademarbeid", label: "Work of breathing", sub: "ademarbeid" },
+  { id: "huid", label: "Circulation to skin", sub: "huidskleur" },
 ];
 
 /* ---------- samenvatting van de bevindingen tot dusver ---------- */

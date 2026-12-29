@@ -27,11 +27,11 @@ export function NaslagZoek() {
       <input
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder="🔎 Zoek protocol, medicijn, verrichting…"
-        className="w-full rounded-xl border-2 border-slate-200 bg-white px-4 py-3 outline-none focus:border-ambu-groen"
+        placeholder="Zoek protocol, medicijn, verrichting…"
+        className="w-full rounded-xl border-2 border-ambu-donker bg-white px-4 py-3 outline-none focus:border-ambu-blauw"
       />
       {res.length > 0 && (
-        <ul className="mt-2 divide-y divide-slate-100 rounded-xl bg-white shadow-sm">
+        <ul className="mt-2 divide-y divide-slate-100 rounded-xl bg-white kaart">
           {res.map((p) => (
             <li key={p.id}>
               <Link href={pageHref(p.id)} className="flex items-center gap-3 px-4 py-2 hover:bg-slate-50">

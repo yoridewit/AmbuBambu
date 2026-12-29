@@ -8,8 +8,8 @@ export function FeedbackOverzicht() {
   if (admin === null) return <div className="py-20 text-center text-slate-400">Laden…</div>;
   if (!admin)
     return (
-      <div className="mx-auto max-w-lg space-y-3 rounded-2xl bg-white p-5 shadow-sm">
-        <h1 className="text-xl font-extrabold">🔒 Alleen voor de admin</h1>
+      <div className="mx-auto max-w-lg space-y-3 rounded-2xl bg-white p-5 kaart">
+        <h1 className="text-xl font-extrabold">Alleen voor de admin</h1>
         <p className="text-sm text-slate-600">
           Ben jij de admin? <Link href="/account" className="text-blue-700 underline">Log dan in</Link> met je adminaccount.
         </p>
@@ -56,10 +56,10 @@ function Lijst() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
-      <h1 className="text-2xl font-extrabold">🔑 Feedback van testers</h1>
+      <h1 className="text-2xl font-extrabold">Feedback van testers</h1>
       <div className="flex gap-2">
         {(["nieuw", "afgehandeld"] as const).map((s) => (
-          <button key={s} onClick={() => setTab(s)} aria-pressed={tab === s} className={`rounded-xl px-4 py-2 text-sm font-semibold ${tab === s ? "bg-ambu-donker text-white" : "bg-white shadow-sm"}`}>
+          <button key={s} onClick={() => setTab(s)} aria-pressed={tab === s} className={`rounded-xl px-4 py-2 text-sm font-semibold ${tab === s ? "bg-ambu-blauw text-white" : "bg-white kaart"}`}>
             {s === "nieuw" ? "Nieuw" : "Afgehandeld"} ({aantal(s)})
           </button>
         ))}
@@ -78,21 +78,21 @@ function Lijst() {
         </p>
       )}
       {!lijst && !fout && <p className="text-slate-400">Laden…</p>}
-      {lijst && zichtbaar.length === 0 && <p className="rounded-2xl bg-white p-5 text-sm text-slate-500 shadow-sm">{tab === "nieuw" ? "Geen nieuwe feedback." : "Nog niets afgehandeld."}</p>}
+      {lijst && zichtbaar.length === 0 && <p className="rounded-2xl bg-white p-5 text-sm text-slate-500 kaart">{tab === "nieuw" ? "Geen nieuwe feedback." : "Nog niets afgehandeld."}</p>}
       {zichtbaar.map((f) => {
         const s = SOORTEN.find((x) => x.id === f.soort);
         return (
-          <article key={f.id} className="space-y-2 rounded-2xl bg-white p-4 shadow-sm">
+          <article key={f.id} className="space-y-2 rounded-2xl bg-white p-4 kaart">
             <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
               <span className="rounded-full bg-slate-100 px-2 py-0.5 font-semibold text-slate-700">
-                {s?.emoji} {s?.label}
+                {s?.label}
               </span>
               <span>{f.gemaakt?.toLocaleString("nl-NL", { dateStyle: "medium", timeStyle: "short" })}</span>
               <span>· {f.email ?? "geen e-mailadres"}</span>
             </div>
             <p className="whitespace-pre-wrap break-words">{f.tekst}</p>
             <p className="break-words text-xs text-slate-500">
-              📍{" "}
+              
               <Link href={f.pad} className="text-blue-700 underline">
                 {f.plek || f.pad}
               </Link>

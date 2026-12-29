@@ -112,6 +112,8 @@ if (fs.existsSync(imgDir)) {
 
 function rewriteLinks(md, fromAbs, page) {
   const fromDir = path.dirname(fromAbs);
+  // kapotte doi-link uit de export: [doi:URL">URL">doi:URL](<doi:<a href=>)
+  md = md.replace(/\[(?:doi:)?(https?:\/\/[^\s"\]]+)">[^\]]*\]\(<doi:<a href=>\)/g, "[doi:$1]($1)");
   return md.replace(/(!?)\[([^\]]*)\]\(<([^>]+)>\)/g, (all, bang, text, target) => {
     const abs = path.resolve(fromDir, target);
     if (bang) {
@@ -192,6 +194,7 @@ function addCard(c) {
     weggelaten++;
     return;
   }
+  c.front = c.front.replace(/(\p{Extended_Pictographic}|[\u2753\u26d4\u26a0])\uFE0F?\s*/gu, "");
   c.id = c.type + "-" + hash(c.pageId + "|" + c.key);
   delete c.key;
   if (cards.some((x) => x.id === c.id)) return;

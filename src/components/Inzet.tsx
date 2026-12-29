@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useProgress, XP } from "@/lib/progress";
 import { useFeedbackPlek } from "@/lib/feedback";
+import Controlepunten from "./Controlepunten";
 import { THEMA, PAGE, pageHref } from "@/lib/data";
 import {
   BEVINDINGEN,
@@ -17,6 +18,7 @@ import {
   ONDERZOEK_LABEL,
   onderzoekLabel,
   ZIJDEN,
+  hintPagina,
   hypotheseSuggesties,
   inzetKey,
   matchHypothese,
@@ -41,6 +43,8 @@ import {
   standaardKeuze,
   type RavProfiel,
 } from "@/lib/materiaal";
+import { Keuze } from "./Keuze";
+import { Icon, Uitslag } from "./Icon";
 
 /* ---------- hulpjes ---------- */
 
@@ -62,9 +66,9 @@ function toggle<T>(lijst: T[], x: T) {
 }
 
 function Chip({ aan, onClick, children, kleur = "groen" }: { aan: boolean; onClick: () => void; children: React.ReactNode; kleur?: "groen" | "geel" }) {
-  const on = kleur === "groen" ? "border-ambu-groen bg-ambu-groen text-white" : "border-ambu-donker bg-ambu-geel text-ambu-donker";
+  const on = kleur === "groen" ? "border-ambu-blauw bg-ambu-blauw text-white" : "border-ambu-donker bg-ambu-geel text-ambu-donker";
   return (
-    <button onClick={onClick} className={`rounded-full border-2 px-3 py-1.5 text-sm font-semibold transition ${aan ? on : "border-slate-200 bg-white hover:border-slate-400"}`}>
+    <button onClick={onClick} className={`rounded-full border-2 px-3 py-1.5 text-sm font-semibold transition ${aan ? on : "border-ambu-donker bg-white hover:bg-ambu-blauw/5"}`}>
       {children}
     </button>
   );
@@ -72,7 +76,7 @@ function Chip({ aan, onClick, children, kleur = "groen" }: { aan: boolean; onCli
 
 function Blok({ titel, sub, children }: { titel: string; sub?: string; children: React.ReactNode }) {
   return (
-    <section className="space-y-2 rounded-2xl bg-white p-4 shadow-sm">
+    <section className="space-y-2 rounded-2xl bg-white p-4 kaart">
       <h2 className="font-bold">{titel}</h2>
       {sub && <p className="text-xs text-slate-500">{sub}</p>}
       {children}
@@ -81,7 +85,7 @@ function Blok({ titel, sub, children }: { titel: string; sub?: string; children:
 }
 
 function Balk({ label, pct }: { label: string; pct: number }) {
-  const kleur = pct >= 0.8 ? "#16a34a" : pct >= 0.5 ? "#f59e0b" : "#ef4444";
+  const kleur = pct >= 0.8 ? "#16a34a" : pct >= 0.5 ? "#1f479d" : "#d5281b";
   return (
     <div>
       <div className="flex justify-between text-sm">
@@ -113,7 +117,7 @@ export function InzetLijst({ inzetten }: { inzetten: Inzet[] }) {
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-2xl font-extrabold">🚨 Inzetten</h1>
+        <h1 className="text-2xl font-extrabold">Inzetten</h1>
         <p className="mt-1 text-sm text-slate-600">
           Van melding tot overdracht. Onderweg doe je je <b>PAP</b> met je chauffeur: wat verwacht je, welke spullen neem je mee en wat vraag je extra aan? Bij aankomst doe je je <b>PAT</b>: zorgelijk of niet? Daarna krijg je de
           primary survey in één keer, kies je gericht aanvullend onderzoek en neem je je besluiten. Je antwoorden tellen mee in je LPA-beheersing.
@@ -124,7 +128,7 @@ export function InzetLijst({ inzetten }: { inzetten: Inzet[] }) {
       </div>
 
       {aanbevolen && (
-        <Link href={`/inzet/${aanbevolen.id}`} className="block rounded-2xl bg-ambu-donker p-4 text-white shadow transition hover:-translate-y-0.5">
+        <Link href={`/inzet/${aanbevolen.id}`} className="block rounded-2xl bg-ambu-blauw p-4 text-white kaart transition hover:-translate-y-0.5">
           <div className="text-xs font-semibold text-ambu-geel">AANBEVOLEN VOLGENDE INZET</div>
           <div className="mt-1 font-bold">{aanbevolen.titel}</div>
           <p className="mt-1 line-clamp-2 text-sm text-white/80">{aanbevolen.melding.tekst}</p>
@@ -148,17 +152,17 @@ export function InzetLijst({ inzetten }: { inzetten: Inzet[] }) {
           const best = progress.casussen[inzetKey(i.id)];
           const th = THEMA[i.thema];
           return (
-            <Link key={i.id} href={`/inzet/${i.id}`} className="group rounded-2xl bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <Link key={i.id} href={`/inzet/${i.id}`} className="group rounded-2xl bg-white p-4 kaart transition hover:-translate-y-0.5 hover:border-ambu-blauw">
               <div className="mb-2 flex items-center gap-2 text-xs">
                 {th && (
-                  <span className="rounded-full px-2 py-0.5 font-semibold text-white" style={{ background: th.kleur }}>
+                  <span className="rounded-full bg-ambu-blauw/10 px-2 py-0.5 font-semibold text-ambu-blauw">
                     {th.label}
                   </span>
                 )}
                 <span className="rounded-full bg-slate-100 px-2 py-0.5">{i.niveau}</span>
                 <span className="rounded-full bg-red-50 px-2 py-0.5 font-semibold text-ambu-rood">{i.melding.urgentie}</span>
-                {lopend.includes(i.id) && <span className="rounded-full bg-ambu-geel px-2 py-0.5 font-semibold">▶ bezig</span>}
-                {best !== undefined && <span className="ml-auto font-bold text-ambu-groen">{best}% {best >= 90 ? "🏅" : ""}</span>}
+                {lopend.includes(i.id) && <span className="rounded-full bg-ambu-geel px-2 py-0.5 font-semibold">bezig</span>}
+                {best !== undefined && <span className="ml-auto font-bold text-ambu-blauw">{best}%</span>}
               </div>
               <h2 className="font-bold group-hover:underline">{i.titel}</h2>
               <p className="mt-1 line-clamp-2 text-sm text-slate-600">{i.melding.tekst}</p>
@@ -192,6 +196,8 @@ type Lopend = {
   vraag: number;
   gekozen: number | null;
   antwoorden: boolean[];
+  /** aantal vragen bij het bewaren: verandert dat, dan kloppen de vraagnummers niet meer */
+  aantalVragen?: number;
 };
 function leesLopend(id: string): Lopend | null {
   try {
@@ -239,26 +245,29 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       setOnderzocht(l.onderzocht);
       setZijden(l.zijden ?? {});
       setZorg(l.zorg ?? null);
-      setVraag(l.vraag);
-      setGekozen(l.gekozen);
-      setAntwoorden(l.antwoorden);
+      // zijn er sindsdien vragen bij gekomen, begin dan opnieuw bij de eerste vraag
+      if (l.aantalVragen === inzet.vragen.length) {
+        setVraag(l.vraag);
+        setGekozen(l.gekozen);
+        setAntwoorden(l.antwoorden);
+      }
     }
     setGeladen(true);
     /* eslint-enable react-hooks/set-state-in-effect */
-  }, [inzet.id]);
+  }, [inzet.id, inzet.vragen.length]);
 
   useEffect(() => {
     if (!geladen) return;
     try {
       if (fase === "melding" || fase === "klaar") localStorage.removeItem(lopendKey(inzet.id));
       else {
-        const l: Lopend = { fase, hyp, vrij, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden };
+        const l: Lopend = { fase, hyp, vrij, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden, aantalVragen: inzet.vragen.length };
         localStorage.setItem(lopendKey(inzet.id), JSON.stringify(l));
       }
     } catch {
       /* opslag vol of geblokkeerd: dan maar niet bewaren */
     }
-  }, [geladen, inzet.id, fase, hyp, vrij, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden]);
+  }, [geladen, inzet.id, inzet.vragen.length, fase, hyp, vrij, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden]);
 
   const pat = useMemo(() => {
     const alle = materiaalKeuzes(profiel);
@@ -324,29 +333,29 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
         <Link href="/casussen">← Inzetten</Link>
         <div className="flex flex-1 gap-1">
           {stappen.map((s, i) => (
-            <div key={s} className={`h-2 flex-1 rounded-full ${stappen.indexOf(fase) >= i ? "bg-ambu-groen" : "bg-slate-200"}`} />
+            <div key={s} className={`h-2 flex-1 rounded-full ${stappen.indexOf(fase) >= i ? "bg-ambu-blauw" : "bg-slate-200"}`} />
           ))}
         </div>
       </div>
 
-      <div className="rounded-2xl bg-ambu-donker p-5 text-white shadow">
+      <div className="rounded-2xl bg-ambu-blauw p-5 text-white kaart">
         <div className="mb-1 flex items-center gap-2 text-xs text-white/60">
-          📟 MELDING <span className="rounded bg-ambu-rood px-1.5 font-bold text-white">{inzet.melding.urgentie}</span>
+          MELDING <span className="rounded bg-ambu-rood px-1.5 font-bold text-white">{inzet.melding.urgentie}</span>
         </div>
         <h1 className="text-xl font-extrabold">{inzet.titel}</h1>
         <p className="mt-2 text-white/90">{inzet.melding.tekst}</p>
       </div>
 
       {fase === "melding" && (
-        <button onClick={() => setFase("pat")} className="w-full rounded-xl bg-ambu-geel py-4 text-lg font-extrabold shadow hover:brightness-105">
-          🚑 Onderweg: PAP
+        <button onClick={() => setFase("pat")} className="w-full knop bg-ambu-blauw text-white py-4 text-lg font-extrabold hover:brightness-105">
+          Onderweg: PAP
         </button>
       )}
 
       {fase === "pat" && (
         <div className="pop space-y-3">
           <div className="rounded-2xl bg-ambu-geel/30 p-3 text-sm">
-            <b>📋 PAP: patiënt-assessment-plan.</b> Dit bespreek je onderweg met je chauffeur: wat verwacht je, wat neem je mee en wat vraag je extra aan?
+            <b>PAP: patiënt-assessment-plan.</b> Dit bespreek je onderweg met je chauffeur: wat verwacht je, wat neem je mee en wat vraag je extra aan?
           </div>
           <Blok titel="1. Wat verwacht je?" sub="Typ je werkhypothesen. Enter kiest de bovenste suggestie.">
             <HypotheseInvoer inzet={inzet} volgorde={hypVolgorde} hyp={hyp} setHyp={setHyp} vrij={vrij} setVrij={setVrij} />
@@ -381,7 +390,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
             <div className="flex flex-wrap gap-2">
               {materiaalKeuzes(profiel).map((m) => (
                 <Chip key={m.id} aan={mat.includes(m.id)} onClick={() => setMat(toggle(mat, m.id))}>
-                  {m.emoji} {m.label}
+                  {m.label}
                 </Chip>
               ))}
             </div>
@@ -390,7 +399,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
             <div className="flex flex-wrap gap-2">
               {EXTRA.map((m) => (
                 <Chip key={m.id} kleur="geel" aan={extra.includes(m.id)} onClick={() => setExtra(toggle(extra, m.id))}>
-                  {m.emoji} {m.label}
+                  {m.label}
                 </Chip>
               ))}
             </div>
@@ -400,9 +409,9 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               setFase("terplaatse");
               window.scrollTo({ top: 0 });
             }}
-            className="w-full rounded-xl bg-ambu-geel py-4 text-lg font-extrabold shadow hover:brightness-105"
+            className="w-full knop bg-ambu-blauw text-white py-4 text-lg font-extrabold hover:brightness-105"
           >
-            🚑 Aankomst patiënt
+            Aankomst patiënt
           </button>
         </div>
       )}
@@ -411,7 +420,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
         <div className="pop space-y-3">
           <PatTerugkoppeling inzet={inzet} pat={pat} profiel={profiel} />
 
-          <Blok titel="🔺 Aankomst: PAT" sub="Patiënt-assessment-triangle: je eerste indruk op afstand. Is elke zijde normaal of afwijkend, en is de patiënt zorgelijk?">
+          <Blok titel="Aankomst: PAT" sub="Patiënt-assessment-triangle: je eerste indruk op afstand. Is elke zijde normaal of afwijkend, en is de patiënt zorgelijk?">
             <p className="rounded-xl bg-slate-50 p-3 text-sm">{inzet.terPlaatse}</p>
             <PatDriehoek inzet={inzet} zijden={zijden} setZijden={setZijden} zorg={zorg} setZorg={setZorg} />
           </Blok>
@@ -431,7 +440,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                   ...kern.map((x) => (mijn.includes(x) ? { x, t: " ✓", c: "bg-green-100 text-green-800" } : { x, t: " · niet verwacht", c: "bg-red-100 text-red-800" })),
                   ...mijn
                     .filter((x) => !kern.includes(x))
-                    .map((x) => (ok.includes(x) ? { x, t: " · kan, nu niet", c: "bg-sky-100 text-sky-800" } : { x, t: " · past niet bij dit beeld", c: "bg-slate-100 text-slate-500" })),
+                    .map((x) => (ok.includes(x) ? { x, t: " · kan, nu niet", c: "bg-ambu-blauw/10 text-ambu-blauw" } : { x, t: " · past niet bij dit beeld", c: "bg-slate-100 text-slate-500" })),
                 ];
                 return (
                   <div key={l} className="flex gap-3 py-2">
@@ -459,7 +468,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
             </p>
           </Blok>
 
-          <Blok titel="🔎 Gericht aanvullend onderzoek" sub={onderzocht ? `Ongeveer ${ond.minuten} minuten extra ter plaatse.` : "Kies alleen wat je besluitvorming verandert."}>
+          <Blok titel="Gericht aanvullend onderzoek" sub={onderzocht ? `Ongeveer ${ond.minuten} minuten extra ter plaatse.` : "Kies alleen wat je besluitvorming verandert."}>
             {!onderzocht ? (
               <>
                 {(["abcde", "na"] as const).map((g) => (
@@ -475,7 +484,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                     </div>
                   </div>
                 ))}
-                <button onClick={() => setOnderzocht(true)} className="mt-2 w-full rounded-xl bg-ambu-donker py-3 font-bold text-white">
+                <button onClick={() => setOnderzocht(true)} className="mt-2 w-full knop bg-ambu-blauw py-3 font-bold text-white">
                   {onderzoek.length ? `Uitvoeren (${onderzoek.length})` : "Geen aanvullend onderzoek"}
                 </button>
               </>
@@ -486,11 +495,11 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                   const r = inzet.onderzoek[id];
                   const badge = !r
                     ? LAAGDREMPELIG.includes(id)
-                      ? { t: "👌 laagdrempelig", c: "bg-slate-200 text-slate-700", rand: "border-slate-300" }
-                      : { t: "➖ weinig toegevoegd", c: "bg-slate-200 text-slate-600", rand: "border-slate-200" }
+                      ? { t: "laagdrempelig", c: "bg-slate-200 text-slate-700", rand: "border-slate-300" }
+                      : { t: "weinig toegevoegd", c: "bg-slate-200 text-slate-600", rand: "border-slate-200" }
                     : r.belang === "kern"
-                      ? { t: "✅ essentieel", c: "bg-green-100 text-green-800", rand: "border-green-400" }
-                      : { t: "👍 nuttig", c: "bg-sky-100 text-sky-800", rand: "border-sky-300" };
+                      ? { t: "essentieel", c: "bg-green-100 text-green-800", rand: "border-green-400" }
+                      : { t: "nuttig", c: "bg-ambu-blauw/10 text-ambu-blauw", rand: "border-ambu-blauw/40" };
                   return (
                     <li key={id} className={`rounded-xl border-l-4 bg-slate-50 p-3 text-sm ${badge.rand} ${r ? "" : "text-slate-400"}`}>
                       <div className="mb-1 flex items-center justify-between gap-2">
@@ -503,10 +512,10 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 })}
                 {ond.gemist.length > 0 ? (
                   <li className="rounded-xl border-l-4 border-ambu-rood bg-red-50 p-3 text-sm text-red-900">
-                    <b>❌ Gemist (essentieel):</b> {ond.gemist.map((id) => onderzoekLabel(inzet, id)).join(", ")}. De uitkomst zie je in de nabespreking.
+                    <b>Gemist (essentieel):</b> {ond.gemist.map((id) => onderzoekLabel(inzet, id)).join(", ")}. De uitkomst zie je in de nabespreking.
                   </li>
                 ) : (
-                  <li className="rounded-xl bg-green-50 p-3 text-sm text-green-900">✅ Je hebt al het essentiële onderzoek gedaan.</li>
+                  <li className="rounded-xl bg-green-50 p-3 text-sm text-green-900">Je hebt al het essentiële onderzoek gedaan.</li>
                 )}
                 <li className="text-xs text-slate-500">
                   Score onderzoek: <b>{Math.round(ond.score * 100)}%</b>. Essentieel = nodig voor je werkdiagnose of beleid. Nuttig en laagdrempelig (glucose, temperatuur,
@@ -522,7 +531,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 setFase("vragen");
                 window.scrollTo({ top: 0 });
               }}
-              className="w-full rounded-xl bg-ambu-groen py-3 font-bold text-white"
+              className="w-full knop bg-ambu-blauw py-3 font-bold text-white"
             >
               Naar je besluiten →
             </button>
@@ -543,7 +552,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   );
 }
 
-const SOORT_LABEL: Record<string, string> = { diagnose: "🩺 Werkdiagnose", behandeling: "💉 Behandeling", kennis: "📚 Kennis", ziekenhuis: "🏥 Ziekenhuis", beleid: "🧭 Beleid" };
+const SOORT_LABEL: Record<string, string> = { diagnose: "Werkdiagnose", protocol: "Protocol", behandeling: "Behandeling", kennis: "Kennis", ziekenhuis: "Ziekenhuis", beleid: "Beleid" };
 
 /**
  * compact overzicht van alles wat je tot nu toe weet: PAP, PAT, vitale waarden, ABCDE, aanvullend onderzoek
@@ -574,16 +583,16 @@ function BevindingenTotDusver({
   // "Stel: ..." is een gedachte-experiment bij één vraag, geen bevinding die blijft gelden
   const verloop = inzet.vragen.slice(0, totVraag).flatMap((v) => {
     const regels: { icoon: string; tekst: string }[] = [];
-    if (v.situatie && !/^stel\b/i.test(v.situatie.trim())) regels.push({ icoon: "⏱️ Daarna", tekst: v.situatie });
+    if (v.situatie && !/^stel\b/i.test(v.situatie.trim())) regels.push({ icoon: "Daarna", tekst: v.situatie });
     const juist = v.opties.find((o) => o.juist);
     if (juist && v.soort !== "kennis") regels.push({ icoon: SOORT_LABEL[v.soort], tekst: juist.tekst });
     return regels;
   });
 
   return (
-    <details open={!dicht} className="group rounded-2xl border border-slate-200 bg-white shadow-sm">
+    <details open={!dicht} className="group rounded-2xl border border-slate-200 bg-white kaart">
       <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-4 py-3 font-bold">
-        <span>📋 Bevindingen tot dusver</span>
+        <span>Bevindingen tot dusver</span>
         <span className="text-xs font-normal text-slate-400 group-open:hidden">tonen ▾</span>
         <span className="hidden text-xs font-normal text-slate-400 group-open:inline">verbergen ▴</span>
       </summary>
@@ -599,9 +608,9 @@ function BevindingenTotDusver({
         )}
 
         <ul className="space-y-1 text-slate-700">
-          <li>📍 {inzet.terPlaatse}</li>
+          <li>{inzet.terPlaatse}</li>
           <li>
-            🔺 <b>PAT: {d.zorgelijk ? "zorgelijk" : "niet zorgelijk"}</b>
+            <b>PAT: {d.zorgelijk ? "zorgelijk" : "niet zorgelijk"}</b>
             {afwijkendeZijden.length > 0 && (
               <>
                 {" "}
@@ -609,7 +618,7 @@ function BevindingenTotDusver({
               </>
             )}
           </li>
-          {hypothesen.length > 0 && <li>🧠 Jouw werkhypothesen onderweg: {hypothesen.join(", ")}</li>}
+          {hypothesen.length > 0 && <li>Jouw werkhypothesen onderweg: {hypothesen.join(", ")}</li>}
         </ul>
 
         <div>
@@ -685,7 +694,7 @@ function PatDriehoek({
           <div key={z.id} className="rounded-xl border border-slate-200 p-3">
             <div className="flex items-baseline justify-between gap-2">
               <b className="text-sm">
-                {z.emoji} {z.label} <span className="font-normal text-slate-500">({z.sub})</span>
+                {z.label} <span className="font-normal text-slate-500">({z.sub})</span>
               </b>
               {klaar && keuze !== undefined && (
                 <span className={`text-xs font-semibold ${keuze === juist ? "text-green-700" : "text-ambu-rood"}`}>{keuze === juist ? "✓" : "✗"} {juist ? "afwijkend" : "normaal"}</span>
@@ -710,14 +719,14 @@ function PatDriehoek({
           <button
             disabled={ZIJDEN.some((z) => zijden[z.id] === undefined)}
             onClick={() => setZorg(true)}
-            className="rounded-xl bg-ambu-rood py-3 font-bold text-white disabled:opacity-40"
+            className="knop bg-ambu-rood py-3 font-bold text-white disabled:opacity-40"
           >
             Zorgelijk
           </button>
           <button
             disabled={ZIJDEN.some((z) => zijden[z.id] === undefined)}
             onClick={() => setZorg(false)}
-            className="rounded-xl bg-ambu-groen py-3 font-bold text-white disabled:opacity-40"
+            className="knop bg-ambu-blauw py-3 font-bold text-white disabled:opacity-40"
           >
             Niet zorgelijk
           </button>
@@ -725,7 +734,7 @@ function PatDriehoek({
       ) : (
         <div className={`rounded-xl p-3 text-sm ${zorg === d.zorgelijk ? "bg-green-50 text-green-900" : "bg-red-50 text-red-900"}`}>
           <b>
-            {zorg === d.zorgelijk ? "✅" : "❌"} {d.zorgelijk ? "Zorgelijk" : "Niet zorgelijk"}.
+            <Icon naam={zorg === d.zorgelijk ? "check" : "kruis"} size={14} /> {d.zorgelijk ? "Zorgelijk" : "Niet zorgelijk"}.
           </b>{" "}
           {d.uitleg} Geef je SITRAP door (in ieder geval de S en de R).
         </div>
@@ -770,12 +779,12 @@ function HypotheseInvoer({
       {(hyp.length > 0 || vrij.length > 0) && (
         <div className="flex flex-wrap gap-1.5">
           {hyp.map((i) => (
-            <button key={i} onClick={() => setHyp(hyp.filter((x) => x !== i))} className="rounded-full bg-ambu-groen px-3 py-1 text-sm font-semibold text-white">
+            <button key={i} onClick={() => setHyp(hyp.filter((x) => x !== i))} className="rounded-full bg-ambu-blauw px-3 py-1 text-sm font-semibold text-white">
               {inzet.pat.hypothesen[i].tekst} ✕
             </button>
           ))}
           {vrij.map((v) => (
-            <button key={v} onClick={() => setVrij(vrij.filter((x) => x !== v))} className="rounded-full bg-ambu-groen px-3 py-1 text-sm font-semibold text-white">
+            <button key={v} onClick={() => setVrij(vrij.filter((x) => x !== v))} className="rounded-full bg-ambu-blauw px-3 py-1 text-sm font-semibold text-white">
               {v} ✕
             </button>
           ))}
@@ -803,10 +812,10 @@ function HypotheseInvoer({
           placeholder="Bijv. acuut coronair syndroom"
           autoComplete="off"
           enterKeyHint="done"
-          className="w-full rounded-xl border-2 border-slate-200 px-3 py-2 outline-none focus:border-ambu-groen"
+          className="w-full rounded-xl border-2 border-ambu-donker px-3 py-2 outline-none focus:border-ambu-blauw"
         />
         {sugg.length > 0 && (
-          <ul className="absolute z-10 mt-1 w-full overflow-hidden rounded-xl border border-slate-200 bg-white shadow-lg">
+          <ul className="absolute z-10 mt-1 w-full overflow-hidden rounded-xl border border-slate-200 bg-white kaart">
             {sugg.map((t, i) => (
               <li key={t}>
                 <button
@@ -822,7 +831,7 @@ function HypotheseInvoer({
         )}
       </div>
       <button onClick={() => setHints(!hints)} className="text-sm font-semibold text-ambu-blauw underline">
-        💡 {hints ? "Hints verbergen" : "Hints"}
+        {hints ? "Hints verbergen" : "Hints"}
       </button>
       {hints && (
         <div className="flex flex-wrap gap-2">
@@ -855,12 +864,12 @@ function ProfielKiezer({ profiel, kies }: { profiel: RavProfiel | null; kies: (i
 
 function PatTerugkoppeling({ inzet, pat, profiel }: { inzet: Inzet; pat: ReturnType<typeof scorePat>; profiel: RavProfiel | null }) {
   const items: { kleur: string; tekst: string }[] = [];
-  for (const id of pat.vergeten) items.push({ kleur: "bg-red-50 text-red-900", tekst: `🧳 ${functieLabel(id, profiel)} ligt nog in de wagen. Je loopt terug.` });
-  for (const id of pat.afgeraden) items.push({ kleur: "bg-orange-50 text-orange-900", tekst: `⚠️ ${functieLabel(id, profiel)}: ${inzet.pat.materiaal.afgeraden?.[id]}` });
+  for (const id of pat.vergeten) items.push({ kleur: "bg-red-50 text-red-900", tekst: `${functieLabel(id, profiel)} ligt nog in de wagen. Je loopt terug.` });
+  for (const id of pat.afgeraden) items.push({ kleur: "bg-ambu-geel/25 text-ambu-donker", tekst: `${functieLabel(id, profiel)}: ${inzet.pat.materiaal.afgeraden?.[id]}` });
   const reden = (id: string) => (extraReden(inzet, id) ? ` ${extraReden(inzet, id)}` : "");
-  for (const id of pat.extraGemist) items.push({ kleur: "bg-red-50 text-red-900", tekst: `📞 Je had ${EXTRA_LABEL[id]} moeten aanvragen.${reden(id)}` });
+  for (const id of pat.extraGemist) items.push({ kleur: "bg-red-50 text-red-900", tekst: `Je had ${EXTRA_LABEL[id]} moeten aanvragen.${reden(id)}` });
   for (const id of pat.extraOverbodig) items.push({ kleur: "bg-slate-100 text-slate-700", tekst: `${EXTRA_LABEL[id]} is hier niet nodig; je kunt cancelen.${reden(id)}` });
-  if (!items.length) items.push({ kleur: "bg-green-50 text-green-900", tekst: "✅ Je hebt alles wat je nodig hebt bij je." });
+  if (!items.length) items.push({ kleur: "bg-green-50 text-green-900", tekst: "Je hebt alles wat je nodig hebt bij je." });
   return (
     <div className="space-y-1.5">
       {items.map((x, i) => (
@@ -873,21 +882,21 @@ function PatTerugkoppeling({ inzet, pat, profiel }: { inzet: Inzet; pat: ReturnT
 }
 
 function ExtraInzetTerugkoppeling({ inzet, pat }: { inzet: Inzet; pat: ReturnType<typeof scorePat> }) {
-  const regels: { id: string; icoon: string; kop: string }[] = [
-    ...pat.extraGoed.map((id) => ({ id, icoon: "✅", kop: "goed aangevraagd" })),
-    ...pat.extraNuttig.map((id) => ({ id, icoon: "👍", kop: "goed te verdedigen" })),
-    ...pat.extraOverbodig.map((id) => ({ id, icoon: "➖", kop: "hier niet nodig" })),
-    ...pat.extraGemist.map((id) => ({ id, icoon: "❌", kop: "niet aangevraagd, maar hoort erbij" })),
-    ...pat.extraKon.map((id) => ({ id, icoon: "💡", kop: "had ook gekund" })),
+  const regels: { id: string; icoon: "check" | "min" | "kruis"; kop: string }[] = [
+    ...pat.extraGoed.map((id) => ({ id, icoon: "check" as const, kop: "goed aangevraagd" })),
+    ...pat.extraNuttig.map((id) => ({ id, icoon: "check" as const, kop: "goed te verdedigen" })),
+    ...pat.extraOverbodig.map((id) => ({ id, icoon: "min" as const, kop: "hier niet nodig" })),
+    ...pat.extraGemist.map((id) => ({ id, icoon: "kruis" as const, kop: "niet aangevraagd, maar hoort erbij" })),
+    ...pat.extraKon.map((id) => ({ id, icoon: "min" as const, kop: "had ook gekund" })),
   ];
-  if (!regels.length) return <li>📞 Extra inzet: niet nodig, en je vroeg ook niets extra aan.</li>;
+  if (!regels.length) return <li>Extra inzet: niet nodig, en je vroeg ook niets extra aan.</li>;
   return (
     <li>
-      📞 Extra inzet:
+      Extra inzet:
       <ul className="ml-5 mt-1 space-y-1">
         {regels.map(({ id, icoon, kop }) => (
           <li key={id}>
-            {icoon} <b>{EXTRA_LABEL[id]}</b>: {kop}.{extraReden(inzet, id) && <> {extraReden(inzet, id)}</>}
+            <Icon naam={icoon} size={14} /> <b>{EXTRA_LABEL[id]}</b>: {kop}.{extraReden(inzet, id) && <> {extraReden(inzet, id)}</>}
           </li>
         ))}
       </ul>
@@ -898,8 +907,9 @@ function ExtraInzetTerugkoppeling({ inzet, pat }: { inzet: Inzet; pat: ReturnTyp
 function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: number; gekozen: number | null; kies: (i: number) => void; verder: () => void }) {
   const v = inzet.vragen[idx];
   const volgorde = useMemo(() => husselVolgorde(v.opties.length, inzet.id + idx), [v, inzet.id, idx]);
+  const hint = hintPagina(inzet, idx);
   return (
-    <div key={idx} className="pop space-y-4 rounded-2xl bg-white p-5 shadow-md">
+    <div key={idx} className="pop space-y-4 rounded-2xl bg-white p-5 kaart">
       <div className="flex justify-between text-xs font-semibold text-slate-400">
         <span>{SOORT_LABEL[v.soort]}</span>
         <span>
@@ -908,37 +918,39 @@ function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: 
       </div>
       {v.situatie && <p className="rounded-xl bg-slate-50 p-3 text-sm">{v.situatie}</p>}
       <p className="font-bold">{v.vraag}</p>
-      <div className="grid gap-2">
+      <div className="grid gap-3 pr-1">
         {volgorde.map((i) => {
           const o = v.opties[i];
-          const style =
-            gekozen === null
-              ? "bg-slate-50 hover:bg-ambu-geel/40 border-slate-200"
-              : o.juist
-                ? "bg-green-100 border-green-500"
-                : i === gekozen
-                  ? "bg-red-100 border-red-400"
-                  : "bg-slate-50 border-slate-200 opacity-60";
           return (
-            <button key={i} onClick={() => kies(i)} className={`rounded-xl border-2 px-4 py-3 text-left text-sm transition ${style}`}>
+            <Keuze key={i} beantwoord={gekozen !== null} juist={o.juist} gekozen={i === gekozen} onClick={() => kies(i)} className="text-sm">
               {o.tekst}
-              {gekozen !== null && o.feedback && (i === gekozen || o.juist) && <span className="mt-1 block text-xs text-slate-600">{o.feedback}</span>}
-            </button>
+              {gekozen !== null && o.feedback && (i === gekozen || o.juist) && <span className="mt-1 block text-xs font-normal text-slate-600">{o.feedback}</span>}
+            </Keuze>
           );
         })}
       </div>
+      {gekozen === null && hint && PAGE[hint] && (
+        <Link
+          href={pageHref(hint)}
+          target="_blank"
+          title="Opent het protocol in een nieuw tabblad"
+          className="inline-flex items-center gap-2 rounded-full border-2 border-ambu-donker bg-ambu-geel px-4 py-2 text-sm font-bold text-ambu-donker hover:brightness-105"
+        >
+          <Icon naam="boek" size={16} /> Hint: bekijk het protocol
+        </Link>
+      )}
       {gekozen !== null && (
         <>
           <div className={`rounded-xl p-4 text-sm ${v.opties[gekozen].juist ? "bg-green-50" : "bg-red-50"}`}>
-            <p className="mb-1 font-bold">{v.opties[gekozen].juist ? "✅ Goed!" : "❌ Niet de beste keuze"}</p>
+            <p className="mb-1 font-bold">{v.opties[gekozen].juist ? <span className="text-green-800">Juist</span> : <span className="text-ambu-rood">Niet de beste keuze</span>}</p>
             <p>{v.uitleg}</p>
             {PAGE[v.pagina] && (
               <Link href={pageHref(v.pagina)} target="_blank" className="mt-2 inline-block text-xs text-ambu-blauw underline">
-                📖 {PAGE[v.pagina].title}
+                <Icon naam="boek" size={14} /> {PAGE[v.pagina].title}
               </Link>
             )}
           </div>
-          <button onClick={verder} className="w-full rounded-xl bg-ambu-donker py-3 font-bold text-white">
+          <button onClick={verder} className="w-full knop bg-ambu-blauw py-3 font-bold text-white">
             {idx + 1 >= inzet.vragen.length ? "Naar de nabespreking" : "Verder →"}
           </button>
         </>
@@ -979,15 +991,15 @@ function Nabespreking({
 
   return (
     <div className="pop space-y-3">
-      <div className="rounded-2xl bg-white p-6 text-center shadow">
-        <div className="text-5xl">{score >= 90 ? "🏅" : score >= 70 ? "👍" : "📚"}</div>
+      <div className="rounded-2xl bg-white p-6 text-center kaart">
+        <Uitslag goed={score >= 70} />
         <h2 className="mt-1 text-2xl font-extrabold">{score}%</h2>
         <p className="text-sm text-slate-500">
           {goed} van {inzet.vragen.length} besluiten goed · ongeveer {ond.minuten} min aanvullend onderzoek
         </p>
       </div>
 
-      <Blok titel="📊 Per onderdeel">
+      <Blok titel="Per onderdeel">
         <div className="space-y-2">
           <Balk label="PAP: hypothesen" pct={pat.hyp} />
           <Balk label="PAP: materiaal" pct={pat.mat} />
@@ -997,23 +1009,23 @@ function Nabespreking({
         </div>
       </Blok>
 
-      <Blok titel="🔁 Wat je verwachtte en wat er was">
+      <Blok titel="Wat je verwachtte en wat er was">
         <ul className="space-y-1.5 text-sm">
           <li>
-            🔺 PAT: {inzet.driehoek.zorgelijk ? "zorgelijk" : "niet zorgelijk"}. {inzet.driehoek.uitleg}
+            PAT: {inzet.driehoek.zorgelijk ? "zorgelijk" : "niet zorgelijk"}. {inzet.driehoek.uitleg}
           </li>
-          {gemisteHyp.length > 0 && <li>🧠 Niet overwogen: {gemisteHyp.join(", ")}.</li>}
-          {fouteHyp.length > 0 && <li>🧠 Minder passend: {fouteHyp.join(", ")}.</li>}
-          {vrij.length > 0 && <li>💭 Ook overwogen (past hier niet direct): {vrij.join(", ")}.</li>}
-          {nietVerwacht.length > 0 && <li>⚠️ Aanwezig maar niet verwacht: {nietVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
+          {gemisteHyp.length > 0 && <li>Niet overwogen: {gemisteHyp.join(", ")}.</li>}
+          {fouteHyp.length > 0 && <li>Minder passend: {fouteHyp.join(", ")}.</li>}
+          {vrij.length > 0 && <li>Ook overwogen (past hier niet direct): {vrij.join(", ")}.</li>}
+          {nietVerwacht.length > 0 && <li>Aanwezig maar niet verwacht: {nietVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
           {teVeelVerwacht.length > 0 && <li>Verwacht, maar past niet bij dit beeld: {teVeelVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
-          {pat.vergeten.length > 0 && <li>🧳 Vergeten mee te nemen: {pat.vergeten.map((x) => functieLabel(x, profiel)).join(", ")}.</li>}
-          {pat.afgeraden.length > 0 && <li>🧳 Minder geschikt materiaal: {pat.afgeraden.map((x) => functieLabel(x, profiel)).join(", ")}.</li>}
-          {pat.overbodigMat.length > 0 && <li>🎒 Extra gesjouwd: {pat.overbodigMat.map((x) => keuzeLabel(x, profiel)).join(", ")}.</li>}
+          {pat.vergeten.length > 0 && <li>Vergeten mee te nemen: {pat.vergeten.map((x) => functieLabel(x, profiel)).join(", ")}.</li>}
+          {pat.afgeraden.length > 0 && <li>Minder geschikt materiaal: {pat.afgeraden.map((x) => functieLabel(x, profiel)).join(", ")}.</li>}
+          {pat.overbodigMat.length > 0 && <li>Extra gesjouwd: {pat.overbodigMat.map((x) => keuzeLabel(x, profiel)).join(", ")}.</li>}
           <ExtraInzetTerugkoppeling inzet={inzet} pat={pat} />
           {ond.gemist.length > 0 && (
             <li>
-              🔎 Gemist onderzoek:
+              Gemist onderzoek:
               <ul className="ml-5 mt-1 list-disc space-y-1">
                 {ond.gemist.map((id) => (
                   <li key={id}>
@@ -1023,13 +1035,13 @@ function Nabespreking({
               </ul>
             </li>
           )}
-          {ond.overbodig.length > 0 && <li>➖ Voegde hier weinig toe: {ond.overbodig.map((x) => onderzoekLabel(inzet, x)).join(", ")}.</li>}
-          {gemisteHyp.length + nietVerwacht.length + pat.vergeten.length + ond.gemist.length === 0 && <li>✅ Je inschatting vooraf klopte goed met wat je aantrof.</li>}
+          {ond.overbodig.length > 0 && <li>Voegde hier weinig toe: {ond.overbodig.map((x) => onderzoekLabel(inzet, x)).join(", ")}.</li>}
+          {gemisteHyp.length + nietVerwacht.length + pat.vergeten.length + ond.gemist.length === 0 && <li>Je inschatting vooraf klopte goed met wat je aantrof.</li>}
         </ul>
         <p className="mt-2 rounded-xl bg-slate-50 p-3 text-sm text-slate-700">{inzet.pat.uitleg}</p>
       </Blok>
 
-      <Blok titel="💬 Nabespreking">
+      <Blok titel="Nabespreking">
         <p className="text-sm text-slate-700">{inzet.nabespreking}</p>
         {zwak.length > 0 && (
           <div className="pt-2 text-sm">
@@ -1038,7 +1050,7 @@ function Nabespreking({
               {zwak.map((p) =>
                 PAGE[p] ? (
                   <Link key={p} href={pageHref(p)} target="_blank" className="rounded-lg bg-slate-100 px-3 py-1.5 hover:bg-slate-200">
-                    📖 {PAGE[p].title}
+                    <Icon naam="boek" size={14} /> {PAGE[p].title}
                   </Link>
                 ) : null,
               )}
@@ -1048,31 +1060,24 @@ function Nabespreking({
       </Blok>
 
       {inzet.controleren && inzet.controleren.length > 0 && (
-        <div className="rounded-xl bg-orange-50 p-3 text-xs text-orange-900">
-          <b>⚠️ Nog te controleren</b> (bij verschillen tussen boek en LPA is het LPA leidend voor handelen en doseringen):
-          <ul className="ml-4 mt-1 list-disc">
-            {inzet.controleren.map((c, i) => (
-              <li key={i}>{c}</li>
-            ))}
-          </ul>
-        </div>
+        <Controlepunten punten={inzet.controleren} />
       )}
 
       <div className="flex flex-wrap justify-center gap-2 text-sm">
         {inzet.protocollen.map((p) =>
           PAGE[p] ? (
-            <Link key={p} href={pageHref(p)} target="_blank" className="rounded-lg bg-white px-3 py-1.5 shadow-sm hover:bg-slate-50">
-              📖 {PAGE[p].title}
+            <Link key={p} href={pageHref(p)} target="_blank" className="rounded-lg bg-white px-3 py-1.5 kaart hover:bg-slate-50">
+              <Icon naam="boek" size={14} /> {PAGE[p].title}
             </Link>
           ) : null,
         )}
       </div>
       <p className="text-center text-xs text-slate-400">Bron: {inzet.bron}</p>
       <div className="flex justify-center gap-3 pt-1">
-        <button onClick={opnieuw} className="rounded-xl bg-slate-100 px-4 py-2 font-semibold">
+        <button onClick={opnieuw} className="knop bg-white px-4 py-2 font-semibold">
           Opnieuw
         </button>
-        <Link href="/casussen" className="rounded-xl bg-ambu-groen px-4 py-2 font-semibold text-white">
+        <Link href="/casussen" className="knop bg-ambu-blauw px-4 py-2 font-semibold text-white">
           Volgende inzet
         </Link>
       </div>
