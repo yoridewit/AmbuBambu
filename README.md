@@ -80,6 +80,10 @@ Lokaal met de Vercel CLI kan ook: `npm i -g vercel`, dan `vercel dev`.
 
 Kaarten hebben een vaste ID op basis van hun inhoud. Pas je een protocol aan, dan begint die kaart opnieuw; de rest van je voortgang blijft staan.
 
+### Tussenstap: werkdiagnose of protocol
+
+Na het onderzoek kiest de leerling eerst een werkdiagnose (of protocol). Zet die vraag vooraan in `vragen` met `"soort": "diagnose"` (of `"protocol"`) en `"tussenstap": true`. Pas bij de vragen daarna verschijnt de hintknop die het protocol opent. Laat de tussenstap weg als de melding het protocol al noemt (zoals bij een reanimatie of partus); de hintknop staat dan bij elke vraag.
+
 ### Anamnese als de patiënt niet kan antwoorden
 
 Kan de patiënt in een inzet zelf niet (betrouwbaar) antwoorden, zet dan `"hetero": true` bij `onderzoek.sample`. De keuze heet dan heteroanamnese. Noem in de uitkomst van wie of waaruit de informatie komt, en geef `"belang": "kern"` alleen als die informatie je werkdiagnose of beleid verandert.

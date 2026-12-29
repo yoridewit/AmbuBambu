@@ -1321,6 +1321,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Arteriële bloeding met hypovolemische shock",
+              "juist": true
+            },
+            {
+              "tekst": "Arteriële bloeding zonder tekenen van shock",
+              "juist": false,
+              "feedback": "Hij is nog alert, maar een pols van 124/min, een RR van 98/60, een klamme huid en een CRT van 3 seconden wijzen op shock."
+            },
+            {
+              "tekst": "Veneuze bloeding met zenuw- en peesletsel",
+              "juist": false,
+              "feedback": "De bloeding pulseert: die is arterieel. Zenuwletsel is wel mogelijk, maar nu niet het grootste probleem."
+            },
+            {
+              "tekst": "Vasovagale reactie op de pijn en het bloed",
+              "juist": false,
+              "feedback": "Dan verwacht je een trage pols. Hij heeft een tachycardie en verloor ongeveer 1 liter."
+            }
+          ],
+          "uitleg": "Een pulserende bloeding met ongeveer 1 liter bloedverlies, tachycardie en een bleke, klamme huid: een arteriële bloeding met hypovolemische shock. Je gaat verder met het protocol Verbloeding - hypovolemische shock.",
+          "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Wat doe je als eerste aan de bloeding?",
           "opties": [
@@ -1577,6 +1605,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Bekkenletsel met hypovolemische shock",
+              "juist": true
+            },
+            {
+              "tekst": "Femurfractuur rechts met hypovolemische shock",
+              "juist": false,
+              "feedback": "Het bovenbeen is niet gezwollen en de pijn zit in het bekken. Een geëxoroteerd been past ook bij bekkenletsel."
+            },
+            {
+              "tekst": "Spanningspneumothorax met obstructieve shock",
+              "juist": false,
+              "feedback": "De thorax beweegt symmetrisch, het ademgeruis is beiderzijds gelijk en de saturatie is 96%."
+            },
+            {
+              "tekst": "Neurogene shock door ruggenmergletsel",
+              "juist": false,
+              "feedback": "Dan verwacht je een trage pols, een warme huid en uitval. Hij is klam, tachycard en voelt zijn benen."
+            }
+          ],
+          "uitleg": "Een hoogenergetisch trauma, pijn in het bekken, een geëxoroteerd been en shock zonder uitwendige bloeding: ga uit van bekkenletsel met een inwendige bloeding. Je combineert de protocollen Bekkenletsel en Verbloeding - hypovolemische shock.",
+          "pagina": "protocollen/012-bekkenletsel"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Wat doe je bij verdenking bekkenletsel?",
           "opties": [
@@ -1831,6 +1887,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -2100,6 +2157,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Opiaatintoxicatie met ademdepressie",
+              "juist": true
+            },
+            {
+              "tekst": "Intoxicatie met GHB of alcohol",
+              "juist": false,
+              "feedback": "De speldenknoppupillen, de verse injectieplaatsen en de spuit wijzen op een opiaat. Een combinatie blijft mogelijk."
+            },
+            {
+              "tekst": "Hypoglykemie met verlaagd bewustzijn",
+              "juist": false,
+              "feedback": "Zijn glucose is 5,4 mmol/l."
+            },
+            {
+              "tekst": "Ernstig hoofd-/hersenletsel na een val",
+              "juist": false,
+              "feedback": "Je vindt geen hoofdletsel, en beide pupillen zijn even klein."
+            }
+          ],
+          "uitleg": "Een verlaagd bewustzijn, een ademfrequentie van 5/min en speldenknoppupillen vormen samen het klassieke beeld van een opiaatintoxicatie. Je gaat verder met het protocol Intoxicatie, maar eerst met je ABCDE.",
+          "pagina": "protocollen/041-intoxicatie"
+        },
+        {
           "soort": "beleid",
           "vraag": "Wat is je eerste prioriteit?",
           "opties": [
@@ -2339,6 +2424,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Hypothermie met verdenking heupfractuur",
+              "juist": true
+            },
+            {
+              "tekst": "Beroerte met een val in de tuin",
+              "juist": false,
+              "feedback": "De FAST-test is niet afwijkend. De hypothermie verklaart haar sufheid."
+            },
+            {
+              "tekst": "Hypothermie zonder bijkomend letsel",
+              "juist": false,
+              "feedback": "Haar rechterbeen is verkort en naar buiten gedraaid, met pijn bij bewegen: dat past bij een heupfractuur."
+            },
+            {
+              "tekst": "Hypoglykemie met een val in de tuin",
+              "juist": false,
+              "feedback": "Haar glucose is 4,6 mmol/l."
+            }
+          ],
+          "uitleg": "Een rectale temperatuur van 31,2 °C, een trage pols en sufheid na een nacht buiten: hypothermie. Het verkorte, geëxoroteerde been verklaart waarschijnlijk waarom ze bleef liggen. Je gaat verder met het protocol Hypothermie en neemt Extremiteitenletsel mee.",
+          "pagina": "protocollen/037-hypothermie"
+        },
         {
           "soort": "behandeling",
           "vraag": "Wat is je eerste maatregel tegen de hypothermie?",
@@ -2585,6 +2698,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Brandwonden met verdenking inhalatieletsel",
+              "juist": true
+            },
+            {
+              "tekst": "Brandwonden zonder betrokken luchtweg",
+              "juist": false,
+              "feedback": "Een hese stem, roet in mond en neus en verschroeide neusharen wijzen juist op inhalatieletsel."
+            },
+            {
+              "tekst": "Alleen rookinhalatie, de huid is oppervlakkig verbrand",
+              "juist": false,
+              "feedback": "Er zijn blaren en witte plekken: 2e- en 3e-graads brandwonden."
+            },
+            {
+              "tekst": "Anafylaxie met heesheid door de rook",
+              "juist": false,
+              "feedback": "De heesheid komt door hitte en rook. Er is geen urticaria en de bloeddruk is normaal."
+            }
+          ],
+          "uitleg": "Een brand in een kleine, dichte ruimte met 2e- en 3e-graads brandwonden, een hese stem en roet: brandwonden met verdenking inhalatieletsel. Je combineert de protocollen Brandwonden en Intoxicatie (rookinhalatie).",
+          "pagina": "protocollen/018-brandwonden"
+        },
         {
           "soort": "diagnose",
           "vraag": "Wat is het TVLO dat telt voor je behandeling?",
@@ -2873,6 +3014,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat verklaart de lage bloeddruk met een trage pols en een warme huid?",
           "opties": [
             {
@@ -3119,6 +3261,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {

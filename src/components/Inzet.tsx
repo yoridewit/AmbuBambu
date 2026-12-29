@@ -18,6 +18,7 @@ import {
   ONDERZOEK_LABEL,
   onderzoekLabel,
   ZIJDEN,
+  hintPagina,
   hypotheseSuggesties,
   inzetKey,
   matchHypothese,
@@ -195,6 +196,8 @@ type Lopend = {
   vraag: number;
   gekozen: number | null;
   antwoorden: boolean[];
+  /** aantal vragen bij het bewaren: verandert dat, dan kloppen de vraagnummers niet meer */
+  aantalVragen?: number;
 };
 function leesLopend(id: string): Lopend | null {
   try {
@@ -242,26 +245,29 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       setOnderzocht(l.onderzocht);
       setZijden(l.zijden ?? {});
       setZorg(l.zorg ?? null);
-      setVraag(l.vraag);
-      setGekozen(l.gekozen);
-      setAntwoorden(l.antwoorden);
+      // zijn er sindsdien vragen bij gekomen, begin dan opnieuw bij de eerste vraag
+      if (l.aantalVragen === inzet.vragen.length) {
+        setVraag(l.vraag);
+        setGekozen(l.gekozen);
+        setAntwoorden(l.antwoorden);
+      }
     }
     setGeladen(true);
     /* eslint-enable react-hooks/set-state-in-effect */
-  }, [inzet.id]);
+  }, [inzet.id, inzet.vragen.length]);
 
   useEffect(() => {
     if (!geladen) return;
     try {
       if (fase === "melding" || fase === "klaar") localStorage.removeItem(lopendKey(inzet.id));
       else {
-        const l: Lopend = { fase, hyp, vrij, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden };
+        const l: Lopend = { fase, hyp, vrij, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden, aantalVragen: inzet.vragen.length };
         localStorage.setItem(lopendKey(inzet.id), JSON.stringify(l));
       }
     } catch {
       /* opslag vol of geblokkeerd: dan maar niet bewaren */
     }
-  }, [geladen, inzet.id, fase, hyp, vrij, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden]);
+  }, [geladen, inzet.id, inzet.vragen.length, fase, hyp, vrij, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden]);
 
   const pat = useMemo(() => {
     const alle = materiaalKeuzes(profiel);
@@ -546,7 +552,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   );
 }
 
-const SOORT_LABEL: Record<string, string> = { diagnose: "Werkdiagnose", behandeling: "Behandeling", kennis: "Kennis", ziekenhuis: "Ziekenhuis", beleid: "Beleid" };
+const SOORT_LABEL: Record<string, string> = { diagnose: "Werkdiagnose", protocol: "Protocol", behandeling: "Behandeling", kennis: "Kennis", ziekenhuis: "Ziekenhuis", beleid: "Beleid" };
 
 /**
  * compact overzicht van alles wat je tot nu toe weet: PAP, PAT, vitale waarden, ABCDE, aanvullend onderzoek
@@ -901,6 +907,7 @@ function ExtraInzetTerugkoppeling({ inzet, pat }: { inzet: Inzet; pat: ReturnTyp
 function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: number; gekozen: number | null; kies: (i: number) => void; verder: () => void }) {
   const v = inzet.vragen[idx];
   const volgorde = useMemo(() => husselVolgorde(v.opties.length, inzet.id + idx), [v, inzet.id, idx]);
+  const hint = hintPagina(inzet, idx);
   return (
     <div key={idx} className="pop space-y-4 rounded-2xl bg-white p-5 kaart">
       <div className="flex justify-between text-xs font-semibold text-slate-400">
@@ -922,6 +929,16 @@ function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: 
           );
         })}
       </div>
+      {gekozen === null && hint && PAGE[hint] && (
+        <Link
+          href={pageHref(hint)}
+          target="_blank"
+          title="Opent het protocol in een nieuw tabblad"
+          className="inline-flex items-center gap-2 rounded-full border-2 border-ambu-donker bg-ambu-geel px-4 py-2 text-sm font-bold text-ambu-donker hover:brightness-105"
+        >
+          <Icon naam="boek" size={16} /> Hint: bekijk het protocol
+        </Link>
+      )}
       {gekozen !== null && (
         <>
           <div className={`rounded-xl p-4 text-sm ${v.opties[gekozen].juist ? "bg-green-50" : "bg-red-50"}`}>

@@ -112,6 +112,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Anafylaxie met ernstige symptomen",
+              "juist": true
+            },
+            {
+              "tekst": "Allergische reactie met alleen milde symptomen",
+              "juist": false,
+              "feedback": "Bronchospasme, angio-oedeem en shock zijn in het protocol ernstige symptomen."
+            },
+            {
+              "tekst": "Ernstige astma-aanval met jeuk",
+              "juist": false,
+              "feedback": "Urticaria, angio-oedeem en hypotensie na het eten van saté passen niet bij astma alleen."
+            },
+            {
+              "tekst": "Verslikking in een stukje pinda",
+              "juist": false,
+              "feedback": "Een verslikking verklaart de urticaria, de dikke lippen en de lage bloeddruk niet."
+            }
+          ],
+          "uitleg": "Bekende pinda-allergie, en kort na het eten problemen in A, B, C en de huid: anafylaxie. Angio-oedeem, bronchospasme en shock zijn ernstige symptomen. Je gaat verder met het protocol Allergie / anafylaxie.",
+          "pagina": "protocollen/011-allergie-anafylaxie-distributieve-shock"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Welke medicatie geef je als eerste?",
           "opties": [
@@ -342,6 +370,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Urosepsis met tekenen van shock",
+              "juist": true
+            },
+            {
+              "tekst": "Urineweginfectie met een delier, zonder sepsis",
+              "juist": false,
+              "feedback": "Een RR van 82/45, gemarmerde knieën en een CRT van 4 seconden wijzen op shock. Dit is meer dan een urineweginfectie."
+            },
+            {
+              "tekst": "Beroerte met koorts als bijkomend probleem",
+              "juist": false,
+              "feedback": "De FAST-test is niet afwijkend. Haar plotselinge verwardheid past bij de sepsis."
+            },
+            {
+              "tekst": "Hypovolemische shock door te weinig drinken",
+              "juist": false,
+              "feedback": "Koorts, een recente urineweginfectie en drukpijn suprapubisch wijzen op een infectie als oorzaak."
+            }
+          ],
+          "uitleg": "Koorts, een recente urineweginfectie en drukpijn suprapubisch wijzen op een infectie vanuit de urinewegen. Verwardheid, hypotensie en een gemarmerde huid maken het een sepsis met shock. Je gaat verder met het protocol Sepsis.",
+          "pagina": "protocollen/067-sepsis-septische-distributieve-shock"
+        },
+        {
           "soort": "kennis",
           "vraag": "Welke van deze bevindingen is volgens het LPA een ernstig sepsissymptoom?",
           "opties": [
@@ -559,6 +615,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Hypoglykemie met verlaagd bewustzijn",
+              "juist": true
+            },
+            {
+              "tekst": "Diabetische keto-acidose (hyperglykemie)",
+              "juist": false,
+              "feedback": "Zijn glucose is 1,8 mmol/l, dus juist te laag."
+            },
+            {
+              "tekst": "Postictale fase na een epileptisch insult",
+              "juist": false,
+              "feedback": "Er is geen insult gezien en de lage glucose verklaart het hele beeld."
+            },
+            {
+              "tekst": "Intoxicatie met alcohol of drugs",
+              "juist": false,
+              "feedback": "Daar is geen aanwijzing voor. De glucose van 1,8 mmol/l verklaart de onrust en het zweten."
+            }
+          ],
+          "uitleg": "Diabetes type 1, gesport en weinig gegeten, zweten, onrust en een glucose van 1,8 mmol/l: een hypoglykemie. Je gaat verder met het protocol Hypoglykemie.",
+          "pagina": "protocollen/036-hypoglykemie"
+        },
         {
           "soort": "behandeling",
           "vraag": "Hij kan niet zelf eten of drinken. Wat geef je?",
@@ -783,6 +867,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -1019,6 +1104,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Beroerte met klachten korter dan 24 uur",
+              "juist": true
+            },
+            {
+              "tekst": "TIA: de klachten trekken al weg",
+              "juist": false,
+              "feedback": "De uitval is er nog steeds. Van een TIA spreek je pas bij volledig herstel."
+            },
+            {
+              "tekst": "Perifere aangezichtsverlamming (Bell)",
+              "juist": false,
+              "feedback": "Ook zijn arm zakt weg en zijn spraak is gestoord. Dat past niet bij alleen een aangezichtszenuw."
+            },
+            {
+              "tekst": "Migraine met aura en spraakstoornis",
+              "juist": false,
+              "feedback": "Plotselinge uitval bij een man van 71 met atriumfibrilleren is een beroerte tot het tegendeel is bewezen."
+            }
+          ],
+          "uitleg": "Een hangende mondhoek, een wegzakkende arm en een gestoorde spraak: de FAST-test is afwijkend en de klachten bestaan nog. Je kunt ter plaatse niet zien of het een infarct of een bloeding is. Je gaat verder met het protocol Beroerte.",
+          "pagina": "protocollen/013-beroerte"
+        },
         {
           "soort": "kennis",
           "vraag": "Welke cave noemt het protocol Beroerte?",
@@ -1271,6 +1384,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Persisterende convulsie bij bekende epilepsie",
+              "juist": true
+            },
+            {
+              "tekst": "Postictale fase na een convulsie",
+              "juist": false,
+              "feedback": "Hij schokt nog steeds gegeneraliseerd. De postictale fase begint pas als het insult voorbij is."
+            },
+            {
+              "tekst": "Convulsie door een hypoglykemie",
+              "juist": false,
+              "feedback": "Zijn glucose is 5,8 mmol/l."
+            },
+            {
+              "tekst": "Convulsie door ernstig hoofd-/hersenletsel",
+              "juist": false,
+              "feedback": "Hij heeft alleen een kleine schaafwond, die past bij de val. Zijn SOS-kaart vermeldt epilepsie."
+            }
+          ],
+          "uitleg": "Hij schokt al minstens 8 minuten, heeft een normale glucose en een SOS-kaart met epilepsie: een persisterende convulsie (status epilepticus). Je gaat verder met het protocol Convulsie.",
+          "pagina": "protocollen/022-convulsie"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Er is (nog) geen i.v.-toegang. Wat geef je?",
           "opties": [
@@ -1476,6 +1617,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {

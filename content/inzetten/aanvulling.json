@@ -108,6 +108,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Corpus alienum met een niet-effectieve hoest",
+              "juist": true
+            },
+            {
+              "tekst": "Corpus alienum met een effectieve hoest",
+              "juist": false,
+              "feedback": "Ze hoest stil, zonder stemgeluid, en haar saturatie is 82%. Deze hoest is niet effectief."
+            },
+            {
+              "tekst": "Anafylaxie door iets wat ze heeft gegeten",
+              "juist": false,
+              "feedback": "Er is geen zwelling van lippen of gezicht en er zijn geen huidafwijkingen. Het begon direct bij het verslikken."
+            },
+            {
+              "tekst": "Laryngitis subglottica met ernstige stridor",
+              "juist": false,
+              "feedback": "Er is geen blafhoest en het begon plots tijdens het eten."
+            }
+          ],
+          "uitleg": "Plots begonnen tijdens het eten, een stille hoest en nauwelijks ademgeruis: een corpus alienum dat de luchtweg bijna afsluit. In het protocol Corpus alienum bepalen het bewustzijn en de kracht van de hoest wat je doet.",
+          "pagina": "protocollen/023-corpus-alienum"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Ze is alert, maar de hoest is niet effectief. Wat doe je?",
           "opties": [
@@ -310,6 +338,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Supraventriculaire tachycardie (SVT)",
+              "juist": true
+            },
+            {
+              "tekst": "Sinustachycardie door dehydratie",
+              "juist": false,
+              "feedback": "De fontanel is niet ingezonken en er is geen diarree. Een regelmatig ritme van 270/min zonder zichtbare P-toppen past beter bij een SVT."
+            },
+            {
+              "tekst": "Sinustachycardie door een sepsis",
+              "juist": false,
+              "feedback": "Hij heeft geen koorts en is alert. Houd sepsis in je achterhoofd, maar dit ritme past beter bij een SVT."
+            },
+            {
+              "tekst": "Bronchiolitis met een snelle hartslag",
+              "juist": false,
+              "feedback": "Er zijn geen intrekkingen of crepitaties en de saturatie is 97%. Het probleem zit in de C."
+            }
+          ],
+          "uitleg": "Een regelmatige smalcomplextachycardie van 270/min zonder zichtbare P-toppen, zonder koorts of vochtverlies als verklaring, past bij een SVT. Je gaat verder met het protocol Tachycardie kind.",
+          "pagina": "protocollen/069-tachycardie-kind"
+        },
         {
           "soort": "behandeling",
           "vraag": "Hij is responsive. Welke behandeling van het ritme start je?",
@@ -528,6 +584,34 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Brief Resolved Unexplained Event (BRUE)",
+              "juist": true
+            },
+            {
+              "tekst": "Convulsie, nu in de postictale fase",
+              "juist": false,
+              "feedback": "Er waren geen schokken en ze was na het optillen direct weer de oude. Een postictale fase zie je niet."
+            },
+            {
+              "tekst": "Reflux of verslikking tijdens de slaap",
+              "juist": false,
+              "feedback": "Ze had niet gespuugd en niet net gedronken. Je hebt er dus geen aanwijzing voor."
+            },
+            {
+              "tekst": "Sepsis met een korte ademstilstand",
+              "juist": false,
+              "feedback": "Haar temperatuur is 37,0 °C en ze is alert, roze en huilt krachtig. Er is nu geen aanwijzing voor een infectie."
+            }
+          ],
+          "uitleg": "Een zuigeling met een schrikwekkend incident, waarvoor je in de anamnese en het onderzoek geen verklaring vindt: denk aan een BRUE. Of het echt een BRUE is, toets je in de volgende vraag aan de criteria van het protocol.",
+          "pagina": "protocollen/019-brief-resolved-unexplained-event-brue"
+        },
+        {
+          "soort": "diagnose",
           "vraag": "Voldoet dit aan de BRUE-criteria?",
           "opties": [
             {
@@ -725,6 +809,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "situatie": "Je maakt ook een rechts ECG: ST-elevatie in V4R.",
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
@@ -921,6 +1006,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Syncope, verdenking cardiogene oorzaak",
+              "juist": true
+            },
+            {
+              "tekst": "Syncope, waarschijnlijk een reflex syncope",
+              "juist": false,
+              "feedback": "Daarvoor moet je eerst de kenmerken met een hoog risico uitsluiten, en die zijn er hier."
+            },
+            {
+              "tekst": "Convulsie, inmiddels volledig hersteld",
+              "juist": false,
+              "feedback": "Er is geen tongbeet of incontinentie en hij was binnen een halve minuut weer helder. Dat past beter bij een syncope."
+            },
+            {
+              "tekst": "Hypoglykemie door de inspanning",
+              "juist": false,
+              "feedback": "Zijn glucose is 5,9 mmol/l."
+            }
+          ],
+          "uitleg": "Een kort bewustzijnsverlies met snel en volledig herstel is een syncope. In het protocol Syncope schat je daarna het risico op een cardiogene oorzaak in. In de volgende vraag benoem je de kenmerken die daar hier op wijzen.",
+          "pagina": "protocollen/068-syncope"
+        },
         {
           "soort": "diagnose",
           "vraag": "Welke kenmerken wijzen hier op een cardiogene syncope?",
@@ -1131,6 +1244,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Excited delirium syndrome",
+              "juist": true
+            },
+            {
+              "tekst": "Hypoglykemie met agressief gedrag",
+              "juist": false,
+              "feedback": "Zijn glucose is 6,4 mmol/l. Goed om uit te sluiten, maar het is hier niet de oorzaak."
+            },
+            {
+              "tekst": "Acute psychose zonder lichamelijke oorzaak",
+              "juist": false,
+              "feedback": "Een temperatuur van 39,8 °C, een pols van 150/min en veel cocaïne wijzen op een lichamelijk noodgeval."
+            },
+            {
+              "tekst": "Hitteberoerte door inspanning",
+              "juist": false,
+              "feedback": "De hyperthermie hoort hier bij het beeld. De extreme onrust, de kracht en de cocaïne wijzen op een excited delirium."
+            }
+          ],
+          "uitleg": "Extreme onrust en kracht, ernstige verwardheid, hyperthermie en tachycardie na cocaïnegebruik: een excited delirium syndrome. Dit is een medisch noodgeval. Je gaat verder met het gelijknamige protocol.",
+          "pagina": "protocollen/028-excited-delirium-syndrome"
+        },
         {
           "soort": "behandeling",
           "vraag": "De-escalatie lukt niet. Welke medicatie geef je, en hoe?",
@@ -1715,6 +1856,34 @@
       },
       "vragen": [
         {
+          "soort": "protocol",
+          "tussenstap": true,
+          "vraag": "Welk protocol ga je in?",
+          "opties": [
+            {
+              "tekst": "Reanimatie (besluitvorming)",
+              "juist": true
+            },
+            {
+              "tekst": "Reanimatie volwassene",
+              "juist": false,
+              "feedback": "De gestarte reanimatie neem je wel over, maar of je doorgaat beslis je met het protocol Reanimatie (besluitvorming)."
+            },
+            {
+              "tekst": "Overleden",
+              "juist": false,
+              "feedback": "Er zijn geen verschijnselen van biologische dood, zoals lijkstijfheid. Dat protocol komt pas als je besluit om niet verder te gaan."
+            },
+            {
+              "tekst": "Post-reanimatie behandeling bij ROSC",
+              "juist": false,
+              "feedback": "Er is geen ROSC: ze heeft geen pulsaties en de monitor toont asystolie."
+            }
+          ],
+          "uitleg": "Er is een circulatiestilstand en de reanimatie is al gestart. Voordat je het protocol Reanimatie volwassene volledig uitvoert, beoordeel je of reanimatie zinvol is en of er een behandelplan of wilsverklaring is.",
+          "pagina": "protocollen/063-reanimatie-besluitvorming"
+        },
+        {
           "soort": "beleid",
           "vraag": "De dochter toont de schriftelijke niet-reanimeerverklaring. Wat doe je?",
           "opties": [
@@ -1916,6 +2085,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Decompressieziekte",
+              "juist": true
+            },
+            {
+              "tekst": "Arteriële gasembolie door barotrauma",
+              "juist": false,
+              "feedback": "Die geeft klachten tijdens of kort (< 10 minuten) na het opstijgen. Hij kreeg ze na een uur, met jeuk en gewrichtspijn."
+            },
+            {
+              "tekst": "Pneumothorax door het snelle opstijgen",
+              "juist": false,
+              "feedback": "Hij is niet benauwd, het ademgeruis is symmetrisch en de saturatie is 99%."
+            },
+            {
+              "tekst": "Hypothermie door het koude water",
+              "juist": false,
+              "feedback": "Zijn temperatuur is 36,2 °C, en dit verklaart de huidafwijkingen en tintelingen niet."
+            }
+          ],
+          "uitleg": "Jeuk, een gemarmerde huid, gewrichtspijn en tintelingen in de uren na een diepe duik met een overgeslagen decompressiestop passen bij decompressieziekte. Klachten binnen 24 uur na een duik: je gaat verder met het protocol Duikmedisch incident.",
+          "pagina": "protocollen/025-duikmedisch-incident"
+        },
         {
           "soort": "behandeling",
           "vraag": "Zijn saturatie is 99%. Geef je zuurstof?",
