@@ -423,8 +423,26 @@
       "nabespreking": "Sepsis bij ouderen is vaak atypisch: verwardheid kan het belangrijkste symptoom zijn. Vergelijk de bloeddruk met haar normale waarde: een daling van meer dan 40 mmHg telt ook als ernstig symptoom. Kondig de patiënte aan als septische shock.",
       "bron": "LPA 11: Sepsis/septische, distributieve shock; ABCDE Disability",
       "controleren": [
-        "Leerboek H36 noemt prehospitaal een streefsaturatie ≥ 96%; het LPA geeft bij ernstige sepsissymptomen FiO2 1,0. De casus volgt het LPA.",
-        "Leerboek H36: hydrocortison alleen bij chronisch prednisongebruik (> 3 maanden > 7,5 mg/dag) of bekende bijnierschorsinsufficiëntie; niet van toepassing in deze casus."
+        {
+          "tekst": "Het leerboek noemt prehospitaal een streefsaturatie; het LPA geeft bij ernstige sepsissymptomen FiO2 1,0. De casus volgt het LPA.",
+          "citaten": [
+            {
+              "citaat": "Patiënten moeten respiratoir ondersteund worden met zuurstof (streefsaturatie ≥ 96 %) en dienen intravasale vulling te krijgen in geval van tachycardie en/of hypotensie.",
+              "bron": "h36",
+              "plek": "par. 36.3"
+            }
+          ]
+        },
+        {
+          "tekst": "Hydrocortison is volgens het leerboek alleen voor een kleine groep patiënten met sepsis. In deze casus is het niet van toepassing.",
+          "citaten": [
+            {
+              "citaat": "Hydrocortison dient enkel gegeven te worden in geval van chronisch gebruik van prednison (> 3 maanden meer dan 7,5 mg/dag) of hydrocortison, of bij bekende bijnierschorsinsufficiëntie (ziekte van Addison).",
+              "bron": "h36",
+              "plek": "par. 36.3"
+            }
+          ]
+        }
       ]
     },
     {
@@ -625,7 +643,21 @@
       "nabespreking": "Bewustzijnsverlies bij een diabeet is een hypo tot het tegendeel bewezen is. Na de correctie is de vraag of hij thuis kan blijven. Bij langwerkende middelen is het antwoord volgens het LPA: transfer ziekenhuis. Bespreek bij weigering de risico's en beoordeel de wilsbekwaamheid.",
       "bron": "LPA 11: Hypoglykemie, ABCDE Disability",
       "controleren": [
-        "Leerboek H35 noemt glucose 10% 100 ml en een afkapwaarde van 3,5 mmol/l 'in het LPA'; de huidige LPA-export zegt 50 ml (herhalen op geleide van effect) en < 3,9 mmol/l. De casus volgt het LPA."
+        {
+          "tekst": "Het leerboek geeft 100 ml glucose 10%; de huidige LPA-export zegt 50 ml (herhalen op geleide van effect). Ook de afkapwaarde wijkt af: het boek schrijft dat het LPA 3,5 mmol/l hanteert, maar de huidige LPA-export zegt < 3,9 mmol/l. De casus volgt het LPA.",
+          "citaten": [
+            {
+              "citaat": "Een hypoglykemie wordt gekenmerkt door een glucose < 3,9 mmol/l. In het LPA wordt 3,5 mmol/l gehanteerd.",
+              "bron": "h35",
+              "plek": "par. 35.2.1"
+            },
+            {
+              "citaat": "Indien orale intake door sufheid niet goed mogelijk is, wordt geadviseerd om een infuus aan te leggen en glucose 10 % 100 ml (of 200 cc glucose 5 %, of 20 cc glucose 50 %) te starten.",
+              "bron": "h35",
+              "plek": "par. 35.2.1"
+            }
+          ]
+        }
       ]
     },
     {
@@ -856,7 +888,16 @@
       "nabespreking": "Een jonge diabeet met 'buikgriep' kan een DKA hebben. De ademhaling is een compensatie, geen probleem op zich. Geef vocht en vervoer.",
       "bron": "LPA 11: Hyperglykemie",
       "controleren": [
-        "Leerboek H35 noemt prehospitaal NaCl 0,9%; het LPA geeft ringerlactaat. De casus volgt het LPA."
+        {
+          "tekst": "Het leerboek noemt prehospitaal NaCl 0,9%; het LPA geeft ringerlactaat. Het boek legt de keuze voor NaCl niet uit. De casus volgt het LPA.",
+          "citaten": [
+            {
+              "citaat": "Behandeling prehospitaal: i.v.-toegang creëren en er kan alvast met infusie gestart worden (NaCl 0,9 %).",
+              "bron": "h35",
+              "plek": "par. 35.2.2"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1080,7 +1121,21 @@
       ],
       "nabespreking": "Time is brain: weinig tijd ter plaatse, glucose uitsluiten, tijdstip laatst goed gezien vastleggen, en het antistollingsgebruik doorgeven (dat is belangrijk voor de keuze trombolyse). Neem bij voorkeur een familielid mee voor de anamnese. Leerboek H49: een zeer hoge bloeddruk behandel je in deze fase niet; reperfusie is ook na 4,5 - 6 uur soms nog mogelijk, dus ook een onbekend begintijdstip is geen reden tot uitstel.",
       "controleren": [
-        "Leerboek H49 bevestigt: antistollingsgebruik is belangrijk om een bloeding van een infarct te onderscheiden; vervoer naar het (dichtstbijzijnde) ziekenhuis met reperfusiemogelijkheden volgens regionale afspraken."
+        {
+          "tekst": "Het leerboek legt uit waarom je naar antistolling vraagt en hoe je het ziekenhuis kiest. Controleer welke afspraken jouw regio heeft.",
+          "citaten": [
+            {
+              "citaat": "Deze kennis is nodig om aanwijzingen te krijgen of een bloeding dan wel een infarct de oorzaak is.",
+              "bron": "h49",
+              "plek": "par. 49.2.2"
+            },
+            {
+              "citaat": "Afhankelijk van de regionale afspraken en ernst van de uitval zal de patiënt naar een (dichtbijzijnd) ziekenhuis met reperfusiefaciliteiten worden vervoerd.",
+              "bron": "h49",
+              "plek": "par. 49.2.2"
+            }
+          ]
+        }
       ],
       "bron": "LPA 11: Beroerte, Keuze ziekenhuis non-trauma"
     },

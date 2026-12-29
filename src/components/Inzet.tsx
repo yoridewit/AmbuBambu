@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useProgress, XP } from "@/lib/progress";
 import { useFeedbackPlek } from "@/lib/feedback";
+import Controlepunten from "./Controlepunten";
 import { THEMA, PAGE, pageHref } from "@/lib/data";
 import {
   BEVINDINGEN,
@@ -1042,14 +1043,7 @@ function Nabespreking({
       </Blok>
 
       {inzet.controleren && inzet.controleren.length > 0 && (
-        <div className="rounded-xl bg-ambu-geel/25 p-3 text-xs text-ambu-donker">
-          <b>Nog te controleren</b> (bij verschillen tussen boek en LPA is het LPA leidend voor handelen en doseringen):
-          <ul className="ml-4 mt-1 list-disc">
-            {inzet.controleren.map((c, i) => (
-              <li key={i}>{c}</li>
-            ))}
-          </ul>
-        </div>
+        <Controlepunten punten={inzet.controleren} />
       )}
 
       <div className="flex flex-wrap justify-center gap-2 text-sm">
