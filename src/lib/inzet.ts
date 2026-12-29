@@ -20,8 +20,10 @@ export const LETTER_NAAM: Record<Letter, string> = {
 export type Optie = { tekst: string; juist: boolean; feedback?: string };
 
 export type InzetVraag = {
-  soort: "diagnose" | "behandeling" | "kennis" | "ziekenhuis" | "beleid";
+  soort: "diagnose" | "protocol" | "behandeling" | "kennis" | "ziekenhuis" | "beleid";
   vraag: string;
+  /** hier kies je zelf je werkdiagnose of protocol; de hintknop naar het protocol verschijnt pas bij de vragen erna */
+  tussenstap?: boolean;
   /** extra situatie-informatie vóór de vraag (optioneel) */
   situatie?: string;
   opties: Optie[];
@@ -368,6 +370,16 @@ export function matchHypothese(inzet: Inzet, tekst: string): number {
   if (BEKEND.has(n)) return -1;
   const kandidaten = hyps.filter(({ x }) => x.includes(n) || n.includes(x) || woorden(x).some((w) => woorden(n).includes(w)));
   return kandidaten.length === 1 ? kandidaten[0].i : -1;
+}
+
+/**
+ * protocol voor de hintknop bij een vraag, of null zolang je het protocol nog zelf moet kiezen.
+ * Hoort de vraag bij een andere pagina (bijv. medicatie), dan is de hint het hoofdprotocol van de inzet.
+ */
+export function hintPagina(inzet: Inzet, idx: number): string | null {
+  if (inzet.vragen.slice(idx).some((v) => v.tussenstap)) return null;
+  const { pagina } = inzet.vragen[idx];
+  return pagina.startsWith("protocollen/") ? pagina : (inzet.protocollen.find((p) => p.startsWith("protocollen/")) ?? null);
 }
 
 export type Zijde = "houding" | "ademarbeid" | "huid";

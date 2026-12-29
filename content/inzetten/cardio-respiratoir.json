@@ -124,6 +124,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -384,6 +385,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -606,6 +608,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -817,6 +820,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "SVT met een instabiele circulatie",
+              "juist": true
+            },
+            {
+              "tekst": "Sinustachycardie door een paniekaanval",
+              "juist": false,
+              "feedback": "Een plots begonnen ritme van 196/min zonder zichtbare P-toppen, met een RR van 85/55, past niet bij paniek."
+            },
+            {
+              "tekst": "Ventrikeltachycardie met instabiele circulatie",
+              "juist": false,
+              "feedback": "De QRS-complexen zijn smal. Een ventrikeltachycardie is meestal breed."
+            },
+            {
+              "tekst": "Atriumfibrilleren met een snelle volgrespons",
+              "juist": false,
+              "feedback": "Atriumfibrilleren is irregulair, dit ritme is regulair."
+            }
+          ],
+          "uitleg": "Een plotselinge, regulaire smalcomplextachycardie van 196/min zonder zichtbare P-toppen is een SVT. Met een RR van 85/55, bleekheid en zweten is de circulatie instabiel. Je gaat verder met het protocol Tachycardie volwassene.",
+          "pagina": "protocollen/070-tachycardie-volwassene"
+        },
         {
           "soort": "diagnose",
           "vraag": "In welke tak van het protocol Tachycardie volwassene zit je?",
@@ -1043,6 +1074,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Exacerbatie COPD",
+              "juist": true
+            },
+            {
+              "tekst": "Acuut hartfalen met longoedeem",
+              "juist": false,
+              "feedback": "Je hoort piepen en geen crepitaties, en er is geen oedeem. Zijn voorgeschiedenis wijst ook op COPD."
+            },
+            {
+              "tekst": "Pneumonie als belangrijkste oorzaak",
+              "juist": false,
+              "feedback": "Een luchtweginfectie kan de uitlokker zijn, maar het diffuse piepen en het verlengde expirium passen bij een exacerbatie."
+            },
+            {
+              "tekst": "Hyperventilatie door angst",
+              "juist": false,
+              "feedback": "Een saturatie van 84% en gebruik van hulpademhalingsspieren passen niet bij hyperventilatie door angst."
+            }
+          ],
+          "uitleg": "Bekend met COPD, al twee dagen benauwder met groen slijm, een verlengd expirium en diffuus piepen: een exacerbatie COPD, waarschijnlijk door een luchtweginfectie. Je gaat verder met het protocol Exacerbatie astma / COPD.",
+          "pagina": "protocollen/027-exacerbatie-astma-copd"
+        },
         {
           "soort": "kennis",
           "vraag": "Op welke saturatie titreer je de zuurstof bij deze patiënt?",

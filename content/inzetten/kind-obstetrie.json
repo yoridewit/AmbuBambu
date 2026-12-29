@@ -118,6 +118,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Koortsconvulsie, nu postictaal",
+              "juist": true
+            },
+            {
+              "tekst": "Meningitis met een convulsie",
+              "juist": false,
+              "feedback": "Goed om aan te denken, maar er is geen nekstijfheid en er zijn geen petechiën. Haar suffe toestand past nu bij de postictale fase. Blijf dit volgen."
+            },
+            {
+              "tekst": "Convulsie door een hypoglykemie",
+              "juist": false,
+              "feedback": "Haar glucose is 5,6 mmol/l."
+            },
+            {
+              "tekst": "Persisterende convulsie met koorts",
+              "juist": false,
+              "feedback": "Ze schokt niet meer: de convulsie is gestopt."
+            }
+          ],
+          "uitleg": "Een kind van 18 maanden met 39,4 °C en een korte, gegeneraliseerde convulsie die vanzelf stopte: een koortsconvulsie. Let op het herstel en op tekenen van meningitis. Je gaat verder met het protocol Convulsie.",
+          "pagina": "protocollen/022-convulsie"
+        },
+        {
           "soort": "beleid",
           "vraag": "Het schokken is gestopt bij aankomst. Ga je couperen?",
           "opties": [
@@ -335,6 +363,7 @@
       "vragen": [
         {
           "soort": "diagnose",
+          "tussenstap": true,
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -539,6 +568,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "HPP door uterusatonie",
+              "juist": true
+            },
+            {
+              "tekst": "HPP door achtergebleven placentaresten",
+              "juist": false,
+              "feedback": "De placenta is volgens de verloskundige compleet. De slappe uterus is een betere verklaring."
+            },
+            {
+              "tekst": "HPP door een perineumscheur",
+              "juist": false,
+              "feedback": "De scheur is klein en bloedt niet actief."
+            },
+            {
+              "tekst": "Normaal bloedverlies na een bevalling",
+              "juist": false,
+              "feedback": "Van een HPP spreek je bij meer dan 1000 ml. Ze verloor 1500 ml en is in shock."
+            }
+          ],
+          "uitleg": "Meer dan 1000 ml bloedverlies na de bevalling is een hemorraghia post partum (HPP). De uterus is slap en verslapt na massage opnieuw: uterusatonie, de meest voorkomende oorzaak. Je gaat verder met het protocol Hemorraghia post partum.",
+          "pagina": "protocollen/032-hemorraghia-post-partum"
+        },
         {
           "soort": "behandeling",
           "vraag": "Hoeveel oxytocine mag ze nog krijgen?",
@@ -1018,6 +1075,34 @@
       },
       "vragen": [
         {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Eclampsie na de bevalling",
+              "juist": true
+            },
+            {
+              "tekst": "Eerste insult door epilepsie",
+              "juist": false,
+              "feedback": "Ze heeft geen epilepsie. Een eerste insult in de kraamweek met een hoge bloeddruk is eclampsie tot het tegendeel is bewezen."
+            },
+            {
+              "tekst": "Convulsie door een hypoglykemie",
+              "juist": false,
+              "feedback": "Haar glucose is 6,1 mmol/l."
+            },
+            {
+              "tekst": "Koortsconvulsie door een kraambedinfectie",
+              "juist": false,
+              "feedback": "Haar temperatuur is 37,4 °C, en een koortsconvulsie is een ziektebeeld van jonge kinderen."
+            }
+          ],
+          "uitleg": "Een insult in de kraamweek met een sterk verhoogde bloeddruk: eclampsie. Je hebt hier twee protocollen nodig: Convulsie voor het insult en Hypertensieve aandoening voor de oorzaak en het vervoer.",
+          "pagina": "protocollen/034-hypertensieve-aandoening-ante-partum-durante-partu-of-post-partum"
+        },
+        {
           "soort": "behandeling",
           "vraag": "Er is nog geen infuus. Wat doe je om het insult te couperen?",
           "opties": [
@@ -1415,6 +1500,34 @@
         }
       },
       "vragen": [
+        {
+          "soort": "diagnose",
+          "tussenstap": true,
+          "vraag": "Wat is je werkdiagnose?",
+          "opties": [
+            {
+              "tekst": "Geruptureerde EUG met hypovolemische shock",
+              "juist": true
+            },
+            {
+              "tekst": "Dreigende miskraam met gering bloedverlies",
+              "juist": false,
+              "feedback": "Het zichtbare bloedverlies is gering, maar ze is in shock. Dat wijst op een bloeding in de buik."
+            },
+            {
+              "tekst": "Appendicitis met een beginnende sepsis",
+              "juist": false,
+              "feedback": "Ze heeft geen koorts, en de plotse pijn, de collaps en de positieve zwangerschapstest passen beter bij een EUG."
+            },
+            {
+              "tekst": "Vasovagale syncope door de buikpijn",
+              "juist": false,
+              "feedback": "Dan herstelt de bloeddruk snel en is de pols eerder traag. Zij houdt een pols van 124/min en een RR van 88/54."
+            }
+          ],
+          "uitleg": "Zeven weken zwanger, plotse hevige buikpijn met uitstraling naar de schouder en shock met weinig zichtbaar bloedverlies: denk aan een geruptureerde EUG. Je combineert het protocol Bloedverlies / buikpijn in zwangerschap met Verbloeding - hypovolemische shock.",
+          "pagina": "protocollen/015-bloedverlies-buikpijn-in-zwangerschap"
+        },
         {
           "soort": "kennis",
           "vraag": "Wat in haar verhaal verhoogt het risico op een EUG?",
