@@ -2,7 +2,7 @@
 
 Een leerwebsite voor het **Landelijk Protocol Ambulancezorg (LPA)**, gemaakt voor de opleiding ambulanceverpleegkundige.
 
-- 🚨 **Inzetten (hoofdmoot)**: casussen van melding tot overdracht met PAT/PAP, primary survey, gericht onderzoek, besluiten en nabespreking. De homepagina stuurt je steeds naar de volgende inzet op basis van je zwakste protocollen.
+- 🚨 **Inzetten (hoofdmoot)**: casussen van melding tot overdracht met PAT/PAP, primary survey, gericht onderzoek, besluiten en nabespreking. De homepagina stuurt je steeds naar de volgende inzet op basis van je zwakste protocollen. Met **Stap terug** ga je tijdens een inzet terug: PAP, PAT en onderzoek kun je aanpassen, beantwoorde vragen kun je alleen teruglezen.
 - ❓ **Quiz** met uitleg, en een ⚡ **snelronde doseringen** van 60 seconden met combo's.
 - 🚑 **Korte casussen** klinisch redeneren: stap voor stap van melding tot overdracht.
 - 🧮 **Rekentrainer**: mg/kg-doseringen bij kinderen, inclusief maximale doses.
