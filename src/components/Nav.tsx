@@ -23,7 +23,7 @@ export function Nav() {
       <header className="sticky top-0 z-30 border-b border-lijn bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center gap-4 px-4 py-2.5">
           <Link href="/" className="text-xl font-bold tracking-tight text-ambu-donker">
-            ambu<span className="text-ambu-blauw">bambu</span>
+            am<span className="text-ambu-blauw">buddy</span>
           </Link>
           <nav className="ml-4 hidden gap-1 sm:flex">
             {LINKS.slice(1).map((l) => (

@@ -13,7 +13,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ cat: string; slug: string }> }) {
   const { cat, slug } = await params;
   const p = getPage(`${cat}/${slug}`);
-  return { title: p ? `Leren: ${p.title} · AmbuBambu` : "AmbuBambu" };
+  return { title: p ? `Leren: ${p.title} · Ambuddy` : "Ambuddy" };
 }
 
 export default async function Page({ params }: { params: Promise<{ cat: string; slug: string }> }) {

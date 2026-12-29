@@ -1,6 +1,6 @@
 import { LeerpadOverzicht } from "@/components/Leerpad";
 
-export const metadata = { title: "Leerpad · AmbuBambu" };
+export const metadata = { title: "Leerpad · Ambuddy" };
 
 export default function Page() {
   return <LeerpadOverzicht />;

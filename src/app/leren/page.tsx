@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { Flashcards } from "@/components/Flashcards";
 
-export const metadata = { title: "Kaarten · AmbuBambu" };
+export const metadata = { title: "Kaarten · Ambuddy" };
 
 export default function Page() {
   return (

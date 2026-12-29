@@ -7,7 +7,7 @@ import { Nav } from "@/components/Nav";
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" });
 
 export const metadata: Metadata = {
-  title: "AmbuBambu · LPA leren",
+  title: "Ambuddy · LPA leren",
   description: "Leer het Landelijk Protocol Ambulancezorg met flashcards, quizzen en casussen.",
 };
 

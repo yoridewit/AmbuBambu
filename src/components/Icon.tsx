@@ -1,4 +1,4 @@
-/** Eigen lijniconen van AmbuBambu (geen emoji). */
+/** Eigen lijniconen van Ambuddy (geen emoji). */
 const PADEN = {
   home: <path d="M4 11.5 12 5l8 6.5V19h-5v-5H9v5H4z" />,
   quiz: (

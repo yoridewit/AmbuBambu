@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { Quiz } from "@/components/Quiz";
 
-export const metadata = { title: "Quiz · AmbuBambu" };
+export const metadata = { title: "Quiz · Ambuddy" };
 
 export default function Page() {
   return (
