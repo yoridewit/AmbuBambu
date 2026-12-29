@@ -451,7 +451,26 @@
       ],
       "nabespreking": "Een SVT bij een zuigeling is meestal smalcomplex en wordt lang goed verdragen. Het LPA behandelt die in de ambulance niet: monitor en vervoer. Pas als het kind instabiel en unresponsive wordt, cardioverteer je (1, 2, 4 joule/kg). Houd sepsis en dehydratie in je differentiaaldiagnose: een sinustachycardie bij een zuigeling kan ook boven de 200 komen.",
       "controleren": [
-        "Vagale manoeuvres (bijvoorbeeld ijswater op het gezicht) bij een stabiele zuigeling staan niet in het LPA. Bespreek met je praktijkbegeleider of je regio daar afspraken over heeft."
+        {
+          "tekst": "Vagale manoeuvres bij een stabiele zuigeling staan niet in het LPA, en in het leerboek (H22 en H24 t/m H60) zijn ze ook niet gevonden. Ze komen uit andere richtlijnen. Het idee: je prikkelt de nervus vagus, die de geleiding in de AV-knoop remt, waardoor de tachycardie kan stoppen. Doe dit niet op eigen initiatief: bespreek met je praktijkbegeleider of je regio er afspraken over heeft. Druk nooit op de ogen: het leerboek waarschuwt daarvoor in de uitleg over de luchtweg van een pasgeborene.",
+          "citaten": [
+            {
+              "parafrase": "Europese richtlijn: overweeg bij een smalcomplex-SVT zonder gedecompenseerd circulatoir falen een vagale manoeuvre, zoals een aangepaste valsalvamanoeuvre (persen, dus niet uitvoerbaar op verzoek bij een baby) of een ijspakking op het gezicht",
+              "bron": "ercpls",
+              "plek": "p. 11"
+            },
+            {
+              "parafrase": "Nederlandse aanbeveling voor pasgeborenen: uitzuigen, of de duikreflex uitlokken met een natte doek met ijs op het bovenste deel van het gezicht. Maximaal 5 seconden en onder ECG-bewaking, want er is kans op 'brandwonden' door de kou en vetnecrose. In de commentaren bij de aanbeveling zijn kindercardiologen het niet eens over het gebruik van ijs",
+              "bron": "n3svt",
+              "plek": "pp. 27-28"
+            },
+            {
+              "citaat": "Vermijd hierbij druk op de oogbollen bij het te hoog plaatsen van de duimen: dit kan leiden tot vagale prikkeling (en daarmee verergering van de bradycardie) alsmede oogbeschadigingen.",
+              "bron": "h32",
+              "plek": "par. 32.4.1"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Tachycardie kind, medicatie amiodaron"
     },
@@ -874,7 +893,16 @@
       ],
       "nabespreking": "Bij een onderwandinfarct met hypotensie en droge longen maak je een rechts ECG. Een rechterventrikelinfarct heeft voorbelasting nodig: vullen tot maximaal 1000 ml en geen nitraten. De beste behandeling van de shock is de PCI: kondig hem aan bij het PCI-centrum en verlies geen tijd.",
       "controleren": [
-        "De trombocytenaggregatieremmers en heparine volgen het ACS-protocol en verschillen per regio (ticagrelor, prasugrel of clopidogrel). Ze zitten daarom niet in deze inzet."
+        {
+          "tekst": "De trombocytenaggregatieremmers en heparine volgen het ACS-protocol en verschillen per regio. Ze zitten daarom niet in deze inzet. Het leerboek noemt dezelfde drie middelen, zonder voorkeur.",
+          "citaten": [
+            {
+              "citaat": "In dit kader ontvangen patiënten acetylsalicylzuur en een trombocytenaggregatieremmer (bijvoorbeeld ticagrelor, clopidogrel of prasugrel).",
+              "bron": "h42",
+              "plek": "par. 42.11"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Cardiogene shock, Acuut Coronair Syndroom"
     },
@@ -1329,7 +1357,16 @@
       ],
       "nabespreking": "Een excited delirium is een medisch noodgeval, geen politiezaak. Benader veilig samen met de politie, beperk prikkels en geef direct midazolam (10 mg intranasaal of i.m.). Denk aan hyperthermie, hypoglykemie en het risico van fixatie in buikligging. Bij een paradoxale reactie geen extra midazolam maar aanvullende zorg.",
       "controleren": [
-        "Het risico van buikligging staat niet letterlijk in het LPA-protocol. Het is wel algemeen geaccepteerd; controleer de regionale afspraken met de politie.",
+        {
+          "tekst": "Het risico van buikligging staat niet letterlijk in het LPA-protocol en is ook niet in het leerboek gevonden. Het is wel algemeen geaccepteerd; controleer de regionale afspraken met de politie. Het boek beschrijft wel waarom een worsteling gevaarlijk is.",
+          "citaten": [
+            {
+              "citaat": "Een vechtpartij met de politie of hulpverleners kan de opwinding verergeren en het hart extreem belasten.",
+              "bron": "h46",
+              "plek": "par. 46.4.1"
+            }
+          ]
+        },
         "Of de MMT bij jullie esketamine voor sedatie bij zich heeft, verschilt per regio."
       ],
       "bron": "LPA: Excited delirium syndrome, Veiligheid"
@@ -2160,7 +2197,21 @@
       ],
       "nabespreking": "Klachten binnen 24 uur na een duik zijn een duikincident tot het tegendeel bewezen is. FiO2 1,0 ongeacht de saturatie, ringerlactaat 1000 ml bij decompressieziekte of gasembolie, horizontaal vervoeren en vroeg overleg met een hyperbaar centrum. Sluit een (spannings)pneumothorax uit en houd hem warm.",
       "controleren": [
-        "Welk hyperbaar centrum je belt en of vervoer per helikopter (op lage hoogte) een optie is, hangt af van je regio."
+        {
+          "tekst": "Welk hyperbaar centrum je belt en of vervoer per helikopter (op lage hoogte) een optie is, hangt af van je regio. Het leerboek noemt overleg met de duikerarts in Den Helder.",
+          "citaten": [
+            {
+              "citaat": "Laagdrempelig overleg met een duikerarts van het duikmedisch centrum in Den Helder kan noodzakelijk zijn.",
+              "bron": "h39",
+              "plek": "par. 39.14"
+            },
+            {
+              "citaat": "Snelle recompressie in een hyperbare kamer is prioriteit.",
+              "bron": "h39",
+              "plek": "par. 39.14.2"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Duikmedisch incident, Keuze ziekenhuis non-trauma"
     }

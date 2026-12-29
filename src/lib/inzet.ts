@@ -1,6 +1,7 @@
 import { pageMastery } from "./mastery";
 import { FUNCTIES, type MateriaalKeuze } from "./materiaal";
 import type { Progress } from "./types";
+import type { Controlepunt } from "./bronnen";
 import cardio from "../../content/inzetten/cardio-respiratoir.json";
 import intern from "../../content/inzetten/intern-neuro.json";
 import trauma from "../../content/inzetten/trauma-omgeving.json";
@@ -65,7 +66,7 @@ export type Inzet = {
   vragen: InzetVraag[];
   nabespreking: string;
   /** punten die Yori nog moet controleren (onzeker of regionaal) */
-  controleren?: string[];
+  controleren?: Controlepunt[];
   bron: string;
 };
 

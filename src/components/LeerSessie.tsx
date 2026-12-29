@@ -178,7 +178,7 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
                     </div>
                     {gekozen === -1 && (
                       <div className="grid grid-cols-2 gap-2">
-                        <button onClick={() => antwoord(false, -2)} className="rounded-xl bg-red-500 py-2 font-semibold text-white">
+                        <button onClick={() => antwoord(false, -2)} className="knop bg-red-500 py-2 font-semibold text-white">
                           Nog niet
                         </button>
                         <button onClick={() => antwoord(true, -3)} className="knop bg-ambu-blauw py-2 font-semibold text-white">
