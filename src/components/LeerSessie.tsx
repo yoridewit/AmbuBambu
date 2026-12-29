@@ -66,7 +66,8 @@ export function LeerSessie({ pageId, title, intro }: { pageId: string; title: st
   }, [current?.id, beurten]);
 
   function antwoord(ok: boolean, idx: number) {
-    if (!current || gekozen !== null) return;
+    // -1 = open kaart: antwoord is getoond, maar nog niet beoordeeld
+    if (!current || (gekozen !== null && gekozen !== -1)) return;
     setGekozen(idx);
     const n = (progress.mc[current.id] ?? 0) + 1;
     answerMc(current.id, ok);
