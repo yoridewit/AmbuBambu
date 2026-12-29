@@ -194,8 +194,11 @@ type Lopend = {
   zijden?: Partial<Record<Zijde, boolean>>;
   zorg?: boolean | null;
   vraag: number;
-  gekozen: number | null;
-  antwoorden: boolean[];
+  /** gekozen optie per beantwoorde vraag; -1 = fout beantwoord, keuze onbekend (oude opslag) */
+  keuzes?: number[];
+  /** oude opslag, van vóór "Stap terug" */
+  gekozen?: number | null;
+  antwoorden?: boolean[];
   /** aantal vragen bij het bewaren: verandert dat, dan kloppen de vraagnummers niet meer */
   aantalVragen?: number;
 };
@@ -206,6 +209,14 @@ function leesLopend(id: string): Lopend | null {
   } catch {
     return null;
   }
+}
+
+/** gekozen opties uit de opslag; oude opslag bewaarde alleen goed/fout plus de keuze bij de huidige vraag */
+function leesKeuzes(l: Lopend, inzet: Inzet): number[] {
+  if (l.keuzes) return l.keuzes;
+  const keuzes = (l.antwoorden ?? []).map((ok, i) => (ok ? inzet.vragen[i].opties.findIndex((o) => o.juist) : -1));
+  if (typeof l.gekozen === "number") keuzes[l.vraag] = l.gekozen;
+  return keuzes;
 }
 
 export function InzetSpeler({ inzet }: { inzet: Inzet }) {
@@ -223,8 +234,9 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   const [zijden, setZijden] = useState<Partial<Record<Zijde, boolean>>>({});
   const [zorg, setZorg] = useState<boolean | null>(null);
   const [vraag, setVraag] = useState(0);
-  const [gekozen, setGekozen] = useState<number | null>(null);
-  const [antwoorden, setAntwoorden] = useState<boolean[]>([]);
+  const [keuzes, setKeuzes] = useState<number[]>([]);
+  const gekozen = keuzes[vraag] ?? null;
+  const antwoorden = keuzes.map((k, i) => !!inzet.vragen[i].opties[k]?.juist);
   const [geladen, setGeladen] = useState(false);
 
   // eenmalig een bewaarde, nog lopende inzet herstellen
@@ -248,26 +260,25 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       // zijn er sindsdien vragen bij gekomen, begin dan opnieuw bij de eerste vraag
       if (l.aantalVragen === inzet.vragen.length) {
         setVraag(l.vraag);
-        setGekozen(l.gekozen);
-        setAntwoorden(l.antwoorden);
+        setKeuzes(leesKeuzes(l, inzet));
       }
     }
     setGeladen(true);
     /* eslint-enable react-hooks/set-state-in-effect */
-  }, [inzet.id, inzet.vragen.length]);
+  }, [inzet]);
 
   useEffect(() => {
     if (!geladen) return;
     try {
       if (fase === "melding" || fase === "klaar") localStorage.removeItem(lopendKey(inzet.id));
       else {
-        const l: Lopend = { fase, hyp, vrij, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden, aantalVragen: inzet.vragen.length };
+        const l: Lopend = { fase, hyp, vrij, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, keuzes, aantalVragen: inzet.vragen.length };
         localStorage.setItem(lopendKey(inzet.id), JSON.stringify(l));
       }
     } catch {
       /* opslag vol of geblokkeerd: dan maar niet bewaren */
     }
-  }, [geladen, inzet.id, inzet.vragen.length, fase, hyp, vrij, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, gekozen, antwoorden]);
+  }, [geladen, inzet.id, inzet.vragen.length, fase, hyp, vrij, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, keuzes]);
 
   const pat = useMemo(() => {
     const alle = materiaalKeuzes(profiel);
@@ -300,8 +311,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     setZijden({});
     setZorg(null);
     setVraag(0);
-    setGekozen(null);
-    setAntwoorden([]);
+    setKeuzes([]);
     window.scrollTo({ top: 0 });
   }
 
@@ -309,8 +319,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     if (gekozen !== null) return;
     const v = inzet.vragen[vraag];
     const ok = v.opties[idx].juist;
-    setGekozen(idx);
-    setAntwoorden((a) => [...a, ok]);
+    setKeuzes((k) => [...k, idx]);
     recordQuiz(v.pagina, ok, ok ? XP.quizGoed : 1);
   }
 
@@ -324,8 +333,20 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       return;
     }
     setVraag(vraag + 1);
-    setGekozen(null);
   }
+
+  /**
+   * waar "Stap terug" heen gaat, of null als er geen vorige stap is. PAP, PAT en onderzoek kun je daarna aanpassen;
+   * vragen blijven beantwoord, want het juiste antwoord is al getoond en telt al mee in de beheersing.
+   */
+  function vorigeStap(): { naam: string; ga: () => void } | null {
+    if (fase === "vragen") return vraag > 0 ? { naam: `vraag ${vraag}`, ga: () => setVraag(vraag - 1) } : { naam: "ter plaatse", ga: () => setFase("terplaatse") };
+    if (fase !== "terplaatse") return null;
+    if (onderzocht) return { naam: "onderzoek kiezen", ga: () => setOnderzocht(false) };
+    if (zorg !== null) return { naam: "PAT", ga: () => setZorg(null) };
+    return { naam: "PAP", ga: () => setFase("pat") };
+  }
+  const terug = vorigeStap();
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
@@ -544,6 +565,19 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
       {fase === "vragen" && <BevindingenTotDusver inzet={inzet} hyp={hyp} vrij={vrij} onderzoek={onderzoek} totVraag={vraag} />}
 
       {fase === "vragen" && <VraagKaart inzet={inzet} idx={vraag} gekozen={gekozen} kies={kies} verder={volgendeVraag} />}
+
+      {terug && (
+        <button
+          onClick={() => {
+            terug.ga();
+            // binnen "ter plaatse" blijf je op dezelfde pagina: niet naar boven springen
+            if (fase === "vragen" || zorg === null) window.scrollTo({ top: 0 });
+          }}
+          className="w-full rounded-[0.875rem] border-2 border-ambu-donker bg-white py-3 font-bold text-ambu-donker hover:bg-ambu-blauw/5"
+        >
+          ← Stap terug: {terug.naam}
+        </button>
+      )}
 
       {fase === "klaar" && <BevindingenTotDusver inzet={inzet} hyp={hyp} vrij={vrij} onderzoek={onderzoek} totVraag={inzet.vragen.length} />}
 
@@ -941,8 +975,8 @@ function VraagKaart({ inzet, idx, gekozen, kies, verder }: { inzet: Inzet; idx: 
       )}
       {gekozen !== null && (
         <>
-          <div className={`rounded-xl p-4 text-sm ${v.opties[gekozen].juist ? "bg-green-50" : "bg-red-50"}`}>
-            <p className="mb-1 font-bold">{v.opties[gekozen].juist ? <span className="text-green-800">Juist</span> : <span className="text-ambu-rood">Niet de beste keuze</span>}</p>
+          <div className={`rounded-xl p-4 text-sm ${v.opties[gekozen]?.juist ? "bg-green-50" : "bg-red-50"}`}>
+            <p className="mb-1 font-bold">{v.opties[gekozen]?.juist ? <span className="text-green-800">Juist</span> : <span className="text-ambu-rood">Niet de beste keuze</span>}</p>
             <p>{v.uitleg}</p>
             {PAGE[v.pagina] && (
               <Link href={pageHref(v.pagina)} target="_blank" className="mt-2 inline-block text-xs text-ambu-blauw underline">
