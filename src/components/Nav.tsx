@@ -22,10 +22,16 @@ export function Nav() {
     <>
       <header className="sticky top-0 z-30 border-b border-lijn bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center gap-4 px-4 py-2.5">
-          <Link href="/" className="text-xl font-bold tracking-tight text-ambu-donker">
-            am<span className="text-ambu-blauw">buddy</span>
-          </Link>
-          <nav className="ml-4 hidden gap-1 sm:flex">
+          <div className="flex items-start">
+            <Link href="/" className="text-xl font-bold tracking-tight text-ambu-donker">
+              am<span className="text-ambu-blauw">buddy</span>
+            </Link>
+            {/* ruime klikzone om het kleine label */}
+            <Link href="/beta" title="Dit is een beta: lees wat dat betekent" className="-my-2.5 pt-2.5 pr-3 pb-5 pl-0.5 text-xs leading-4 font-semibold text-ambu-blauw hover:underline">
+              beta
+            </Link>
+          </div>
+          <nav className="hidden gap-1 sm:flex lg:ml-4">
             {LINKS.slice(1).map((l) => (
               <Link
                 key={l.href}
@@ -42,10 +48,10 @@ export function Nav() {
             </FeedbackKnop>
             {ready && (
               <>
-                <span title="Dagen op rij" className="font-semibold whitespace-nowrap">
+                <span title="Dagen op rij" className="font-semibold whitespace-nowrap max-[359px]:hidden">
                   {progress.streak.current} {progress.streak.current === 1 ? "dag" : "dagen"}
                 </span>
-                <span title="Level" className="hidden rounded-full bg-ambu-geel px-2 py-0.5 font-semibold sm:inline">
+                <span title="Level" className="hidden rounded-full bg-ambu-geel px-2 py-0.5 font-semibold lg:inline">
                   Lvl {lv.level}
                 </span>
                 <span title="Punten" className="font-semibold text-ambu-blauw whitespace-nowrap">
