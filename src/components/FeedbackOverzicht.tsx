@@ -66,8 +66,8 @@ function Lijst() {
       </div>
       {zichtbaar.length > 0 && (
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-          <button onClick={kopieer} className="rounded-xl bg-ambu-groen px-4 py-2 text-sm font-semibold text-white">
-            <span aria-live="polite">{gekopieerd ? "✓ Gekopieerd" : `📋 Kopieer naar klembord (${zichtbaar.length})`}</span>
+          <button onClick={kopieer} className="knop bg-ambu-blauw px-4 py-2 text-sm font-semibold text-white">
+            <span aria-live="polite">{gekopieerd ? "Gekopieerd" : `Kopieer naar klembord (${zichtbaar.length})`}</span>
           </button>
           <span className="text-xs text-slate-500">Alles in deze lijst, zonder e-mailadressen.</span>
         </div>
