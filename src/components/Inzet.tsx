@@ -712,7 +712,7 @@ function PatDriehoek({
           <button
             disabled={ZIJDEN.some((z) => zijden[z.id] === undefined)}
             onClick={() => setZorg(true)}
-            className="rounded-xl bg-ambu-rood py-3 font-bold text-white disabled:opacity-40"
+            className="knop bg-ambu-rood py-3 font-bold text-white disabled:opacity-40"
           >
             Zorgelijk
           </button>
