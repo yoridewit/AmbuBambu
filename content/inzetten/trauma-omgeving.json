@@ -232,7 +232,16 @@
       "nabespreking": "Ouderen met antistolling en hoofdletsel zijn een risicogroep: zelfs met 'maar' een GCS van 13 ga je naar het ziekenhuis, met immobilisatie. Zoek ook naar een medische oorzaak van de val. Check bij trauma in de C altijd de 4 B's (borst, buik, bekken, bovenbenen), ook als de circulatie nu stabiel lijkt. Leerboek H39: scalpwonden kunnen flink bloeden, dus stelp de hoofdwond.",
       "controleren": [
         "Ziekenhuiskeuze (traumalevel) is bewust weggelaten: RTS 12 met antistolling en leeftijd vraagt om regionale afspraken.",
-        "De 4 B's (borst, buik, bekken, benen) komen uit het leerboek (H39). Het LPA noemt ze niet letterlijk; het LPA-protocol Verbloeding - hypovolemische shock is leidend voor de behandeling."
+        {
+          "tekst": "De 4 B's komen uit het leerboek. Het LPA noemt ze niet letterlijk; het LPA-protocol Verbloeding - hypovolemische shock is leidend voor de behandeling.",
+          "citaten": [
+            {
+              "citaat": "Oorzaken van inwendig bloedverlies zijn gemakkelijk te onthouden als de 4 B’s; borst, buik, bekken en benen.",
+              "bron": "h39",
+              "plek": "par. 39.6.1"
+            }
+          ]
+        }
       ],
       "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Traumatisch letsel wervelkolom"
     },
@@ -504,8 +513,26 @@
       ],
       "nabespreking": "Bij ernstig hersenletsel draait alles om het voorkomen van secundaire hersenschade: een vrije ademweg, geen hypoxie, een systolische druk > 110 mmHg en snel naar een level 1-centrum. Een nekkraag laat je weg (behalve kort bij verplaatsen); fixeer manueel en immobiliseer met vacuümmatras en headblocks. Een wijde lichtstijve pupil met hypertensie en bradycardie wijst op dreigende inklemming: niet ter plaatse blijven. Hypoglykemie sluit je altijd uit met een glucosemeting.",
       "controleren": [
-        "Het LPA noemt de nasopharyngeale airway bij hoofd-/hersenletsel 'niet de voorkeur'; dat hij bij een schedelbasisfractuur gecontra-indiceerd is, is algemene kennis en staat niet letterlijk in het LPA.",
-        "De term Cushing-reactie komt niet uit het LPA; het leerboek (H39) beschrijft hypertensie met bradycardie bij ernstig hersenletsel."
+        {
+          "tekst": "Het LPA noemt de nasopharyngeale airway bij hoofd-/hersenletsel 'niet de voorkeur'. Het leerboek kiest bij een mogelijke schedelbasisfractuur voor de orofaryngeale tube. Dat de neusroute dan echt gecontra-indiceerd is, is algemene kennis en staat in geen van beide letterlijk.",
+          "citaten": [
+            {
+              "citaat": "De nasofaryngeale luchtweg is met name geschikt bij patiënten met een kaakklem (trismus) of maxillofaciale letsels, terwijl de orofaryngeale tube geïndiceerd is bij verdenking op een schedelbasisfractuur of grote kans op een neusbloeding.",
+              "bron": "h40",
+              "plek": "par. 40.4.3"
+            }
+          ]
+        },
+        {
+          "tekst": "De term Cushing-reactie komt niet uit het LPA. Het leerboek gebruikt de term ook niet, maar beschrijft wel het beeld.",
+          "citaten": [
+            {
+              "citaat": "Vooral bij zeer ernstig letsel en disregulatie van de stamfuncties kan een grillig beeld optreden van hypertensie met bradycardie, afgewisseld met periodes van hypotensie en tachycardie.",
+              "bron": "h39",
+              "plek": "par. 39.6.3"
+            }
+          ]
+        }
       ],
       "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, ABCDE Airway, Inzet MMT, Keuze ziekenhuis trauma"
     },
@@ -725,7 +752,21 @@
       ],
       "nabespreking": "Een lucide interval is verraderlijk: wie na een klap 'gewoon doortraint', kan een half uur later inklemmen. Je eerste EMV bepaalt de categorie in het protocol, maar het beloop bepaalt je beleid: herhaal EMV en pupillen. Een dalend bewustzijn met een wijde pupil en contralaterale uitval betekent: direct vertrekken naar een centrum met neurochirurgie, MMT via rendez-vous, en de systolische druk > 110 mmHg houden.",
       "controleren": [
-        "Het LPA rekent tot 'ernstig hersenletsel' alleen een initiële (P)GCS ≤ 12; een latere daling naar 11 staat er niet bij. De casus volgt daarom het leerboek (EMV-daling ≥ 2 en pupilverschil) en de RTS voor de ziekenhuiskeuze.",
+        {
+          "tekst": "Het LPA rekent tot 'ernstig hersenletsel' alleen een initiële (P)GCS ≤ 12; een latere daling naar 11 staat er niet bij. De casus volgt daarom het leerboek en de RTS voor de ziekenhuiskeuze.",
+          "citaten": [
+            {
+              "parafrase": "Een daling van de EMV-score met 2 punten of meer in het beloop, of een pupilverschil, telt als ernstig schedel-hersenletsel",
+              "bron": "h39",
+              "plek": "tabel 39.3"
+            },
+            {
+              "citaat": "De klassieke presentatie bestaat uit kortdurend bewustzijnsverlies, gevolgd door een lucide interval (met herstel van bewustzijn) en aansluitend weer verminderd bewustzijn, contralaterale hemiparese en pupilverwijding aan de zijde van letsel.",
+              "bron": "h39",
+              "plek": "par. 39.8.1"
+            }
+          ]
+        },
         "Of je bij een dalend bewustzijn met EMV 11 het MMT inzet, is een overweging in het LPA ('overweeg inzet MMT'); regionale afspraken kunnen verschillen."
       ],
       "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Inzet MMT, Keuze ziekenhuis trauma, Ziektescript epiduraal hematoom"
@@ -1644,7 +1685,16 @@
       "nabespreking": "Bij een hoogenergetisch trauma denk je in de PAT/PAP al aan bekken, wervelkolom en het MMT. Het bekken veer je niet: verdenking is genoeg om te stabiliseren. Beperk de tijd ter plaatse. Shock zonder uitwendige bloeding bij trauma: zoek de bron met de 4 B's (borst, buik, bekken, bovenbenen). Een femurfractuur kan bij een volwassene 1 - 1,5 liter bloedverlies geven (leerboek H39).",
       "bron": "LPA 11: Bekkenletsel, Verbloeding, Keuze ziekenhuis trauma, Inzet MMT",
       "controleren": [
-        "De 4 B's komen uit het leerboek (H39), niet letterlijk uit het LPA."
+        {
+          "tekst": "De 4 B's komen uit het leerboek, niet letterlijk uit het LPA.",
+          "citaten": [
+            {
+              "citaat": "Oorzaken van inwendig bloedverlies zijn gemakkelijk te onthouden als de 4 B’s; borst, buik, bekken en benen.",
+              "bron": "h39",
+              "plek": "par. 39.6.1"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1909,7 +1959,16 @@
       ],
       "nabespreking": "Veiligheid, dan B en C. Een steekwond in de borst vraagt om korte tijd ter plaatse en een level 1-centrum. Combineer altijd hypovolemische en obstructieve shock in je denken. De LPA-verrichting thoracocentese wordt herzien en regionale protocollen verschillen hierin, dus check wat jouw RAV hanteert.",
       "controleren": [
-        "De verrichting thoracocentese staat in de LPA-export als 'niet actueel, wordt herzien'. Leerboek H39: naald in de 4e of 5e intercostaalruimte vóór de midaxillairlijn (alternatief: 2e ICR midclaviculair, naald minimaal 8 cm). Regionale protocollen kunnen hierin verschillen (wie draineert, welke plek, welke naald). Check wat jouw RAV nu hanteert."
+        {
+          "tekst": "De verrichting thoracocentese staat in de LPA-export als 'niet actueel, wordt herzien'. Het leerboek kiest de 4e of 5e intercostaalruimte vóór de midaxillairlijn. Als alternatief noemt het de 2e intercostaalruimte midclaviculair, met een naald van minimaal 8 cm. Regionale protocollen kunnen verschillen (wie draineert, welke plek, welke naald). Check wat jouw RAV nu hanteert.",
+          "citaten": [
+            {
+              "citaat": "Aan de 4e of 5e intercostaalruimte is de thoraxwand dunner, is geen kans op accidenteel letsel van de vena subclavia of arteria mammaria, en zijn hogere succespercentage gemeld.",
+              "bron": "h39",
+              "plek": "par. 39.5.2"
+            }
+          ]
+        }
       ],
       "bron": "LPA 11: Obstructieve shock, Penetrerend letsel, Traumatisch letsel wervelkolom, Keuze ziekenhuis trauma"
     },
@@ -2384,7 +2443,16 @@
       "nabespreking": "Hypothermie is hier het gevolg, niet de oorzaak. Zoek de reden waarom ze buiten lag (heupfractuur). Beweeg haar voorzichtig en horizontaal, en voorkom verdere afkoeling. Leerboek H51: 31,2 °C is een matige hypothermie (28 - 32 °C). Dek ook het hoofd af en leg dekens niet direct op de blote huid. Hypothermie kan ook ontstaan door een CVA, hypoglykemie, sepsis of medicatie.",
       "bron": "LPA 11: Hypothermie, Extremiteitenletsel",
       "controleren": [
-        "Leerboek H51 noemt bij opwarmen 1 liter ringerlactaat i.v. per graad temperatuurstijging; het LPA zegt dat een stabiele hypotherme patiënt geen warme infusievloeistof krijgt als behandeling van de hypothermie. De casus volgt het LPA."
+        {
+          "tekst": "Het leerboek geeft infuusvloeistof bij het opwarmen; het LPA zegt dat een stabiele hypotherme patiënt geen warme infusievloeistof krijgt als behandeling van de hypothermie. De casus volgt het LPA.",
+          "citaten": [
+            {
+              "citaat": "Er wordt gestreefd naar een stijging van de lichaamstemperatuur van 1 ºC per uur. Per 1 graad temperatuurstijging wordt 1 liter kristalloïde oplossing (Ringer-lactaat) intraveneus toegediend.",
+              "bron": "h51",
+              "plek": "par. 51.6.3"
+            }
+          ]
+        }
       ]
     },
     {
@@ -2655,7 +2723,16 @@
       ],
       "nabespreking": "Brandwonden zelf zijn zelden direct levensbedreigend, inhalatieletsel wel. Kijk bij elke brand in een dichte ruimte naar heesheid, roet, verschroeide neusharen en het bewustzijn. Tel alleen 2e- en 3e-graads brandwonden voor het TVLO. Koel tot 20 minuten met lauw water, dek af, leg een waakinfuus aan (≥ 15% TVLO bij een volwassene) en geef ruim pijnstilling.",
       "controleren": [
-        "Het TVLO is geschat met de regel van negen. In de praktijk is de handpalmmethode (1%) een alternatief."
+        {
+          "tekst": "Het TVLO is geschat met de regel van negen. In de praktijk is de handmethode een alternatief. Let op: volgens het leerboek telt de hele hand met de vingers mee, niet alleen de palm.",
+          "citaten": [
+            {
+              "citaat": "De volledige hand van de patiënt met vijf gesloten vingers is gelijk aan 1 % TVLO.",
+              "bron": "h39",
+              "plek": "par. 39.12.1"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Brandwonden, Intoxicatie (rookinhalatie, CO), Inzet MMT, Pijnbestrijding"
     },
@@ -2906,7 +2983,16 @@
       ],
       "nabespreking": "Bij een hoog ruggenmergletsel zie je een lage bloeddruk met een trage pols en een warme huid: neurogene shock. Vul tot systolisch > 90 mmHg (geen permissieve hypotensie), geef atropine bij bradycardie, immobiliseer de wervelkolom en houd hem warm, want hij kan zijn temperatuur niet meer goed regelen. Zoek actief naar ander letsel dat bloedverlies kan geven. Een buikademhaling wijst op uitval van de tussenribspieren: houd de ademhaling goed in de gaten.",
       "controleren": [
-        "Of je bij een aanspreekbare patiënt het hoofd manueel stabiliseert, een vacuümmatras gebruikt of beide: volg het protocol Traumatisch letsel wervelkolom en je regionale afspraken."
+        {
+          "tekst": "Of je bij een aanspreekbare patiënt het hoofd manueel stabiliseert, een vacuümmatras gebruikt of beide: volg het protocol Traumatisch letsel wervelkolom en je regionale afspraken. Het leerboek heeft een voorkeur voor head blocks met een vacuümmatras of brancard, omdat een wervelplank decubitus kan geven.",
+          "citaten": [
+            {
+              "citaat": "stabilisatie van de cervicale wervelkolom middels head blocks en de thoracolumbale wervelkolom door een vacuümmatras of op een ambulancebrancard de voorkeur",
+              "bron": "h39",
+              "plek": "par. 39.9.1"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Ruggenmergletsel / neurogene-, distributieve shock; Traumatisch letsel wervelkolom; Keuze ziekenhuis trauma"
     },
@@ -3115,8 +3201,31 @@
       ],
       "nabespreking": "Bij een hitteberoerte is koelen de behandeling, en die begint ter plaatse: ontkleden, water, ijs, tot < 39 °C. Meet de temperatuur herhaald, ook onderweg. Denk bij verwarde lopers ook aan hyponatriëmie en hypoglykemie: vraag naar dorst en wat ze heeft gedronken. Een hitteberoerte is een MMT-criterium.",
       "controleren": [
-        "Welke koelmethode je ter plaatse hebt (ijsbad bij evenementen, natte lakens, ijskompressen), verschilt per evenement en regio.",
-        "Hoe je een kerntemperatuur meet (rectaal of tympanisch) en hoe betrouwbaar dat is bij een onrustige patiënt."
+        {
+          "tekst": "Welke koelmethode je ter plaatse hebt (ijsbad bij evenementen, natte lakens, ijskompressen), verschilt per evenement en regio. Het leerboek noemt een ijsbad als eerste keus en geeft alternatieven voor een instabiele patiënt.",
+          "citaten": [
+            {
+              "citaat": "Tegenwoordig wordt aangeraden om snel en agressief te koelen in een ijsbad.",
+              "bron": "h51",
+              "plek": "par. 51.5.2"
+            },
+            {
+              "citaat": "Als een patiënt te instabiel is (respiratoir en/of hemodynamisch), dan kan ook gekoeld worden met koud stromend water, natte handdoeken of ice-packs.",
+              "bron": "h51",
+              "plek": "par. 51.5.2"
+            }
+          ]
+        },
+        {
+          "tekst": "Hoe je een kerntemperatuur meet (rectaal of tympanisch) en hoe betrouwbaar dat is bij een onrustige patiënt. Het leerboek kiest bij inspanningsgebonden hitteziekte voor rectaal meten.",
+          "citaten": [
+            {
+              "citaat": "Ook hierbij is rectale temperatuurmeting betrouwbaar en aangewezen.",
+              "bron": "h51",
+              "plek": "par. 51.5.2"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Hyperthermie, Inzet MMT"
     }

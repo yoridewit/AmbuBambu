@@ -223,7 +223,16 @@
       "nabespreking": "Bij een koortsconvulsie zijn je belangrijkste taken: meningitis uitsluiten, atypische kenmerken nagaan en de ouders goed informeren. Een kind dat niet volledig herstelt, of met petechiën, gaat naar het ziekenhuis.",
       "controleren": [
         "'Transfer' zonder ziekenhuis: of je in jouw regio overlegt met de huisarts(enpost), staat niet in het LPA.",
-        "Leerboek H33 noemt een tweede dosis benzodiazepine na 10 minuten; het LPA zegt eenmalig herhalen na 5 minuten. De casus volgt het LPA."
+        {
+          "tekst": "Het leerboek wacht langer met de tweede dosis: het LPA zegt eenmalig herhalen na 5 minuten. De casus volgt het LPA.",
+          "citaten": [
+            {
+              "citaat": "Een tweede dosis benzodiazepinen kan, indien nodig, 10 minuten na de eerste dosis gegeven worden.",
+              "bron": "h33",
+              "plek": "par. 33.3.6"
+            }
+          ]
+        }
       ],
       "bron": "LPA 11: Convulsie, ziektescript koortsconvulsie"
     },
@@ -415,8 +424,36 @@
       ],
       "nabespreking": "Rust is medicijn: laat het kind bij de ouder en vermijd onnodige handelingen (geen keelinspectie, zeker niet bij twijfel aan epiglottitis). Medicamenteuze behandeling is niet bij ieder kind nodig.",
       "controleren": [
-        "Leerboek H33 bevestigt de adrenalineverneveling 5 mg (zo nodig iedere 30 minuten herhalen) en budesonide 2 mg. Het boek noemt ook dexamethason oraal 0,15 mg/kg; dat staat niet in het LPA.",
-        "'Geen keelinspectie' bij twijfel aan epiglottitis is algemene kennis, niet letterlijk uit LPA of leerboek."
+        {
+          "tekst": "Het leerboek noemt dezelfde dosering adrenaline (5 mg) en budesonide (2 mg) als deze casus. Het noemt ook dexamethason oraal; dat staat niet in het LPA.",
+          "citaten": [
+            {
+              "citaat": "Oraal gegeven dexamethason laat de symptomen van pseudokroep op korte termijn (45 minuten) verbeteren. … De dosis dexamethason oraal bij laryngitis subglottica is 0,15 mg/kg, zo nodig iedere 12 uur herhalen.",
+              "bron": "h33",
+              "plek": "par. 33.3.1"
+            },
+            {
+              "citaat": "Geef 5 ml ( = 5 mg) van een 1:1.000 adrenaline-oplossing via een vernevelaar en herhaal dit zo nodig iedere 30 minuten.",
+              "bron": "h33",
+              "plek": "par. 33.3.1"
+            }
+          ]
+        },
+        {
+          "tekst": "'Geen keelinspectie' bij twijfel aan epiglottitis staat niet letterlijk in het LPA, maar wel in het leerboek. De reden: een kind dat van streek raakt, kan van een gedeeltelijke naar een volledige obstructie gaan.",
+          "citaten": [
+            {
+              "citaat": "Huilen en tegenstribbelen kunnen snel een gedeeltelijke obstructie laten overgaan in een volledige obstructie.",
+              "bron": "h33",
+              "plek": "par. 33.2.5"
+            },
+            {
+              "citaat": "De keel moet uiterst behoedzaam onderzocht worden en zeker niet als er een verdenking op epiglottis is.",
+              "bron": "h33",
+              "plek": "par. 33.2.5"
+            }
+          ]
+        }
       ],
       "bron": "LPA 11: Laryngitis subglottica, Epiglottitis"
     },
@@ -647,7 +684,21 @@
       "nabespreking": "Bij een ernstige HPP blijf je zo kort mogelijk ter plaatse. Horizontaal vervoeren, continu masseren, oxytocine aanvullen tot maximaal 20 IE en tranexaminezuur. Denk in de PAT/PAP al aan de trap. Denk aan de 4 T's (tonus 70%, trauma 20%, tissue 10%, trombine 1%) en aan verborgen bloedverlies in de uterus.",
       "controleren": [
         "Of je de baby meeneemt of bij de partner laat, verschilt per situatie en regio.",
-        "Leerboek H31: zuurstof, liefst twee infusen, vullen tot ongeveer het verloren volume, blaaskatheter, continue uterusmassage, placenta mee: dit sluit aan op het LPA.",
+        {
+          "tekst": "De aandachtspunten uit het leerboek sluiten aan op het LPA: zuurstof, liefst twee infusen, een blaaskatheter, continue uterusmassage en de placenta meenemen. Het boek legt ook uit waarom je masseert en hoeveel je vult.",
+          "citaten": [
+            {
+              "citaat": "Dit bevordert het samentrekken en voorkomt dat de uterus zich opnieuw kan vullen met bloed.",
+              "bron": "h31",
+              "plek": "par. 31.5.4"
+            },
+            {
+              "citaat": "Streef qua hoeveelheid infuusvloeistof naar ongeveer de hoeveelheid die patiënte aan bloed verloren is.",
+              "bron": "h31",
+              "plek": "par. 31.5.4"
+            }
+          ]
+        },
         "Of en hoe snel de brandweer tilassistentie geeft bij een smalle trap, verschilt per regio."
       ],
       "bron": "LPA 11: Hemorraghia post partum, medicatie oxytocine"
@@ -883,7 +934,16 @@
       ],
       "nabespreking": "Een gevorderde partus laat je thuis gebeuren: rustig, terughoudend, warme omgeving. Na de geboorte heb je twee patiënten. Een slappe, gaspende pasgeborene krijgt eerst 5 inflatiebeademingen met kamerlucht (≥ 32 weken). Wacht bij een onbedreigde pasgeborene minstens 60 seconden met afnavelen. Een bedreigde pasgeborene navel je binnen 30 seconden af, maar ondersteuning kan ook met een intacte navelstreng beginnen als dat veilig kan.",
       "controleren": [
-        "Of de oxytocine 5 IE i.m. direct na de geboorte van het kind of pas na de placenta wordt gegeven: het LPA noemt het moment niet. Overleg met de verloskundige.",
+        {
+          "tekst": "Of de oxytocine 5 IE i.m. direct na de geboorte van het kind of pas na de placenta wordt gegeven: het LPA noemt het moment niet. Het leerboek geeft het na het doorknippen van de navelstreng, om de placenta sneller los te laten komen. Overleg met de verloskundige.",
+          "citaten": [
+            {
+              "citaat": "Het loslaten van de placenta kan bespoedigd worden door na het doorknippen van de navelstreng oxytocine te dienen: eenmalig 5–10 eenheden intramusculair of intraveneus.",
+              "bron": "h31",
+              "plek": "par. 31.3.3"
+            }
+          ]
+        },
         "Of je een tweede ambulance vraagt voor de pasgeborene, verschilt per regio."
       ],
       "bron": "LPA: Partus, Pasgeborene ondersteuning transitie / reanimatie, medicatie oxytocine"
@@ -1102,7 +1162,16 @@
       ],
       "nabespreking": "Eclampsie kan tot twee weken na de bevalling optreden: vraag bij elk insult, elke ernstige hoofdpijn of bovenbuikpijn bij een vrouw in de kraamweek naar de bevalling. Couperen gaat volgens het protocol Convulsie. Het LPA heeft geen eigen medicatie tegen de hoge bloeddruk: snel vervoeren is de behandeling.",
       "controleren": [
-        "Magnesiumsulfaat is de behandeling van eclampsie in het ziekenhuis, maar staat niet in het LPA. In sommige regio's heeft de MMT het bij zich.",
+        {
+          "tekst": "Magnesiumsulfaat is de behandeling van eclampsie in het ziekenhuis, maar staat niet in het LPA. In sommige regio's heeft de MMT het bij zich.",
+          "citaten": [
+            {
+              "citaat": "Klinisch wordt een insult behandeld met magnesiumsulfaat, maar in de thuissituatie kan gekozen worden met het middel dat voorhanden is.",
+              "bron": "h30",
+              "plek": "par. 30.4.3"
+            }
+          ]
+        },
         "Naar welk ziekenhuis (verloskunde, eventueel met IC) je haar brengt, verschilt per regio."
       ],
       "bron": "LPA: Hypertensieve aandoening ante partum, durante partu of post partum; Convulsie"
@@ -1294,7 +1363,16 @@
       ],
       "nabespreking": "Een uitgezakte navelstreng is een race tegen de klok voor het kind. Laat haar zelf lopen, vul de blaas alleen als dat geen tijd kost, duw het hoofdje op en houd dat vol, en vervoer in Trendelenburg. De verloskundige gaat mee. Kondig jullie komst vooraf aan, zodat het ziekenhuis een spoedsectio kan voorbereiden.",
       "controleren": [
-        "Wie het caput opduwt tijdens het vervoer (verloskundige of ambulanceverpleegkundige) en hoe je dat in de wagen organiseert, verschilt per regio."
+        {
+          "tekst": "Wie het caput opduwt tijdens het vervoer (verloskundige of ambulanceverpleegkundige) en hoe je dat in de wagen organiseert, verschilt per regio. Het leerboek noemt bij navelstrengprolaps het opduwen niet, maar wel het vullen van de blaas.",
+          "citaten": [
+            {
+              "citaat": "Vul de blaas. Dit verlaagt de druk op de beklemde navelstreng.",
+              "bron": "h31",
+              "plek": "par. 31.5.2"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Uitgezakte navelstreng / kindsdelen"
     },
@@ -1499,7 +1577,16 @@
       ],
       "nabespreking": "Bij elke vrouw in de vruchtbare leeftijd met buikpijn en een collaps vraag je naar een (mogelijke) zwangerschap. Een geruptureerde EUG bloedt in de buik: je kunt het niet stelpen. Vul tot alert of systolisch > 80 mmHg: de uitzondering voor zwangeren beschermt het ongeboren kind, en dat is er bij een EUG niet. Zo kort mogelijk ter plaatse en snel naar een ziekenhuis met gynaecologie en OK. Kondig haar vooraf aan.",
       "controleren": [
-        "Of je tranexaminezuur geeft bij een (vermoedelijke) EUG: het LPA noemt het bij een niet te stelpen bloeding, maar niet specifiek bij een EUG."
+        {
+          "tekst": "Of je tranexaminezuur geeft bij een (vermoedelijke) EUG: het LPA noemt het bij een niet te stelpen bloeding, maar niet specifiek bij een EUG. Het leerboek noemt bij een EUG wel vulling en pijnstilling, maar geen tranexaminezuur.",
+          "citaten": [
+            {
+              "citaat": "Inbrengen van infuus en het toedienen van adequate vulling (op geleide van de bloeddruk en hartfrequentie).",
+              "bron": "h44",
+              "plek": "par. 44.2.1"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Bloedverlies / buikpijn in zwangerschap; Verbloeding - hypovolemische shock"
     },
@@ -1746,7 +1833,16 @@
       "nabespreking": "Een verdrinking is een hypoxisch arrest: beademen staat voorop. Begin met 5 beademingen met FiO2 1,0, zuig de trachea niet uit en decomprimeer de maag. Reken de adrenaline uit op gewicht (0,01 mg/kg) en geef die bij een niet-schokbaar ritme zo snel mogelijk. Onderkoeling verandert het medicatie-interval. Mechanische thoraxcompressie pas je bij kinderen niet toe.",
       "controleren": [
         "Of je ter plaatse doorgaat of onder reanimatie vervoert, en naar welk ziekenhuis (met kinder-IC), verschilt per regio en wordt vaak met de MMT afgestemd.",
-        "Het gewicht is geschat. In de praktijk gebruik je een lengtelint of een gewichtstabel."
+        {
+          "tekst": "Het gewicht is geschat. In de praktijk gebruik je een lengtelint of een gewichtstabel.",
+          "citaten": [
+            {
+              "citaat": "Als de leeftijd van het kind bekend is, kan aan de hand van een tabel of App bepaald worden hoe zwaar het is, welke doseringen er gehanteerd moeten worden en welke maat hulpmiddelen.",
+              "bron": "h33",
+              "plek": "par. 33.1.1"
+            }
+          ]
+        }
       ],
       "bron": "LPA: Reanimatie kind, Inzet MMT"
     }

@@ -254,7 +254,16 @@
       ],
       "nabespreking": "De kern van deze inzet: snel een 12-afleidingen-ECG (binnen 10 minuten na aankomst), STEMI herkennen, antistolling starten en zonder omweg naar het PCI-centrum. Laat de aortadissectie niet uit beeld verdwijnen (RR links en rechts, scheurende pijn naar de rug). Leerboek H42: wees voorzichtig met nitroglycerine bij een (onbekende) aortaklepstenose; de daling van de preload kan dan een collaps geven.",
       "controleren": [
-        "Keuze P2Y12-remmer (prasugrel of ticagrelor) verschilt per regio; jouw regio (IJsselland) gebruikt ticagrelor."
+        {
+          "tekst": "Keuze P2Y12-remmer (prasugrel of ticagrelor) verschilt per regio; jouw regio (IJsselland) gebruikt ticagrelor. Het leerboek geeft geen voorkeur.",
+          "citaten": [
+            {
+              "citaat": "In dit kader ontvangen patiënten acetylsalicylzuur en een trombocytenaggregatieremmer (bijvoorbeeld ticagrelor, clopidogrel of prasugrel).",
+              "bron": "h42",
+              "plek": "par. 42.11"
+            }
+          ]
+        }
       ],
       "bron": "LPA 11: Acuut Coronair Syndroom, medicatie nitroglycerine"
     },
@@ -1386,7 +1395,16 @@
       ],
       "nabespreking": "De AED-periode telt mee: schokken op maximaal vermogen, en tel de AED-schokken mee voor amiodaron (na de 3e en de 5e defibrillatie). Adrenaline bij VF/VT pas in het 3e blok, bij PEA/asystolie zo snel mogelijk. Na ROSC: niet blijven hyperoxygeneren, normale EtCO2, 12-afleidingen-ECG, glucose, en bij een cardiale oorzaak overleg met het PCI-centrum.",
       "controleren": [
-        "Of je na ROSC eerst stabiliseert ter plaatse of direct vertrekt, en welke streefsaturatie je regio aanhoudt (vaak 94 - 98%): het LPA noemt geen getal.",
+        {
+          "tekst": "Of je na ROSC eerst stabiliseert ter plaatse of direct vertrekt, en welke streefsaturatie je regio aanhoudt: het LPA noemt geen getal, het leerboek wel.",
+          "citaten": [
+            {
+              "citaat": "Na ROSC wil je bij een patiënt hyperoxie en hypoxemie voorkomen. … Het doel van het zuurstofbeleid is een zuurstofverzadiging van 94–98 %.",
+              "bron": "h45",
+              "plek": "par. 45.5"
+            }
+          ]
+        },
         "Of een tweede eenheid standaard meekomt bij een reanimatiemelding, verschilt per regio."
       ],
       "bron": "LPA: Reanimatie volwassene, Post-reanimatie behandeling bij ROSC"
