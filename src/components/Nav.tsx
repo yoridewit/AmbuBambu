@@ -22,13 +22,13 @@ export function Nav() {
     <>
       <header className="sticky top-0 z-30 border-b border-lijn bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center gap-4 px-4 py-2.5">
-          <div className="flex items-center gap-1">
+          <div className="flex items-start">
             <Link href="/" className="text-xl font-bold tracking-tight text-ambu-donker">
               ambu<span className="text-ambu-blauw">bambu</span>
             </Link>
             {/* ruime klikzone om het kleine label */}
-            <Link href="/beta" title="Dit is een beta: lees wat dat betekent" className="group -my-2 px-1 py-2.5">
-              <span className="block rounded-full bg-ambu-geel px-2 py-0.5 text-xs font-semibold text-ambu-donker group-hover:underline">beta</span>
+            <Link href="/beta" title="Dit is een beta: lees wat dat betekent" className="-my-2.5 pt-2.5 pr-3 pb-5 pl-0.5 text-xs leading-4 font-semibold text-ambu-blauw hover:underline">
+              beta
             </Link>
           </div>
           <nav className="hidden gap-1 sm:flex lg:ml-4">
