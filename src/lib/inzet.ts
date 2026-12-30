@@ -59,6 +59,7 @@ export type Inzet = {
     zorgelijk: boolean;
     uitleg: string;
   };
+  /** primary survey; zonder uitkomsten van metingen uit ONDERZOEK (temperatuur, glucose, NRS, EtCO2): die kiest de gebruiker zelf */
   abcde: Record<Letter, string>;
   afwijkend: Letter[];
   /** hetero (alleen bij sample): de patiënt kan zelf niet (betrouwbaar) antwoorden, de uitkomst komt van omstanders, familie of een SOS-kaart */
@@ -137,6 +138,8 @@ export const BEVINDINGEN: Record<Letter, { id: string; label: string }[]> = {
   ],
 };
 export const BEVINDING_LABEL: Record<string, string> = Object.fromEntries(LETTERS.flatMap((l) => BEVINDINGEN[l]).map((b) => [b.id, b.label]));
+/** bevindingen die je pas kent na een meting uit ONDERZOEK: tot die tijd geeft de primary survey ze niet weg */
+export const BEVINDING_METING: Record<string, string> = { e_koorts: "temp", e_koud: "temp" };
 export const bevindingLetter = (id: string) => id[0].toUpperCase() as Letter;
 
 /** laagdrempelig: snel gedaan, nooit fout om te doen */

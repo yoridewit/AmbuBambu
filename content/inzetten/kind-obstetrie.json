@@ -858,7 +858,7 @@
         "B": "AF 22/min (tussen de weeën), SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds.",
         "C": "Pols 104/min, RR 128/78. CRT < 2 s. Wat helder vruchtwater, geen bloedverlies.",
         "D": "Alert, EMV 15. Pupillen: isocoor, reageren op licht.",
-        "E": "Bij inspectie staat het hoofdje tijdens de wee in de vulva. Temperatuur 37,2 °C."
+        "E": "Bij inspectie staat het hoofdje tijdens de wee in de vulva."
       },
       "afwijkend": [
         "E"
@@ -874,6 +874,10 @@
         },
         "pijn": {
           "uitkomst": "Weeën om de 2 minuten, elk ongeveer 60 seconden. Tussen de weeën pijnvrij.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "37,2 °C.",
           "belang": "nuttig"
         }
       },
@@ -1105,7 +1109,7 @@
         "B": "AF 26/min, onregelmatig. SpO2 89%. Auscultatie: beiderzijds vesiculair, wat rhonchi.",
         "C": "Pols 118/min, RR 172/112. CRT < 2 s.",
         "D": "Gegeneraliseerd tonisch-klonisch insult, EMV 3 (E1M1V1). Pupillen: isocoor, traag reagerend.",
-        "E": "Oedeem van gezicht, handen en enkels. Temperatuur 37,4 °C. Gering vaginaal bloedverlies (passend bij de kraamweek)."
+        "E": "Oedeem van gezicht, handen en enkels. Gering vaginaal bloedverlies (passend bij de kraamweek)."
       },
       "afwijkend": [
         "A",
@@ -1348,7 +1352,7 @@
         "B": "AF 22/min, SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds.",
         "C": "Pols 104/min, RR 126/80. CRT < 2 s. Geen bloedverlies.",
         "D": "Alert, angstig. EMV 15.",
-        "E": "Een lus navelstreng van ongeveer 15 cm ligt in de vagina, een deel zichtbaar buiten de vulva. Temperatuur 36,9 °C."
+        "E": "Een lus navelstreng van ongeveer 15 cm ligt in de vagina, een deel zichtbaar buiten de vulva."
       },
       "afwijkend": [
         "E"
@@ -1360,6 +1364,10 @@
         },
         "buik": {
           "uitkomst": "Zachte buik, geen weeën, fundus net onder het borstbeen.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "36,9 °C.",
           "belang": "nuttig"
         }
       },
@@ -1553,7 +1561,7 @@
         "B": "AF 24/min, SpO2 97%. Auscultatie: vesiculair ademgeruis beiderzijds.",
         "C": "Pols 124/min, RR 88/54. Bleek, klam, CRT 4 s. Gering vaginaal bloedverlies.",
         "D": "Alert, wat traag. EMV 15. Pupillen: isocoor, reageren op licht.",
-        "E": "Pijn in de onderbuik, straalt uit naar de rechterschouder. Temperatuur 36,8 °C."
+        "E": "Pijn in de onderbuik, straalt uit naar de rechterschouder."
       },
       "afwijkend": [
         "C",
@@ -1574,6 +1582,10 @@
         },
         "glucose": {
           "uitkomst": "5,6 mmol/l.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "36,8 °C.",
           "belang": "nuttig"
         }
       },

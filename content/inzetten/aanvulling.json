@@ -316,7 +316,7 @@
         "B": "AF 56/min, geen intrekkingen. SpO2 97%. Auscultatie: vesiculair ademgeruis beiderzijds, geen crepitaties.",
         "C": "Monitor: regelmatige smalcomplextachycardie 270/min, geen P-toppen zichtbaar. CRT 3 s. Fontanel niet ingezonken.",
         "D": "Reageert op aanspreken en aanraken, volgt met de ogen. Normale spierspanning.",
-        "E": "Temperatuur 36,9 °C. Geen huidafwijkingen. Gewicht volgens het consultatiebureau 4,5 kg."
+        "E": "Geen huidafwijkingen. Gewicht volgens het consultatiebureau 4,5 kg."
       },
       "afwijkend": [
         "B",
@@ -559,7 +559,7 @@
         "B": "AF 40/min, SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds.",
         "C": "Pols 150/min, CRT < 2 s.",
         "D": "Alert, huilt krachtig, normale spierspanning. Fontanel niet bol.",
-        "E": "Temperatuur 37,0 °C. Geen huidafwijkingen, geen blauwe plekken, geen petechiën."
+        "E": "Geen huidafwijkingen, geen blauwe plekken, geen petechiën."
       },
       "afwijkend": [],
       "onderzoek": {
@@ -786,7 +786,7 @@
         "B": "AF 18/min, SpO2 96%. Auscultatie: vesiculair ademgeruis beiderzijds, geen crepitaties.",
         "C": "Pols 56/min, regulair. RR 84/52. Bleek, klam, CRT 3 s. Gestuwde halsvenen.",
         "D": "Alert, EMV 15.",
-        "E": "Geen oedeem. Temperatuur 36,7 °C."
+        "E": "Geen oedeem."
       },
       "afwijkend": [
         "C",
@@ -803,6 +803,10 @@
         },
         "sample": {
           "uitkomst": "Hoge bloeddruk en cholesterol. Gebruikt amlodipine en atorvastatine. Geen allergieën. Geen erectiepillen.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "36,7 °C.",
           "belang": "nuttig"
         }
       },
@@ -1213,14 +1217,14 @@
           "afwijkend": true
         },
         "zorgelijk": true,
-        "uitleg": "Extreme onrust met hyperthermie en uitputting: zeer zorgelijk, kans op plotse circulatiestilstand."
+        "uitleg": "Extreme onrust met een hete huid en uitputting: zeer zorgelijk, kans op plotse circulatiestilstand."
       },
       "abcde": {
         "A": "Vrij, schreeuwt.",
         "B": "AF 32/min. SpO2 niet betrouwbaar te meten door de onrust.",
         "C": "Pols ongeveer 150/min (op de monitor zodra die even contact heeft). RR niet te meten.",
         "D": "Ernstig verward, niet aanspreekbaar, reageert niet op opdrachten. Pupillen: wijd.",
-        "E": "Temperatuur 39,8 °C (tympanisch). Schaafwonden aan knieën en handen."
+        "E": "Huid voelt heet. Schaafwonden aan knieën en handen."
       },
       "afwijkend": [
         "B",
@@ -1234,7 +1238,7 @@
           "belang": "kern"
         },
         "temp": {
-          "uitkomst": "39,8 °C.",
+          "uitkomst": "39,8 °C (tympanisch).",
           "belang": "nuttig"
         },
         "sample": {
@@ -1647,7 +1651,7 @@
         "B": "AF 20/min. SpO2 niet meetbaar. Auscultatie: vesiculair, een zoemend pompgeluid boven het hart.",
         "C": "Radialispols niet voelbaar. RR niet meetbaar met de automatische meter. CRT 4 s. Monitor: sinusritme 96/min.",
         "D": "Suf, EMV 14 (E3M6V5). Pupillen: isocoor, reageren op licht. Geen uitval.",
-        "E": "Driveline-insteek op de buik: schoon verband. Temperatuur 37,1 °C."
+        "E": "Driveline-insteek op de buik: schoon verband."
       },
       "afwijkend": [
         "B",
@@ -1666,6 +1670,10 @@
         },
         "fast": {
           "uitkomst": "Geen afwijkingen.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "37,1 °C.",
           "belang": "nuttig"
         }
       },
@@ -2064,7 +2072,7 @@
         "B": "AF 18/min, SpO2 99%. Auscultatie: vesiculair ademgeruis beiderzijds, symmetrisch.",
         "C": "Pols 92/min, RR 134/84. CRT < 2 s.",
         "D": "Alert, EMV 15. Pupillen: isocoor. Tintelingen en verminderd gevoel in beide benen, kracht normaal.",
-        "E": "Gemarmerde, jeukende huid op borst en buik. Gewrichtspijn in beide schouders. Temperatuur 36,2 °C."
+        "E": "Gemarmerde, jeukende huid op borst en buik. Gewrichtspijn in beide schouders."
       },
       "afwijkend": [
         "D",

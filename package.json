@@ -6,12 +6,13 @@
     "content": "node scripts/build-content.mjs",
     "predev": "node scripts/build-content.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/build-content.mjs && node scripts/check-opties.mjs && node scripts/check-materiaal.mjs",
+    "prebuild": "node scripts/build-content.mjs && node scripts/check-opties.mjs && node scripts/check-materiaal.mjs && node scripts/check-metingen.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "check:opties": "node scripts/check-opties.mjs",
-    "check:materiaal": "node scripts/check-materiaal.mjs"
+    "check:materiaal": "node scripts/check-materiaal.mjs",
+    "check:metingen": "node scripts/check-metingen.mjs"
   },
   "dependencies": {
     "firebase": "^13.5.0",
