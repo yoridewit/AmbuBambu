@@ -8,6 +8,7 @@ import { THEMA, PAGE, pageHref } from "@/lib/data";
 import {
   BEVINDINGEN,
   BEVINDING_LABEL,
+  BEVINDING_METING,
   EXTRA,
   EXTRA_LABEL,
   extraReden,
@@ -454,14 +455,18 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               {LETTERS.map((l) => {
                 const af = inzet.afwijkend.includes(l);
                 const lk = l.toLowerCase();
-                const kern = inzet.pat.bevindingen.kern.filter((x) => x[0] === lk);
+                // koorts en onderkoeling blijken pas uit je eigen meting; verklap ze hier niet
+                const bekend = (x: string) => !BEVINDING_METING[x] || (onderzocht && onderzoek.includes(BEVINDING_METING[x]));
+                const kern = inzet.pat.bevindingen.kern.filter((x) => x[0] === lk && bekend(x));
                 const ok = inzet.pat.bevindingen.ok ?? [];
-                const mijn = verwacht.filter((x) => x[0] === lk);
+                const verwachtHier = verwacht.filter((x) => x[0] === lk);
+                const mijn = verwachtHier.filter(bekend);
                 const chips = [
                   ...kern.map((x) => (mijn.includes(x) ? { x, t: " ✓", c: "bg-green-100 text-green-800" } : { x, t: " · niet verwacht", c: "bg-red-100 text-red-800" })),
                   ...mijn
                     .filter((x) => !kern.includes(x))
-                    .map((x) => (ok.includes(x) ? { x, t: " · kan, nu niet", c: "bg-ambu-blauw/10 text-ambu-blauw" } : { x, t: " · past niet bij dit beeld", c: "bg-slate-100 text-slate-500" })),
+                    .map((x) => (ok.includes(x) ? { x, t: " · goed te verdedigen", c: "bg-ambu-blauw/10 text-ambu-blauw" } : { x, t: " · past niet bij dit beeld", c: "bg-slate-100 text-slate-500" })),
+                  ...verwachtHier.filter((x) => !bekend(x)).map((x) => ({ x, t: " · niet gemeten", c: "border border-dashed border-slate-300 text-slate-500" })),
                 ];
                 return (
                   <div key={l} className="flex gap-3 py-2">
@@ -484,8 +489,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               })}
             </div>
             <p className="pt-1 text-xs text-slate-500">
-              Groen = verwacht en gevonden. Rood = gevonden, maar niet verwacht. Blauw = kun je bij dit beeld verwachten, maar is er nu niet. Grijs = past in principe niet bij
-              zo&apos;n casus.
+              Groen = verwacht en gevonden. Rood = gevonden, maar niet verwacht. Blauw = kun je bij dit beeld goed verwachten. Grijs = past in principe niet bij
+              zo&apos;n casus. Niet gemeten = weet je pas na een meting bij het aanvullend onderzoek.
             </p>
           </Blok>
 

@@ -353,7 +353,7 @@
         "B": "AF 10/min, onregelmatig. SpO2 90% zonder zuurstof. Auscultatie: Beiderzijds vesiculair ademgeruis, symmetrische thoraxexcursies.",
         "C": "Pols 54/min, regulair. RR 172/94. CRT 2 s. Geen uitwendige bloeding behalve de hoofdwond.",
         "D": "EMV 7 (E1M4V2). Pupillen: rechts 6 mm en lichtstijf, links 3 mm en reageert op licht. Trekt beide armen terug op pijn.",
-        "E": "Hoofdwond occipitaal met zwelling. Brilhematoom in ontwikkeling, bloed met helder vocht uit het rechteroor. Verder geen zichtbaar letsel. Temperatuur 36,3 °C."
+        "E": "Hoofdwond occipitaal met zwelling. Brilhematoom in ontwikkeling, bloed met helder vocht uit het rechteroor. Verder geen zichtbaar letsel."
       },
       "afwijkend": [
         "A",
@@ -2125,7 +2125,7 @@
         "B": "AF 5/min, oppervlakkig. SpO2 82%, cyanotisch. Auscultatie: Zacht ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 58/min, RR 105/65.",
         "D": "Reageert alleen op pijn (P), EMV 7 (E2M4V1). Pupillen: Speldenknoppupillen beiderzijds.",
-        "E": "Injectieplaatsen in beide elleboogplooien. Temperatuur voelt koud."
+        "E": "Injectieplaatsen in beide elleboogplooien. Huid voelt koud."
       },
       "afwijkend": [
         "A",
@@ -2672,7 +2672,7 @@
         "B": "AF 24/min, SpO2 97% (onbetrouwbaar bij CO). Auscultatie: vesiculair, wat verlengd expirium.",
         "C": "Pols 112/min, RR 142/88. CRT < 2 s.",
         "D": "Alert, angstig. EMV 15. Pupillen: isocoor, reageren op licht.",
-        "E": "Brandwonden aan gezicht, beide onderarmen en handen, en de bovenkant van de borst. Temperatuur 36,6 °C."
+        "E": "Brandwonden aan gezicht, beide onderarmen en handen, en de bovenkant van de borst."
       },
       "afwijkend": [
         "A",
@@ -2694,6 +2694,10 @@
         },
         "etco2": {
           "uitkomst": "4,8 kPa, normale curve.",
+          "belang": "nuttig"
+        },
+        "temp": {
+          "uitkomst": "36,6 °C.",
           "belang": "nuttig"
         }
       },
@@ -2920,14 +2924,14 @@
         ],
         "bevindingen": {
           "kern": [
-            "d_uitval"
+            "d_uitval",
+            "e_letsel"
           ],
           "ok": [
             "c_brady",
             "c_hypo",
             "b_brady",
             "b_arbeid",
-            "e_letsel",
             "e_koud"
           ]
         },
@@ -2982,12 +2986,13 @@
         "B": "AF 26/min, oppervlakkig, buikademhaling. SpO2 93%. Auscultatie: vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 46/min, RR 82/44. Huid warm en droog, CRT < 2 s.",
         "D": "EMV 15. Pupillen: isocoor, reageren op licht. Geen kracht en geen gevoel vanaf de schouders. Kan zijn schouders licht optrekken.",
-        "E": "Schaafwond op het voorhoofd. Temperatuur 36,0 °C. Verder geen letsel."
+        "E": "Schaafwond op het voorhoofd. Verder geen letsel."
       },
       "afwijkend": [
         "B",
         "C",
-        "D"
+        "D",
+        "E"
       ],
       "onderzoek": {
         "wervel": {
