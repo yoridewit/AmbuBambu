@@ -1274,7 +1274,7 @@
             "tweede"
           ],
           "redenen": {
-            "tweede": "Goed te verdedigen: bij een verbloeding heb je extra handen nodig voor druk, tourniquet en infuus. Staat de bloeding en is hij stabiel, dan kun je cancelen."
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt."
           }
         },
         "uitleg": "Spuitende bloeding: de C staat voorop en je wilt drukverband en tourniquet direct bij de hand. De verbandkoffer gaat dus mee, en zuurstof (FiO2 1,0 bij verbloeding). Verbloeding is A0."
@@ -1840,7 +1840,7 @@
           "redenen": {
             "politie": "Eigen veiligheid eerst: de dader is mogelijk nog in de buurt.",
             "mmt": "Penetrerend letsel van de thorax is een inzetcriterium voor het MMT.",
-            "tweede": "Hoort erbij: niemand meldt of hij bij bewustzijn is en normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Na een vechtpartij kunnen er ook meer gewonden zijn."
+            "tweede": "Hoort erbij: niemand meldt of hij bij bewustzijn is en normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance."
           }
         },
         "uitleg": "Eigen veiligheid eerst: de dader is mogelijk in de buurt, dus politie. Een steekwond in de borst is een inzetcriterium voor het MMT. Verwacht problemen in B (pneumothorax) en C (bloeding, tamponade). Of de patiënt normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
@@ -2113,7 +2113,7 @@
           ],
           "redenen": {
             "politie": "Goed te verdedigen: een onvoorspelbare situatie in het centrum, en na naloxon kan hij onrustig of agressief wakker worden.",
-            "tweede": "Hoort erbij: hij is bewusteloos en niemand weet of hij normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Ademt hij ter plaatse en heeft hij een pols, dan kun je de tweede ambulance cancelen als je die niet nodig hebt."
+            "tweede": "Hoort erbij: hij is bewusteloos en niemand weet of hij normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance."
           }
         },
         "uitleg": "Bewusteloos met een spuit erbij: verwacht een opiaatintoxicatie met ademdepressie, dus A- en B-problemen. Neem afzuiging mee. Let op naaldaccidenten. Of hij normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
