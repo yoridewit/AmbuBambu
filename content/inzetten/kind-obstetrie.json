@@ -10,7 +10,7 @@
         "ziektescripts/009-koortsconvulsie"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Meisje, 18 maanden, ongeveer 12 kg. Had koorts en begon ineens te schokken. Moeder is in paniek. Volgens moeder duurde het schokken 'een paar minuten'."
       },
       "pat": {
@@ -34,6 +34,10 @@
           {
             "tekst": "Corpus alienum",
             "past": false
+          },
+          {
+            "tekst": "Circulatiestilstand",
+            "past": true
           }
         ],
         "bevindingen": {
@@ -65,9 +69,14 @@
           ]
         },
         "extra": {
-          "kern": []
+          "kern": [
+            "tweede"
+          ],
+          "redenen": {
+            "tweede": "Hoort erbij: niemand meldt hoe ze er nu aan toe is en of ze normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Ademt ze ter plaatse goed, dan kun je de tweede ambulance cancelen."
+          }
         },
-        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem kindermaterialen mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert."
+        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem kindermaterialen mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert. Of de patiënt normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
       },
       "terPlaatse": "Het meisje ligt slap in de armen van haar moeder, ogen dicht. Ze schokt niet meer.",
       "driehoek": {
@@ -496,7 +505,7 @@
         "medicatie/024-oxytocine"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Verloskundige vraagt een ambulance. Vrouw, 31 jaar, 30 minuten na een thuisbevalling. Placenta is geboren, maar ze blijft bloeden: geschat 1500 ml. Slaapkamer op de 1e verdieping, smalle trap."
       },
       "pat": {
@@ -561,7 +570,7 @@
             "politie": "Geen aanwijzing voor gevaar of geweld."
           }
         },
-        "uitleg": "Meer dan 1000 ml na de bevalling is een HPP. Verwacht een C-probleem. Ze moet horizontaal naar beneden: denk vooraf na over de smalle trap (schepbrancard, extra handen, eventueel tilassistentie van de brandweer). De verloskundige is al ter plaatse."
+        "uitleg": "Meer dan 1000 ml na de bevalling is een HPP. Verwacht een C-probleem. Ze moet horizontaal naar beneden: denk vooraf na over de smalle trap (schepbrancard, extra handen, eventueel tilassistentie van de brandweer). De verloskundige is al ter plaatse. Verbloeding is A0."
       },
       "terPlaatse": "De vrouw ligt bleek in bed, de verloskundige masseert de baarmoeder. Op de vloer liggen doorweekte matjes. De baby ligt bij de partner.",
       "driehoek": {
@@ -1019,7 +1028,7 @@
         "protocollen/022-convulsie"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Vrouw, 34 jaar, 5 dagen geleden bevallen. Partner belt: ze schokt met armen en benen en reageert niet. Ze had sinds gisteren hoofdpijn."
       },
       "pat": {
@@ -1047,6 +1056,10 @@
           {
             "tekst": "Haemorrhagia post partum (HPP)",
             "past": false
+          },
+          {
+            "tekst": "Circulatiestilstand",
+            "past": true
           }
         ],
         "bevindingen": {
@@ -1076,16 +1089,18 @@
           ]
         },
         "extra": {
-          "kern": [],
+          "kern": [
+            "tweede"
+          ],
           "nuttig": [
             "mmt"
           ],
           "redenen": {
             "mmt": "Goed te verdedigen: verloskundige complicaties staan bij de MMT-criteria op basis van het event. Overweeg de MMT, maar wacht er niet op: uitstel van vervoer wil je voorkomen.",
-            "tweede": "Eén ambulance kan haar behandelen. De baby blijft bij de partner."
+            "tweede": "Hoort erbij: ze reageert niet en niemand meldt of ze normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Ademt ze ter plaatse en heeft ze een pols, dan kun je de tweede ambulance cancelen als je die niet nodig hebt."
           }
         },
-        "uitleg": "Een insult in de eerste weken na een bevalling is eclampsie tot het tegendeel bewezen is, zeker met hoofdpijn vooraf. Verwacht een bedreigde luchtweg: neem afzuiging en zuurstof mee. Meet ook de glucose."
+        "uitleg": "Een insult in de eerste weken na een bevalling is eclampsie tot het tegendeel bewezen is, zeker met hoofdpijn vooraf. Verwacht een bedreigde luchtweg: neem afzuiging en zuurstof mee. Meet ook de glucose. Of de patiënt normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
       },
       "terPlaatse": "De vrouw ligt op de bank en schokt ritmisch met armen en benen. Er staat schuim op haar lippen. Haar partner houdt de baby vast. 'Het duurt nu al zeker 8 minuten.'",
       "driehoek": {

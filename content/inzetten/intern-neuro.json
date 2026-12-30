@@ -1262,7 +1262,7 @@
         "protocollen/043-inzet-mmt"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Man, ongeveer 35 jaar, ligt te schokken op de stoep bij een bushalte. Omstanders zeggen dat het 'al heel lang' duurt."
       },
       "pat": {
@@ -1286,6 +1286,10 @@
           {
             "tekst": "Paniekaanval",
             "past": false
+          },
+          {
+            "tekst": "Circulatiestilstand",
+            "past": true
           }
         ],
         "bevindingen": {
@@ -1320,17 +1324,20 @@
           ]
         },
         "extra": {
-          "kern": [],
+          "kern": [
+            "tweede"
+          ],
           "nuttig": [
             "mmt",
             "politie"
           ],
           "redenen": {
             "mmt": "Goed te verdedigen: lukt couperen met midazolam niet of blijft de ademweg bedreigd, dan kan het MMT sederen en intuberen. Vroeg alarmeren mag.",
-            "politie": "Goed te verdedigen: op straat bij een bushalte helpt de politie met omstanders en verkeer, en bij twijfel over intoxicatie of geweld."
+            "politie": "Goed te verdedigen: op straat bij een bushalte helpt de politie met omstanders en verkeer, en bij twijfel over intoxicatie of geweld.",
+            "tweede": "Hoort erbij: niemand meldt of hij normaal ademt, en een circulatiestilstand kan met schokken beginnen. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Ademt hij ter plaatse en heeft hij een pols, dan kun je de tweede ambulance cancelen als je die niet nodig hebt."
           }
         },
-        "uitleg": "Een langdurig insult bedreigt de ademweg en de ademhaling. Neem de uitzuigunit los mee. Denk ook aan oorzaken: hypo, intox, hoofdletsel. Een MMT vroeg in je achterhoofd houden is verstandig als couperen niet lukt."
+        "uitleg": "Een langdurig insult bedreigt de ademweg en de ademhaling. Neem de uitzuigunit los mee. Denk ook aan oorzaken: hypo, intox, hoofdletsel. Een MMT vroeg in je achterhoofd houden is verstandig als couperen niet lukt. Of de patiënt normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
       },
       "terPlaatse": "Een man ligt op zijn zij op de stoep, gegeneraliseerd schokkend, speeksel en wat bloed rond de mond.",
       "driehoek": {

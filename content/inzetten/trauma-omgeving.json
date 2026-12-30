@@ -1220,7 +1220,7 @@
         "protocollen/029-extremiteitenletsel"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Man, 52 jaar, heeft met een cirkelzaag in zijn onderarm gezaagd. Het bloed spuit eruit, partner drukt met een handdoek."
       },
       "pat": {
@@ -1269,9 +1269,15 @@
           ]
         },
         "extra": {
-          "kern": []
+          "kern": [],
+          "nuttig": [
+            "tweede"
+          ],
+          "redenen": {
+            "tweede": "Goed te verdedigen: bij een verbloeding heb je extra handen nodig voor druk, tourniquet en infuus. Staat de bloeding en is hij stabiel, dan kun je cancelen."
+          }
         },
-        "uitleg": "Spuitende bloeding: de C staat voorop en je wilt drukverband en tourniquet direct bij de hand. De verbandkoffer gaat dus mee, en zuurstof (FiO2 1,0 bij verbloeding)."
+        "uitleg": "Spuitende bloeding: de C staat voorop en je wilt drukverband en tourniquet direct bij de hand. De verbandkoffer gaat dus mee, en zuurstof (FiO2 1,0 bij verbloeding). Verbloeding is A0."
       },
       "terPlaatse": "In de schuur zit een bleke man op een kruk, zijn partner drukt een doordrenkte handdoek op zijn onderarm. Er ligt een plas bloed.",
       "driehoek": {
@@ -1764,7 +1770,7 @@
         "protocollen/078-veiligheid"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Uitgaansgebied, 02:30 uur. Man, ongeveer 28 jaar, neergestoken in de borst na een ruzie. Dader mogelijk nog in de buurt."
       },
       "pat": {
@@ -1788,6 +1794,10 @@
           {
             "tekst": "Acuut coronair syndroom",
             "past": false
+          },
+          {
+            "tekst": "Circulatiestilstand",
+            "past": true
           }
         ],
         "bevindingen": {
@@ -1824,18 +1834,16 @@
         "extra": {
           "kern": [
             "politie",
-            "mmt"
-          ],
-          "nuttig": [
+            "mmt",
             "tweede"
           ],
           "redenen": {
             "politie": "Eigen veiligheid eerst: de dader is mogelijk nog in de buurt.",
             "mmt": "Penetrerend letsel van de thorax is een inzetcriterium voor het MMT.",
-            "tweede": "Goed te verdedigen: na een vechtpartij kunnen er meer gewonden zijn."
+            "tweede": "Hoort erbij: niemand meldt of hij bij bewustzijn is en normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Na een vechtpartij kunnen er ook meer gewonden zijn."
           }
         },
-        "uitleg": "Eigen veiligheid eerst: de dader is mogelijk in de buurt, dus politie. Een steekwond in de borst is een inzetcriterium voor het MMT. Verwacht problemen in B (pneumothorax) en C (bloeding, tamponade)."
+        "uitleg": "Eigen veiligheid eerst: de dader is mogelijk in de buurt, dus politie. Een steekwond in de borst is een inzetcriterium voor het MMT. Verwacht problemen in B (pneumothorax) en C (bloeding, tamponade). Of de patiënt normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
       },
       "terPlaatse": "De politie heeft de omgeving veiliggesteld. Een man zit tegen een gevel, grijpt naar zijn borst en is erg benauwd.",
       "driehoek": {

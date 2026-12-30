@@ -166,7 +166,7 @@
       "thema": "neuro",
       "niveau": "gevorderd",
       "protocollen": ["protocollen/022-convulsie", "protocollen/036-hypoglykemie"],
-      "melding": "A1-rit. Meisje van 3 jaar, ca. 15 kg, is al 'een paar minuten' aan het schokken. Ze is sinds gisteren ziek met koorts.",
+      "melding": "A0-rit. Meisje van 3 jaar, ca. 15 kg, is al 'een paar minuten' aan het schokken. Ze is sinds gisteren ziek met koorts.",
       "stappen": [
         {
           "situatie": "Bij aankomst schokt ze nog steeds gegeneraliseerd. Volgens de ouders is ze 8 minuten bezig. Er is nog geen infuus.",
@@ -209,7 +209,7 @@
       "thema": "trauma",
       "niveau": "gevorderd",
       "protocollen": ["protocollen/079-verbloeding-hypovolemische-shock", "protocollen/012-bekkenletsel", "protocollen/007-abcde-methodiek"],
-      "melding": "A1-rit. Motorrijder, man van 35 jaar, met hoge snelheid tegen een vangrail. Hij ligt in de berm met een fors bloedende wond aan het rechterbovenbeen.",
+      "melding": "A0-rit. Motorrijder, man van 35 jaar, met hoge snelheid tegen een vangrail. Hij ligt in de berm met een fors bloedende wond aan het rechterbovenbeen.",
       "stappen": [
         {
           "situatie": "De plaats is veilig. Bij aankomst zie je pulserend bloedverlies uit het bovenbeen. Hij is aanspreekbaar maar onrustig.",

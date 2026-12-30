@@ -9,7 +9,7 @@
         "protocollen/023-corpus-alienum"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Meisje, 2 jaar, heeft zich verslikt in een druif. Ze hoest niet meer goed en wordt blauw rond de mond. Moeder heeft op haar rug geklopt."
       },
       "pat": {
@@ -62,13 +62,15 @@
         "extra": {
           "kern": [],
           "nuttig": [
-            "mmt"
+            "mmt",
+            "tweede"
           ],
           "redenen": {
-            "mmt": "Goed te verdedigen: een acuut bedreigde ademweg bij een kind kan tot een (dreigende) circulatiestilstand leiden, en dat is een MMT-criterium. Wacht er niet op."
+            "mmt": "Goed te verdedigen: een acuut bedreigde ademweg bij een kind kan tot een (dreigende) circulatiestilstand leiden, en dat is een MMT-criterium. Wacht er niet op.",
+            "tweede": "Goed te verdedigen: stikt ze verder, dan wordt dit een kinderreanimatie en heb je extra handen nodig. Is de druif eruit en ademt ze goed, dan kun je cancelen."
           }
         },
-        "uitleg": "Een verslikking met niet-effectieve hoest en cyanose: de luchtweg is acuut bedreigd. Neem kindermaterialen mee (laryngoscoop en Magilltang in kindermaat), zuurstof, afzuiging en de monitor."
+        "uitleg": "Een verslikking met niet-effectieve hoest en cyanose: de luchtweg is acuut bedreigd. Neem kindermaterialen mee (laryngoscoop en Magilltang in kindermaat), zuurstof, afzuiging en de monitor. Verstikking is A0."
       },
       "terPlaatse": "In de keuken zit een meisje op schoot bij haar moeder. Ze maakt piepende, stille hoestbewegingen, haar lippen zijn blauw. Ze kijkt jullie angstig aan.",
       "driehoek": {
