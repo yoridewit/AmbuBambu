@@ -557,7 +557,7 @@
           ],
           "redenen": {
             "brandweer": "Goed te verdedigen: ze moet horizontaal over een smalle trap en de brandweer kan helpen tillen (tilassistentie). Vraag het vroeg aan, maar wacht er niet op: lukt het met de schepbrancard en extra handen, dan vertrek je en cancel je de brandweer.",
-            "tweede": "Goed te verdedigen: een instabiele patiënte vraagt extra behandelcapaciteit, voor twee infusen, continu masseren en catheteriseren.",
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt.",
             "mmt": "Goed te verdedigen: verloskundige complicaties staan bij de MMT-criteria op basis van het event. Wacht er niet op: onmiddellijk transfer ziekenhuis gaat voor. Overleg tijdig over een rendez-vous of cancel.",
             "politie": "Geen aanwijzing voor gevaar of geweld."
           }
@@ -831,7 +831,7 @@
             "tweede"
           ],
           "redenen": {
-            "tweede": "Goed te verdedigen: na de geboorte heb je twee patiënten. Vraagt de pasgeborene ondersteuning, dan heb je extra handen nodig. Hoe dit geregeld is, verschilt per regio.",
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt. Na de geboorte zijn dat er twee.",
             "mmt": "Geen MMT-criterium bij een normaal verlopende partus. Wordt het een verloskundige complicatie of een bedreigde pasgeborene, dan kun je het alsnog overwegen."
           }
         },
@@ -1790,7 +1790,7 @@
           ],
           "redenen": {
             "mmt": "Hoort erbij: (dreigende) circulatiestilstand bij een kind is een MMT-criterium. Vraag de MMT direct bij de melding.",
-            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0. Een kinderreanimatie met beademing, compressies, medicatie en ouders vraagt veel handen.",
+            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0.",
             "politie": "Niet nodig voor de zorg."
           }
         },
