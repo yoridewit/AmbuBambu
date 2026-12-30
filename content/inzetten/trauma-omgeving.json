@@ -2039,7 +2039,7 @@
         "medicatie/021-naloxon"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Man, ongeveer 30 jaar, ligt bewusteloos in een portiek in het centrum. Een voorbijganger ziet een spuit naast hem liggen."
       },
       "pat": {
@@ -2063,6 +2063,10 @@
           {
             "tekst": "Paniekaanval",
             "past": false
+          },
+          {
+            "tekst": "Circulatiestilstand",
+            "past": true
           }
         ],
         "bevindingen": {
@@ -2093,15 +2097,18 @@
           ]
         },
         "extra": {
-          "kern": [],
+          "kern": [
+            "tweede"
+          ],
           "nuttig": [
             "politie"
           ],
           "redenen": {
-            "politie": "Goed te verdedigen: een onvoorspelbare situatie in het centrum, en na naloxon kan hij onrustig of agressief wakker worden."
+            "politie": "Goed te verdedigen: een onvoorspelbare situatie in het centrum, en na naloxon kan hij onrustig of agressief wakker worden.",
+            "tweede": "Hoort erbij: hij is bewusteloos en niemand weet of hij normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Ademt hij ter plaatse en heeft hij een pols, dan kun je de tweede ambulance cancelen als je die niet nodig hebt."
           }
         },
-        "uitleg": "Bewusteloos met een spuit erbij: verwacht een opiaatintoxicatie met ademdepressie, dus A- en B-problemen. Neem afzuiging mee. Let op naaldaccidenten."
+        "uitleg": "Bewusteloos met een spuit erbij: verwacht een opiaatintoxicatie met ademdepressie, dus A- en B-problemen. Neem afzuiging mee. Let op naaldaccidenten. Of hij normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
       },
       "terPlaatse": "Een magere man ligt op zijn rug, grauw, met blauwe lippen. Hij snurkt zacht.",
       "driehoek": {
