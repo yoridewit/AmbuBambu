@@ -10,8 +10,8 @@
         "ziektescripts/009-koortsconvulsie"
       ],
       "melding": {
-        "urgentie": "A0",
-        "tekst": "Meisje, 18 maanden, ongeveer 12 kg. Had koorts en begon ineens te schokken. Moeder is in paniek. Volgens moeder duurde het schokken 'een paar minuten'."
+        "urgentie": "A1",
+        "tekst": "Meisje, 18 maanden, ongeveer 12 kg. Had koorts en begon ineens te schokken. Moeder is in paniek. Volgens moeder duurde het schokken 'een paar minuten'. Ze ademt."
       },
       "pat": {
         "hypothesen": [
@@ -34,10 +34,6 @@
           {
             "tekst": "Corpus alienum",
             "past": false
-          },
-          {
-            "tekst": "Circulatiestilstand",
-            "past": true
           }
         ],
         "bevindingen": {
@@ -69,14 +65,9 @@
           ]
         },
         "extra": {
-          "kern": [
-            "tweede"
-          ],
-          "redenen": {
-            "tweede": "Hoort erbij: niemand meldt hoe ze er nu aan toe is en of ze normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Ademt ze ter plaatse goed, dan kun je de tweede ambulance cancelen."
-          }
+          "kern": []
         },
-        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem kindermaterialen mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert. Of de patiënt normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
+        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem kindermaterialen mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert."
       },
       "terPlaatse": "Het meisje ligt slap in de armen van haar moeder, ogen dicht. Ze schokt niet meer.",
       "driehoek": {
@@ -1028,8 +1019,8 @@
         "protocollen/022-convulsie"
       ],
       "melding": {
-        "urgentie": "A0",
-        "tekst": "Vrouw, 34 jaar, 5 dagen geleden bevallen. Partner belt: ze schokt met armen en benen en reageert niet. Ze had sinds gisteren hoofdpijn."
+        "urgentie": "A1",
+        "tekst": "Vrouw, 34 jaar, 5 dagen geleden bevallen. Partner belt: ze schokt met armen en benen en reageert niet, maar ademt wel. Ze had sinds gisteren hoofdpijn."
       },
       "pat": {
         "hypothesen": [
@@ -1056,10 +1047,6 @@
           {
             "tekst": "Haemorrhagia post partum (HPP)",
             "past": false
-          },
-          {
-            "tekst": "Circulatiestilstand",
-            "past": true
           }
         ],
         "bevindingen": {
@@ -1089,18 +1076,16 @@
           ]
         },
         "extra": {
-          "kern": [
-            "tweede"
-          ],
+          "kern": [],
           "nuttig": [
             "mmt"
           ],
           "redenen": {
             "mmt": "Goed te verdedigen: verloskundige complicaties staan bij de MMT-criteria op basis van het event. Overweeg de MMT, maar wacht er niet op: uitstel van vervoer wil je voorkomen.",
-            "tweede": "Hoort erbij: ze reageert niet en niemand meldt of ze normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Ademt ze ter plaatse en heeft ze een pols, dan kun je de tweede ambulance cancelen als je die niet nodig hebt."
+            "tweede": "Eén ambulance kan haar behandelen. De baby blijft bij de partner."
           }
         },
-        "uitleg": "Een insult in de eerste weken na een bevalling is eclampsie tot het tegendeel bewezen is, zeker met hoofdpijn vooraf. Verwacht een bedreigde luchtweg: neem afzuiging en zuurstof mee. Meet ook de glucose. Of de patiënt normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
+        "uitleg": "Een insult in de eerste weken na een bevalling is eclampsie tot het tegendeel bewezen is, zeker met hoofdpijn vooraf. Verwacht een bedreigde luchtweg: neem afzuiging en zuurstof mee. Meet ook de glucose."
       },
       "terPlaatse": "De vrouw ligt op de bank en schokt ritmisch met armen en benen. Er staat schuim op haar lippen. Haar partner houdt de baby vast. 'Het duurt nu al zeker 8 minuten.'",
       "driehoek": {

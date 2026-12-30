@@ -86,7 +86,7 @@ Na het onderzoek kiest de leerling eerst een werkdiagnose (of protocol). Zet die
 
 ### Wanneer A0 en een tweede ambulance
 
-Wijst de melding op een (mogelijke) reanimatie, dan is de urgentie altijd `"A0"` en staat `"tweede"` in `pat.extra.kern`. Dat geldt ook als bij de melding onduidelijk is of de patiënt ademt. Verstikking en verbloeding zijn ook `"A0"`; daar staat `"tweede"` minstens in `pat.extra.nuttig`. Kun je de tweede ambulance ter plaatse cancelen (bijvoorbeeld bij een niet-reanimeerverklaring), zet dat dan in `pat.extra.redenen`.
+Wijst de melding op een (mogelijke) reanimatie, dan is de urgentie altijd `"A0"` en staat `"tweede"` in `pat.extra.kern`. Dat geldt ook als bij de melding onduidelijk is of de patiënt ademt. Een insult is niet standaard `"A0"`: zet dan in de melding dat de patiënt ademt. Verstikking en verbloeding zijn ook `"A0"`; daar staat `"tweede"` minstens in `pat.extra.nuttig`. Kun je de tweede ambulance ter plaatse cancelen (bijvoorbeeld bij een niet-reanimeerverklaring), zet dat dan in `pat.extra.redenen`.
 
 ### Anamnese als de patiënt niet kan antwoorden
 
