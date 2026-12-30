@@ -324,9 +324,9 @@
           ],
           "redenen": {
             "mmt": "Kern: val van grote hoogte met een patiënt die niet goed reageert. Bij GCS ≤ 8 en verdenking intracraniële drukverhoging is het MMT geïndiceerd. De meldkamer heeft het al gealarmeerd; bevestig dat je het nodig hebt.",
-            "tweede": "Goed te verdedigen: een ernstig gewonde met een bedreigde ademweg vraagt veel handen, zeker tot het MMT er is.",
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt.",
             "brandweer": "Niet nodig: hij ligt op de begane grond en is met de schepbrancard bereikbaar. Ligt hij nog op de steiger, dan wel.",
-            "politie": "Niet nodig voor de zorg. Een bedrijfsongeval meldt de werkgever bij de Arbeidsinspectie; de politie komt vaak wel, maar daar vraag jij niet om."
+            "politie": "Niet nodig voor de zorg: er is geen aanwijzing dat de situatie onveilig is."
           }
         },
         "uitleg": "Een val van 4 meter op beton met een patiënt die snurkt en slecht reageert: denk aan ernstig hoofdletsel met een bedreigde ademweg. Neem uitzuigunit en zuurstof mee, en immobilisatiemateriaal, want de wervelkolom is niet te beoordelen. Een val van hoogte is ook een ernstig ongevalsmechanisme voor thorax, buik en bekken: zoek in de C naar inwendig bloedverlies met de 4 B's."
@@ -426,7 +426,7 @@
               "feedback": "Risicofactoren tel je pas als er geen aanwijzing is voor ernstig of (sterk) verhoogd risico. Bij EMV 7 kom je daar niet aan toe."
             }
           ],
-          "uitleg": "Aanwijzing ernstig hersenletsel: initiële (P)GCS ≤ 12, aanhoudend bewustzijnsverlies of bewustzijnsverlies ≥ 30 minuten. Hij heeft EMV 7. Het brilhematoom en het bloed met helder vocht uit het oor passen bij een schedelbasisfractuur, en de wijde lichtstijve pupil rechts wijst op intracraniële drukverhoging. Beleid: onmiddellijk transfer ziekenhuis.",
+          "uitleg": "Aanwijzing ernstig hersenletsel: initiële (P)GCS ≤ 12, aanhoudend bewustzijnsverlies of bewustzijnsverlies ≥ 30 minuten. Hij heeft EMV 7. Bij hem is er ook verdenking op een schedelbasisfractuur en een pupilverschil. Een pupilverschil is volgens het leerboek (H39) een teken van ernstig schedel-hersenletsel. Beleid: onmiddellijk transfer ziekenhuis.",
           "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
         },
         {
@@ -472,7 +472,7 @@
             {
               "tekst": "Bloeddruk verlagen tot een systolische druk onder 140 mmHg",
               "juist": false,
-              "feedback": "De hoge druk is hier compensatie voor de verhoogde hersendruk. Verlagen verlaagt de cerebrale perfusie; dat staat nergens in het protocol."
+              "feedback": "Bloeddruk verlagen staat niet in het protocol. Je streeft juist naar een systolische druk > 110 mmHg, om de cerebrale perfusiedruk op peil te houden."
             },
             {
               "tekst": "Ringerlactaat tot een systolische druk van 80 - 90 mmHg",
@@ -480,7 +480,7 @@
               "feedback": "Dat is permissieve hypotensie bij verbloeding. Bij hersenletsel streef je juist naar een systolische druk > 110 mmHg."
             }
           ],
-          "uitleg": "Bij ernstig hersenletsel geef je ringerlactaat 500 ml (kind 10 ml/kg, maximaal 3 keer) tot een systolische druk > 110 mmHg: zo houd je de cerebrale perfusiedruk op peil. Zijn druk is al hoog. Hypertensie met bradycardie en een onregelmatige ademhaling is de Cushing-reactie, een teken van dreigende inklemming (leerboek H39: hypertensie met bradycardie bij disregulatie van de stamfuncties). Zakt zijn druk onderweg onder 110 mmHg, dan start je ringerlactaat alsnog.",
+          "uitleg": "Bij ernstig hersenletsel geef je ringerlactaat 500 ml (kind 10 ml/kg, maximaal 3 keer) tot een systolische druk > 110 mmHg: zo houd je de cerebrale perfusiedruk op peil. Zijn druk is al hoog. Hypertensie met bradycardie kan volgens het leerboek (H39) optreden bij zeer ernstig letsel met disregulatie van de stamfuncties. Zakt zijn druk onderweg onder 110 mmHg, dan start je ringerlactaat alsnog.",
           "pagina": "protocollen/075-traumatisch-hoofd-hersenletsel"
         },
         {
@@ -494,7 +494,7 @@
             {
               "tekst": "Ter plaatse blijven tot het MMT hem heeft geïntubeerd en gestabiliseerd",
               "juist": false,
-              "feedback": "Wacht niet op het MMT: overleg over een rendez-vous of een cancel als jullie eerder kunnen vertrekken. Elke minuut telt bij intracraniële drukverhoging."
+              "feedback": "Wacht niet op het MMT: overleg over een rendez-vous of een cancel als jullie eerder kunnen vertrekken."
             },
             {
               "tekst": "Naar het dichtstbijzijnde ziekenhuis, ook als dat level 3 is",
@@ -511,10 +511,10 @@
           "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
         }
       ],
-      "nabespreking": "Bij ernstig hersenletsel draait alles om het voorkomen van secundaire hersenschade: een vrije ademweg, geen hypoxie, een systolische druk > 110 mmHg en snel naar een level 1-centrum. Een nekkraag laat je weg (behalve kort bij verplaatsen); fixeer manueel en immobiliseer met vacuümmatras en headblocks. Een wijde lichtstijve pupil met hypertensie en bradycardie wijst op dreigende inklemming: niet ter plaatse blijven. Hypoglykemie sluit je altijd uit met een glucosemeting.",
+      "nabespreking": "Bij ernstig hersenletsel draait alles om het voorkomen van secundaire hersenschade: een vrije ademweg, geen hypoxie, een systolische druk > 110 mmHg en snel naar een level 1-centrum. Een nekkraag laat je weg (behalve kort bij verplaatsen); fixeer manueel en immobiliseer met vacuümmatras en headblocks. Een pupilverschil met hypertensie en bradycardie past bij zeer ernstig hersenletsel (leerboek H39): onmiddellijk transfer ziekenhuis. Hypoglykemie sluit je altijd uit met een glucosemeting.",
       "controleren": [
         {
-          "tekst": "Het LPA noemt de nasopharyngeale airway bij hoofd-/hersenletsel 'niet de voorkeur'. Het leerboek kiest bij een mogelijke schedelbasisfractuur voor de orofaryngeale tube. Dat de neusroute dan echt gecontra-indiceerd is, is algemene kennis en staat in geen van beide letterlijk.",
+          "tekst": "Het LPA noemt de nasopharyngeale airway bij hoofd-/hersenletsel 'niet de voorkeur'. Het leerboek kiest bij een mogelijke schedelbasisfractuur voor de orofaryngeale tube.",
           "citaten": [
             {
               "citaat": "De nasofaryngeale luchtweg is met name geschikt bij patiënten met een kaakklem (trismus) of maxillofaciale letsels, terwijl de orofaryngeale tube geïndiceerd is bij verdenking op een schedelbasisfractuur of grote kans op een neusbloeding.",
@@ -524,14 +524,7 @@
           ]
         },
         {
-          "tekst": "De term Cushing-reactie komt niet uit het LPA. Het leerboek gebruikt de term ook niet, maar beschrijft wel het beeld.",
-          "citaten": [
-            {
-              "citaat": "Vooral bij zeer ernstig letsel en disregulatie van de stamfuncties kan een grillig beeld optreden van hypertensie met bradycardie, afgewisseld met periodes van hypotensie en tachycardie.",
-              "bron": "h39",
-              "plek": "par. 39.6.3"
-            }
-          ]
+          "tekst": "Het LPA noemt een (vermoeden van een) schedelbasisfractuur wel als aanwijzing voor risico, maar beschrijft niet waaraan je die herkent. In het leerboek is dat ook niet gevonden. In deze casus is de verdenking daarom een gegeven."
         }
       ],
       "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, ABCDE Airway, Inzet MMT, Keuze ziekenhuis trauma"
@@ -711,7 +704,7 @@
             {
               "tekst": "Hersenschudding die langzaam uitwerkt",
               "juist": false,
-              "feedback": "Een hersenschudding geeft geen dalende EMV, geen pupilverschil en geen halfzijdige uitval."
+              "feedback": "Een dalende EMV, een pupilverschil en contralaterale uitval passen bij een epiduraal hematoom (ziektescript), niet bij een hersenschudding die uitwerkt."
             },
             {
               "tekst": "Epiduraal hematoom links, want zijn linkerarm is zwakker",
@@ -746,11 +739,11 @@
               "feedback": "Ringerlactaat geef je bij ernstig hersenletsel tot een systolische druk > 110 mmHg. Die is 152; vocht heeft geen doel en vertraagt alleen."
             }
           ],
-          "uitleg": "MMT op basis van D: (trauma) verdenking intracraniële drukverhoging, ter beperking van secundaire hersenschade. Overleg tijdig over een rendez-vous; wacht niet. RTS nu: GCS 11 = 3, RR 152 = 4, AF 16 = 4: RTS 11, dus level 1. Het leerboek (H39): bij EMV ≤ 12 met verdenking intracraniële problematiek presenteer je rechtstreeks in een centrum met neurochirurgie; een patiënt met een epiduraal hematoom moet binnen 60 - 90 minuten geopereerd kunnen worden.",
+          "uitleg": "MMT op basis van D: (trauma) verdenking intracraniële drukverhoging, ter beperking van secundaire hersenschade. Overleg tijdig over een rendez-vous; wacht niet. RTS nu: GCS 11 = 3, RR 152 = 4, AF 16 = 4: RTS 11, dus level 1. Het leerboek (H39): bij EMV ≤ 12 met verdenking intracraniële problematiek presenteer je rechtstreeks in een centrum met neurochirurgie; een patiënt met een epiduraal hematoom moet binnen 60 - 90 minuten na aankomst op de SEH geopereerd kunnen worden.",
           "pagina": "protocollen/043-inzet-mmt"
         }
       ],
-      "nabespreking": "Een lucide interval is verraderlijk: wie na een klap 'gewoon doortraint', kan een half uur later inklemmen. Je eerste EMV bepaalt de categorie in het protocol, maar het beloop bepaalt je beleid: herhaal EMV en pupillen. Een dalend bewustzijn met een wijde pupil en contralaterale uitval betekent: direct vertrekken naar een centrum met neurochirurgie, MMT via rendez-vous, en de systolische druk > 110 mmHg houden.",
+      "nabespreking": "Een lucide interval is verraderlijk: wie na een klap 'gewoon doortraint', kan daarna snel achteruitgaan. Je eerste EMV bepaalt de categorie in het protocol, maar het beloop bepaalt je beleid: herhaal EMV en pupillen. Een dalend bewustzijn met een wijde pupil en contralaterale uitval betekent: direct vertrekken naar een centrum met neurochirurgie, MMT via rendez-vous, en de systolische druk > 110 mmHg houden.",
       "controleren": [
         {
           "tekst": "Het LPA rekent tot 'ernstig hersenletsel' alleen een initiële (P)GCS ≤ 12; een latere daling naar 11 staat er niet bij. De casus volgt daarom het leerboek en de RTS voor de ziekenhuiskeuze.",
@@ -1197,16 +1190,16 @@
             {
               "tekst": "Stop de carbasalaatcalcium de komende week om nabloeding te voorkomen",
               "juist": false,
-              "feedback": "Dat is geen advies uit het protocol en verhoogt haar risico op een nieuwe TIA. Laat dat aan de huisarts."
+              "feedback": "Dat advies staat niet in het protocol. Laat haar medicatie aan de huisarts."
             }
           ],
-          "uitleg": "Toelichting LPA: bij transfer patiënt moet voorlichting gegeven worden. Advies: de patiënt bij voorkeur de eerste 24 uur niet alleen laten, zodat veranderingen tijdig opgemerkt worden. Het wekadvies is verlaten. Volgens het protocol Transfer leg je de alarmsymptomen uit (toenemende hoofdpijn, herhaald braken, sufheid, verwardheid, uitval), zeg je wanneer ze moeten bellen, informeer je de huisarts en laat je een samenvatting achter. Verwijs naar thuisarts.nl 'Val of klap op het hoofd'.",
+          "uitleg": "Toelichting LPA: bij transfer patiënt moet voorlichting gegeven worden. Advies: de patiënt bij voorkeur de eerste 24 uur niet alleen laten, zodat veranderingen tijdig opgemerkt worden. Het wekadvies is verlaten. Volgens het protocol Transfer leg je de alarmsymptomen uit, zeg je wanneer ze moeten bellen, informeer je de huisarts en laat je een samenvatting achter. Verwijs naar thuisarts.nl 'Val of klap op het hoofd'.",
           "pagina": "protocollen/074-transfer"
         }
       ],
       "nabespreking": "Laag risico betekent niet dat je klaar bent na het tellen: vraag precies naar 'bloedverdunners', want carbasalaatcalcium en acetylsalicylzuur tellen niet, een DOAC of acenocoumarol maakt het een verhoogd risico en clopidogrel is een risicofactor. Het aangezicht loopt van kaaklijn tot wenkbrauwgrens; daarboven telt een hematoom als letsel op de schedel. Bij thuis laten hoort voorlichting: 24 uur niet alleen, alarmsymptomen, geen wekadvies.",
       "controleren": [
-        "De genoemde alarmsymptomen komen uit thuisarts.nl en het protocol Transfer; het LPA-protocol hoofdletsel noemt ze niet letterlijk."
+        "Welke alarmsymptomen je uitlegt: het LPA zegt dat je ze uitlegt, maar noemt ze niet bij hoofdletsel. Het verwijst naar thuisarts.nl."
       ],
       "bron": "LPA 11: Traumatisch hoofd-/hersenletsel, Transfer"
     },
@@ -1220,7 +1213,7 @@
         "protocollen/029-extremiteitenletsel"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Man, 52 jaar, heeft met een cirkelzaag in zijn onderarm gezaagd. Het bloed spuit eruit, partner drukt met een handdoek."
       },
       "pat": {
@@ -1269,9 +1262,15 @@
           ]
         },
         "extra": {
-          "kern": []
+          "kern": [],
+          "nuttig": [
+            "tweede"
+          ],
+          "redenen": {
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt."
+          }
         },
-        "uitleg": "Spuitende bloeding: de C staat voorop en je wilt drukverband en tourniquet direct bij de hand. De verbandkoffer gaat dus mee, en zuurstof (FiO2 1,0 bij verbloeding)."
+        "uitleg": "Spuitende bloeding: de C staat voorop en je wilt drukverband en tourniquet direct bij de hand. De verbandkoffer gaat dus mee, en zuurstof (FiO2 1,0 bij verbloeding). Verbloeding is A0."
       },
       "terPlaatse": "In de schuur zit een bleke man op een kruk, zijn partner drukt een doordrenkte handdoek op zijn onderarm. Er ligt een plas bloed.",
       "driehoek": {
@@ -1293,7 +1292,7 @@
       "abcde": {
         "A": "Vrij.",
         "B": "AF 22/min, SpO2 97%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
-        "C": "Pulserende bloeding onderarm. Pols 124/min, RR 98/60. Bleek, klam, CRT 3 s.",
+        "C": "Pulserende, arteriële bloeding onderarm. Pols 124/min, RR 98/60. Bleek, klam, CRT 3 s.",
         "D": "Alert, angstig, EMV 15. Pupillen: Isocoor, reageren op licht.",
         "E": "Diepe snijwond volaire zijde linkeronderarm. Geschat bloedverlies 1 liter."
       },
@@ -1337,12 +1336,12 @@
             {
               "tekst": "Veneuze bloeding met zenuw- en peesletsel",
               "juist": false,
-              "feedback": "De bloeding pulseert: die is arterieel. Zenuwletsel is wel mogelijk, maar nu niet het grootste probleem."
+              "feedback": "Bij het onderzoek is de bloeding arterieel. Zenuwletsel is wel mogelijk, maar nu niet het grootste probleem."
             },
             {
               "tekst": "Vasovagale reactie op de pijn en het bloed",
               "juist": false,
-              "feedback": "Dan verwacht je een trage pols. Hij heeft een tachycardie en verloor ongeveer 1 liter."
+              "feedback": "Hij verloor ongeveer 1 liter bloed en heeft een tachycardie en een CRT van 3 seconden: dat is een hypovolemische shock."
             }
           ],
           "uitleg": "Een pulserende bloeding met ongeveer 1 liter bloedverlies, tachycardie en een bleke, klamme huid: een arteriële bloeding met hypovolemische shock. Je gaat verder met het protocol Verbloeding - hypovolemische shock.",
@@ -1537,13 +1536,13 @@
             "tweede"
           ],
           "redenen": {
-            "mmt": "Hoog-energetisch ongeval met verwacht letsel van bekken of bovenbeen: dat is een inzetcriterium voor het MMT.",
+            "mmt": "Fracturen van bekken, bovenbeen of wervelkolom bij een ernstig ongevalsmechanisme, zoals hoge snelheid, zijn een inzetcriterium voor het MMT.",
             "politie": "Goed te verdedigen: verkeersongeval op een provinciale weg, dus verkeer regelen en afhandeling.",
-            "brandweer": "Goed te verdedigen: afzetten en een veilige werkplek op een provinciale weg, en helpen tillen uit de berm.",
-            "tweede": "Goed te verdedigen: extra handen voor schepbrancard en vacuümmatras, en mogelijk meer slachtoffers."
+            "brandweer": "Goed te verdedigen: hulp en een veilige werkplek op een provinciale weg.",
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt."
           }
         },
-        "uitleg": "Hoge snelheid motor tegen vangrail: denk aan bekken, femur, wervelkolom, thorax en buik. Neem bekkenband, schepbrancard en vacuümmatras mee. Het event (ongeval met hoge snelheid) en het verwachte letsel (fracturen bekken/bovenbeen bij ernstig mechanisme) zijn inzetcriteria voor het MMT."
+        "uitleg": "Hoge snelheid motor tegen vangrail: denk aan bekken, femur, wervelkolom, thorax en buik. Neem bekkenband, schepbrancard en vacuümmatras mee. Het verwachte letsel (fracturen van bekken of bovenbeen bij een ernstig mechanisme, zoals hoge snelheid) is een inzetcriterium voor het MMT."
       },
       "terPlaatse": "Een man van rond de 40 ligt op zijn rug in de berm, helm nog op. Hij kreunt en zegt dat hij zijn benen voelt maar dat zijn heup 'kapot' is.",
       "driehoek": {
@@ -1575,7 +1574,7 @@
       ],
       "onderzoek": {
         "secundair": {
-          "uitkomst": "Thorax stabiel, buik soepel, pijn over het bekken bij lichte palpatie (niet veren). Rechterbeen geëxoroteerd. Geen andere letsels.",
+          "uitkomst": "Thorax stabiel, buik soepel, pijn over het bekken bij lichte palpatie. Rechterbeen geëxoroteerd. Geen andere letsels.",
           "belang": "nuttig"
         },
         "wervel": {
@@ -1595,7 +1594,7 @@
           "belang": "nuttig"
         },
         "vierb": {
-          "uitkomst": "Borst: stabiel, symmetrisch, schaafwonden. Buik: soepel, wat pijnlijk in de onderbuik. Bekken: pijn bij lichte palpatie (niet veren). Bovenbenen: rechterbeen geëxoroteerd, geen zwelling van het bovenbeen. Meest waarschijnlijke bloedingsbron: het bekken.",
+          "uitkomst": "Borst: stabiel, symmetrisch, schaafwonden. Buik: soepel, wat pijnlijk in de onderbuik. Bekken: pijn bij lichte palpatie. Bovenbenen: rechterbeen geëxoroteerd, geen zwelling van het bovenbeen. Meest waarschijnlijke bloedingsbron: het bekken.",
           "belang": "kern"
         },
         "buik": {
@@ -1616,7 +1615,7 @@
             {
               "tekst": "Femurfractuur rechts met hypovolemische shock",
               "juist": false,
-              "feedback": "Het bovenbeen is niet gezwollen en de pijn zit in het bekken. Een geëxoroteerd been past ook bij bekkenletsel."
+              "feedback": "Het bovenbeen is niet gezwollen en de pijn zit in het bekken."
             },
             {
               "tekst": "Spanningspneumothorax met obstructieve shock",
@@ -1643,7 +1642,7 @@
             {
               "tekst": "Bekken eerst nog een keer goed veren om de fractuur te bevestigen",
               "juist": false,
-              "feedback": "Veren kan het bloeden verergeren. Bij verdenking: stabiliseren."
+              "feedback": "Dat staat niet in het protocol. Verdenking is genoeg om te stabiliseren."
             },
             {
               "tekst": "Alleen vacuümmatras, de bekkenband is pas nodig bij een open fractuur",
@@ -1670,12 +1669,12 @@
             {
               "tekst": "Hoofd, borst, buik en bekken",
               "juist": false,
-              "feedback": "Een schedel heeft geen ruimte voor zo veel bloed dat je in shock raakt (bij volwassenen). De bovenbenen wel: een femurfractuur kan 1 - 1,5 liter kosten."
+              "feedback": "Het hoofd hoort niet bij de 4 B's, de bovenbenen wel: een femurfractuur kan 1 - 1,5 liter kosten."
             },
             {
               "tekst": "Alleen buik, bekken en retroperitoneum",
               "juist": false,
-              "feedback": "Te smal: ook de borstholte en de bovenbenen kunnen liters bloed bevatten."
+              "feedback": "Te smal: ook de borst en de bovenbenen horen bij de 4 B's."
             },
             {
               "tekst": "Nek, rug, bekken en onderbenen",
@@ -1738,7 +1737,7 @@
           "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
         }
       ],
-      "nabespreking": "Bij een hoogenergetisch trauma denk je in de PAT/PAP al aan bekken, wervelkolom en het MMT. Het bekken veer je niet: verdenking is genoeg om te stabiliseren. Beperk de tijd ter plaatse. Shock zonder uitwendige bloeding bij trauma: zoek de bron met de 4 B's (borst, buik, bekken, bovenbenen). Een femurfractuur kan bij een volwassene 1 - 1,5 liter bloedverlies geven (leerboek H39).",
+      "nabespreking": "Bij een hoogenergetisch trauma denk je in de PAT/PAP al aan bekken, wervelkolom en het MMT. Verdenking op bekkenletsel is genoeg om te stabiliseren. Beperk de tijd ter plaatse. Shock zonder uitwendige bloeding bij trauma: zoek de bron met de 4 B's (borst, buik, bekken, bovenbenen). Een femurfractuur kan bij een volwassene 1 - 1,5 liter bloedverlies geven (leerboek H39).",
       "bron": "LPA 11: Bekkenletsel, Verbloeding, Keuze ziekenhuis trauma, Inzet MMT",
       "controleren": [
         {
@@ -1764,7 +1763,7 @@
         "protocollen/078-veiligheid"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Uitgaansgebied, 02:30 uur. Man, ongeveer 28 jaar, neergestoken in de borst na een ruzie. Dader mogelijk nog in de buurt."
       },
       "pat": {
@@ -1788,6 +1787,10 @@
           {
             "tekst": "Acuut coronair syndroom",
             "past": false
+          },
+          {
+            "tekst": "Circulatiestilstand",
+            "past": true
           }
         ],
         "bevindingen": {
@@ -1824,18 +1827,16 @@
         "extra": {
           "kern": [
             "politie",
-            "mmt"
-          ],
-          "nuttig": [
+            "mmt",
             "tweede"
           ],
           "redenen": {
             "politie": "Eigen veiligheid eerst: de dader is mogelijk nog in de buurt.",
             "mmt": "Penetrerend letsel van de thorax is een inzetcriterium voor het MMT.",
-            "tweede": "Goed te verdedigen: na een vechtpartij kunnen er meer gewonden zijn."
+            "tweede": "Hoort erbij: niemand meldt of hij bij bewustzijn is en normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance."
           }
         },
-        "uitleg": "Eigen veiligheid eerst: de dader is mogelijk in de buurt, dus politie. Een steekwond in de borst is een inzetcriterium voor het MMT. Verwacht problemen in B (pneumothorax) en C (bloeding, tamponade)."
+        "uitleg": "Eigen veiligheid eerst: de dader is mogelijk in de buurt, dus politie. Een steekwond in de borst is een inzetcriterium voor het MMT. Verwacht problemen in B (pneumothorax) en C (bloeding, tamponade). Of de patiënt normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
       },
       "terPlaatse": "De politie heeft de omgeving veiliggesteld. Een man zit tegen een gevel, grijpt naar zijn borst en is erg benauwd.",
       "driehoek": {
@@ -1902,7 +1903,7 @@
             {
               "tekst": "Hypovolemische shock door een hematothorax links",
               "juist": false,
-              "feedback": "Bij een hypovolemische shock zijn de halsvenen juist plat."
+              "feedback": "Bij veel bloedverlies is de centraal veneuze druk juist laag (leerboek H26). Zijn halsvenen zijn gestuwd."
             },
             {
               "tekst": "Pneumothorax links zonder hemodynamische gevolgen",
@@ -1924,7 +1925,7 @@
             {
               "tekst": "Zuurstof FiO2 1,0, eerst 1 liter ringerlactaat voor de bloeddruk, dan transfer ziekenhuis",
               "juist": false,
-              "feedback": "Vocht lost de obstructie niet op. Ontlast eerst de spanning."
+              "feedback": "Volgens het protocol Obstructieve shock ontlast je eerst de spanningspneumothorax (thoracocentese), met onmiddellijk transfer."
             },
             {
               "tekst": "Zuurstof op 96 - 98%, thoracocentese en uitgebreid stabiliseren ter plaatse vóór vertrek",
@@ -2104,8 +2105,8 @@
             "politie"
           ],
           "redenen": {
-            "politie": "Goed te verdedigen: een onvoorspelbare situatie in het centrum, en na naloxon kan hij onrustig of agressief wakker worden.",
-            "tweede": "Hoort erbij: hij is bewusteloos en niemand weet of hij normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance. Ademt hij ter plaatse en heeft hij een pols, dan kun je de tweede ambulance cancelen als je die niet nodig hebt."
+            "politie": "Goed te verdedigen: een onvoorspelbare situatie in het centrum, en na naloxon is er kans op een acuut ontwenningssyndroom.",
+            "tweede": "Hoort erbij: hij is bewusteloos en niemand weet of hij normaal ademt. Dan ga je uit van een mogelijke reanimatie: A0, met een tweede ambulance."
           }
         },
         "uitleg": "Bewusteloos met een spuit erbij: verwacht een opiaatintoxicatie met ademdepressie, dus A- en B-problemen. Neem afzuiging mee. Let op naaldaccidenten. Of hij normaal ademt is bij de melding niet bekend: houd rekening met een circulatiestilstand."
@@ -2188,7 +2189,7 @@
               "feedback": "Je vindt geen hoofdletsel, en beide pupillen zijn even klein."
             }
           ],
-          "uitleg": "Een verlaagd bewustzijn, een ademfrequentie van 5/min en speldenknoppupillen vormen samen het klassieke beeld van een opiaatintoxicatie. Je gaat verder met het protocol Intoxicatie, maar eerst met je ABCDE.",
+          "uitleg": "Een verlaagd bewustzijn, een ademfrequentie van 5/min en speldenknoppupillen passen bij een opiaatintoxicatie. Je gaat verder met het protocol Intoxicatie, maar eerst met je ABCDE.",
           "pagina": "protocollen/041-intoxicatie"
         },
         {
@@ -2202,7 +2203,7 @@
             {
               "tekst": "Direct naloxon 0,4 mg i.v. geven, daarna pas de ademweg",
               "juist": false,
-              "feedback": "Naloxon werkt pas na enige tijd. Zorg eerst voor oxygenatie en ventilatie."
+              "feedback": "A en B gaan voor. Zorg eerst voor een vrije ademweg en beadem."
             },
             {
               "tekst": "Eerst de bloedglucose bepalen om een hypo uit te sluiten",
@@ -2228,7 +2229,7 @@
             {
               "tekst": "0,4 mg i.v. in één keer, zo nodig na 15 minuten herhalen",
               "juist": false,
-              "feedback": "Titreren in stappen van 0,1 mg voorkomt een acuut onttrekkingssyndroom."
+              "feedback": "Het protocol geeft stappen van 0,1 mg op geleide van effect, iedere 2 - 4 minuten. Bij verslaafden is er kans op een acuut ontwenningssyndroom."
             },
             {
               "tekst": "2 mg i.m., iedere 2 - 4 minuten herhalen tot max. 10 mg",
@@ -2249,7 +2250,7 @@
           "vraag": "Waarom geef je naloxon alleen bij een bedreigde A/B en titreer je voorzichtig?",
           "opties": [
             {
-              "tekst": "Naloxon werkt korter dan de meeste opiaten en kan een acuut onttrekkingssyndroom geven",
+              "tekst": "Naloxon werkt korter dan de meeste opiaten en kan een acuut ontwenningssyndroom geven",
               "juist": true
             },
             {
@@ -2266,7 +2267,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Naloxon heeft een kortere halfwaardetijd dan opioïden in het algemeen. Bij verslaafden is er kans op een acuut ontwenningssyndroom (onrust, agressie, braken). Leerboek H33: vaak treden na ongeveer 20 minuten opnieuw intoxicatieverschijnselen op.",
+          "uitleg": "Naloxon heeft een kortere halfwaardetijd dan opioïden in het algemeen. Bij verslaafden is er kans op een acuut ontwenningssyndroom. Andere bijwerkingen zijn misselijkheid, braken en hoofdpijn. Leerboek H33: vaak treden na ongeveer 20 minuten opnieuw intoxicatieverschijnselen op.",
           "pagina": "medicatie/021-naloxon"
         },
         {
@@ -2281,7 +2282,7 @@
             {
               "tekst": "Laten gaan: hij is wakker, ademt goed en heeft het recht om te weigeren",
               "juist": false,
-              "feedback": "De ademdepressie kan binnen een uur terugkomen."
+              "feedback": "Naloxon werkt korter dan de meeste opiaten: vaak komen de intoxicatieverschijnselen na ongeveer 20 minuten terug (leerboek H33)."
             },
             {
               "tekst": "Midazolam geven zodat hij rustig wordt en alsnog meegaat naar het ziekenhuis",
@@ -2296,7 +2297,7 @@
           "pagina": "protocollen/073-toestemming-zorg"
         }
       ],
-      "nabespreking": "Ventileren gaat voor naloxon. Titreer de naloxon zodat hij weer ademt, niet zodat hij helemaal wakker is. Denk aan je eigen veiligheid: naalden en een plotseling onrustige patiënt.",
+      "nabespreking": "Ventileren gaat voor naloxon. Titreer de naloxon zodat hij weer ademt, niet zodat hij helemaal wakker is. Denk aan je eigen veiligheid: naalden en een onvoorspelbare situatie.",
       "bron": "LPA 11: Intoxicatie, medicatie naloxon, Toestemming zorg"
     },
     {
@@ -2366,7 +2367,10 @@
           ]
         },
         "extra": {
-          "kern": []
+          "kern": [],
+          "redenen": {
+            "mmt": "Op de melding nog niet nodig. Is de kerntemperatuur < 32 °C en dreigt er een indicatie voor extracorporele ondersteuning, dan is het wel een MMT-criterium."
+          }
         },
         "uitleg": "Een nacht buiten bij vorst: hypothermie. Maar waarom lag ze daar? Denk aan een val met heupfractuur, een beroerte of een hypo. Neem isolatiemateriaal mee en een schepbrancard of vacuümmatras voor als ze niet kan staan."
       },
@@ -2470,17 +2474,17 @@
             {
               "tekst": "Opwarmen met verwarmde infuusvloeistof: ringerlactaat 500 ml i.v.",
               "juist": false,
-              "feedback": "Een hemodynamisch stabiele hypotherme patiënt krijgt geen warme infusievloeistof als behandeling: dat warmt niet op."
+              "feedback": "Een hemodynamisch stabiele hypotherme patiënt krijgt volgens het LPA geen warme infusievloeistof als behandeling van de hypothermie."
             },
             {
               "tekst": "Direct warme, zoete drank laten drinken, nog vóór het verplaatsen",
               "juist": false,
-              "feedback": "Ze is suf: verslikkingsgevaar. Warme drank alleen als de patiënt veilig kan drinken."
+              "feedback": "Ze is suf en kan niet veilig zelf drinken."
             },
             {
               "tekst": "Actief wrijven over armen en benen om de doorbloeding op gang te brengen",
               "juist": false,
-              "feedback": "Wrijven staat niet in het protocol en warmt niet op. Voorkom eerst verdere afkoeling: natte kleding uit, warme omgeving, isolatiepakket."
+              "feedback": "Wrijven staat niet in het protocol. Voorkom eerst verdere afkoeling: natte kleding uit, warme omgeving, isolatiepakket."
             }
           ],
           "uitleg": "Temperatuur < 35 °C: voorkom verdere afkoeling, verwijder natte kleding, verwarm (warme omgeving/kleding), gebruik het isolatiepakket.",
@@ -2560,7 +2564,7 @@
           "pagina": "protocollen/037-hypothermie"
         }
       ],
-      "nabespreking": "Hypothermie is hier het gevolg, niet de oorzaak. Zoek de reden waarom ze buiten lag (heupfractuur). Beweeg haar voorzichtig en horizontaal, en voorkom verdere afkoeling. Leerboek H51: 31,2 °C is een matige hypothermie (28 - 32 °C). Dek ook het hoofd af en leg dekens niet direct op de blote huid. Hypothermie kan ook ontstaan door een CVA, hypoglykemie, sepsis of medicatie.",
+      "nabespreking": "Hypothermie is hier het gevolg, niet de oorzaak. Zoek de reden waarom ze buiten lag (heupfractuur). Ga voorzichtig met haar om vanwege de kans op ritmestoornissen (leerboek H51), en voorkom verdere afkoeling. Leerboek H51: 31,2 °C is een matige hypothermie (28 - 32 °C). Dek ook het hoofd af en leg dekens niet direct op de blote huid. Hypothermie kan ook ontstaan door een CVA, hypoglykemie, sepsis of medicatie.",
       "bron": "LPA 11: Hypothermie, Extremiteitenletsel",
       "controleren": [
         {
@@ -2655,7 +2659,7 @@
             "politie": "Geen aanwijzing voor geweld of opzet."
           }
         },
-        "uitleg": "Brand in een kleine, dichte ruimte: denk naast brandwonden aan inhalatieletsel en aan CO (en cyanide). De luchtweg kan in korte tijd zwellen. Je eigen veiligheid gaat voor: ga pas naar binnen als de brand uit is."
+        "uitleg": "Brand in een kleine, dichte ruimte: denk naast brandwonden aan inhalatieletsel en aan CO (en cyanide). Bij inhalatieletsel kan de luchtweg zwellen. Je eigen veiligheid gaat voor: ga pas naar binnen als de brand uit is."
       },
       "terPlaatse": "De man zit buiten op de stoep, een buurvrouw spoelt zijn onderarmen met een tuinslang. Zijn gezicht is rood en glimt, de wenkbrauwen zijn verschroeid. Hij hoest en zijn stem klinkt hees.",
       "driehoek": {
@@ -2721,7 +2725,7 @@
             {
               "tekst": "Brandwonden zonder betrokken luchtweg",
               "juist": false,
-              "feedback": "Een hese stem, roet in mond en neus en verschroeide neusharen wijzen juist op inhalatieletsel."
+              "feedback": "Een hese stem en roet in mond en neus na een brand in een dichte ruimte wijzen juist op inhalatieletsel."
             },
             {
               "tekst": "Alleen rookinhalatie, de huid is oppervlakkig verbrand",
@@ -2780,7 +2784,7 @@
             {
               "tekst": "Koelen tot 20 minuten met ijskoud water; ringerlactaat 500 ml tot systolisch > 90",
               "juist": false,
-              "feedback": "Koel met lauw water (ijskoud water geeft afkoeling en vasoconstrictie). Brandwonden geven niet direct shock: een waakinfuus volstaat."
+              "feedback": "Het protocol koelt met lauw stromend water, niet met ijskoud water. Brandwonden geven niet direct shock: een waakinfuus volstaat."
             },
             {
               "tekst": "Niet koelen maar direct hydrogelkompressen; geen infuus nodig",
@@ -2812,7 +2816,7 @@
             {
               "tekst": "Niets extra: hij praat, dus de luchtweg is niet bedreigd",
               "juist": false,
-              "feedback": "Heesheid, roet en verschroeide neusharen zijn tekenen van inhalatieletsel. De luchtweg kan in korte tijd zwellen."
+              "feedback": "Heesheid en roet in mond en neus wijzen op inhalatieletsel. Daarbij kan zwelling van de luchtweg ontstaan."
             }
           ],
           "uitleg": "Hij was in een afgesloten ruimte met vuur, en is hees met roet in mond en neus: inhalatieletsel van de bovenste luchtweg. Geef FiO2 1,0 (CO-intoxicatie, onbetrouwbare pulse-oxymetrie), vervoer halfzittend en overweeg de MMT. Let op de combinatie van cyanide en CO, en overleg laagdrempelig met de GAGS.",
@@ -2847,7 +2851,7 @@
         },
         {
           "soort": "ziekenhuis",
-          "vraag": "Hij voldoet aan de criteria voor een brandwondencentrum. Waar breng je hem heen?",
+          "vraag": "Hij heeft 18% TVLO en mogelijk inhalatieletsel. Waar breng je hem heen?",
           "opties": [
             {
               "tekst": "Regionaal ziekenhuis voor ABCD-stabilisatie, daarna overleg met een brandwondencentrum",
@@ -2866,14 +2870,14 @@
             {
               "tekst": "Level 1 traumacentrum, omdat elke brandwond > 15% TVLO daar hoort",
               "juist": false,
-              "feedback": "Brandwonden alleen zijn geen level 1-indicatie. Een traumacentrum gaat alleen voor bij ernstig gecombineerd mechanisch letsel."
+              "feedback": "Brandwonden alleen zijn geen level 1-indicatie."
             }
           ],
-          "uitleg": "VLPA Brandwonden: patiënten met > 10% TVLO niet in alle gevallen direct naar een brandwondencentrum, maar eerst ABCD-stabilisatie in een regionaal ziekenhuis met voldoende opvangcapaciteit, daarna overleg met een brandwondencentrum (Beverwijk, Groningen, Rotterdam). Criteria voor verwijzing (richtlijn Brandwondenzorg Nederland): TVLO > 10% bij volwassenen of > 5% bij kinderen en ouderen; 3e-graads brandwonden > 2 - 5%; gelaat, handen, voeten, genitalia, grote gewrichten of hals; inhalatieletsel; elektrisch of chemisch letsel; circulaire brandwonden; ernstige comorbiditeit of zwangerschap. Bij ernstig gecombineerd mechanisch trauma gaat een level 1-traumacentrum voor.",
+          "uitleg": "VLPA Brandwonden: patiënten met > 10% TVLO niet in alle gevallen direct naar een brandwondencentrum, maar eerst ABCD-stabilisatie in een regionaal ziekenhuis met voldoende opvangcapaciteit, daarna overleg met een brandwondencentrum (Beverwijk, Groningen, Rotterdam).",
           "pagina": "protocollen/018-brandwonden"
         }
       ],
-      "nabespreking": "Brandwonden zelf zijn zelden direct levensbedreigend, inhalatieletsel wel. Kijk bij elke brand in een dichte ruimte naar heesheid, roet, verschroeide neusharen en het bewustzijn. Tel alleen 2e- en 3e-graads brandwonden voor het TVLO. Koel tot 20 minuten met lauw water, dek af, leg een waakinfuus aan (≥ 15% TVLO bij een volwassene) en geef ruim pijnstilling.",
+      "nabespreking": "Brandwonden geven niet direct shock. Let bij elke brand in een dichte ruimte op inhalatieletsel: heesheid, stridor en roet in gelaat, neus en mond. Tel alleen 2e- en 3e-graads brandwonden voor het TVLO. Koel tot 20 minuten met lauw water, dek af, leg een waakinfuus aan (≥ 15% TVLO bij een volwassene) en geef ruim pijnstilling.",
       "controleren": [
         {
           "tekst": "Het TVLO is geschat met de regel van negen. In de praktijk is de handmethode een alternatief. Let op: volgens het leerboek telt de hele hand met de vingers mee, niet alleen de palm.",
@@ -2965,11 +2969,11 @@
           ],
           "redenen": {
             "mmt": "Hoort erbij: een (dreigende) dwarslaesie is een MMT-criterium.",
-            "brandweer": "Goed te verdedigen: tilassistentie om hem zonder draaien over het zand naar de wagen te krijgen.",
+            "brandweer": "Goed te verdedigen als jullie extra hulp nodig hebben om hem veilig van het strand naar de wagen te krijgen.",
             "politie": "Niet nodig voor de zorg."
           }
         },
-        "uitleg": "Een hoofdsprong in ondiep water met uitval van armen en benen: cervicaal ruggenmergletsel tot het tegendeel bewezen is. Neem materiaal mee om de wervelkolom te immobiliseren en hem zonder draaien te verplaatsen."
+        "uitleg": "Een hoofdsprong in ondiep water met uitval van armen en benen: denk aan cervicaal ruggenmergletsel. Neem materiaal mee om de wervelkolom te immobiliseren en hem zonder draaien te verplaatsen."
       },
       "terPlaatse": "Op het zand ligt een jonge man op zijn rug, een vriend houdt zijn hoofd vast. Hij is bij bewustzijn en praat: 'Ik voel mijn benen niet.' Zijn buik beweegt mee met de ademhaling, zijn borst nauwelijks.",
       "driehoek": {
@@ -3041,15 +3045,15 @@
             {
               "tekst": "Een vasovagale reactie door de schrik",
               "juist": false,
-              "feedback": "Een vasovagale reactie herstelt in liggende houding. Hij heeft uitval vanaf C5: denk aan neurogene shock."
+              "feedback": "Hij heeft uitval vanaf C5 en een aanhoudend lage bloeddruk: denk aan neurogene shock."
             },
             {
               "tekst": "Hypothermie door het koude water",
               "juist": false,
-              "feedback": "36,0 °C verklaart geen RR 82/44 met een pols van 46. Het beeld past bij uitval van de sympathicus."
+              "feedback": "36,0 °C verklaart geen RR 82/44 met een pols van 46. Het beeld past bij een neurogene shock."
             }
           ],
-          "uitleg": "Bij een ruggenmergletsel boven ongeveer Th6 valt de sympathicus uit: vaatverwijding (warme, droge huid, hypotensie) en een bradycardie. Houd er rekening mee dat deze patiënten ook ander letsel kunnen hebben dat hypovolemie geeft.",
+          "uitleg": "Bij een neurogene shock is het sympathische zenuwstelsel verstoord. De bloedvaten onder het niveau van het letsel verwijden: de huid voelt warm aan, en er ontstaan een relatieve hypovolemie en een bradycardie. Houd er rekening mee dat deze patiënten ook ander letsel kunnen hebben dat hypovolemie geeft.",
           "pagina": "protocollen/066-ruggenmergletsel-neurogene-distributieve-shock"
         },
         {
@@ -3081,7 +3085,7 @@
         },
         {
           "soort": "behandeling",
-          "situatie": "Bij het verplaatsen op de schepbrancard zakt zijn pols naar 38/min.",
+          "situatie": "Op de schepbrancard zakt zijn pols naar 38/min.",
           "vraag": "Wat geef je?",
           "opties": [
             {
@@ -3104,7 +3108,7 @@
               "feedback": "Dat is de kinderdosering. Een volwassene krijgt 0,5 mg, te herhalen tot maximaal 3 mg."
             }
           ],
-          "uitleg": "Ruggenmergletsel met bradycardie: atropine volwassene 0,5 mg i.v., herhalen tot maximaal 3 mg op geleide van effect, iedere 2 - 4 minuten. Kind: 0,02 mg/kg (minimaal 0,1, maximaal 0,5 mg). Verplaatsen en uitzuigen kunnen een vagale bradycardie uitlokken.",
+          "uitleg": "Ruggenmergletsel met bradycardie: atropine volwassene 0,5 mg i.v., herhalen tot maximaal 3 mg op geleide van effect, iedere 2 - 4 minuten. Kind: 0,02 mg/kg (minimaal 0,1, maximaal 0,5 mg).",
           "pagina": "protocollen/066-ruggenmergletsel-neurogene-distributieve-shock"
         },
         {
@@ -3135,7 +3139,7 @@
           "pagina": "protocollen/046-keuze-ziekenhuis-trauma"
         }
       ],
-      "nabespreking": "Bij een hoog ruggenmergletsel zie je een lage bloeddruk met een trage pols en een warme huid: neurogene shock. Vul tot systolisch > 90 mmHg (geen permissieve hypotensie), geef atropine bij bradycardie, immobiliseer de wervelkolom en houd hem warm, want hij kan zijn temperatuur niet meer goed regelen. Zoek actief naar ander letsel dat bloedverlies kan geven. Een buikademhaling wijst op uitval van de tussenribspieren: houd de ademhaling goed in de gaten.",
+      "nabespreking": "Bij een hoog ruggenmergletsel zie je een lage bloeddruk met een trage pols en een warme huid: neurogene shock. Vul tot systolisch > 90 mmHg (geen permissieve hypotensie), geef atropine bij bradycardie, immobiliseer de wervelkolom en houd hem warm: een dwarslaesie kan bijdragen aan hypothermie (leerboek H51). Zoek actief naar ander letsel dat bloedverlies kan geven. Bij cervicaal letsel werken de hulpademhalingsspieren onvoldoende (leerboek H39): houd de ademhaling goed in de gaten.",
       "controleren": [
         {
           "tekst": "Of je bij een aanspreekbare patiënt het hoofd manueel stabiliseert, een vacuümmatras gebruikt of beide: volg het protocol Traumatisch letsel wervelkolom en je regionale afspraken. Het leerboek heeft een voorkeur voor head blocks met een vacuümmatras of brancard, omdat een wervelplank decubitus kan geven.",
@@ -3310,7 +3314,7 @@
             {
               "tekst": "Koelen tot 37 °C, daarna pas vervoeren",
               "juist": false,
-              "feedback": "Je koelt tot < 39 °C. Doorkoelen tot 37 °C geeft kans op onderkoeling en kost tijd."
+              "feedback": "Je koelt tot < 39 °C. Doorkoelen tot 37 °C staat niet in het protocol."
             },
             {
               "tekst": "Niet koelen, maar zo snel mogelijk naar het ziekenhuis",
@@ -3320,7 +3324,7 @@
             {
               "tekst": "Paracetamol 1000 mg i.v. en een koude, natte doek op het voorhoofd",
               "juist": false,
-              "feedback": "Paracetamol werkt niet bij hitteberoerte: dat is geen koorts. En één doek op het voorhoofd koelt te weinig."
+              "feedback": "Paracetamol staat niet in het protocol voor hitteberoerte. Je koelt snel, met water of ijskompressen, tot < 39 °C."
             }
           ],
           "uitleg": "Hitteberoerte: vermijd inspanning, ontkleed, en koel snel (binnen 30 minuten) met water of ijskompressen tot de temperatuur < 39 °C is. Pas op voor vasoconstrictie, waardoor de kerntemperatuur juist kan oplopen: blijf meten.",
@@ -3337,7 +3341,7 @@
             {
               "tekst": "Laten drinken: koude isotone sportdrank, 500 ml in kleine slokjes",
               "juist": false,
-              "feedback": "Oraal heeft de voorkeur bij een alerte patiënt. Zij is verward: verslikgevaar. Geef het i.v."
+              "feedback": "Oraal heeft de voorkeur bij een alerte patiënt. Zij is verward. Het protocol geeft bij hitteberoerte ringerlactaat 500 ml i.v."
             },
             {
               "tekst": "Geen vocht: bij inspanning is het risico op hyponatriëmie te groot",

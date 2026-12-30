@@ -42,7 +42,7 @@
           "uitleg": "Transfer ziekenhuis bij gebruik van orale bloedglucoseverlagende middelen (sulfonylureumderivaten) of langwerkende insuline vanwege het risico op een recidief hypo. Denk ook aan een laagdrempelig ECG: bij DM kan een ACS zonder typische klachten voorkomen."
         }
       ],
-      "afsluiting": "Kernpunten: glucose bepalen bij elke bewustzijnsverandering, i.v. glucose 10% eerste keus, en denk aan sulfonylureumderivaten en een stil infarct.",
+      "afsluiting": "Kernpunten: glucose bepalen bij elke bewustzijnsverandering, i.v. glucose 10% eerste keus, en denk aan sulfonylureumderivaten en een infarct zonder typerende klachten.",
       "bron": "LPA Hypoglykemie (rev. 14) en de toelichting daarbij"
     },
     {
@@ -58,7 +58,7 @@
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             { "tekst": "STEMI (voorwand)", "juist": true },
-            { "tekst": "Instabiele angina pectoris / non-STEMI", "juist": false, "feedback": "Bij ST-elevatie in aaneengesloten afleidingen spreek je van een STEMI." },
+            { "tekst": "Instabiele angina pectoris / non-STEMI", "juist": false, "feedback": "Bij een non-STEMI zie je geen herkenbare ST-elevatie (leerboek H42). Hier is er ST-elevatie in V1 - V4." },
             { "tekst": "Pericarditis", "juist": false, "feedback": "Kan ook ST-elevatie geven, maar dan diffuus en vaak houdingsafhankelijke pijn. Zie het ziektescript Pericarditis." }
           ],
           "uitleg": "ST-elevatie in V1 - V4 past bij een voorwandinfarct: STEMI-tak van het protocol ACS."
@@ -166,7 +166,7 @@
       "thema": "neuro",
       "niveau": "gevorderd",
       "protocollen": ["protocollen/022-convulsie", "protocollen/036-hypoglykemie"],
-      "melding": "A1-rit. Meisje van 3 jaar, ca. 15 kg, is al 'een paar minuten' aan het schokken. Ze is sinds gisteren ziek met koorts.",
+      "melding": "A1-rit. Meisje van 3 jaar, ca. 15 kg, is al 'een paar minuten' aan het schokken. Ze ademt wel. Ze is sinds gisteren ziek met koorts.",
       "stappen": [
         {
           "situatie": "Bij aankomst schokt ze nog steeds gegeneraliseerd. Volgens de ouders is ze 8 minuten bezig. Er is nog geen infuus.",
@@ -209,7 +209,7 @@
       "thema": "trauma",
       "niveau": "gevorderd",
       "protocollen": ["protocollen/079-verbloeding-hypovolemische-shock", "protocollen/012-bekkenletsel", "protocollen/007-abcde-methodiek"],
-      "melding": "A1-rit. Motorrijder, man van 35 jaar, met hoge snelheid tegen een vangrail. Hij ligt in de berm met een fors bloedende wond aan het rechterbovenbeen.",
+      "melding": "A0-rit. Motorrijder, man van 35 jaar, met hoge snelheid tegen een vangrail. Hij ligt in de berm met een fors bloedende wond aan het rechterbovenbeen.",
       "stappen": [
         {
           "situatie": "De plaats is veilig. Bij aankomst zie je pulserend bloedverlies uit het bovenbeen. Hij is aanspreekbaar maar onrustig.",
@@ -236,10 +236,10 @@
           "vraag": "Wat doe je?",
           "opties": [
             { "tekst": "Benen endoroteren, bodysplint onderste extremiteiten en bekkenstabilisator", "juist": true },
-            { "tekst": "Het bekken met beide handen veren om instabiliteit te testen", "juist": false, "feedback": "Herhaald testen kan een bloeding verergeren." },
+            { "tekst": "Het bekken met beide handen veren om instabiliteit te testen", "juist": false, "feedback": "Dat staat niet in het protocol. Verdenking is genoeg om te stabiliseren." },
             { "tekst": "Benen in exorotatie laten liggen en alleen een vacuümmatras gebruiken", "juist": false, "feedback": "Bij (verdenking) bekkenletsel endoroteer en bodysplint je de benen en stabiliseer je met de bekkenstabilisator." }
           ],
-          "uitleg": "Bekkenletsel: endoroteren, bodysplint onderste extremiteiten, bekkenstabilisator. Een bekkenfractuur kan een grote bron van bloedverlies zijn."
+          "uitleg": "Bekkenletsel: endoroteren, bodysplint onderste extremiteiten, bekkenstabilisator. Een instabiele bekkenringfractuur kan inwendig bloedverlies geven (leerboek H39)."
         },
         {
           "situatie": "Er is vermoedelijk een inwendige bloeding die je niet kunt stelpen.",

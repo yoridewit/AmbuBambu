@@ -11,7 +11,7 @@
       ],
       "melding": {
         "urgentie": "A1",
-        "tekst": "Meisje, 18 maanden, ongeveer 12 kg. Had koorts en begon ineens te schokken. Moeder is in paniek. Volgens moeder duurde het schokken 'een paar minuten'."
+        "tekst": "Meisje, 18 maanden, ongeveer 12 kg. Had koorts en begon ineens te schokken. Moeder is in paniek. Volgens moeder duurde het schokken 'een paar minuten'. Ze ademt."
       },
       "pat": {
         "hypothesen": [
@@ -67,7 +67,7 @@
         "extra": {
           "kern": []
         },
-        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem kindermaterialen mee (kleine maskers, intranasale verstuiver). Zuurstof is handig als ze postictaal desatureert."
+        "uitleg": "Koorts en schokken bij een peuter: een koortsconvulsie ligt het meest voor de hand, maar meningitis moet je actief uitsluiten. Neem kindermaterialen mee (kleine maskers, intranasale verstuiver). Zuurstof is nodig als haar saturatie te laag is."
       },
       "terPlaatse": "Het meisje ligt slap in de armen van haar moeder, ogen dicht. Ze schokt niet meer.",
       "driehoek": {
@@ -328,7 +328,7 @@
         "extra": {
           "kern": []
         },
-        "uitleg": "Blafhoest met inspiratoir piepen ('s nachts, peuter) is klassiek voor laryngitis subglottica. Neem de vernevelset mee (adrenaline en budesonide). Epiglottitis en corpus alienum zijn de gevaarlijke alternatieven."
+        "uitleg": "Blafhoest met inspiratoir piepen ('s nachts, peuter) past bij laryngitis subglottica. Neem de vernevelset mee (adrenaline en budesonide). Epiglottitis en corpus alienum zijn de gevaarlijke alternatieven."
       },
       "terPlaatse": "Een jongetje zit rechtop op schoot bij zijn vader. Je hoort bij elke inademing een hoog, gierend geluid. Hij hoest blaffend.",
       "driehoek": {
@@ -382,7 +382,7 @@
             {
               "tekst": "Epiglottitis met dreigende obstructie van de bovenste luchtweg",
               "juist": false,
-              "feedback": "Epiglottitis geeft eerder een ziek, toxisch kind met kwijlen, slikklachten en hoge koorts, zonder blafhoest."
+              "feedback": "Epiglottitis geeft acuut hoge koorts, keelpijn, slikklachten en kwijlen. Hij heeft een blafhoest na een verkoudheid."
             },
             {
               "tekst": "Corpus alienum in de bovenste luchtweg met partiële obstructie",
@@ -392,7 +392,7 @@
             {
               "tekst": "Laryngitis subglottica, mild: alleen blafhoest zonder respiratoire nood",
               "juist": false,
-              "feedback": "Stridor in rust met intrekkingen is geen milde vorm."
+              "feedback": "Hij heeft een hoorbare stridor, intrekkingen en een saturatie van 94%: de ademhaling is niet sufficiënt."
             }
           ],
           "uitleg": "Blafhoest, heesheid en inspiratoire stridor na een verkoudheid: laryngitis subglottica. Stridor in rust met intrekkingen wijst op (dreigende) respiratoire insufficiëntie.",
@@ -419,7 +419,7 @@
             {
               "tekst": "Salbutamol/ipratropium 2,5/0,5 mg vernevelen en budesonide 2 mg",
               "juist": false,
-              "feedback": "Dat werkt op de lagere luchtwegen, niet op zwelling subglottisch."
+              "feedback": "Salbutamol/ipratropium staat niet in het protocol Laryngitis subglottica. Bij (dreigende) respiratoire insufficiëntie geef je adrenaline en daarna budesonide."
             }
           ],
           "uitleg": "(Dreigende) respiratoire insufficiëntie: eerst vernevelen met 5 ml adrenaline (1:1000) = 5 mg, daarna budesonide 2 mg. Bij alleen blafhoest volstaat budesonide.",
@@ -436,7 +436,7 @@
             {
               "tekst": "Doorzetten, de medicatie is belangrijker",
               "juist": false,
-              "feedback": "Stress en huilen verergeren de stridor."
+              "feedback": "Huilen en tegenstribbelen kunnen de obstructie verergeren (leerboek H33)."
             },
             {
               "tekst": "Midazolam intranasaal geven om hem rustig te krijgen",
@@ -496,7 +496,7 @@
         "medicatie/024-oxytocine"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Verloskundige vraagt een ambulance. Vrouw, 31 jaar, 30 minuten na een thuisbevalling. Placenta is geboren, maar ze blijft bloeden: geschat 1500 ml. Slaapkamer op de 1e verdieping, smalle trap."
       },
       "pat": {
@@ -552,16 +552,17 @@
           "kern": [],
           "nuttig": [
             "brandweer",
-            "tweede"
+            "tweede",
+            "mmt"
           ],
           "redenen": {
             "brandweer": "Goed te verdedigen: ze moet horizontaal over een smalle trap en de brandweer kan helpen tillen (tilassistentie). Vraag het vroeg aan, maar wacht er niet op: lukt het met de schepbrancard en extra handen, dan vertrek je en cancel je de brandweer.",
-            "tweede": "Extra handen voor de trap en voor de zorg: twee infusen, continu masseren, catheteriseren. In sommige regio's ook voor de baby.",
-            "mmt": "Geen MMT-criterium: wat ze nodig heeft (bloed, OK) is in het ziekenhuis. Zo kort mogelijk ter plaatse en snel vervoeren.",
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt.",
+            "mmt": "Goed te verdedigen: verloskundige complicaties staan bij de MMT-criteria op basis van het event. Wacht er niet op: onmiddellijk transfer ziekenhuis gaat voor. Overleg tijdig over een rendez-vous of cancel.",
             "politie": "Geen aanwijzing voor gevaar of geweld."
           }
         },
-        "uitleg": "Meer dan 1000 ml na de bevalling is een HPP. Verwacht een C-probleem. Ze moet horizontaal naar beneden: denk vooraf na over de smalle trap (schepbrancard, extra handen, eventueel tilassistentie van de brandweer). De verloskundige is al ter plaatse."
+        "uitleg": "Meer dan 1000 ml na de bevalling is een HPP. Verwacht een C-probleem. Ze moet horizontaal naar beneden: denk vooraf na over de smalle trap (schepbrancard, extra handen, eventueel tilassistentie van de brandweer). De verloskundige is al ter plaatse. Verbloeding is A0."
       },
       "terPlaatse": "De vrouw ligt bleek in bed, de verloskundige masseert de baarmoeder. Op de vloer liggen doorweekte matjes. De baby ligt bij de partner.",
       "driehoek": {
@@ -830,7 +831,7 @@
             "tweede"
           ],
           "redenen": {
-            "tweede": "Goed te verdedigen: na de geboorte heb je twee patiënten. Vraagt de pasgeborene ondersteuning, dan heb je extra handen nodig. Hoe dit geregeld is, verschilt per regio.",
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt. Na de geboorte zijn dat er twee.",
             "mmt": "Geen MMT-criterium bij een normaal verlopende partus. Wordt het een verloskundige complicatie of een bedreigde pasgeborene, dan kun je het alsnog overwegen."
           }
         },
@@ -893,12 +894,12 @@
             {
               "tekst": "Direct naar de ambulance en met spoed naar het ziekenhuis, zodat ze daar kan bevallen",
               "juist": false,
-              "feedback": "Bij een gevorderde partus met persdrang en een zichtbaar hoofdje laat je het kind thuis geboren worden. Bevallen in een rijdende ambulance is riskanter."
+              "feedback": "Bij een gevorderde partus met persdrang en een zichtbaar hoofdje laat je het kind thuis geboren worden."
             },
             {
               "tekst": "Laten zuchten en de benen bij elkaar houden tot de verloskundige er is",
               "juist": false,
-              "feedback": "Een geboorte tegenhouden is onveilig. De partus is gevorderd: het kind wordt thuis geboren, jullie begeleiden."
+              "feedback": "De partus is gevorderd: volgens het protocol laat je het kind thuis geboren worden en begeleid je het natuurlijk verloop."
             },
             {
               "tekst": "Haar op de brancard in Trendelenburg leggen om de persdrang te remmen",
@@ -1020,7 +1021,7 @@
       ],
       "melding": {
         "urgentie": "A1",
-        "tekst": "Vrouw, 34 jaar, 5 dagen geleden bevallen. Partner belt: ze schokt met armen en benen en reageert niet. Ze had sinds gisteren hoofdpijn."
+        "tekst": "Vrouw, 34 jaar, 5 dagen geleden bevallen. Partner belt: ze schokt met armen en benen en reageert niet, maar ademt wel. Ze had sinds gisteren hoofdpijn."
       },
       "pat": {
         "hypothesen": [
@@ -1085,7 +1086,7 @@
             "tweede": "Eén ambulance kan haar behandelen. De baby blijft bij de partner."
           }
         },
-        "uitleg": "Een insult in de eerste weken na een bevalling is eclampsie tot het tegendeel bewezen is, zeker met hoofdpijn vooraf. Verwacht een bedreigde luchtweg: neem afzuiging en zuurstof mee. Meet ook de glucose."
+        "uitleg": "Een insult in de eerste twee weken na een bevalling, met hoofdpijn vooraf: denk aan eclampsie. Verwacht een bedreigde luchtweg: neem afzuiging en zuurstof mee. Meet ook de glucose."
       },
       "terPlaatse": "De vrouw ligt op de bank en schokt ritmisch met armen en benen. Er staat schuim op haar lippen. Haar partner houdt de baby vast. 'Het duurt nu al zeker 8 minuten.'",
       "driehoek": {
@@ -1150,7 +1151,7 @@
             {
               "tekst": "Eerste insult door epilepsie",
               "juist": false,
-              "feedback": "Ze heeft geen epilepsie. Een eerste insult in de kraamweek met een hoge bloeddruk is eclampsie tot het tegendeel is bewezen."
+              "feedback": "Ze heeft geen epilepsie. Een insult in de kraamweek met een RR van 172/112 past bij eclampsie."
             },
             {
               "tekst": "Convulsie door een hypoglykemie",
@@ -1252,7 +1253,7 @@
       "nabespreking": "Eclampsie kan tot twee weken na de bevalling optreden: vraag bij elk insult, elke ernstige hoofdpijn of bovenbuikpijn bij een vrouw in de kraamweek naar de bevalling. Couperen gaat volgens het protocol Convulsie. Het LPA heeft geen eigen medicatie tegen de hoge bloeddruk: snel vervoeren is de behandeling.",
       "controleren": [
         {
-          "tekst": "Magnesiumsulfaat is de behandeling van eclampsie in het ziekenhuis, maar staat niet in het LPA. In sommige regio's heeft de MMT het bij zich.",
+          "tekst": "Magnesiumsulfaat is de behandeling van eclampsie in het ziekenhuis, maar staat niet in het LPA.",
           "citaten": [
             {
               "citaat": "Klinisch wordt een insult behandeld met magnesiumsulfaat, maar in de thuissituatie kan gekozen worden met het middel dat voorhanden is.",
@@ -1323,12 +1324,15 @@
         "extra": {
           "kern": [],
           "redenen": {
-            "mmt": "Niet nodig: wat het kind nodig heeft is een keizersnede in het ziekenhuis. Onmiddellijk vervoeren gaat voor.",
+            "mmt": "Goed te verdedigen: verloskundige complicaties staan bij de MMT-criteria op basis van het event. Wacht er niet op: onmiddellijk vervoeren gaat voor.",
             "brandweer": "Niet nodig: ze loopt zelf de trap af. Wachten op tilassistentie kost tijd.",
             "tweede": "Niet nodig: de verloskundige gaat mee in de ambulance."
-          }
+          },
+          "nuttig": [
+            "mmt"
+          ]
         },
-        "uitleg": "Een uitgezakte navelstreng is een zeer kritische situatie voor het ongeboren kind. Elke minuut telt: je doel is onmiddellijk transfer ziekenhuis. De verloskundige is er al."
+        "uitleg": "Een uitgezakte navelstreng is een zeer kritische situatie voor het ongeboren kind. Je doel is onmiddellijk transfer ziekenhuis. De verloskundige is er al."
       },
       "terPlaatse": "De vrouw ligt op bed, de verloskundige zit tussen haar benen met twee vingers in de vagina. 'Ik duw het hoofdje op. Ik voel de navelstreng nog kloppen.' Er ligt een plas helder vruchtwater op het matras.",
       "driehoek": {
@@ -1388,12 +1392,12 @@
             {
               "tekst": "Tilassistentie van de brandweer aanvragen en zo lang op bed blijven",
               "juist": false,
-              "feedback": "Wachten kost tijd die het kind niet heeft. Laat haar zelf lopen."
+              "feedback": "Het protocol zegt: onmiddellijk transfer, en laat haar zelf (van de trap) lopen."
             },
             {
               "tekst": "Op de draagstoel naar beneden en halfzittend vervoeren",
               "juist": false,
-              "feedback": "Halfzittend geeft meer druk op de navelstreng. Vervoer in Trendelenburg."
+              "feedback": "Vervoer in Trendelenburg: dat geeft de minste druk op de navelstreng."
             }
           ],
           "uitleg": "Laat de patiënt zelf (van de trap) lopen. Vervoer in Trendelenburg: dat geeft de minste druk op de navelstreng. Onmiddellijk transfer ziekenhuis.",
@@ -1534,7 +1538,7 @@
         "extra": {
           "kern": [],
           "redenen": {
-            "mmt": "Geen MMT-criterium op dit moment: wat ze nodig heeft is een operatie. Zo kort mogelijk ter plaatse."
+            "mmt": "Op de melding nog niet nodig. Blijft ze ter plaatse in shock, dan kun je de MMT alsnog overwegen. Wacht er niet op: zo kort mogelijk ter plaatse."
           }
         },
         "uitleg": "Buikpijn met een collaps bij een vrouw in de vruchtbare leeftijd: denk aan een EUG, ook als niemand een zwangerschap noemt. Verwacht een C-probleem en houd het kort ter plaatse."
@@ -1612,7 +1616,7 @@
             {
               "tekst": "Vasovagale syncope door de buikpijn",
               "juist": false,
-              "feedback": "Dan herstelt de bloeddruk snel en is de pols eerder traag. Zij houdt een pols van 124/min en een RR van 88/54."
+              "feedback": "Een syncope herstelt snel en volledig. Zij houdt een pols van 124/min en een RR van 88/54: ze is in shock."
             }
           ],
           "uitleg": "Zeven weken zwanger, plotse hevige buikpijn met uitstraling naar de schouder en shock met weinig zichtbaar bloedverlies: denk aan een geruptureerde EUG. Je combineert het protocol Bloedverlies / buikpijn in zwangerschap met Verbloeding - hypovolemische shock.",
@@ -1677,7 +1681,7 @@
           "vraag": "Welke behandeling start je?",
           "opties": [
             {
-              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml i.v. tot alert of systolisch > 80 mmHg",
+              "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml i.v., herhalen op geleide van effect",
               "juist": true
             },
             {
@@ -1693,14 +1697,14 @@
             {
               "tekst": "Zuurstof FiO2 1,0 en ringerlactaat 500 ml herhalen tot systolisch > 110 mmHg",
               "juist": false,
-              "feedback": "Vullen tot normotensie verhoogt de druk op de bloeding, spoelt stolsels weg en verdunt de stolling. Bij een EUG accepteer je hypotensie zolang ze alert is."
+              "feedback": "Systolisch > 110 mmHg is het doel bij ernstig hersenletsel. Het protocol Verbloeding noemt die grens niet: je herhaalt op geleide van effect."
             }
           ],
-          "uitleg": "Verbloeding / hypovolemische shock: zuurstof FiO2 1,0 en ringerlactaat 500 ml, herhalen tot alert of systolisch > 80 mmHg (permissieve hypotensie). Het LPA sluit permissieve hypotensie uit bij zwangeren, omdat de moeder haar bloedverlies compenseert ten koste van de foetale circulatie. Bij een EUG is er geen levensvatbare foetus, dus die reden vervalt: dit is een niet te stelpen inwendige bloeding bij een volwassene. Bij een niet te stelpen bloeding staat ook tranexaminezuur 1000 mg i.v. in het protocol. Plat leggen; left lateral tilt is pas zinvol als de fundus boven de navel staat.",
+          "uitleg": "Verbloeding / hypovolemische shock: zuurstof FiO2 1,0 en ringerlactaat 500 ml i.v., herhalen op geleide van effect. Volgens het LPA geldt permissieve hypotensie niet voor zwangeren; voor een EUG noemt het geen uitzondering. Het leerboek (H44) noemt bij een EUG adequate vulling op geleide van de bloeddruk en hartfrequentie. Bij een niet te stelpen bloeding staat ook tranexaminezuur 1000 mg i.v. in het protocol. Plat leggen; left lateral tilt is pas zinvol als de fundus boven de navel staat.",
           "pagina": "protocollen/079-verbloeding-hypovolemische-shock"
         }
       ],
-      "nabespreking": "Bij elke vrouw in de vruchtbare leeftijd met buikpijn en een collaps vraag je naar een (mogelijke) zwangerschap. Een geruptureerde EUG bloedt in de buik: je kunt het niet stelpen. Vul tot alert of systolisch > 80 mmHg: de uitzondering voor zwangeren beschermt het ongeboren kind, en dat is er bij een EUG niet. Zo kort mogelijk ter plaatse en snel naar een ziekenhuis met gynaecologie en OK. Kondig haar vooraf aan.",
+      "nabespreking": "Bij elke vrouw in de vruchtbare leeftijd met buikpijn en een collaps vraag je naar een (mogelijke) zwangerschap. Een geruptureerde EUG bloedt in de buik: je kunt het niet stelpen. Geef ringerlactaat 500 ml en herhaal op geleide van effect. Zo kort mogelijk ter plaatse en snel naar een ziekenhuis met gynaecologie en OK. Kondig haar vooraf aan.",
       "controleren": [
         {
           "tekst": "Of je tranexaminezuur geeft bij een (vermoedelijke) EUG: het LPA noemt het bij een niet te stelpen bloeding, maar niet specifiek bij een EUG. Het leerboek noemt bij een EUG wel vulling en pijnstilling, maar geen tranexaminezuur.",
@@ -1786,8 +1790,8 @@
           ],
           "redenen": {
             "mmt": "Hoort erbij: (dreigende) circulatiestilstand bij een kind is een MMT-criterium. Vraag de MMT direct bij de melding.",
-            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0. Een kinderreanimatie met beademing, compressies, medicatie en ouders vraagt veel handen.",
-            "politie": "Niet nodig voor de zorg. Bij een overleden kind volgt later wel een standaardprocedure (NODO), maar dat is nu niet aan de orde."
+            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0.",
+            "politie": "Niet nodig voor de zorg."
           }
         },
         "uitleg": "Een levenloos kind uit het water: verwacht een circulatiestilstand door hypoxie, en onderkoeling. Neem kindermaterialen, zuurstof en afzuiging mee, en vraag de MMT bij."
@@ -1953,11 +1957,11 @@
           "pagina": "protocollen/064-reanimatie-kind"
         }
       ],
-      "nabespreking": "Een verdrinking is een hypoxisch arrest: beademen staat voorop. Begin met 5 beademingen met FiO2 1,0, zuig de trachea niet uit en decomprimeer de maag. Reken de adrenaline uit op gewicht (0,01 mg/kg) en geef die bij een niet-schokbaar ritme zo snel mogelijk. Onderkoeling verandert het medicatie-interval. Mechanische thoraxcompressie pas je bij kinderen niet toe.",
+      "nabespreking": "Hypoxie is een reversibele oorzaak van de circulatiestilstand. Begin met 5 beademingen met FiO2 1,0, zuig de trachea niet uit en decomprimeer de maag. Reken de adrenaline uit op gewicht (0,01 mg/kg) en geef die bij een niet-schokbaar ritme zo snel mogelijk. Onderkoeling verandert het medicatie-interval. Mechanische thoraxcompressie pas je bij kinderen niet toe.",
       "controleren": [
-        "Of je ter plaatse doorgaat of onder reanimatie vervoert, en naar welk ziekenhuis (met kinder-IC), verschilt per regio en wordt vaak met de MMT afgestemd.",
+        "Of je ter plaatse doorgaat of onder reanimatie vervoert, en naar welk ziekenhuis (met kinder-IC), verschilt per regio.",
         {
-          "tekst": "Het gewicht is geschat. In de praktijk gebruik je een lengtelint of een gewichtstabel.",
+          "tekst": "Het gewicht is geschat. Het leerboek noemt een tabel of app op basis van de leeftijd.",
           "citaten": [
             {
               "citaat": "Als de leeftijd van het kind bekend is, kan aan de hand van een tabel of App bepaald worden hoe zwaar het is, welke doseringen er gehanteerd moeten worden en welke maat hulpmiddelen.",

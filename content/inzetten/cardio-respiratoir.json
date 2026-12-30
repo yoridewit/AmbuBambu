@@ -73,7 +73,7 @@
         "extra": {
           "kern": []
         },
-        "uitleg": "Pijn op de borst met zweten en misselijkheid: denk aan de 'killers' (ACS, aortadissectie, longembolie). De monitor gaat mee voor het 12-afleidingen-ECG en omdat ritmestoornissen kunnen optreden. Begane grond: de brancard kan direct mee naar binnen. Zuurstof is alleen nodig bij een SpO2 < 96%, dus niet standaard. Troponine-POCT is hier niet bepalend: het ECG beslist."
+        "uitleg": "Pijn op de borst met zweten en misselijkheid: denk aan ACS, aortadissectie en longembolie. De monitor gaat mee voor het 12-afleidingen-ECG en omdat ritmestoornissen kunnen optreden. Begane grond: de brancard kan direct mee naar binnen. Zuurstof is alleen nodig bij een SpO2 < 96%, dus niet standaard. Troponine-POCT is hier niet bepalend: het ECG beslist."
       },
       "terPlaatse": "Een bleke man zit op de bank, hand op de borst. Hij praat in hele zinnen.",
       "driehoek": {
@@ -105,7 +105,7 @@
       ],
       "onderzoek": {
         "ecg12": {
-          "uitkomst": "Sinusritme 88/min. ST-elevatie 3 mm in V1-V4 met spiegelbeeld-ST-depressie in II, III en aVF: STEMI anterior.",
+          "uitkomst": "Sinusritme 88/min. ST-elevatie 3 mm in V1-V4: STEMI anterior.",
           "belang": "kern"
         },
         "sample": {
@@ -134,12 +134,12 @@
             {
               "tekst": "Non-STEMI / instabiele angina pectoris",
               "juist": false,
-              "feedback": "Er is duidelijke ST-elevatie in twee of meer aangrenzende afleidingen met spiegelbeeld: dat is een STEMI."
+              "feedback": "Er is duidelijke ST-elevatie in V1-V4: dat is een STEMI. Bij een non-STEMI zie je geen herkenbare ST-elevatie (leerboek H42)."
             },
             {
               "tekst": "Pericarditis",
               "juist": false,
-              "feedback": "Pericarditis geeft diffuse ST-elevatie zonder spiegelbeeld en pijn die afhangt van houding en ademhaling."
+              "feedback": "Pericarditis geeft diffuse ST-elevatie. Hier zit de ST-elevatie in V1-V4, en de pijn hangt niet af van houding of ademhaling."
             },
             {
               "tekst": "Aortadissectie",
@@ -147,7 +147,7 @@
               "feedback": "Goed om te overwegen (RR links = rechts gecontroleerd), maar het ECG wijst duidelijk op een STEMI."
             }
           ],
-          "uitleg": "ST-elevatie in V1-V4 met spiegelbeeld in de onderwand: STEMI anterior. Bij een STEMI is PCI in een interventiecentrum de eerst aangewezen behandeling.",
+          "uitleg": "ST-elevatie in V1-V4: STEMI anterior. Bij een STEMI is PCI in een interventiecentrum de eerst aangewezen behandeling.",
           "pagina": "protocollen/008-acuut-coronair-syndroom-acs"
         },
         {
@@ -171,7 +171,7 @@
             {
               "tekst": "Nitroglycerine 0,4 mg s.l. en fentanyl; acetylsalicylzuur, P2Y12-remmer en heparine geeft het PCI-centrum",
               "juist": false,
-              "feedback": "De antistolling start al in de ambulance om stenttrombose te voorkomen."
+              "feedback": "Volgens het protocol ACS geef je deze middelen al in de ambulance."
             }
           ],
           "uitleg": "STEMI: acetylsalicylzuur 500 mg i.v. (oraal 160 - 320 mg als i.v. niet lukt), prasugrel 60 mg of ticagrelor 180 mg (keuze regioafhankelijk), heparine 5000 IE i.v. Nitroglycerine 0,4 mg s.l. herhaal je iedere 5 minuten op geleide van pijn en bloeddruk.",
@@ -253,7 +253,7 @@
           "pagina": "protocollen/045-keuze-ziekenhuis-non-trauma"
         }
       ],
-      "nabespreking": "De kern van deze inzet: snel een 12-afleidingen-ECG (binnen 10 minuten na aankomst), STEMI herkennen, antistolling starten en zonder omweg naar het PCI-centrum. Laat de aortadissectie niet uit beeld verdwijnen (RR links en rechts, scheurende pijn naar de rug). Leerboek H42: wees voorzichtig met nitroglycerine bij een (onbekende) aortaklepstenose; de daling van de preload kan dan een collaps geven.",
+      "nabespreking": "De kern van deze inzet: snel een 12-afleidingen-ECG, STEMI herkennen, antistolling starten en zonder omweg naar het PCI-centrum. Laat de aortadissectie niet uit beeld verdwijnen (RR links en rechts, scheurende pijn naar de rug). Leerboek H42: wees voorzichtig met nitroglycerine bij een (onbekende) aortaklepstenose; de daling van de preload kan dan een collaps geven.",
       "controleren": [
         {
           "tekst": "Keuze P2Y12-remmer (prasugrel of ticagrelor) verschilt per regio; jouw regio (IJsselland) gebruikt ticagrelor. Het leerboek geeft geen voorkeur.",
@@ -332,8 +332,7 @@
             "cpap"
           ],
           "nuttig": [
-            "vernevel",
-            "poct"
+            "vernevel"
           ]
         },
         "extra": {
@@ -342,7 +341,7 @@
             "brandweer": "Niet nodig: ze kan zittend naar beneden in de trapstoel (zitten is voor haar zelfs beter), en een flat heeft vaak een lift."
           }
         },
-        "uitleg": "Nachtelijke benauwdheid en niet plat kunnen liggen (orthopneu) wijst richting hartfalen. Zuurstof en CPAP gaan mee: je wilt niet drie trappen op en af om ze alsnog te halen. Troponine-POCT kan helpen bij een cardiale oorzaak, en een vernevelset is handig als het toch COPD blijkt."
+        "uitleg": "Nachtelijke benauwdheid en niet plat kunnen liggen (orthopneu) wijst richting hartfalen. Zuurstof en CPAP gaan mee: je wilt niet drie trappen op en af om ze alsnog te halen. Een vernevelset is handig als het toch COPD blijkt."
       },
       "terPlaatse": "Een angstige vrouw zit rechtop op de rand van het bed, handen op de knieën. Je hoort haar reutelen vanaf de deur.",
       "driehoek": {
@@ -441,7 +440,7 @@
             {
               "tekst": "Ringerlactaat 500 ml i.v. voor een betere cardiac output, furosemide 80 mg i.v., zuurstof en CPAP bij ernstig hartfalen of onvoldoende effect",
               "juist": false,
-              "feedback": "Furosemide 80 mg, zuurstof en CPAP kloppen, maar vocht maakt het longoedeem erger. Ook ontbreekt nitroglycerine, samen met furosemide de primaire behandeling."
+              "feedback": "Furosemide 80 mg, zuurstof en CPAP kloppen, maar ringerlactaat staat niet in het protocol Acuut hartfalen. Ook ontbreekt nitroglycerine, samen met furosemide de primaire behandeling."
             }
           ],
           "uitleg": "De primaire behandeling is nitroglycerine 0,4 mg s.l. (iedere 5 minuten herhalen op geleide van effect en bloeddruk) en furosemide 80 mg i.v. Zuurstof geef je op streefsaturatie; beginnen met een non-rebreathing-masker is prima. Plaats een CPAP-masker bij ernstig acuut hartfalen of onvoldoende effect van zuurstoftherapie. Bij deze patiënte (SpO2 84%, AF 32, hoorbaar reutelen) is het beeld ernstig, dus vroeg CPAP ligt voor de hand. Ook na plaatsen van de CPAP kun je om de 5 minuten nitroglycerine geven als de bloeddruk het toelaat.",
@@ -588,7 +587,7 @@
           "afwijkend": true
         },
         "zorgelijk": true,
-        "uitleg": "Trage reactie en een grauwe, klamme huid: dit is een circulatieprobleem tot het tegendeel bewezen is."
+        "uitleg": "Trage reactie en een grauwe, klamme huid: denk aan een circulatieprobleem."
       },
       "abcde": {
         "A": "Vrij.",
@@ -664,7 +663,7 @@
             {
               "tekst": "Ringerlactaat 500 ml i.v. en afwachten of de frequentie stijgt",
               "juist": false,
-              "feedback": "Vocht verhoogt de hartfrequentie niet. Bij een bradycardie met instabiele circulatie is atropine 0,5 mg i.v. de eerste stap."
+              "feedback": "Ringerlactaat staat niet in het protocol Bradycardie. Bij een bradycardie met instabiele circulatie is atropine 0,5 mg i.v. de eerste stap."
             }
           ],
           "uitleg": "Bradycardie met instabiele circulatie: atropine 0,5 mg i.v., herhaal iedere 2 - 4 minuten tot maximaal 3 mg (inclusief de eerste gift). Overweeg transcutaan pacen bij onvoldoende resultaat na de eerste gift of bij een ernstig/unresponsive toestandsbeeld.",
@@ -682,7 +681,7 @@
             {
               "tekst": "Doorgaan met atropine 0,5 mg i.v. iedere 2 - 4 minuten tot de frequentie stijgt",
               "juist": false,
-              "feedback": "Bij een breedcomplex escaperitme werkt atropine vaak niet. Wacht niet: bij onvoldoende resultaat na de eerste gift overweeg je pacen."
+              "feedback": "Bij onvoldoende resultaat na de eerste gift overweeg je pacen."
             },
             {
               "tekst": "Een magneet op de borst plaatsen om een pacemakerfunctie te testen",
@@ -719,11 +718,11 @@
               "juist": false
             }
           ],
-          "uitleg": "Het getransplanteerde hart is niet geïnnerveerd door de nervus vagus, dus een vagolyticum zoals atropine werkt niet.",
+          "uitleg": "Volgens het LPA heeft atropine geen effect bij een patiënt met een harttransplantatie.",
           "pagina": "protocollen/017-bradycardie-volwassene"
         }
       ],
-      "nabespreking": "Leg bij een bradycardie altijd vast of de circulatie instabiel is: dat bepaalt of je behandelt. Bij een derdegraads AV-blok met breed escaperitme is de kans klein dat atropine werkt; heb de pacepads dus al klaar. Leerboek H28: bij een alerte patiënt met een pols van 40/min zonder instabiliteit hoeft niet altijd atropine; behandel de instabiliteit, niet het getal.",
+      "nabespreking": "Leg bij een bradycardie altijd vast of de circulatie instabiel is: dat bepaalt of je behandelt. Overweeg transcutaan pacen als de eerste gift atropine onvoldoende resultaat geeft. Leerboek H28: bij een alerte patiënt met een pols van 40/min zonder instabiliteit hoeft niet altijd atropine; behandel de instabiliteit, niet het getal.",
       "bron": "LPA 11: Bradycardie volwassene, ABCDE Circulation, medicatie adenosine"
     },
     {
@@ -841,20 +840,20 @@
             {
               "tekst": "Sinustachycardie door een paniekaanval",
               "juist": false,
-              "feedback": "Een plots begonnen ritme van 196/min zonder zichtbare P-toppen, met een RR van 85/55, past niet bij paniek."
+              "feedback": "Het ECG toont een supraventriculaire tachycardie van 196/min, en haar RR is 85/55."
             },
             {
               "tekst": "Ventrikeltachycardie met instabiele circulatie",
               "juist": false,
-              "feedback": "De QRS-complexen zijn smal. Een ventrikeltachycardie is meestal breed."
+              "feedback": "Het ECG toont een smalcomplextachycardie die als supraventriculair is beoordeeld."
             },
             {
               "tekst": "Atriumfibrilleren met een snelle volgrespons",
               "juist": false,
-              "feedback": "Atriumfibrilleren is irregulair, dit ritme is regulair."
+              "feedback": "Het ritme is regulair en op het ECG als AVNRT beoordeeld, niet als atriumfibrilleren."
             }
           ],
-          "uitleg": "Een plotselinge, regulaire smalcomplextachycardie van 196/min zonder zichtbare P-toppen is een SVT. Met een RR van 85/55, bleekheid en zweten is de circulatie instabiel. Je gaat verder met het protocol Tachycardie volwassene.",
+          "uitleg": "Het ECG toont een regulaire smalcomplextachycardie van 196/min: een SVT. Met een RR van 85/55, bleekheid en zweten is de circulatie instabiel. Je gaat verder met het protocol Tachycardie volwassene.",
           "pagina": "protocollen/070-tachycardie-volwassene"
         },
         {
@@ -878,7 +877,7 @@
             {
               "tekst": "Geen interventie: sinustachycardie of atriumflutter",
               "juist": false,
-              "feedback": "196/min zonder P-toppen is geen sinustachycardie, en ze is hypotensief."
+              "feedback": "Het ECG toont een SVT (AVNRT), geen sinustachycardie of atriumflutter, en ze is hypotensief."
             }
           ],
           "uitleg": "Behandeling vindt alleen plaats als de patiënt hemodynamisch instabiel is. Ze is responsive met een smal-complex regulair ritme.",
@@ -1127,7 +1126,7 @@
             {
               "tekst": "Geen zuurstof geven, dat remt de ademprikkel",
               "juist": false,
-              "feedback": "Hypoxie is gevaarlijker. Je titreert op de streefsaturatie."
+              "feedback": "Je geeft wel zuurstof, maar titreert die op een saturatie van 88 - 92%."
             },
             {
               "tekst": "FiO2 1,0 tot hij opknapt",
@@ -1287,7 +1286,7 @@
             "mmt"
           ],
           "redenen": {
-            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0. Je hebt de extra handen nodig voor compressies, medicatie en de verplaatsing.",
+            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0. Volgens het leerboek controleert de tweede eenheid als eerste de kwaliteit van de thoraxcompressies en de positie van de plakelektroden.",
             "mmt": "Goed te verdedigen: inotropica na ROSC zijn geen reguliere ambulancezorg, daarvoor kun je de MMT overwegen. Bij een reanimatie volwassene is intubatie zelf geen MMT-criterium."
           }
         },
@@ -1328,7 +1327,7 @@
           "belang": "kern"
         },
         "ecg12": {
-          "uitkomst": "Na ROSC: sinusritme 98/min, ST-elevatie in II, III en aVF met spiegelbeeldige depressie in I en aVL.",
+          "uitkomst": "Na ROSC: sinusritme 98/min, ST-elevatie in II, III en aVF.",
           "belang": "kern"
         },
         "glucose": {
