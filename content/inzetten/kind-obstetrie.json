@@ -1725,7 +1725,7 @@
         "protocollen/043-inzet-mmt"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Jongen, 3 jaar, levenloos uit de tuinvijver gehaald. Vader is gestart met reanimeren. Hoe lang hij in het water lag is onbekend, maximaal 10 minuten."
       },
       "pat": {
@@ -1781,14 +1781,12 @@
         },
         "extra": {
           "kern": [
-            "mmt"
-          ],
-          "nuttig": [
+            "mmt",
             "tweede"
           ],
           "redenen": {
             "mmt": "Hoort erbij: (dreigende) circulatiestilstand bij een kind is een MMT-criterium. Vraag de MMT direct bij de melding.",
-            "tweede": "Goed te verdedigen: een kinderreanimatie met beademing, compressies, medicatie en ouders vraagt meer handen.",
+            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0. Een kinderreanimatie met beademing, compressies, medicatie en ouders vraagt veel handen.",
             "politie": "Niet nodig voor de zorg. Bij een overleden kind volgt later wel een standaardprocedure (NODO), maar dat is nu niet aan de orde."
           }
         },

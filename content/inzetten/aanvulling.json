@@ -1777,7 +1777,7 @@
         "protocollen/054-overleden"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Thuiszorgmedewerker vindt een vrouw van 87 jaar levenloos in bed. Ze is gestart met reanimeren. De dochter is onderweg."
       },
       "pat": {
@@ -1820,12 +1820,15 @@
           ]
         },
         "extra": {
-          "kern": [],
+          "kern": [
+            "tweede"
+          ],
           "redenen": {
-            "politie": "Niet nodig bij een natuurlijke doodsoorzaak. Alleen bij twijfel over een natuurlijke dood schakel je politie en gemeentelijk lijkschouwer in."
+            "politie": "Niet nodig bij een natuurlijke doodsoorzaak. Alleen bij twijfel over een natuurlijke dood schakel je politie en gemeentelijk lijkschouwer in.",
+            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0. Dat er een niet-reanimeerverklaring is, weet je bij de melding nog niet. Staak je ter plaatse de reanimatie, dan kun je de tweede ambulance cancelen."
           }
         },
-        "uitleg": "Een reanimatie die door een ander is gestart, neem je over. Ter plaatse beoordeel je of reanimatie zinvol is en of er een behandelbeperking is."
+        "uitleg": "Een reanimatie die door een ander is gestart, neem je over. Ter plaatse beoordeel je of reanimatie zinvol is en of er een behandelbeperking is. Tot die tijd is dit een reanimatie: A0, met een tweede ambulance."
       },
       "terPlaatse": "In de slaapkamer geeft een thuiszorgmedewerker borstcompressies op een oudere vrouw in bed. Op het nachtkastje liggen medicijnen en een map 'Zorgdossier'. Op dat moment komt de dochter binnen met een document in haar hand.",
       "driehoek": {
@@ -1974,7 +1977,7 @@
           "pagina": "protocollen/063-reanimatie-besluitvorming"
         }
       ],
-      "nabespreking": "Neem een gestarte reanimatie over en beoordeel daarna: is reanimatie zinloos, en is er een IBP of wilsverklaring? Een schriftelijke niet-reanimeerverklaring volg je. Bij een natuurlijke dood schakel je de (huis)arts in; bij twijfel de gemeentelijk lijkschouwer en politie, en dan verander je niets aan de situatie. Neem tijd voor de dochter en de thuiszorgmedewerker.",
+      "nabespreking": "Neem een gestarte reanimatie over en beoordeel daarna: is reanimatie zinloos, en is er een IBP of wilsverklaring? Een schriftelijke niet-reanimeerverklaring volg je; de tweede ambulance kun je dan cancelen. Bij een natuurlijke dood schakel je de (huis)arts in; bij twijfel de gemeentelijk lijkschouwer en politie, en dan verander je niets aan de situatie. Neem tijd voor de dochter en de thuiszorgmedewerker.",
       "controleren": [
         "Of je de monitor laat aangesloten of de elektroden laat zitten tot de arts komt, verschilt per regio. Bij twijfel over een natuurlijke dood laat je medische hulpmiddelen altijd in situ."
       ],

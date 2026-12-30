@@ -84,6 +84,10 @@ Kaarten hebben een vaste ID op basis van hun inhoud. Pas je een protocol aan, da
 
 Na het onderzoek kiest de leerling eerst een werkdiagnose (of protocol). Zet die vraag vooraan in `vragen` met `"soort": "diagnose"` (of `"protocol"`) en `"tussenstap": true`. Pas bij de vragen daarna verschijnt de hintknop die het protocol opent. Laat de tussenstap weg als de melding het protocol al noemt (zoals bij een reanimatie of partus); de hintknop staat dan bij elke vraag.
 
+### Urgentie en tweede ambulance bij reanimaties
+
+Wijst de melding op een (mogelijke) reanimatie, dan is de urgentie altijd `"A0"` en staat `"tweede"` in `pat.extra.kern`. Kun je de tweede ambulance ter plaatse cancelen (bijvoorbeeld bij een niet-reanimeerverklaring), zet dat dan in `pat.extra.redenen`.
+
 ### Anamnese als de patiënt niet kan antwoorden
 
 Kan de patiënt in een inzet zelf niet (betrouwbaar) antwoorden, zet dan `"hetero": true` bij `onderzoek.sample`. De keuze heet dan heteroanamnese. Noem in de uitkomst van wie of waaruit de informatie komt, en geef `"belang": "kern"` alleen als die informatie je werkdiagnose of beleid verandert.

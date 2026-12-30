@@ -1228,7 +1228,7 @@
         "protocollen/045-keuze-ziekenhuis-non-trauma"
       ],
       "melding": {
-        "urgentie": "A1",
+        "urgentie": "A0",
         "tekst": "Man, ongeveer 60 jaar, in elkaar gezakt in de kantine van de tennisclub. Omstanders reanimeren, de AED is aangesloten en heeft 2 schokken gegeven."
       },
       "pat": {
@@ -1280,13 +1280,14 @@
           ]
         },
         "extra": {
-          "kern": [],
+          "kern": [
+            "tweede"
+          ],
           "nuttig": [
-            "tweede",
             "mmt"
           ],
           "redenen": {
-            "tweede": "Goed te verdedigen: extra handen voor compressies, medicatie en de verplaatsing. In veel regio's gaat bij een reanimatiemelding standaard een tweede eenheid mee.",
+            "tweede": "Hoort erbij: bij een (verdenking op een) reanimatie rijden er direct twee ambulances, met A0. Je hebt de extra handen nodig voor compressies, medicatie en de verplaatsing.",
             "mmt": "Goed te verdedigen: inotropica na ROSC zijn geen reguliere ambulancezorg, daarvoor kun je de MMT overwegen. Bij een reanimatie volwassene is intubatie zelf geen MMT-criterium."
           }
         },
@@ -1463,8 +1464,7 @@
               "plek": "par. 45.5"
             }
           ]
-        },
-        "Of een tweede eenheid standaard meekomt bij een reanimatiemelding, verschilt per regio."
+        }
       ],
       "bron": "LPA: Reanimatie volwassene, Post-reanimatie behandeling bij ROSC"
     }
