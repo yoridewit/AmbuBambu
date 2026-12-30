@@ -271,11 +271,19 @@
           },
           {
             "tekst": "Inwendig bloedverlies (thorax, buik, bekken)",
+            "ook": [
+              "Buiktrauma stomp"
+            ],
             "past": true
           },
           {
             "tekst": "Hypoglykemie",
             "past": false
+          },
+          {
+            "tekst": "Multipele letsel (traumatisch en niet-traumatisch)",
+            "past": true,
+            "algemeen": true
           }
         ],
         "bevindingen": {
@@ -1480,6 +1488,9 @@
           },
           {
             "tekst": "Thorax- of buikletsel",
+            "ook": [
+              "Buiktrauma stomp"
+            ],
             "past": true
           },
           {
@@ -1489,6 +1500,11 @@
           {
             "tekst": "Hypoglykemie",
             "past": false
+          },
+          {
+            "tekst": "Multipele letsel (traumatisch en niet-traumatisch)",
+            "past": true,
+            "algemeen": true
           }
         ],
         "bevindingen": {

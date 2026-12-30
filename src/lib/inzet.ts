@@ -41,7 +41,11 @@ export type Inzet = {
   protocollen: string[];
   melding: { urgentie: "A0" | "A1" | "A2" | "B"; tekst: string };
   pat: {
-    hypothesen: { tekst: string; past: boolean }[];
+    /**
+     * ook = andere toestandsbeelden uit de zoeklijst die in deze inzet hetzelfde bedoelen;
+     * algemeen = passende overkoepelende term: telt mee als je hem kiest, maar geldt nooit als gemist
+     */
+    hypothesen: { tekst: string; past: boolean; ook?: string[]; algemeen?: boolean }[];
     /** afwijkende bevindingen die je ter plaatse aantreft (kern) en die ook goed te verdedigen zijn (ok) */
     bevindingen: { kern: string[]; ok?: string[] };
     /** functie-id's uit ./materiaal.ts (niet: welke tas). kern = nodig, nuttig = goed te verdedigen, afgeraden = met reden */
@@ -194,7 +198,7 @@ export type PatKeuze = {
 };
 
 export function scorePat(inzet: Inzet, k: PatKeuze) {
-  const pastIdx = inzet.pat.hypothesen.map((h, i) => (h.past ? i : -1)).filter((i) => i >= 0);
+  const pastIdx = inzet.pat.hypothesen.map((h, i) => (h.past && !h.algemeen ? i : -1)).filter((i) => i >= 0);
   const hypGoed = k.hypothesen.filter((i) => inzet.pat.hypothesen[i]?.past).length;
   const hypFout = k.hypothesen.length - hypGoed;
   const hyp = clamp(hypGoed / Math.max(1, pastIdx.length) - 0.15 * hypFout - 0.05 * (k.vrij ?? 0));
@@ -271,6 +275,32 @@ export function volgendeInzet(p: Progress, pagina?: string): Inzet | null {
 
 /* ---------- hypothesen: vrij typen met suggesties ---------- */
 
+/**
+ * Benamingen uit het scherm "Specialisme en Toestandsbeelden", letterlijk overgenomen van de foto van Yori (30-12-2026).
+ * De lijst is nog niet compleet: vul alleen aan met benamingen die echt op dat scherm staan.
+ */
+const TOESTANDSBEELDEN = [
+  "Multipele letsel (traumatisch en niet-traumatisch)",
+  "Buiktrauma scherp",
+  "Buiktrauma stomp",
+  "Duikmedisch incident - algemeen",
+  "Duikmedisch incident - barotrauma",
+  "Duikmedisch incident - decompressieziekte",
+  "Duikmedisch incident - immersie pulmonaal oedeem",
+  "Contusie - Been",
+];
+
+/** andere woorden waarop je een toestandsbeeld ook vindt */
+const ZOEKTERMEN: Record<string, string[]> = {
+  "Duikmedisch incident - algemeen": ["Duikongeval", "Duikerziekte"],
+  "Duikmedisch incident - barotrauma": ["Arteriële gasembolie"],
+  "Duikmedisch incident - immersie pulmonaal oedeem": ["Immersie longoedeem"],
+  "Multipele letsel (traumatisch en niet-traumatisch)": ["Multitrauma"],
+  "Buiktrauma scherp": ["Scherp buikletsel", "Penetrerend buikletsel"],
+  "Buiktrauma stomp": ["Stomp buikletsel"],
+  "Contusie - Been": ["Kneuzing been"],
+};
+
 const EXTRA_HYPOTHESEN = [
   "Pneumothorax",
   "Hyperventilatie",
@@ -300,7 +330,7 @@ const EXTRA_HYPOTHESEN = [
 ];
 
 /** alle hypothesen uit alle inzetten plus veelvoorkomende differentiaaldiagnosen: zo verraden de suggesties niets */
-export const ALLE_HYPOTHESEN: string[] = [...new Set([...INZETTEN.flatMap((i) => i.pat.hypothesen.map((h) => h.tekst)), ...EXTRA_HYPOTHESEN])].sort((a, b) =>
+export const ALLE_HYPOTHESEN: string[] = [...new Set([...INZETTEN.flatMap((i) => i.pat.hypothesen.map((h) => h.tekst)), ...TOESTANDSBEELDEN, ...EXTRA_HYPOTHESEN])].sort((a, b) =>
   a.localeCompare(b, "nl"),
 );
 
@@ -342,6 +372,7 @@ export function hypotheseSuggesties(q: string, max = 6): string[] {
     if (x.startsWith(n)) return 0;
     if (x.split(" ").some((w) => w.startsWith(n))) return 1;
     if (x.includes(n)) return 2;
+    if ((ZOEKTERMEN[t] ?? []).some((z) => norm(z).includes(n))) return 2;
     if ((ALIAS[n] ?? []).some((a) => x.includes(a))) return 3;
     return 9;
   };
@@ -360,10 +391,11 @@ const BEKEND = new Set(ALLE_HYPOTHESEN.map(norm));
 
 /**
  * welke hypothese van deze inzet bedoel je met deze tekst? (index, of -1)
- * - exact dezelfde tekst (eventueel zonder toelichting tussen haakjes) telt altijd;
+ * - exact dezelfde tekst (eventueel zonder toelichting tussen haakjes) telt altijd, net als een zoekterm ervan;
+ * - een toestandsbeeld dat in deze inzet hetzelfde bedoelt (ook) telt als die hypothese;
  * - koos je een bestaande suggestie, dan alleen die: "Intoxicatie" wordt geen "Opiaatintoxicatie";
  * - vrij getypte tekst mag losser matchen, maar alleen als er precies één kandidaat is,
- *   zodat we bij twijfel nooit stilletjes de passende hypothese kiezen (dat verraadt het antwoord).
+ *   of als de overkoepelende term (algemeen) ertussen zit, zodat we bij twijfel nooit stilletjes de passende hypothese kiezen (dat verraadt het antwoord).
  */
 export function matchHypothese(inzet: Inzet, tekst: string): number {
   const n = norm(tekst);
@@ -371,9 +403,12 @@ export function matchHypothese(inzet: Inzet, tekst: string): number {
   const hyps = inzet.pat.hypothesen.map((h, i) => ({ i, x: norm(h.tekst), kort: zonderHaakjes(h.tekst) }));
   const exact = hyps.find((h) => h.x === n) ?? hyps.find((h) => h.kort === n || h.kort === zonderHaakjes(tekst));
   if (exact) return exact.i;
+  const zelfde = inzet.pat.hypothesen.findIndex((h) => [...(h.ook ?? []), ...(ZOEKTERMEN[h.tekst] ?? [])].some((z) => norm(z) === n));
+  if (zelfde >= 0) return zelfde;
   if (BEKEND.has(n)) return -1;
   const kandidaten = hyps.filter(({ x }) => x.includes(n) || n.includes(x) || woorden(x).some((w) => woorden(n).includes(w)));
-  return kandidaten.length === 1 ? kandidaten[0].i : -1;
+  if (kandidaten.length === 1) return kandidaten[0].i;
+  return kandidaten.find(({ i }) => inzet.pat.hypothesen[i].algemeen)?.i ?? -1;
 }
 
 /**
