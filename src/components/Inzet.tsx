@@ -1021,7 +1021,7 @@ function Nabespreking({
 }) {
   const goed = antwoorden.filter(Boolean).length;
   const score = totaalScore(pat.totaal, ond.score, goed / inzet.vragen.length);
-  const gemisteHyp = inzet.pat.hypothesen.filter((h, i) => h.past && !hyp.includes(i)).map((h) => h.tekst);
+  const gemisteHyp = inzet.pat.hypothesen.filter((h, i) => h.past && !h.algemeen && !hyp.includes(i)).map((h) => h.tekst);
   const fouteHyp = inzet.pat.hypothesen.filter((h, i) => !h.past && hyp.includes(i)).map((h) => h.tekst);
   const nietVerwacht = pat.bevGemist;
   const teVeelVerwacht = pat.bevOnterecht.filter((x) => verwacht.includes(x));

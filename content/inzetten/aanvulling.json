@@ -1939,11 +1939,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Decompressieziekte",
+            "tekst": "Duikmedisch incident - decompressieziekte",
             "past": true
           },
           {
-            "tekst": "Arteriële gasembolie",
+            "tekst": "Duikmedisch incident - barotrauma",
             "past": true
           },
           {
@@ -1961,6 +1961,11 @@
           {
             "tekst": "Beroerte",
             "past": false
+          },
+          {
+            "tekst": "Duikmedisch incident - algemeen",
+            "past": true,
+            "algemeen": true
           }
         ],
         "bevindingen": {
