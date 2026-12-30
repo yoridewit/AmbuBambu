@@ -63,22 +63,4 @@ export const BRONNEN: Record<string, Bron> = {
   h46: hoofdstuk("Van der Veen et al.", "Van der Veen, W., van Nesselrooij, T., & Kromkamp, M.", "De patiënt met psychische klachten"),
   h49: hoofdstuk("Dippel", "Dippel, D.", "De patiënt met acute uitvalsverschijnselen"),
   h51: hoofdstuk("Innemee", "Innemee, G.", "De patiënt met afwijkende temperatuur"),
-  n3svt: {
-    kort: "Werkgroep N3-aanbevelingen",
-    jaar: 2019,
-    auteurs: "Werkgroep N3-aanbevelingen.",
-    werk: "Landelijke aanbeveling acute behandeling supraventriculaire tachycardie bij neonaten",
-    rest: ". Nederlandse Vereniging voor Kindergeneeskunde.",
-    url: "https://assets.nvk.nl/p/491522/Documents/n3_aanbeveling%202%20svt_2019-2606c8db-b0c4-4737-81aa-4e9c05bb3c59.pdf",
-  },
-  ercpls: {
-    kort: "Djakow et al.",
-    jaar: 2025,
-    auteurs:
-      "Djakow, J., Turner, N. M., Skellett, S., Buysse, C. M. P., Cardona, F., de Lucas, N., del Castillo, J., Kiviranta, P., Lauridsen, K. G., Markel, F., Martinez-Mejias, A., Roggen, I., & Biarent, D.",
-    deel: "European Resuscitation Council guidelines 2025: Paediatric life support",
-    werk: "Resuscitation, 215",
-    rest: ", Article 110767.",
-    url: "https://doi.org/10.1016/j.resuscitation.2025.110767",
-  },
 };

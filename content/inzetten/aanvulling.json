@@ -220,7 +220,7 @@
           "pagina": "protocollen/023-corpus-alienum"
         }
       ],
-      "nabespreking": "Bij een verslikking hangt de aanpak af van bewustzijn en hoest. Effectieve hoest: laten hoesten. Alert met niet-effectieve hoest: 5 rugslagen en 5 buikstoten (< 1 jaar: thoraxcompressies). Unresponsive: laryngoscoop en Magilltang, dan BLS met 5 beademingen en 15 : 2. Blijf ook na het verwijderen alert op restanten en aspiratie: transfer ziekenhuis.",
+      "nabespreking": "Bij een verslikking hangt de aanpak af van bewustzijn en hoest. Effectieve hoest: laten hoesten. Alert met niet-effectieve hoest: 5 rugslagen en 5 buikstoten (< 1 jaar: thoraxcompressies). Unresponsive: laryngoscoop en Magilltang, dan BLS met 5 beademingen en 15 : 2.",
       "controleren": [
         "Of je na een geslaagde verwijdering een alert kind dat weer goed ademt altijd naar het ziekenhuis brengt: het protocol zegt dat niet expliciet."
       ],
@@ -352,12 +352,12 @@
             {
               "tekst": "Sinustachycardie door dehydratie",
               "juist": false,
-              "feedback": "De fontanel is niet ingezonken en er is geen diarree. Een regelmatig ritme van 270/min zonder zichtbare P-toppen past beter bij een SVT."
+              "feedback": "De fontanel is niet ingezonken en er is geen diarree. De monitor toont een regelmatige smalcomplextachycardie van 270/min."
             },
             {
               "tekst": "Sinustachycardie door een sepsis",
               "juist": false,
-              "feedback": "Hij heeft geen koorts en is alert. Houd sepsis in je achterhoofd, maar dit ritme past beter bij een SVT."
+              "feedback": "Hij heeft geen koorts en is alert. Houd sepsis in je achterhoofd, maar de monitor toont een regelmatige smalcomplextachycardie van 270/min."
             },
             {
               "tekst": "Bronchiolitis met een snelle hartslag",
@@ -365,7 +365,7 @@
               "feedback": "Er zijn geen intrekkingen of crepitaties en de saturatie is 97%. Het probleem zit in de C."
             }
           ],
-          "uitleg": "Een regelmatige smalcomplextachycardie van 270/min zonder zichtbare P-toppen, zonder koorts of vochtverlies als verklaring, past bij een SVT. Je gaat verder met het protocol Tachycardie kind.",
+          "uitleg": "De monitor toont een regelmatige smalcomplextachycardie van 270/min en je vindt geen koorts of vochtverlies: werkdiagnose SVT. Je gaat verder met het protocol Tachycardie kind.",
           "pagina": "protocollen/069-tachycardie-kind"
         },
         {
@@ -451,29 +451,7 @@
           "pagina": "medicatie/004-amiodaron"
         }
       ],
-      "nabespreking": "Een SVT bij een zuigeling is meestal smalcomplex en wordt lang goed verdragen. Het LPA behandelt die in de ambulance niet: monitor en vervoer. Pas als het kind instabiel en unresponsive wordt, cardioverteer je (1, 2, 4 joule/kg). Houd sepsis en dehydratie in je differentiaaldiagnose: een sinustachycardie bij een zuigeling kan ook boven de 200 komen.",
-      "controleren": [
-        {
-          "tekst": "Vagale manoeuvres bij een stabiele zuigeling staan niet in het LPA, en in het leerboek (H22 en H24 t/m H60) zijn ze ook niet gevonden. Ze komen uit andere richtlijnen. Het idee: je prikkelt de nervus vagus, die de geleiding in de AV-knoop remt, waardoor de tachycardie kan stoppen. Doe dit niet op eigen initiatief: bespreek met je praktijkbegeleider of je regio er afspraken over heeft. Druk nooit op de ogen: het leerboek waarschuwt daarvoor in de uitleg over de luchtweg van een pasgeborene.",
-          "citaten": [
-            {
-              "parafrase": "Europese richtlijn: overweeg bij een smalcomplex-SVT zonder gedecompenseerd circulatoir falen een vagale manoeuvre, zoals een aangepaste valsalvamanoeuvre (persen, dus niet uitvoerbaar op verzoek bij een baby) of een ijspakking op het gezicht",
-              "bron": "ercpls",
-              "plek": "p. 11"
-            },
-            {
-              "parafrase": "Nederlandse aanbeveling voor pasgeborenen: uitzuigen, of de duikreflex uitlokken met een natte doek met ijs op het bovenste deel van het gezicht. Maximaal 5 seconden en onder ECG-bewaking, want er is kans op 'brandwonden' door de kou en vetnecrose. In de commentaren bij de aanbeveling zijn kindercardiologen het niet eens over het gebruik van ijs",
-              "bron": "n3svt",
-              "plek": "pp. 27-28"
-            },
-            {
-              "citaat": "Vermijd hierbij druk op de oogbollen bij het te hoog plaatsen van de duimen: dit kan leiden tot vagale prikkeling (en daarmee verergering van de bradycardie) alsmede oogbeschadigingen.",
-              "bron": "h32",
-              "plek": "par. 32.4.1"
-            }
-          ]
-        }
-      ],
+      "nabespreking": "Kinderen verdragen een smalcomplextachycardie in het algemeen goed. Het LPA behandelt die in de ambulance niet: monitor en vervoer. Pas als het kind instabiel en unresponsive wordt, cardioverteer je (1, 2, 4 joule/kg). Houd sepsis en dehydratie in je differentiaaldiagnose.",
       "bron": "LPA: Tachycardie kind, medicatie amiodaron"
     },
     {
@@ -694,7 +672,7 @@
           "pagina": "protocollen/019-brief-resolved-unexplained-event-brue"
         }
       ],
-      "nabespreking": "Bij een BRUE zie je bijna altijd een gezond kind: het verhaal van de ouder is je diagnose. Vraag precies naar de duur, de kleur, de ademhaling, de spierspanning en wat er vlak daarvoor gebeurde (drinken, spugen, schokken). Zonder verklaring is het transfer ziekenhuis.",
+      "nabespreking": "Bij een BRUE is het kind bij presentatie ogenschijnlijk gezond: je bent aangewezen op het verhaal van de ouder. Vraag precies naar de duur, de kleur, de ademhaling, de spierspanning en wat er vlak daarvoor gebeurde (drinken, spugen, schokken). Zonder verklaring is het transfer ziekenhuis.",
       "controleren": [],
       "bron": "LPA: Brief Resolved Unexplained Event (BRUE)"
     },
@@ -796,7 +774,7 @@
       ],
       "onderzoek": {
         "ecg12": {
-          "uitkomst": "Sinusritme 56/min. ST-elevatie in II, III en aVF, III hoger dan II. Spiegelbeeldige ST-depressie in I en aVL.",
+          "uitkomst": "Sinusritme 56/min. ST-elevatie in II, III en aVF: STEMI inferior.",
           "belang": "kern"
         },
         "pijn": {
@@ -804,7 +782,7 @@
           "belang": "kern"
         },
         "sample": {
-          "uitkomst": "Hoge bloeddruk en cholesterol. Gebruikt amlodipine en atorvastatine. Geen allergieën. Geen erectiepillen.",
+          "uitkomst": "Hoge bloeddruk en cholesterol. Gebruikt amlodipine en atorvastatine. Geen allergieën.",
           "belang": "nuttig"
         },
         "temp": {
@@ -816,7 +794,7 @@
         {
           "soort": "diagnose",
           "tussenstap": true,
-          "situatie": "Je maakt ook een rechts ECG: ST-elevatie in V4R.",
+          "situatie": "Je maakt ook een rechts ECG. Ook daarop zie je ST-elevatie.",
           "vraag": "Wat is je werkdiagnose?",
           "opties": [
             {
@@ -826,20 +804,20 @@
             {
               "tekst": "Inferieur STEMI met acuut hartfalen en longoedeem",
               "juist": false,
-              "feedback": "Zijn longen zijn droog (geen crepitaties). Gestuwde halsvenen, hypotensie en droge longen passen bij een rechterventrikelinfarct."
+              "feedback": "Zijn longen zijn 'droog' (geen crepitaties). Bij een onderwandinfarct met droge longen denk je volgens het LPA aan een rechterventrikelinfarct."
             },
             {
               "tekst": "Vasovagale reactie door de pijn",
               "juist": false,
-              "feedback": "Een vasovagale reactie verklaart geen ST-elevatie in II, III, aVF en V4R."
+              "feedback": "Het ECG toont ST-elevatie in II, III en aVF: een STEMI."
             },
             {
               "tekst": "Hypovolemische shock door een maagbloeding",
               "juist": false,
-              "feedback": "Er is geen bloedverlies, en de halsvenen zijn gestuwd in plaats van leeg."
+              "feedback": "Er is geen bloedverlies, en het ECG toont een STEMI."
             }
           ],
-          "uitleg": "Sluit bij een onderwandinfarct met 'droge' longen een rechterventrikelinfarct uit met een rechts ECG. ST-elevatie in V4R, hypotensie, gestuwde halsvenen en droge longen passen bij een rechterventrikelinfarct.",
+          "uitleg": "Sluit bij een onderwandinfarct met 'droge' longen een rechterventrikelinfarct uit met een rechts ECG. Hij heeft een onderwandinfarct, hypotensie en droge longen, en ook het rechts ECG is afwijkend.",
           "pagina": "protocollen/020-cardiogene-shock"
         },
         {
@@ -858,7 +836,7 @@
             {
               "tekst": "Furosemide i.v., want het hart pompt onvoldoende",
               "juist": false,
-              "feedback": "Een rechterventrikelinfarct heeft juist vulling nodig. Er is geen longoedeem."
+              "feedback": "Bij een rechterventrikelinfarct behandel je de hypotensie juist met extra vulling. Er is geen longoedeem."
             },
             {
               "tekst": "Geen vocht: bij een infarct geef je nooit extra vulling",
@@ -893,11 +871,11 @@
               "feedback": "Nitroglycerine werkt niet alleen bij een anterior infarct. De reden is de hypotensie en het rechterventrikelinfarct."
             }
           ],
-          "uitleg": "Hypotensie is een contra-indicatie voor nitroglycerine. Wees bij een duidelijk rechterventrikelinfarct terughoudend met nitraten: ze verlagen de voorbelasting die de rechterkamer juist nodig heeft. Voor de pijn kun je volgens het ACS-protocol paracetamol of fentanyl overwegen.",
+          "uitleg": "Hypotensie is een contra-indicatie voor nitroglycerine. Wees bij een duidelijk rechterventrikelinfarct ook terughoudend met nitraten. Voor de pijn kun je volgens het ACS-protocol paracetamol of fentanyl overwegen.",
           "pagina": "protocollen/020-cardiogene-shock"
         }
       ],
-      "nabespreking": "Bij een onderwandinfarct met hypotensie en droge longen maak je een rechts ECG. Een rechterventrikelinfarct heeft voorbelasting nodig: vullen tot maximaal 1000 ml en geen nitraten. De beste behandeling van de shock is de PCI: kondig hem aan bij het PCI-centrum en verlies geen tijd.",
+      "nabespreking": "Bij een onderwandinfarct met hypotensie en droge longen maak je een rechts ECG. Bij een rechterventrikelinfarct behandel je de hypotensie met extra vulling, tot maximaal 1000 ml, en geef je bij hypotensie geen nitroglycerine. Een STEMI gaat naar een PCI-centrum: kondig hem daar aan.",
       "controleren": [
         {
           "tekst": "De trombocytenaggregatieremmers en heparine volgen het ACS-protocol en verschillen per regio. Ze zitten daarom niet in deze inzet. Het leerboek noemt dezelfde drie middelen, zonder voorkeur.",
@@ -1030,7 +1008,7 @@
             {
               "tekst": "Convulsie, inmiddels volledig hersteld",
               "juist": false,
-              "feedback": "Er is geen tongbeet of incontinentie en hij was binnen een halve minuut weer helder. Dat past beter bij een syncope."
+              "feedback": "Hij was binnen een halve minuut weer helder. Een kort bewustzijnsverlies met snel, spontaan en volledig herstel past bij een syncope."
             },
             {
               "tekst": "Hypoglykemie door de inspanning",
@@ -1089,10 +1067,10 @@
             {
               "tekst": "Thuis laten als het ECG na 10 minuten rust normaal is",
               "juist": false,
-              "feedback": "Het lange QT verdwijnt niet door rust, en de anamnese alleen is al reden voor transfer ziekenhuis."
+              "feedback": "De anamnese alleen (inspanning, geen prodromen, plotse hartdood in de familie) is al reden voor transfer ziekenhuis."
             }
           ],
-          "uitleg": "Bij aanwijzingen voor een cardiogene syncope vindt transfer naar het ziekenhuis plaats. Alleen bij een bekende ECG-afwijking kun je met de cardioloog overleggen of dat nodig is. Leg uit waarom: een volgende keer kan het een circulatiestilstand zijn.",
+          "uitleg": "Bij aanwijzingen voor een cardiogene syncope vindt transfer naar het ziekenhuis plaats. Alleen bij een bekende ECG-afwijking kun je met de cardioloog overleggen of dat nodig is. Leg uit waarom: een cardiogene syncope heeft een hoog risico op complicaties.",
           "pagina": "protocollen/068-syncope"
         },
         {
@@ -1200,10 +1178,10 @@
           "redenen": {
             "politie": "Hoort erbij: voor jullie veiligheid en om hem veilig te kunnen behandelen. De politie is er al.",
             "mmt": "Goed te verdedigen: bij een paradoxale reactie op midazolam of als sedatie niet lukt, is aanvullende (MMT-)zorg geïndiceerd.",
-            "tweede": "Goed te verdedigen: extra handen om hem veilig te benaderen en te behandelen."
+            "tweede": "Goed te verdedigen: volgens het LPA zet je extra ambulance-eenheden in op basis van behandelcapaciteit en het toestandsbeeld van de patiënt."
           }
         },
-        "uitleg": "Een extreem onrustige, ontklede man na vermoedelijk drugsgebruik: denk aan een excited delirium syndrome, een levensbedreigend beeld. Je eigen veiligheid gaat voor: benader hem samen met de politie."
+        "uitleg": "Een extreem onrustige, ontklede man na vermoedelijk drugsgebruik: denk aan een excited delirium syndrome, een medisch noodgeval. Je eigen veiligheid gaat voor: benader hem samen met de politie."
       },
       "terPlaatse": "Twee agenten houden een bezwete, ontblote man op de grond in bedwang. Hij schreeuwt onverstaanbaar en blijft met grote kracht tegen hen in gaan. Zijn huid is rood en voelt heet aan.",
       "driehoek": {
@@ -1220,7 +1198,7 @@
           "afwijkend": true
         },
         "zorgelijk": true,
-        "uitleg": "Extreme onrust met een hete huid en uitputting: zeer zorgelijk, kans op plotse circulatiestilstand."
+        "uitleg": "Extreme onrust met een hete huid: zeer zorgelijk, dit is een medisch noodgeval."
       },
       "abcde": {
         "A": "Vrij, schreeuwt.",
@@ -1295,12 +1273,12 @@
             {
               "tekst": "Midazolam 10 mg i.v. iedere 3 - 5 minuten",
               "juist": false,
-              "feedback": "I.v. is 5 mg per keer. En een infuus prikken bij deze onrust is meestal niet veilig: intranasaal of i.m. eerst."
+              "feedback": "I.v. is het 5 mg per keer, niet 10 mg."
             },
             {
               "tekst": "Geen medicatie: wachten tot hij uitgeput raakt",
               "juist": false,
-              "feedback": "Directe toediening van midazolam is geïndiceerd bij een excited delirium. Uitputting kan juist leiden tot een circulatiestilstand."
+              "feedback": "Directe toediening van midazolam is geïndiceerd bij een excited delirium. Volgens het leerboek (H46) kan een vechtpartij de opwinding verergeren en het hart extreem belasten."
             }
           ],
           "uitleg": "Excited delirium: beperk prikkels, benader rustig en pas de-escalatie toe. Directe toediening van midazolam is geïndiceerd. Volwassene: 10 mg intranasaal (iedere 5 minuten), 10 mg i.m. (iedere 15 minuten) of 5 mg i.v. (iedere 3 - 5 minuten), herhalen op geleide van effect. Transfer ziekenhuis.",
@@ -1328,54 +1306,14 @@
             {
               "tekst": "Hem laten afvoeren door de politie naar het bureau",
               "juist": false,
-              "feedback": "Een excited delirium is levensbedreigend: transfer ziekenhuis, niet het politiebureau."
+              "feedback": "Een excited delirium is een medisch noodgeval: transfer ziekenhuis, niet het politiebureau."
             }
           ],
           "uitleg": "Paradoxale reacties op midazolam zijn zeldzaam (< 1%), maar komen voor: onrust, agitatie, myoclonus, rigiditeit en agressie. Meer midazolam heeft dan geen effect. Aanvullende (MMT-)zorg is geïndiceerd.",
           "pagina": "protocollen/028-excited-delirium-syndrome"
-        },
-        {
-          "soort": "beleid",
-          "vraag": "De agenten houden hem in buikligging vast. Waar let je op?",
-          "opties": [
-            {
-              "tekst": "Zo snel mogelijk uit buikligging, en ademhaling en circulatie continu bewaken",
-              "juist": true
-            },
-            {
-              "tekst": "Buikligging aanhouden tot in de ambulance, dat is het veiligst voor iedereen",
-              "juist": false,
-              "feedback": "Buikligging met druk op de rug belemmert de ademhaling bij een uitgeputte patiënt. Draai hem zo snel als veilig kan."
-            },
-            {
-              "tekst": "Niets: de politie is verantwoordelijk zolang ze hem vasthouden",
-              "juist": false,
-              "feedback": "Jij bent verantwoordelijk voor zijn zorg. Een excited delirium kan plots leiden tot een circulatiestilstand."
-            },
-            {
-              "tekst": "Hem vastbinden op de brancard in buikligging",
-              "juist": false,
-              "feedback": "Ook op de brancard is buikligging met fixatie gevaarlijk. Bewaak ademhaling en circulatie."
-            }
-          ],
-          "uitleg": "Bij een excited delirium is het risico op een plotse circulatiestilstand groot, zeker bij fixatie in buikligging. Werk samen met de politie: zo kort mogelijk fixeren, uit buikligging zodra het veilig kan, en ademhaling en circulatie continu bewaken.",
-          "pagina": "protocollen/028-excited-delirium-syndrome"
         }
       ],
-      "nabespreking": "Een excited delirium is een medisch noodgeval, geen politiezaak. Benader veilig samen met de politie, beperk prikkels en geef direct midazolam (10 mg intranasaal of i.m.). Denk aan hyperthermie, hypoglykemie en het risico van fixatie in buikligging. Bij een paradoxale reactie geen extra midazolam maar aanvullende zorg.",
-      "controleren": [
-        {
-          "tekst": "Het risico van buikligging staat niet letterlijk in het LPA-protocol en is ook niet in het leerboek gevonden. Het is wel algemeen geaccepteerd; controleer de regionale afspraken met de politie. Het boek beschrijft wel waarom een worsteling gevaarlijk is.",
-          "citaten": [
-            {
-              "citaat": "Een vechtpartij met de politie of hulpverleners kan de opwinding verergeren en het hart extreem belasten.",
-              "bron": "h46",
-              "plek": "par. 46.4.1"
-            }
-          ]
-        },
-        "Of de MMT bij jullie esketamine voor sedatie bij zich heeft, verschilt per regio."
-      ],
+      "nabespreking": "Een excited delirium is een medisch noodgeval, geen politiezaak. Benader veilig samen met de politie, beperk prikkels en geef direct midazolam (10 mg intranasaal of i.m.). Denk aan hyperthermie en hypoglykemie. Bij een paradoxale reactie geen extra midazolam maar aanvullende zorg.",
       "bron": "LPA: Excited delirium syndrome, Veiligheid"
     },
     {
@@ -1692,7 +1630,7 @@
             {
               "tekst": "Niet: geen pols betekent een circulatiestilstand, dus start BLS",
               "juist": false,
-              "feedback": "Bij een LVAD is de pols vaak niet voelbaar door de continue flow. Hij is aanspreekbaar: dit is geen circulatiestilstand."
+              "feedback": "Bij een LVAD is de pols vaak niet voelbaar. Hij is aanspreekbaar: dit is geen circulatiestilstand."
             },
             {
               "tekst": "Met de saturatiemeter: die werkt altijd bij een LVAD",
@@ -1719,7 +1657,7 @@
             {
               "tekst": "De controller resetten door de accu's los te koppelen",
               "juist": false,
-              "feedback": "Accu's tegelijk loskoppelen kan de pomp stoppen. Controleer de stroomtoevoer en overleg met het LVAD-centrum."
+              "feedback": "Dat staat niet in het protocol. Controleer de stroomtoevoer en overleg met het LVAD-centrum."
             },
             {
               "tekst": "Direct vervoeren naar het dichtstbijzijnde ziekenhuis, zonder overleg",
@@ -1746,7 +1684,7 @@
             {
               "tekst": "Halfzittend",
               "juist": false,
-              "feedback": "Halfzittend verlaagt de vulling van het hart nog verder. Bij onvoldoende flow leg je hem in Trendelenburg."
+              "feedback": "Bij onvoldoende flow leg je hem volgens het protocol in Trendelenburg, niet halfzittend."
             },
             {
               "tekst": "Stabiele zijligging",
@@ -1756,7 +1694,7 @@
             {
               "tekst": "Zittend met de benen naar beneden",
               "juist": false,
-              "feedback": "Dat verlaagt de terugstroom naar het hart. Bij onvoldoende flow: Trendelenburg."
+              "feedback": "Het protocol geeft bij onvoldoende flow Trendelenburg."
             }
           ],
           "uitleg": "Bij onvoldoende flow leg je de patiënt in Trendelenburg. Vervoer in overleg met het behandelcentrum naar een ziekenhuis met ECMO-faciliteiten, en handel naar de afspraken uit de advance care planning.",
@@ -2051,10 +1989,10 @@
         "extra": {
           "kern": [],
           "redenen": {
-            "mmt": "Geen MMT-criterium op dit moment. Belangrijker is vroeg overleg met een hyperbaar centrum."
+            "mmt": "Nu niet nodig. Een duikongeval is pas een MMT-criterium als er medisch specialistische expertise nodig is tijdens de behandeling of het vervoer. Overleg wel vroeg met een hyperbaar centrum."
           }
         },
-        "uitleg": "Klachten binnen 24 uur na een duik: denk aan decompressieziekte en gasembolie. Zuurstof FiO2 1,0 is de belangrijkste behandeling."
+        "uitleg": "Klachten binnen 24 uur na een duik: denk aan decompressieziekte en gasembolie. Geef volgens het protocol zuurstof FiO2 1,0."
       },
       "terPlaatse": "Een man in een half uitgetrokken droogpak zit op een bankje bij de duikschool. Hij wrijft over zijn schouders en zegt dat zijn benen 'slapen'.",
       "driehoek": {
@@ -2209,10 +2147,10 @@
           "pagina": "protocollen/025-duikmedisch-incident"
         }
       ],
-      "nabespreking": "Klachten binnen 24 uur na een duik zijn een duikincident tot het tegendeel bewezen is. FiO2 1,0 ongeacht de saturatie, ringerlactaat 1000 ml bij decompressieziekte of gasembolie, horizontaal vervoeren en vroeg overleg met een hyperbaar centrum. Sluit een (spannings)pneumothorax uit en houd hem warm.",
+      "nabespreking": "Bij klachten binnen 24 uur na en gerelateerd aan een duik volg je het protocol Duikmedisch incident. FiO2 1,0 ongeacht de saturatie, ringerlactaat 1000 ml bij decompressieziekte of gasembolie, horizontaal vervoeren en vroeg overleg met een hyperbaar centrum. Sluit een (spannings)pneumothorax uit en houd hem warm.",
       "controleren": [
         {
-          "tekst": "Welk hyperbaar centrum je belt en of vervoer per helikopter (op lage hoogte) een optie is, hangt af van je regio. Het leerboek noemt overleg met de duikerarts in Den Helder.",
+          "tekst": "Welk hyperbaar centrum je belt, hangt af van je regio. Het leerboek noemt overleg met de duikerarts in Den Helder.",
           "citaten": [
             {
               "citaat": "Laagdrempelig overleg met een duikerarts van het duikmedisch centrum in Den Helder kan noodzakelijk zijn.",

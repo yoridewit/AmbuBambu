@@ -68,7 +68,7 @@
         "extra": {
           "kern": []
         },
-        "uitleg": "Bekende allergie, contact met het allergeen en benauwdheid: anafylaxie tot het tegendeel bewezen is. Verwacht problemen in A (zwelling), B (bronchospasme), C (shock) en E (urticaria). Vernevelset mee voor bronchospasme."
+        "uitleg": "Bekende allergie, contact met het allergeen en benauwdheid: denk aan anafylaxie. Verwacht problemen in A (zwelling), B (bronchospasme), C (shock) en E (urticaria). Vernevelset mee voor bronchospasme."
       },
       "terPlaatse": "Een jonge vrouw zit rechtop op een stoel, rode vlekken in haar hals, opgezette lippen. Ze klinkt hees.",
       "driehoek": {
@@ -440,7 +440,7 @@
             {
               "tekst": "Zuurstof FiO2 1,0, geen vocht vanwege haar leeftijd, en transfer ziekenhuis",
               "juist": false,
-              "feedback": "Ze is in shock. Geef vocht op geleide van effect en evalueer na elke 500 ml (let op crepitaties)."
+              "feedback": "Ze is in shock. Volgens het protocol geef je ringerlactaat 500 ml i.v. en herhaal je op geleide van effect."
             },
             {
               "tekst": "Paracetamol 1000 mg, zuurstof op 96 - 98% en een afspraak bij de huisarts",
@@ -664,7 +664,7 @@
             {
               "tekst": "Dextrosegel of limonadesiroop in zijn wangzak smeren",
               "juist": false,
-              "feedback": "Hij kan niet veilig slikken: verslikkingsgevaar."
+              "feedback": "Laten eten of drinken kan volgens het protocol alleen als hij dat zelf kan, en dat kan hij niet."
             }
           ],
           "uitleg": "Bloedglucose < 3,9 mmol/l en kan niet zelf eten/drinken: glucose 10% i.v., volwassene 50 ml, herhalen op geleide van effect.",
@@ -720,7 +720,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Transfer ziekenhuis bij gebruik van orale bloedglucoseverlagende middelen (sulfonylureumderivaten) of langwerkende insulinepreparaten, vanwege de lange halfwaardetijd. Maak na correctie laagdrempelig een ECG: diabeten kunnen een stil infarct hebben.",
+          "uitleg": "Transfer ziekenhuis bij gebruik van orale bloedglucoseverlagende middelen (sulfonylureumderivaten) of langwerkende insulinepreparaten, vanwege de lange halfwaardetijd. Maak na correctie laagdrempelig een ECG: bij diabetes kan een infarct voorkomen zonder de typerende klachten.",
           "pagina": "protocollen/036-hypoglykemie"
         }
       ],
@@ -811,9 +811,9 @@
             "brandweer": "Niet nodig: ze kan in de trapstoel naar beneden."
           }
         },
-        "uitleg": "Een jonge diabeet die braakt en suf wordt: denk aan DKA, maar sluit een hypo uit. Glucose meten kan met je basisuitrusting. Zuurstof is hier niet direct nodig: haar saturatie zal goed zijn, de snelle ademhaling is compensatie."
+        "uitleg": "Een jonge diabeet die braakt en suf wordt: denk aan DKA, maar sluit een hypo uit. Glucose meten kan met je basisuitrusting. Snel ademen hoort bij de alarmsymptomen van een DKA (leerboek H35). Of ze zuurstof nodig heeft, bepaal je op haar saturatie."
       },
-      "terPlaatse": "Een jonge vrouw ligt in bed naast een emmer. Ze ademt diep en snel. Er hangt een zoete, fruitige geur in de kamer.",
+      "terPlaatse": "Een jonge vrouw ligt in bed naast een emmer. Ze ademt diep en snel.",
       "driehoek": {
         "houding": {
           "tekst": "Ligt in bed, suf, reageert traag.",
@@ -835,7 +835,7 @@
         "B": "AF 30/min, diep (Kussmaul), SpO2 99%. Auscultatie: Vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
         "C": "Pols 124/min, RR 98/60. Droge slijmvliezen, CRT 3 s.",
         "D": "Alert maar suf (A), EMV 14 (E3M6V5). Pupillen: Isocoor, reageren op licht.",
-        "E": "Acetongeur. Geen huidafwijkingen."
+        "E": "Geen huidafwijkingen."
       },
       "afwijkend": [
         "B",
@@ -877,7 +877,7 @@
             {
               "tekst": "Hyperosmolair hyperglykemisch syndroom (HHS)",
               "juist": false,
-              "feedback": "HHS past bij insuline-ongevoeligheid (type 2) met vooral ernstige dehydratie en glucose meestal > 30 mmol/l. Kussmaul en acetongeur wijzen op ketoacidose."
+              "feedback": "HHS past bij insuline-ongevoeligheid (type 2) met vooral ernstige dehydratie en glucose meestal > 30 mmol/l. Zij heeft type 1, en haar buikpijn, braken en Kussmaul-ademhaling passen bij een DKA."
             },
             {
               "tekst": "Gastro-enteritis",
@@ -888,7 +888,7 @@
               "juist": false
             }
           ],
-          "uitleg": "Type 1, insulinetekort door een pompstoring, braken, Kussmaul-ademhaling en acetongeur: DKA. De glucose hoeft bij DKA niet extreem hoog te zijn.",
+          "uitleg": "Type 1, insulinetekort door een pompstoring, buikpijn, braken, Kussmaul-ademhaling en een hoge glucose: DKA. De glucose hoeft bij DKA niet extreem hoog te zijn.",
           "pagina": "protocollen/033-hyperglykemie"
         },
         {
@@ -942,35 +942,9 @@
           ],
           "uitleg": "Afkapwaarde: bloedglucose > 14 mmol/l. Bij HHS is de glucose meestal fors verhoogd, > 30 mmol/l.",
           "pagina": "protocollen/033-hyperglykemie"
-        },
-        {
-          "soort": "kennis",
-          "vraag": "Waarom ademt ze zo diep en snel?",
-          "opties": [
-            {
-              "tekst": "Ze compenseert een metabole acidose door CO2 uit te blazen (Kussmaul)",
-              "juist": true
-            },
-            {
-              "tekst": "Ze is hypoxisch door een longontsteking en ademt daarom sneller",
-              "juist": false,
-              "feedback": "Haar saturatie is 99%."
-            },
-            {
-              "tekst": "Ze heeft een paniekaanval en hyperventileert door de buikpijn",
-              "juist": false
-            },
-            {
-              "tekst": "De hoge glucose prikkelt direct haar ademhalingscentrum",
-              "juist": false,
-              "feedback": "De ademhaling wordt gedreven door de zuurgraad (ketonen), niet door de glucose zelf."
-            }
-          ],
-          "uitleg": "Ketonen maken het bloed zuur. Het lichaam compenseert respiratoir met een diepe, snelle ademhaling. Geef deze patiënte dus geen 'zakje' of ademinstructie om rustiger te ademen.",
-          "pagina": "protocollen/033-hyperglykemie"
         }
       ],
-      "nabespreking": "Een jonge diabeet met 'buikgriep' kan een DKA hebben. De ademhaling is een compensatie, geen probleem op zich. Geef vocht en vervoer.",
+      "nabespreking": "Een jonge diabeet met 'buikgriep' kan een DKA hebben. Let op de alarmsymptomen uit het leerboek (H35): buikpijn, misselijkheid en braken, snel ademhalen (al dan niet Kussmaul) en uitdroging, samen met een verhoogde glucose. Geef vocht en vervoer.",
       "bron": "LPA 11: Hyperglykemie",
       "controleren": [
         {
@@ -1121,12 +1095,12 @@
             {
               "tekst": "Perifere aangezichtsverlamming (Bell)",
               "juist": false,
-              "feedback": "Ook zijn arm zakt weg en zijn spraak is gestoord. Dat past niet bij alleen een aangezichtszenuw."
+              "feedback": "Ook zijn arm zakt weg en zijn spraak is gestoord. De FAST-test is afwijkend: je volgt het protocol Beroerte."
             },
             {
               "tekst": "Migraine met aura en spraakstoornis",
               "juist": false,
-              "feedback": "Plotselinge uitval bij een man van 71 met atriumfibrilleren is een beroerte tot het tegendeel is bewezen."
+              "feedback": "De uitval ontstond plotseling en de FAST-test is afwijkend: je volgt het protocol Beroerte."
             }
           ],
           "uitleg": "Een hangende mondhoek, een wegzakkende arm en een gestoorde spraak: de FAST-test is afwijkend en de klachten bestaan nog. Je kunt ter plaatse niet zien of het een infarct of een bloeding is. Je gaat verder met het protocol Beroerte.",
@@ -1175,10 +1149,10 @@
             {
               "tekst": "Het tijdstip waarop hij vanochtend wakker werd en opstond",
               "juist": false,
-              "feedback": "Alleen als hij bij het wakker worden al klachten had (wake-up stroke) is het laatst-goed-gezien-tijdstip het moment van in slaap vallen."
+              "feedback": "Zijn vrouw zag hem om 07:50 uur nog zonder klachten. Dat tijdstip geef je door."
             }
           ],
-          "uitleg": "Het tijdvenster voor trombolyse en trombectomie rekent vanaf het moment dat de patiënt voor het laatst klachtenvrij is gezien. Een wake-up stroke valt in het LPA onder symptomen < 24 uur.",
+          "uitleg": "Vraag wanneer de klachten zijn ontstaan. Is dat niet bekend, dan geef je door wanneer de patiënt voor het laatst zonder klachten is gezien (leerboek H49). Het effect van de behandeling neemt snel af met de tijd. Een wake-up stroke valt in het LPA onder symptomen < 24 uur.",
           "pagina": "protocollen/013-beroerte"
         },
         {
@@ -1232,7 +1206,7 @@
           "pagina": "protocollen/045-keuze-ziekenhuis-non-trauma"
         }
       ],
-      "nabespreking": "Time is brain: weinig tijd ter plaatse, glucose uitsluiten, tijdstip laatst goed gezien vastleggen, en het antistollingsgebruik doorgeven (dat is belangrijk voor de keuze trombolyse). Neem bij voorkeur een familielid mee voor de anamnese. Leerboek H49: een zeer hoge bloeddruk behandel je in deze fase niet; reperfusie is ook na 4,5 - 6 uur soms nog mogelijk, dus ook een onbekend begintijdstip is geen reden tot uitstel.",
+      "nabespreking": "Time is brain: weinig tijd ter plaatse, glucose uitsluiten, tijdstip laatst goed gezien vastleggen, en het antistollingsgebruik doorgeven (dat geeft een aanwijzing of een bloeding dan wel een infarct de oorzaak is). Leerboek H49: een zeer hoge bloeddruk behandel je in deze fase niet; reperfusie is ook na 4,5 - 6 uur soms nog mogelijk, dus ook een onbekend begintijdstip is geen reden tot uitstel.",
       "controleren": [
         {
           "tekst": "Het leerboek legt uit waarom je naar antistolling vraagt en hoe je het ziekenhuis kiest. Controleer welke afspraken jouw regio heeft.",
@@ -1427,7 +1401,7 @@
             {
               "tekst": "Eerst een infuus prikken, dan midazolam 5 mg i.v.",
               "juist": false,
-              "feedback": "Prikken bij een schokkende patiënt kost tijd. Intranasaal of i.m. is hier de snelste weg."
+              "feedback": "Is i.v. niet beschikbaar, dan geef je volgens het protocol midazolam 10 mg intranasaal of i.m."
             },
             {
               "tekst": "Nog 5 minuten afwachten, de meeste insulten stoppen vanzelf",
@@ -1490,7 +1464,7 @@
           "pagina": "protocollen/043-inzet-mmt"
         }
       ],
-      "nabespreking": "Bij een langdurig insult is couperen de belangrijkste A- en B-interventie. Tijd telt: intranasaal of i.m. is vaak sneller dan eerst een infuus. Denk vooruit aan het MMT als de tweede gift niet werkt.",
+      "nabespreking": "Bij een langdurig insult is couperen de belangrijkste A- en B-interventie. Is er geen i.v.-toegang, geef midazolam dan intranasaal of i.m. Denk vooruit aan het MMT als de tweede gift niet werkt.",
       "bron": "LPA 11: Convulsie, Inzet MMT"
     },
     {
@@ -1577,7 +1551,7 @@
           "afwijkend": false
         },
         "huid": {
-          "tekst": "Bleek, droog, bruinig getint.",
+          "tekst": "Bleek en droog.",
           "afwijkend": true
         },
         "zorgelijk": true,
@@ -1588,7 +1562,7 @@
         "B": "AF 20/min, SpO2 97%. Auscultatie: vesiculair ademgeruis beiderzijds.",
         "C": "Pols 122/min, RR 78/42. CRT 4 s. Droge slijmvliezen.",
         "D": "EMV 13 (E3M6V4). Pupillen: isocoor, reageren op licht. Geen uitval.",
-        "E": "Huid wat donker getint, ook in de handlijnen."
+        "E": "Geen huidafwijkingen."
       },
       "afwijkend": [
         "C",
