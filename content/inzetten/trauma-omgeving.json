@@ -2924,14 +2924,14 @@
         ],
         "bevindingen": {
           "kern": [
-            "d_uitval"
+            "d_uitval",
+            "e_letsel"
           ],
           "ok": [
             "c_brady",
             "c_hypo",
             "b_brady",
             "b_arbeid",
-            "e_letsel",
             "e_koud"
           ]
         },
@@ -2991,7 +2991,8 @@
       "afwijkend": [
         "B",
         "C",
-        "D"
+        "D",
+        "E"
       ],
       "onderzoek": {
         "wervel": {

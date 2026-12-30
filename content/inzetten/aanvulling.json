@@ -947,9 +947,10 @@
           }
         ],
         "bevindingen": {
-          "kern": [],
+          "kern": [
+            "e_letsel"
+          ],
           "ok": [
-            "e_letsel",
             "c_tachy"
           ]
         },
@@ -1168,12 +1169,12 @@
           "kern": [
             "d_verward",
             "c_tachy",
-            "e_koorts"
+            "e_koorts",
+            "e_letsel"
           ],
           "ok": [
             "b_tachy",
-            "c_hyper",
-            "e_letsel"
+            "c_hyper"
           ]
         },
         "materiaal": {
