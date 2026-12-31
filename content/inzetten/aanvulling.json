@@ -1815,6 +1815,10 @@
         "D"
       ],
       "onderzoek": {
+        "ecg12": {
+          "uitkomst": "Niet gemaakt: tijdens de reanimatie beoordeel je elke 2 minuten het ritme op de defibrillator. Een 12-afleidingen-ECG hoort pas na ROSC.",
+          "belang": "later"
+        },
         "sample": {
           "uitkomst": "Thuiszorg en dochter: ernstig hartfalen, in de palliatieve fase. De thuiszorg was er gisteravond om 22.00 uur nog. Het zorgdossier bevat een schriftelijke, door haar zelf ondertekende niet-reanimeerverklaring, ook opgenomen in het individueel behandelplan van de huisarts.",
           "belang": "kern",

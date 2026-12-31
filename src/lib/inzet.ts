@@ -73,8 +73,8 @@ export type Inzet = {
   /** primary survey; zonder uitkomsten van metingen uit ONDERZOEK (temperatuur, glucose, NRS, EtCO2): die kiest de gebruiker zelf */
   abcde: Record<Letter, string>;
   afwijkend: Letter[];
-  /** hetero (alleen bij sample): de patiënt kan zelf niet (betrouwbaar) antwoorden, de uitkomst komt van omstanders, familie of een SOS-kaart */
-  onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig"; hetero?: boolean }>;
+  /** later = hoort nu nog niet (12-afleidingen-ECG tijdens een reanimatie); de uitkomst legt uit waarom. hetero (alleen bij sample): de patiënt kan zelf niet (betrouwbaar) antwoorden, de uitkomst komt van omstanders, familie of een SOS-kaart */
+  onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig" | "later"; hetero?: boolean }>;
   vragen: InzetVraag[];
   nabespreking: string;
   /** punten die Yori nog moet controleren (onzeker of regionaal) */
@@ -254,9 +254,11 @@ export function scoreOnderzoek(inzet: Inzet, gekozen: string[]) {
   const kern = Object.entries(inzet.onderzoek).filter(([, v]) => v.belang === "kern").map(([id]) => id);
   const gemist = kern.filter((id) => !gekozen.includes(id));
   // laagdrempelig onderzoek (glucose, temperatuur, pijnscore) telt nooit als overbodig
-  const overbodig = gekozen.filter((id) => !inzet.onderzoek[id] && !LAAGDREMPELIG.includes(id));
-  const minuten = gekozen.reduce((s, id) => s + (ONDERZOEK.find((o) => o.id === id)?.min ?? 1), 0);
-  return { score: clamp((kern.length - gemist.length) / Math.max(1, kern.length) - 0.05 * overbodig.length), gemist, overbodig, minuten };
+  const overbodig = gekozen.filter((id) => (!inzet.onderzoek[id] || inzet.onderzoek[id].belang === "later") && !LAAGDREMPELIG.includes(id));
+  const minuten = gekozen.filter((id) => inzet.onderzoek[id]?.belang !== "later").reduce((s, id) => s + (ONDERZOEK.find((o) => o.id === id)?.min ?? 1), 0);
+  // zonder essentieel onderzoek valt er niets te missen: dan begin je op 100%
+  const basis = kern.length ? (kern.length - gemist.length) / kern.length : 1;
+  return { score: clamp(basis - 0.05 * overbodig.length), kern, gemist, overbodig, minuten };
 }
 
 export function totaalScore(pat: number, onderzoek: number, vragen: number) {

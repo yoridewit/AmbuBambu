@@ -1287,7 +1287,6 @@
         "bevindingen": {
           "kern": [
             "b_brady",
-            "c_irreg",
             "d_emv"
           ],
           "aanwezig": [
@@ -1296,6 +1295,7 @@
           "ok": [
             "a_obstr",
             "c_hypo",
+            "c_irreg",
             "b_hypox"
           ]
         },
@@ -1356,12 +1356,12 @@
       ],
       "onderzoek": {
         "etco2": {
-          "uitkomst": "Tijdens compressies 2,8 kPa. Na ROSC stijgt de EtCO2 naar 6,4 kPa.",
-          "belang": "kern"
+          "uitkomst": "2,8 kPa tijdens de compressies.",
+          "belang": "nuttig"
         },
         "ecg12": {
-          "uitkomst": "Na ROSC: sinusritme 98/min, ST-elevatie in II, III en aVF.",
-          "belang": "kern"
+          "uitkomst": "Niet gemaakt: tijdens de reanimatie beoordeel je elke 2 minuten het ritme op de defibrillator. Een 12-afleidingen-ECG hoort pas na ROSC.",
+          "belang": "later"
         },
         "glucose": {
           "uitkomst": "8,4 mmol/l.",
@@ -1431,7 +1431,7 @@
         },
         {
           "soort": "behandeling",
-          "situatie": "Na de 5e schok: ROSC. Pols 98/min, RR 104/62, SpO2 100% met FiO2 1,0 via het larynxmasker. Hij ademt nog niet zelf.",
+          "situatie": "Na de 5e schok: ROSC. Pols 98/min, RR 104/62, SpO2 100% met FiO2 1,0 via het larynxmasker, EtCO2 6,4 kPa. Hij ademt nog niet zelf.",
           "vraag": "Hoe beadem je hem nu?",
           "opties": [
             {
@@ -1459,6 +1459,7 @@
         },
         {
           "soort": "ziekenhuis",
+          "situatie": "Na ROSC maak je een 12-afleidingen-ECG: sinusritme 98/min, ST-elevatie in II, III en aVF.",
           "vraag": "Het ECG toont een inferieur infarct. Waar breng je hem heen?",
           "opties": [
             {
@@ -1487,6 +1488,7 @@
       ],
       "nabespreking": "De AED-periode telt mee: schokken op maximaal vermogen, en tel de AED-schokken mee voor amiodaron (na de 3e en de 5e defibrillatie). Adrenaline bij VF/VT pas in het 3e blok, bij PEA/asystolie zo snel mogelijk. Na ROSC: niet blijven hyperoxygeneren, normale EtCO2, 12-afleidingen-ECG, glucose, en bij een cardiale oorzaak overleg met het PCI-centrum.",
       "controleren": [
+        "Capnografie (EtCO2) is niet overal standaard. Het LPA noemt het niet in het protocol Reanimatie volwassene, maar streeft na ROSC wel naar normale expiratoire CO2-waarden. Kijk wat jouw regio gebruikt.",
         {
           "tekst": "Of je na ROSC eerst stabiliseert ter plaatse of direct vertrekt, en welke streefsaturatie je regio aanhoudt: het LPA noemt geen getal, het leerboek wel.",
           "citaten": [
