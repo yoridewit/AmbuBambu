@@ -19,6 +19,7 @@ import {
   ONDERZOEK,
   ONDERZOEK_LABEL,
   onderzoekLabel,
+  onderzoekUitkomst,
   ZIJDEN,
   hintPagina,
   benaming,
@@ -522,6 +523,11 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                         </Chip>
                       ))}
                     </div>
+                    {ONDERZOEK.filter((o) => o.groep === g && o.wat).map((o) => (
+                      <p key={o.id} className="text-xs text-slate-500">
+                        <b>{o.label}:</b> {o.wat}
+                      </p>
+                    ))}
                   </div>
                 ))}
                 <button onClick={() => setOnderzocht(true)} className="mt-2 w-full knop bg-ambu-blauw py-3 font-bold text-white">
@@ -533,7 +539,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 {onderzoek.length === 0 && <li className="text-sm text-slate-500">Je hebt geen aanvullend onderzoek gedaan.</li>}
                 {onderzoek.map((id) => {
                   const r = inzet.onderzoek[id];
-                  const badge = !r
+                  const badge = !r || r.belang === "weinig"
                     ? LAAGDREMPELIG.includes(id)
                       ? { t: "laagdrempelig", c: "bg-slate-200 text-slate-700", rand: "border-slate-300" }
                       : { t: "weinig toegevoegd", c: "bg-slate-200 text-slate-600", rand: "border-slate-200" }
@@ -548,7 +554,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                         <b className="text-slate-700">{onderzoekLabel(inzet, id)}</b>
                         <span className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-semibold ${badge.c}`}>{badge.t}</span>
                       </div>
-                      {r ? r.uitkomst : "Geen bijzonderheden."}
+                      {onderzoekUitkomst(inzet, id)}
                     </li>
                   );
                 })}
@@ -704,7 +710,7 @@ function BevindingenTotDusver({
                   <b>{onderzoekLabel(inzet, id)}:</b> {inzet.onderzoek[id].uitkomst}
                 </li>
               ))}
-              {zonderUitkomst.length > 0 && <li className="text-slate-500">Geen bijzonderheden: {zonderUitkomst.map((id) => onderzoekLabel(inzet, id)).join(", ")}.</li>}
+              {zonderUitkomst.length > 0 && <li className="text-slate-500">Geen nieuwe bevindingen: {zonderUitkomst.map((id) => onderzoekLabel(inzet, id)).join(", ")}.</li>}
             </ul>
           </div>
         )}

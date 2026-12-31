@@ -92,6 +92,12 @@ Wijst de melding op een (mogelijke) reanimatie, dan is de urgentie altijd `"A0"`
 
 Kan de patiënt in een inzet zelf niet (betrouwbaar) antwoorden, zet dan `"hetero": true` bij `onderzoek.sample`. De keuze heet dan heteroanamnese. Noem in de uitkomst van wie of waaruit de informatie komt, en geef `"belang": "kern"` alleen als die informatie je werkdiagnose of beleid verandert.
 
+### Uitkomsten van aanvullend onderzoek
+
+Kiest iemand een onderzoek dat niet in `onderzoek` staat, dan verschijnt "Geen nieuwe bevindingen naast je primary survey." Klopt dat niet met de rest van de casus (de patiënt heeft wel pijn, of is niet te testen), geef het onderzoek dan een eigen uitkomst. Voegt het voor het beleid weinig toe, gebruik dan `"belang": "weinig"`: de uitkomst verschijnt, de score blijft gelijk aan een onderzoek dat niet in de casus staat.
+
+`buik` is het gerichte buikonderzoek bij buikklachten, zwangerschap en kraambed; `vierb` is het snelle onderzoek bij trauma. Staat `vierb` in een casus, zet `buik` er dan ook in als `"nuttig"`, zodat beide kiezen geen punten kost.
+
 ## Techniek
 
 Next.js 16 (App Router, statisch gegenereerd), Tailwind CSS 4, Firebase Auth + Firestore, react-markdown. Slimme herhaling: een vereenvoudigde SM-2 (`src/lib/srs.ts`).

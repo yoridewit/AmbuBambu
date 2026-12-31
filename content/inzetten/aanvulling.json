@@ -344,6 +344,10 @@
         "glucose": {
           "uitkomst": "4,8 mmol/l.",
           "belang": "nuttig"
+        },
+        "ecg12": {
+          "uitkomst": "Regelmatige smalcomplextachycardie 270/min, geen P-toppen zichtbaar.",
+          "belang": "nuttig"
         }
       },
       "vragen": [
@@ -1243,6 +1247,26 @@
           "uitkomst": "Politie en een vriend: hij heeft vanavond veel cocaïne gebruikt. Verder niets bekend over ziektes of medicatie.",
           "belang": "nuttig",
           "hetero": true
+        },
+        "ecg12": {
+          "uitkomst": "Niet te maken: hij is te onrustig.",
+          "belang": "weinig"
+        },
+        "pijn": {
+          "uitkomst": "Niet te scoren: hij is niet aanspreekbaar.",
+          "belang": "weinig"
+        },
+        "fast": {
+          "uitkomst": "Niet uit te voeren: hij is te onrustig en volgt geen opdrachten op.",
+          "belang": "weinig"
+        },
+        "meningeaal": {
+          "uitkomst": "Niet uit te voeren: hij is te onrustig en volgt geen opdrachten op.",
+          "belang": "weinig"
+        },
+        "wervel": {
+          "uitkomst": "Niet betrouwbaar te beoordelen: hij is ernstig verward en onrustig.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -1430,6 +1454,10 @@
         "sample": {
           "uitkomst": "Hartinfarct 5 jaar geleden, ICD sinds 3 jaar. Nooit eerder geschokt. Bekend met paroxismaal atriumfibrilleren, gebruikt metoprolol en apixaban. Heeft vandaag zijn metoprolol vergeten.",
           "belang": "kern"
+        },
+        "pijn": {
+          "uitkomst": "Pijn op de borst op het moment van een schok.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -1828,6 +1856,22 @@
           "uitkomst": "Thuiszorg en dochter: ernstig hartfalen, in de palliatieve fase. De thuiszorg was er gisteravond om 22.00 uur nog. Het zorgdossier bevat een schriftelijke, door haar zelf ondertekende niet-reanimeerverklaring, ook opgenomen in het individueel behandelplan van de huisarts.",
           "belang": "kern",
           "hetero": true
+        },
+        "pijn": {
+          "uitkomst": "Niet te beoordelen tijdens de reanimatie.",
+          "belang": "weinig"
+        },
+        "fast": {
+          "uitkomst": "Niet te beoordelen tijdens de reanimatie.",
+          "belang": "weinig"
+        },
+        "wervel": {
+          "uitkomst": "Niet te beoordelen tijdens de reanimatie.",
+          "belang": "weinig"
+        },
+        "etco2": {
+          "uitkomst": "Nog niet gemeten: er is nog geen beademing via een masker of tube.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -2065,6 +2109,14 @@
         },
         "temp": {
           "uitkomst": "36,2 °C.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "NRS 4, in beide schouders, begonnen binnen een uur na de duik.",
+          "belang": "nuttig"
+        },
+        "extremiteit": {
+          "uitkomst": "Benen: tintelingen en verminderd gevoel beiderzijds, kracht normaal. Beide schouders pijnlijk. Geen letsel.",
           "belang": "nuttig"
         }
       },
