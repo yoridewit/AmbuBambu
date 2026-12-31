@@ -20,16 +20,31 @@
             "past": true
           },
           {
-            "tekst": "Wervelletsel",
+            "tekst": "Traumatisch letsel wervelkolom",
             "past": true
           },
           {
-            "tekst": "Medische oorzaak van de val (onwel, hypo, beroerte, ritmestoornis)",
+            "tekst": "Collaps / syncope",
             "past": true
           },
           {
             "tekst": "Paniekaanval",
             "past": false
+          },
+          {
+            "tekst": "Hypoglykemie",
+            "past": true,
+            "neutraal": true
+          },
+          {
+            "tekst": "Beroerte",
+            "past": true,
+            "neutraal": true
+          },
+          {
+            "tekst": "Ritmestoornis (bradycardie / tachycardie)",
+            "past": true,
+            "neutraal": true
           }
         ],
         "bevindingen": {
@@ -266,11 +281,11 @@
             "past": true
           },
           {
-            "tekst": "Wervelletsel",
+            "tekst": "Traumatisch letsel wervelkolom",
             "past": true
           },
           {
-            "tekst": "Inwendig bloedverlies (thorax, buik, bekken)",
+            "tekst": "Verbloeding / hypovolemische shock",
             "ook": [
               "Buiktrauma stomp"
             ],
@@ -558,14 +573,6 @@
             "past": true
           },
           {
-            "tekst": "Epiduraal hematoom",
-            "past": true
-          },
-          {
-            "tekst": "Hersenschudding",
-            "past": true
-          },
-          {
             "tekst": "Migraine",
             "past": false
           }
@@ -792,15 +799,15 @@
             "past": true
           },
           {
-            "tekst": "Wervelletsel",
+            "tekst": "Traumatisch letsel wervelkolom",
             "past": true
           },
           {
-            "tekst": "Kindermishandeling (verhaal past niet bij letsel)",
+            "tekst": "Huiselijk geweld / kindermishandeling",
             "past": true
           },
           {
-            "tekst": "Koortsconvulsie",
+            "tekst": "Convulsie",
             "past": false
           }
         ],
@@ -1027,15 +1034,11 @@
             "past": true
           },
           {
-            "tekst": "Hoofdwond of hematoom zonder hersenletsel",
+            "tekst": "Collaps / syncope",
             "past": true
           },
           {
-            "tekst": "Medische oorzaak (duizeligheid, syncope)",
-            "past": true
-          },
-          {
-            "tekst": "Wervelletsel",
+            "tekst": "Traumatisch letsel wervelkolom",
             "past": false
           }
         ],
@@ -1227,15 +1230,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Arteriële bloeding met hypovolemische shock",
+            "tekst": "Verbloeding / hypovolemische shock",
             "past": true
           },
           {
-            "tekst": "Pees- of zenuwletsel",
-            "past": true
-          },
-          {
-            "tekst": "Amputatieletsel",
+            "tekst": "Extremiteitenletsel",
             "past": true
           },
           {
@@ -1479,11 +1478,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Bekkenletsel met inwendige bloeding",
+            "tekst": "Bekkenletsel",
             "past": true
           },
           {
-            "tekst": "Wervelletsel",
+            "tekst": "Traumatisch letsel wervelkolom",
             "past": true
           },
           {
@@ -1494,7 +1493,7 @@
             "past": true
           },
           {
-            "tekst": "Femurfractuur",
+            "tekst": "Extremiteitenletsel",
             "past": true
           },
           {
@@ -1783,21 +1782,24 @@
         "tekst": "Uitgaansgebied, 02:30 uur. Man, ongeveer 28 jaar, neergestoken in de borst na een ruzie. Dader mogelijk nog in de buurt."
       },
       "pat": {
+        "oorzaak": {
+          "hypothese": "Obstructieve shock",
+          "tekst": "Spanningspneumothorax links: geen ademgeruis links, SpO2 85% en gestuwde halsvenen."
+        },
         "hypothesen": [
           {
-            "tekst": "Spanningspneumothorax",
+            "tekst": "Obstructieve shock",
+            "past": true,
+            "ook": [
+              "Pneumothorax"
+            ]
+          },
+          {
+            "tekst": "Verbloeding / hypovolemische shock",
             "past": true
           },
           {
-            "tekst": "Harttamponade",
-            "past": true
-          },
-          {
-            "tekst": "Hemothorax / verbloeding",
-            "past": true
-          },
-          {
-            "tekst": "Intoxicatie (alcohol/drugs)",
+            "tekst": "Intoxicatie",
             "past": true
           },
           {
@@ -1807,6 +1809,11 @@
           {
             "tekst": "Circulatiestilstand",
             "past": true
+          },
+          {
+            "tekst": "Penetrerend letsel",
+            "past": true,
+            "algemeen": true
           }
         ],
         "bevindingen": {
@@ -2062,7 +2069,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Opiaatintoxicatie",
+            "tekst": "Intoxicatie",
             "past": true
           },
           {
@@ -2070,11 +2077,7 @@
             "past": true
           },
           {
-            "tekst": "Hoofdletsel",
-            "past": true
-          },
-          {
-            "tekst": "Andere intoxicatie (alcohol, GHB, medicatie)",
+            "tekst": "Traumatisch hoofd-/hersenletsel",
             "past": true
           },
           {
@@ -2336,11 +2339,11 @@
             "past": true
           },
           {
-            "tekst": "Val met heupfractuur",
+            "tekst": "Extremiteitenletsel",
             "past": true
           },
           {
-            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
+            "tekst": "Beroerte",
             "past": true
           },
           {
@@ -2613,27 +2616,19 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Brandwonden (thermisch letsel)",
+            "tekst": "Brandwonden",
             "past": true
           },
           {
-            "tekst": "Inhalatieletsel",
+            "tekst": "Intoxicatie",
             "past": true
           },
           {
-            "tekst": "CO-intoxicatie",
-            "past": true
-          },
-          {
-            "tekst": "Cyanide-intoxicatie",
-            "past": true
-          },
-          {
-            "tekst": "Anafylaxie",
+            "tekst": "Allergie / anafylaxie",
             "past": false
           },
           {
-            "tekst": "Hyperventilatie",
+            "tekst": "Paniekaanval",
             "past": false
           }
         ],
@@ -2925,27 +2920,26 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Cervicaal ruggenmergletsel",
-            "past": true
-          },
-          {
-            "tekst": "Neurogene shock",
-            "past": true
+            "tekst": "Ruggenmergletsel / neurogene shock",
+            "past": true,
+            "ook": [
+              "Traumatisch letsel wervelkolom"
+            ]
           },
           {
             "tekst": "Traumatisch hoofd-/hersenletsel",
             "past": true
           },
           {
-            "tekst": "Verdrinking / aspiratie",
+            "tekst": "Verdrinking",
             "past": true
           },
           {
-            "tekst": "Hypovolemische shock",
+            "tekst": "Verbloeding / hypovolemische shock",
             "past": false
           },
           {
-            "tekst": "Hyperventilatie",
+            "tekst": "Paniekaanval",
             "past": false
           }
         ],
@@ -3186,7 +3180,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Hyperthermie / hitteberoerte",
+            "tekst": "Hyperthermie",
             "past": true
           },
           {
@@ -3198,7 +3192,7 @@
             "past": true
           },
           {
-            "tekst": "Circulatiestilstand door een ritmestoornis",
+            "tekst": "Circulatiestilstand",
             "past": false
           },
           {
