@@ -525,7 +525,9 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                       : { t: "weinig toegevoegd", c: "bg-slate-200 text-slate-600", rand: "border-slate-200" }
                     : r.belang === "kern"
                       ? { t: "essentieel", c: "bg-green-100 text-green-800", rand: "border-green-400" }
-                      : { t: "nuttig", c: "bg-ambu-blauw/10 text-ambu-blauw", rand: "border-ambu-blauw/40" };
+                      : r.belang === "later"
+                        ? { t: "nu nog niet", c: "bg-slate-200 text-slate-600", rand: "border-slate-200" }
+                        : { t: "nuttig", c: "bg-ambu-blauw/10 text-ambu-blauw", rand: "border-ambu-blauw/40" };
                   return (
                     <li key={id} className={`rounded-xl border-l-4 bg-slate-50 p-3 text-sm ${badge.rand} ${r ? "" : "text-slate-400"}`}>
                       <div className="mb-1 flex items-center justify-between gap-2">
@@ -541,7 +543,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                     <b>Gemist (essentieel):</b> {ond.gemist.map((id) => onderzoekLabel(inzet, id)).join(", ")}. De uitkomst zie je in de nabespreking.
                   </li>
                 ) : (
-                  <li className="rounded-xl bg-green-50 p-3 text-sm text-green-900">Je hebt al het essentiële onderzoek gedaan.</li>
+                  <li className="rounded-xl bg-green-50 p-3 text-sm text-green-900">{ond.kern.length ? "Je hebt al het essentiële onderzoek gedaan." : "In deze casus is geen aanvullend onderzoek essentieel."}</li>
                 )}
                 <li className="text-xs text-slate-500">
                   Score onderzoek: <b>{Math.round(ond.score * 100)}%</b>. Essentieel = nodig voor je werkdiagnose of beleid. Nuttig en laagdrempelig (glucose, temperatuur,

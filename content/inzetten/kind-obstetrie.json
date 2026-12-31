@@ -1828,6 +1828,10 @@
         "E"
       ],
       "onderzoek": {
+        "ecg12": {
+          "uitkomst": "Niet gemaakt: tijdens de reanimatie beoordeel je elke 2 minuten het ritme op de defibrillator. Een 12-afleidingen-ECG hoort pas na ROSC.",
+          "belang": "later"
+        },
         "temp": {
           "uitkomst": "Kerntemperatuur 33,0 °C.",
           "belang": "kern"
