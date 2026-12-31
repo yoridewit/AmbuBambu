@@ -1785,7 +1785,8 @@
             "b_hypox",
             "a_obstr",
             "c_hypo",
-            "b_brady"
+            "b_brady",
+            "e_letsel"
           ]
         },
         "materiaal": {
