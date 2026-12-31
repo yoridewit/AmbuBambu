@@ -38,9 +38,11 @@
             "d_verward",
             "e_letsel"
           ],
-          "ok": [
+          "aanwezig": [
             "c_hyper",
-            "c_bloed",
+            "c_bloed"
+          ],
+          "ok": [
             "e_pijn",
             "a_obstr",
             "a_secreet",
@@ -292,18 +294,20 @@
             "d_emv",
             "e_letsel"
           ],
-          "ok": [
+          "aanwezig": [
             "a_secreet",
             "b_brady",
             "b_hypox",
-            "b_asym",
             "c_brady",
             "c_hyper",
+            "c_bloed",
+            "d_uitval"
+          ],
+          "ok": [
+            "b_asym",
             "c_hypo",
             "c_tachy",
             "c_perifeer",
-            "c_bloed",
-            "d_uitval",
             "d_insult",
             "e_pijn"
           ]
@@ -575,14 +579,17 @@
             "d_emv",
             "e_letsel"
           ],
+          "aanwezig": [
+            "c_hyper",
+            "c_perifeer",
+            "e_pijn"
+          ],
           "ok": [
             "d_verward",
             "d_uitval",
             "d_insult",
             "c_brady",
-            "c_hyper",
             "a_secreet",
-            "e_pijn",
             "b_brady"
           ]
         },
@@ -808,10 +815,12 @@
           "kern": [
             "e_letsel"
           ],
+          "aanwezig": [
+            "e_pijn"
+          ],
           "ok": [
             "d_verward",
             "d_emv",
-            "e_pijn",
             "a_secreet",
             "c_tachy"
           ]
@@ -1043,9 +1052,11 @@
           "kern": [
             "e_letsel"
           ],
-          "ok": [
-            "e_pijn",
+          "aanwezig": [
             "c_hyper",
+            "e_pijn"
+          ],
+          "ok": [
             "c_bloed",
             "d_verward"
           ]
@@ -1251,10 +1262,12 @@
             "c_perifeer",
             "e_letsel"
           ],
-          "ok": [
+          "aanwezig": [
             "b_tachy",
-            "e_pijn",
             "d_verward",
+            "e_pijn"
+          ],
+          "ok": [
             "d_emv"
           ]
         },
@@ -1515,8 +1528,10 @@
             "e_letsel",
             "e_pijn"
           ],
+          "aanwezig": [
+            "b_tachy"
+          ],
           "ok": [
-            "b_tachy",
             "b_hypox",
             "b_asym",
             "b_arbeid",
@@ -1819,9 +1834,11 @@
             "c_perifeer",
             "e_letsel"
           ],
+          "aanwezig": [
+            "d_verward"
+          ],
           "ok": [
             "b_arbeid",
-            "d_verward",
             "d_emv",
             "c_bloed",
             "a_secreet",
@@ -2093,14 +2110,17 @@
             "b_hypox",
             "d_emv"
           ],
-          "ok": [
+          "aanwezig": [
             "c_brady",
+            "c_perifeer",
+            "e_huid"
+          ],
+          "ok": [
             "e_koud",
             "e_letsel",
             "a_secreet",
             "c_hypo",
-            "d_insult",
-            "e_huid"
+            "d_insult"
           ]
         },
         "materiaal": {
@@ -2360,14 +2380,16 @@
             "e_koud",
             "e_letsel"
           ],
+          "aanwezig": [
+            "b_brady",
+            "b_hypox",
+            "c_perifeer",
+            "e_pijn"
+          ],
           "ok": [
             "c_hypo",
             "d_verward",
-            "b_hypox",
-            "b_brady",
-            "e_pijn",
-            "c_irreg",
-            "c_perifeer"
+            "c_irreg"
           ]
         },
         "materiaal": {
@@ -2644,13 +2666,16 @@
             "e_pijn",
             "e_huid"
           ],
+          "aanwezig": [
+            "b_tachy",
+            "c_tachy",
+            "c_hyper",
+            "d_verward"
+          ],
           "ok": [
             "a_stridor",
-            "b_tachy",
             "b_hypox",
-            "b_geluid",
-            "c_tachy",
-            "d_verward"
+            "b_geluid"
           ]
         },
         "materiaal": {
@@ -2956,10 +2981,14 @@
             "d_uitval",
             "e_letsel"
           ],
-          "ok": [
-            "c_brady",
-            "c_hypo",
+          "aanwezig": [
+            "b_tachy",
             "b_brady",
+            "b_hypox",
+            "c_brady",
+            "c_hypo"
+          ],
+          "ok": [
             "b_arbeid",
             "e_koud"
           ]
@@ -3215,10 +3244,13 @@
             "c_tachy",
             "e_huid"
           ],
-          "ok": [
+          "aanwezig": [
             "b_tachy",
             "c_hypo",
-            "d_emv",
+            "c_perifeer",
+            "d_emv"
+          ],
+          "ok": [
             "d_insult"
           ]
         },

@@ -45,8 +45,10 @@
             "c_hypo",
             "e_huid"
           ],
+          "aanwezig": [
+            "d_verward"
+          ],
           "ok": [
-            "d_verward",
             "d_emv",
             "b_arbeid",
             "a_obstr",
@@ -293,12 +295,14 @@
             "d_verward",
             "e_koorts"
           ],
+          "aanwezig": [
+            "e_huid"
+          ],
           "ok": [
             "b_arbeid",
             "e_pijn",
             "c_irreg",
-            "d_uitval",
-            "e_huid"
+            "d_uitval"
           ]
         },
         "materiaal": {
@@ -545,6 +549,9 @@
             "d_emv",
             "d_verward"
           ],
+          "aanwezig": [
+            "c_hyper"
+          ],
           "ok": [
             "d_insult",
             "d_uitval",
@@ -787,10 +794,12 @@
             "c_perifeer",
             "d_emv"
           ],
-          "ok": [
+          "aanwezig": [
             "c_hypo",
+            "e_pijn"
+          ],
+          "ok": [
             "d_verward",
-            "e_pijn",
             "a_secreet",
             "e_koorts",
             "b_arbeid"
@@ -1515,8 +1524,10 @@
             "c_hypo",
             "d_emv"
           ],
+          "aanwezig": [
+            "c_perifeer"
+          ],
           "ok": [
-            "c_perifeer",
             "d_verward",
             "e_pijn",
             "e_koorts",

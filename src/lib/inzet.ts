@@ -46,8 +46,12 @@ export type Inzet = {
      * algemeen = passende overkoepelende term: telt mee als je hem kiest, maar geldt nooit als gemist
      */
     hypothesen: { tekst: string; past: boolean; ook?: string[]; algemeen?: boolean }[];
-    /** afwijkende bevindingen die je ter plaatse aantreft (kern) en die ook goed te verdedigen zijn (ok) */
-    bevindingen: { kern: string[]; ok?: string[] };
+    /**
+     * kern = hoofdbevindingen die je aantreft; ook gemeld als je ze niet verwachtte.
+     * aanwezig = bijbevindingen die je ook aantreft (grenzen: LPA Normaalwaarden); goed als je ze verwachtte, niet gemeld als je ze miste.
+     * ok = niet aangetroffen, maar bij dit beeld goed te verdedigen. Alles daarbuiten geldt als "past niet bij dit beeld".
+     */
+    bevindingen: { kern: string[]; aanwezig?: string[]; ok?: string[] };
     /** functie-id's uit ./materiaal.ts (niet: welke tas). kern = nodig, nuttig = goed te verdedigen, afgeraden = met reden */
     materiaal: { kern: string[]; nuttig?: string[]; afgeraden?: Record<string, string> };
     /** kern = hoort erbij, nuttig = goed te verdedigen; redenen per extra inzet voor de terugkoppeling */
@@ -205,7 +209,7 @@ export function scorePat(inzet: Inzet, k: PatKeuze) {
 
   const bv = inzet.pat.bevindingen;
   const bevGemist = bv.kern.filter((x) => !k.bevindingen.includes(x));
-  const bevOnterecht = k.bevindingen.filter((x) => !bv.kern.includes(x) && !(bv.ok ?? []).includes(x));
+  const bevOnterecht = k.bevindingen.filter((x) => !bv.kern.includes(x) && !(bv.aanwezig ?? []).includes(x) && !(bv.ok ?? []).includes(x));
   // verwachte bevindingen zijn een leermoment en tellen niet mee in de score
 
   const m = inzet.pat.materiaal;
