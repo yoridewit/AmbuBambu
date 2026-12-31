@@ -1302,7 +1302,9 @@
             "a_secreet",
             "c_tachy",
             "c_brady",
-            "e_letsel"
+            "e_letsel",
+            "b_geluid",
+            "d_insult"
           ]
         },
         "materiaal": {

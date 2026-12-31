@@ -1770,7 +1770,9 @@
             "a_obstr",
             "a_secreet",
             "b_hypox",
-            "c_hypo"
+            "c_hypo",
+            "b_geluid",
+            "c_brady"
           ]
         },
         "materiaal": {
