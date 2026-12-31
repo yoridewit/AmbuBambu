@@ -36,7 +36,7 @@
             "past": false
           },
           {
-            "tekst": "Exacerbatie COPD",
+            "tekst": "Exacerbatie astma / COPD",
             "past": false
           }
         ],
@@ -290,7 +290,7 @@
             "past": true
           },
           {
-            "tekst": "Exacerbatie COPD / astma",
+            "tekst": "Exacerbatie astma / COPD",
             "past": true
           },
           {
@@ -524,9 +524,13 @@
         "tekst": "Man, 74 jaar. Voelt zich sinds vanochtend duizelig en slap, is bijna flauwgevallen in de badkamer. Echtgenote belt."
       },
       "pat": {
+        "oorzaak": {
+          "hypothese": "Collaps / syncope",
+          "tekst": "Cardiogeen: het ECG toont een derdegraads AV-blok met een pols van 34/min."
+        },
         "hypothesen": [
           {
-            "tekst": "Cardiale ritmestoornis",
+            "tekst": "Ritmestoornis (bradycardie / tachycardie)",
             "past": true
           },
           {
@@ -538,12 +542,16 @@
             "past": true
           },
           {
-            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
+            "tekst": "Beroerte",
             "past": false
           },
           {
             "tekst": "Paniekaanval",
             "past": false
+          },
+          {
+            "tekst": "Collaps / syncope",
+            "past": true
           }
         ],
         "bevindingen": {
@@ -748,7 +756,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Tachycardie / ritmestoornis",
+            "tekst": "Ritmestoornis (bradycardie / tachycardie)",
             "past": true
           },
           {
@@ -764,7 +772,7 @@
             "past": false
           },
           {
-            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
+            "tekst": "Beroerte",
             "past": false
           }
         ],
@@ -987,7 +995,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Exacerbatie COPD",
+            "tekst": "Exacerbatie astma / COPD",
             "past": true
           },
           {
@@ -1242,26 +1250,38 @@
         "tekst": "Man, ongeveer 60 jaar, in elkaar gezakt in de kantine van de tennisclub. Omstanders reanimeren, de AED is aangesloten en heeft 2 schokken gegeven."
       },
       "pat": {
+        "oorzaak": {
+          "hypothese": "Circulatiestilstand",
+          "tekst": "Trombose (coronair) ligt hier het meest voor de hand: pijn op de borst vooraf en na ROSC ST-elevatie in II, III en aVF."
+        },
         "hypothesen": [
           {
-            "tekst": "Circulatiestilstand door een acuut coronair syndroom",
-            "past": true
-          },
-          {
-            "tekst": "Circulatiestilstand door een ritmestoornis",
+            "tekst": "Circulatiestilstand",
             "past": true
           },
           {
             "tekst": "Longembolie",
-            "past": true
+            "past": true,
+            "neutraal": true
           },
           {
             "tekst": "Hypoglykemie",
+            "past": true,
+            "neutraal": true
+          },
+          {
+            "tekst": "Collaps / syncope",
             "past": false
           },
           {
-            "tekst": "Vasovagale collaps / syncope",
-            "past": false
+            "tekst": "Acuut coronair syndroom",
+            "past": true,
+            "neutraal": true
+          },
+          {
+            "tekst": "Ritmestoornis (bradycardie / tachycardie)",
+            "past": true,
+            "neutraal": true
           }
         ],
         "bevindingen": {

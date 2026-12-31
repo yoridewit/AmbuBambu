@@ -16,11 +16,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Koortsconvulsie",
+            "tekst": "Convulsie",
             "past": true
           },
           {
-            "tekst": "Meningitis / sepsis",
+            "tekst": "Sepsis",
             "past": true
           },
           {
@@ -292,11 +292,11 @@
             "past": true
           },
           {
-            "tekst": "Astma-aanval",
+            "tekst": "Exacerbatie astma / COPD",
             "past": false
           },
           {
-            "tekst": "Anafylaxie",
+            "tekst": "Allergie / anafylaxie",
             "past": false
           }
         ],
@@ -504,15 +504,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Haemorrhagia post partum (HPP) door uterusatonie",
-            "past": true
-          },
-          {
-            "tekst": "Achtergebleven placentaresten",
-            "past": true
-          },
-          {
-            "tekst": "Baringsletsel / scheur",
+            "tekst": "Hemorraghia post partum (HPP)",
             "past": true
           },
           {
@@ -520,8 +512,13 @@
             "past": false
           },
           {
-            "tekst": "Pre-eclampsie",
+            "tekst": "(Pre-)eclampsie / hypertensieve aandoening",
             "past": false
+          },
+          {
+            "tekst": "Verbloeding / hypovolemische shock",
+            "past": true,
+            "neutraal": true
           }
         ],
         "bevindingen": {
@@ -782,15 +779,15 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Partus (natuurlijk verloop)",
+            "tekst": "Partus",
             "past": true
           },
           {
-            "tekst": "Bedreigde pasgeborene na de geboorte",
+            "tekst": "Pasgeborene (ondersteuning transitie / reanimatie)",
             "past": true
           },
           {
-            "tekst": "Haemorrhagia post partum (HPP)",
+            "tekst": "Hemorraghia post partum (HPP)",
             "past": true
           },
           {
@@ -798,11 +795,11 @@
             "past": true
           },
           {
-            "tekst": "Abruptio placentae",
+            "tekst": "Bloedverlies / buikpijn in zwangerschap",
             "past": false
           },
           {
-            "tekst": "Pre-eclampsie",
+            "tekst": "(Pre-)eclampsie / hypertensieve aandoening",
             "past": false
           }
         ],
@@ -1032,11 +1029,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Eclampsie (hypertensieve aandoening post partum)",
+            "tekst": "(Pre-)eclampsie / hypertensieve aandoening",
             "past": true
           },
           {
-            "tekst": "Epilepsie",
+            "tekst": "Convulsie",
             "past": true
           },
           {
@@ -1044,15 +1041,11 @@
             "past": true
           },
           {
-            "tekst": "Intracerebrale bloeding (CVA)",
+            "tekst": "Beroerte",
             "past": true
           },
           {
-            "tekst": "Koortsconvulsie",
-            "past": false
-          },
-          {
-            "tekst": "Haemorrhagia post partum (HPP)",
+            "tekst": "Hemorraghia post partum (HPP)",
             "past": false
           }
         ],
@@ -1293,19 +1286,15 @@
             "past": true
           },
           {
-            "tekst": "Foetale nood",
-            "past": true
-          },
-          {
-            "tekst": "Partus (natuurlijk verloop)",
+            "tekst": "Partus",
             "past": false
           },
           {
-            "tekst": "Abruptio placentae",
+            "tekst": "Bloedverlies / buikpijn in zwangerschap",
             "past": false
           },
           {
-            "tekst": "Pre-eclampsie",
+            "tekst": "(Pre-)eclampsie / hypertensieve aandoening",
             "past": false
           }
         ],
@@ -1500,15 +1489,15 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Ectopische zwangerschap (EUG), geruptureerd",
+            "tekst": "Bloedverlies / buikpijn in zwangerschap",
             "past": true
           },
           {
-            "tekst": "Vasovagale collaps / syncope",
+            "tekst": "Collaps / syncope",
             "past": true
           },
           {
-            "tekst": "Hypovolemische shock",
+            "tekst": "Verbloeding / hypovolemische shock",
             "past": true
           },
           {
@@ -1520,7 +1509,7 @@
             "past": false
           },
           {
-            "tekst": "Hyperventilatie",
+            "tekst": "Paniekaanval",
             "past": false
           }
         ],
@@ -1746,9 +1735,13 @@
         "tekst": "Jongen, 3 jaar, levenloos uit de tuinvijver gehaald. Vader is gestart met reanimeren. Hoe lang hij in het water lag is onbekend, maximaal 10 minuten."
       },
       "pat": {
+        "oorzaak": {
+          "hypothese": "Circulatiestilstand",
+          "tekst": "Hypoxie door de verdrinking. Hypothermie speelt mee: zijn kerntemperatuur is 33,0 °C."
+        },
         "hypothesen": [
           {
-            "tekst": "Circulatiestilstand na verdrinking",
+            "tekst": "Circulatiestilstand",
             "past": true
           },
           {
@@ -1756,16 +1749,24 @@
             "past": true
           },
           {
-            "tekst": "Hoofd- of wervelletsel (val in de vijver)",
-            "past": true
+            "tekst": "Traumatisch hoofd-/hersenletsel",
+            "past": true,
+            "ook": [
+              "Traumatisch letsel wervelkolom"
+            ]
           },
           {
-            "tekst": "Koortsconvulsie",
+            "tekst": "Convulsie",
             "past": false
           },
           {
-            "tekst": "Laryngitis subglottica",
+            "tekst": "Laryngitis subglottica (pseudokroep)",
             "past": false
+          },
+          {
+            "tekst": "Verdrinking",
+            "past": true,
+            "neutraal": true
           }
         ],
         "bevindingen": {

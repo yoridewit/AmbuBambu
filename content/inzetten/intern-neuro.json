@@ -15,11 +15,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Anafylaxie",
+            "tekst": "Allergie / anafylaxie",
             "past": true
           },
           {
-            "tekst": "Astma-aanval",
+            "tekst": "Exacerbatie astma / COPD",
             "past": true
           },
           {
@@ -268,7 +268,7 @@
             "past": true
           },
           {
-            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
+            "tekst": "Beroerte",
             "past": true
           },
           {
@@ -530,11 +530,11 @@
             "past": true
           },
           {
-            "tekst": "Postictale toestand na een insult",
+            "tekst": "Convulsie",
             "past": true
           },
           {
-            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
+            "tekst": "Beroerte",
             "past": true
           },
           {
@@ -767,11 +767,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Diabetische keto-acidose (hyperglykemie)",
+            "tekst": "Hyperglykemie",
             "past": true
           },
           {
-            "tekst": "Gastro-enteritis met dehydratie",
+            "tekst": "Dehydratie / hypovolemische shock",
             "past": true
           },
           {
@@ -985,7 +985,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Beroerte (herseninfarct of hersenbloeding)",
+            "tekst": "Beroerte",
             "past": true
           },
           {
@@ -993,7 +993,7 @@
             "past": true
           },
           {
-            "tekst": "Postictale toestand na een insult",
+            "tekst": "Convulsie",
             "past": true
           },
           {
@@ -1252,7 +1252,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Epileptisch insult",
+            "tekst": "Convulsie",
             "past": true
           },
           {
@@ -1260,11 +1260,11 @@
             "past": true
           },
           {
-            "tekst": "Intoxicatie of onttrekking",
+            "tekst": "Intoxicatie",
             "past": true
           },
           {
-            "tekst": "Hoofdletsel",
+            "tekst": "Traumatisch hoofd-/hersenletsel",
             "past": true
           },
           {
@@ -1494,11 +1494,11 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Addisoncrisis (acute bijnierschorsinsufficiëntie)",
+            "tekst": "Bijnierschorsinsufficiëntie (Addisoncrisis)",
             "past": true
           },
           {
-            "tekst": "Dehydratie",
+            "tekst": "Dehydratie / hypovolemische shock",
             "past": true
           },
           {
@@ -1514,7 +1514,7 @@
             "past": false
           },
           {
-            "tekst": "Anafylaxie",
+            "tekst": "Allergie / anafylaxie",
             "past": false
           }
         ],
