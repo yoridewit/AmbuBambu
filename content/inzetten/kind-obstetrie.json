@@ -306,11 +306,13 @@
             "b_tachy",
             "b_arbeid"
           ],
-          "ok": [
-            "c_tachy",
+          "aanwezig": [
             "b_hypox",
             "d_verward",
-            "e_koorts",
+            "e_koorts"
+          ],
+          "ok": [
+            "c_tachy",
             "a_secreet"
           ]
         },
@@ -526,8 +528,10 @@
             "c_hypo",
             "c_perifeer"
           ],
+          "aanwezig": [
+            "b_tachy"
+          ],
           "ok": [
-            "b_tachy",
             "d_verward",
             "d_emv",
             "e_pijn"
@@ -803,9 +807,11 @@
           "kern": [
             "e_pijn"
           ],
-          "ok": [
-            "c_tachy",
+          "aanwezig": [
             "b_tachy",
+            "c_tachy"
+          ],
+          "ok": [
             "d_verward"
           ]
         },
@@ -1046,16 +1052,18 @@
         "bevindingen": {
           "kern": [
             "d_insult",
-            "d_emv"
+            "d_emv",
+            "e_huid"
           ],
-          "ok": [
-            "c_hyper",
-            "a_secreet",
+          "aanwezig": [
             "a_obstr",
+            "a_secreet",
+            "b_tachy",
             "b_hypox",
             "c_tachy",
-            "e_huid"
-          ]
+            "c_hyper"
+          ],
+          "ok": []
         },
         "materiaal": {
           "kern": [
@@ -1292,9 +1300,12 @@
         ],
         "bevindingen": {
           "kern": [],
-          "ok": [
+          "aanwezig": [
+            "b_tachy",
             "c_tachy",
-            "d_verward",
+            "d_verward"
+          ],
+          "ok": [
             "e_pijn"
           ]
         },
@@ -1508,10 +1519,12 @@
             "c_perifeer",
             "e_pijn"
           ],
+          "aanwezig": [
+            "b_tachy",
+            "c_hypo"
+          ],
           "ok": [
-            "c_hypo",
-            "d_verward",
-            "b_tachy"
+            "d_verward"
           ]
         },
         "materiaal": {
@@ -1764,8 +1777,10 @@
             "d_emv",
             "e_koud"
           ],
+          "aanwezig": [
+            "c_perifeer"
+          ],
           "ok": [
-            "c_perifeer",
             "b_hypox",
             "a_obstr",
             "c_hypo"

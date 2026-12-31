@@ -45,12 +45,14 @@
             "c_perifeer",
             "e_pijn"
           ],
+          "aanwezig": [
+            "c_hyper"
+          ],
           "ok": [
             "c_tachy",
             "c_brady",
             "c_irreg",
             "c_hypo",
-            "c_hyper",
             "b_tachy",
             "b_hypox",
             "b_geluid",
@@ -315,8 +317,10 @@
             "c_perifeer",
             "e_huid"
           ],
+          "aanwezig": [
+            "d_verward"
+          ],
           "ok": [
-            "d_verward",
             "d_emv",
             "c_irreg",
             "c_hypo",
@@ -556,6 +560,9 @@
             "c_hypo",
             "c_perifeer"
           ],
+          "aanwezig": [
+            "b_hypox"
+          ],
           "ok": [
             "d_verward",
             "d_emv",
@@ -775,8 +782,10 @@
             "c_hypo",
             "c_perifeer"
           ],
+          "aanwezig": [
+            "b_tachy"
+          ],
           "ok": [
-            "b_tachy",
             "c_irreg",
             "d_verward",
             "d_emv",
@@ -1014,13 +1023,15 @@
             "b_arbeid",
             "c_tachy"
           ],
+          "aanwezig": [
+            "c_hyper"
+          ],
           "ok": [
             "e_koorts",
             "b_brady",
             "d_verward",
             "d_emv",
             "c_irreg",
-            "c_hyper",
             "e_huid",
             "a_secreet",
             "c_perifeer"
@@ -1279,9 +1290,11 @@
             "c_irreg",
             "d_emv"
           ],
+          "aanwezig": [
+            "c_perifeer"
+          ],
           "ok": [
             "a_obstr",
-            "c_perifeer",
             "c_hypo",
             "b_hypox"
           ]

@@ -468,13 +468,15 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 // koorts en onderkoeling blijken pas uit je eigen meting; verklap ze hier niet
                 const bekend = (x: string) => !BEVINDING_METING[x] || (onderzocht && onderzoek.includes(BEVINDING_METING[x]));
                 const kern = inzet.pat.bevindingen.kern.filter((x) => x[0] === lk && bekend(x));
+                const aanwezig = inzet.pat.bevindingen.aanwezig ?? [];
                 const ok = inzet.pat.bevindingen.ok ?? [];
                 const verwachtHier = verwacht.filter((x) => x[0] === lk);
                 const mijn = verwachtHier.filter(bekend);
                 const chips = [
                   ...kern.map((x) => (mijn.includes(x) ? { x, t: " ✓", c: "bg-green-100 text-green-800" } : { x, t: " · niet verwacht", c: "bg-red-100 text-red-800" })),
+                  ...mijn.filter((x) => aanwezig.includes(x)).map((x) => ({ x, t: " ✓", c: "bg-green-100 text-green-800" })),
                   ...mijn
-                    .filter((x) => !kern.includes(x))
+                    .filter((x) => !kern.includes(x) && !aanwezig.includes(x))
                     .map((x) => (ok.includes(x) ? { x, t: " · goed te verdedigen", c: "bg-ambu-blauw/10 text-ambu-blauw" } : { x, t: " · past niet bij dit beeld", c: "bg-slate-100 text-slate-500" })),
                   ...verwachtHier.filter((x) => !bekend(x)).map((x) => ({ x, t: " · niet gemeten", c: "border border-dashed border-slate-300 text-slate-500" })),
                 ];
@@ -499,7 +501,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               })}
             </div>
             <p className="pt-1 text-xs text-slate-500">
-              Groen = verwacht en gevonden. Rood = gevonden, maar niet verwacht. Blauw = kun je bij dit beeld goed verwachten. Grijs = past in principe niet bij
+              Groen = verwacht en gevonden. Rood = hoofdbevinding die je niet had verwacht. Blauw = kun je bij dit beeld goed verwachten, maar hier niet gevonden. Grijs = past in principe niet bij
               zo&apos;n casus. Niet gemeten = weet je pas na een meting bij het aanvullend onderzoek.
             </p>
           </Blok>
