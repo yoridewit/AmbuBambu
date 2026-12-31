@@ -2099,7 +2099,8 @@
             "e_letsel",
             "a_secreet",
             "c_hypo",
-            "d_insult"
+            "d_insult",
+            "e_huid"
           ]
         },
         "materiaal": {
@@ -2640,7 +2641,8 @@
         "bevindingen": {
           "kern": [
             "e_letsel",
-            "e_pijn"
+            "e_pijn",
+            "e_huid"
           ],
           "ok": [
             "a_stridor",
@@ -3210,7 +3212,8 @@
           "kern": [
             "d_verward",
             "e_koorts",
-            "c_tachy"
+            "c_tachy",
+            "e_huid"
           ],
           "ok": [
             "b_tachy",

@@ -1053,15 +1053,15 @@
         "bevindingen": {
           "kern": [
             "d_insult",
-            "d_emv"
+            "d_emv",
+            "e_huid"
           ],
           "ok": [
             "c_hyper",
             "a_secreet",
             "a_obstr",
             "b_hypox",
-            "c_tachy",
-            "e_huid"
+            "c_tachy"
           ]
         },
         "materiaal": {

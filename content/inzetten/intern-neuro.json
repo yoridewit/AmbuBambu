@@ -297,7 +297,8 @@
             "b_arbeid",
             "e_pijn",
             "c_irreg",
-            "d_uitval"
+            "d_uitval",
+            "e_huid"
           ]
         },
         "materiaal": {
