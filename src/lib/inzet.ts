@@ -72,6 +72,7 @@ export type Inzet = {
   };
   /** primary survey; zonder uitkomsten van metingen uit ONDERZOEK (temperatuur, glucose, NRS, EtCO2): die kiest de gebruiker zelf */
   abcde: Record<Letter, string>;
+  /** letters die altijd rood zijn; letters met een bevinding uit kern of aanwezig worden vanzelf rood (zie afwijkendeLetters) */
   afwijkend: Letter[];
   /** later = hoort nu nog niet (12-afleidingen-ECG tijdens een reanimatie); de uitkomst legt uit waarom. hetero (alleen bij sample): de patiënt kan zelf niet (betrouwbaar) antwoorden, de uitkomst komt van omstanders, familie of een SOS-kaart */
   onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig" | "later"; hetero?: boolean }>;
@@ -153,6 +154,14 @@ export const BEVINDINGEN: Record<Letter, { id: string; label: string }[]> = {
 export const BEVINDING_LABEL: Record<string, string> = Object.fromEntries(LETTERS.flatMap((l) => BEVINDINGEN[l]).map((b) => [b.id, b.label]));
 /** bevindingen die je pas kent na een meting uit ONDERZOEK: tot die tijd geeft de primary survey ze niet weg */
 export const BEVINDING_METING: Record<string, string> = { e_koorts: "temp", e_koud: "temp" };
+/** is deze bevinding al bekend, gegeven de metingen die je hebt gedaan? */
+export const bevindingBekend = (id: string, gemeten: string[]) => !BEVINDING_METING[id] || gemeten.includes(BEVINDING_METING[id]);
+/** rode letters in de primary survey: uit de casus zelf, plus elke letter waaronder een (bekende) afwijking is gevonden */
+export function afwijkendeLetters(inzet: Inzet, gemeten: string[]): Letter[] {
+  const { kern, aanwezig = [] } = inzet.pat.bevindingen;
+  const gevonden = [...kern, ...aanwezig].filter((x) => bevindingBekend(x, gemeten)).map(bevindingLetter);
+  return LETTERS.filter((l) => inzet.afwijkend.includes(l) || gevonden.includes(l));
+}
 export const bevindingLetter = (id: string) => id[0].toUpperCase() as Letter;
 
 /** laagdrempelig: snel gedaan, nooit fout om te doen */

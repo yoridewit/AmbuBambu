@@ -8,7 +8,8 @@ import { THEMA, PAGE, pageHref } from "@/lib/data";
 import {
   BEVINDINGEN,
   BEVINDING_LABEL,
-  BEVINDING_METING,
+  afwijkendeLetters,
+  bevindingBekend,
   EXTRA,
   EXTRA_LABEL,
   extraReden,
@@ -463,10 +464,11 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
           <Blok titel="Primary survey" sub="Standaard uitgevoerd volgens de handreiking ABCDE: inclusief auscultatie, saturatie, ritme, RR, AVPU/EMV en pupillen. Rood = afwijkend. Onder elke letter zie je hoe dat zich verhoudt tot je verwachting.">
             <div className="divide-y divide-slate-100">
               {LETTERS.map((l) => {
-                const af = inzet.afwijkend.includes(l);
+                const gemeten = onderzocht ? onderzoek : [];
+                const af = afwijkendeLetters(inzet, gemeten).includes(l);
                 const lk = l.toLowerCase();
                 // koorts en onderkoeling blijken pas uit je eigen meting; verklap ze hier niet
-                const bekend = (x: string) => !BEVINDING_METING[x] || (onderzocht && onderzoek.includes(BEVINDING_METING[x]));
+                const bekend = (x: string) => bevindingBekend(x, gemeten);
                 const kern = inzet.pat.bevindingen.kern.filter((x) => x[0] === lk && bekend(x));
                 const aanwezig = inzet.pat.bevindingen.aanwezig ?? [];
                 const ok = inzet.pat.bevindingen.ok ?? [];
@@ -629,7 +631,8 @@ function BevindingenTotDusver({
   const vitaal = vitaleWaarden(inzet, onderzoek);
   const d = inzet.driehoek;
   const afwijkendeZijden = ZIJDEN.filter((z) => d[z.id].afwijkend);
-  const normaal = LETTERS.filter((l) => !inzet.afwijkend.includes(l));
+  const afwijkend = afwijkendeLetters(inzet, onderzoek);
+  const normaal = LETTERS.filter((l) => !afwijkend.includes(l));
   const metUitkomst = onderzoek.filter((id) => inzet.onderzoek[id]);
   const zonderUitkomst = onderzoek.filter((id) => !inzet.onderzoek[id]);
   const hypothesen = [...hyp.map((i) => inzet.pat.hypothesen[i]?.tekst).filter(Boolean), ...vrij];
@@ -677,7 +680,7 @@ function BevindingenTotDusver({
         <div>
           <p className="mb-1 text-xs font-semibold text-slate-500">PRIMARY SURVEY</p>
           <div className="space-y-1">
-            {inzet.afwijkend.map((l) => (
+            {afwijkend.map((l) => (
               <div key={l} className="flex gap-2">
                 <span className="grid h-6 w-6 shrink-0 place-items-center rounded-md bg-red-100 text-xs font-extrabold text-ambu-rood">{l}</span>
                 <span>{inzet.abcde[l]}</span>
