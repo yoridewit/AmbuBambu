@@ -15,23 +15,23 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Corpus alienum in de luchtweg",
+            "tekst": "Corpus alienum",
             "past": true
           },
           {
-            "tekst": "Dreigende circulatiestilstand door hypoxie",
+            "tekst": "Circulatiestilstand",
             "past": true
           },
           {
-            "tekst": "Laryngitis subglottica",
+            "tekst": "Laryngitis subglottica (pseudokroep)",
             "past": false
           },
           {
-            "tekst": "Anafylaxie",
+            "tekst": "Allergie / anafylaxie",
             "past": false
           },
           {
-            "tekst": "Koortsconvulsie",
+            "tekst": "Convulsie",
             "past": false
           }
         ],
@@ -41,10 +41,13 @@
             "b_hypox",
             "b_arbeid"
           ],
+          "aanwezig": [
+            "b_tachy",
+            "c_tachy",
+            "d_verward"
+          ],
           "ok": [
             "a_stridor",
-            "c_tachy",
-            "d_verward",
             "d_emv",
             "c_perifeer"
           ]
@@ -242,7 +245,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Supraventriculaire tachycardie (SVT)",
+            "tekst": "Ritmestoornis (bradycardie / tachycardie)",
             "past": true
           },
           {
@@ -250,7 +253,7 @@
             "past": true
           },
           {
-            "tekst": "Dehydratie",
+            "tekst": "Dehydratie / hypovolemische shock",
             "past": true
           },
           {
@@ -258,11 +261,11 @@
             "past": true
           },
           {
-            "tekst": "Laryngitis subglottica",
+            "tekst": "Laryngitis subglottica (pseudokroep)",
             "past": false
           },
           {
-            "tekst": "Koortsconvulsie",
+            "tekst": "Convulsie",
             "past": false
           }
         ],
@@ -270,9 +273,11 @@
           "kern": [
             "c_tachy"
           ],
-          "ok": [
+          "aanwezig": [
             "b_tachy",
-            "c_perifeer",
+            "c_perifeer"
+          ],
+          "ok": [
             "d_verward",
             "e_koorts"
           ]
@@ -485,11 +490,11 @@
             "past": true
           },
           {
-            "tekst": "Kindermishandeling (verhaal past niet bij letsel)",
+            "tekst": "Huiselijk geweld / kindermishandeling",
             "past": true
           },
           {
-            "tekst": "Laryngitis subglottica",
+            "tekst": "Laryngitis subglottica (pseudokroep)",
             "past": false
           }
         ],
@@ -692,7 +697,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Acuut coronair syndroom (STEMI)",
+            "tekst": "Acuut coronair syndroom",
             "past": true
           },
           {
@@ -708,7 +713,7 @@
             "past": true
           },
           {
-            "tekst": "Hyperventilatie",
+            "tekst": "Paniekaanval",
             "past": false
           }
         ],
@@ -718,8 +723,10 @@
             "c_perifeer",
             "e_pijn"
           ],
+          "aanwezig": [
+            "c_brady"
+          ],
           "ok": [
-            "c_brady",
             "c_tachy",
             "c_irreg",
             "b_tachy"
@@ -904,13 +911,13 @@
         "tekst": "Man, 34 jaar, viel tijdens een voetbalwedstrijd plots neer. Na een halve minuut was hij weer bij. Hij voelt zich nu goed en wil eigenlijk naar huis."
       },
       "pat": {
+        "oorzaak": {
+          "hypothese": "Collaps / syncope",
+          "tekst": "Verdenking cardiogeen: tijdens inspanning, zonder prodromen, met plotse hartdood in de familie en een afwijkend ECG."
+        },
         "hypothesen": [
           {
-            "tekst": "Cardiogene syncope (ritmestoornis)",
-            "past": true
-          },
-          {
-            "tekst": "Reflex syncope",
+            "tekst": "Collaps / syncope",
             "past": true
           },
           {
@@ -922,8 +929,13 @@
             "past": true
           },
           {
-            "tekst": "Hyperventilatie",
+            "tekst": "Paniekaanval",
             "past": false
+          },
+          {
+            "tekst": "Ritmestoornis (bradycardie / tachycardie)",
+            "past": true,
+            "neutraal": true
           }
         ],
         "bevindingen": {
@@ -1125,7 +1137,7 @@
             "past": true
           },
           {
-            "tekst": "Intoxicatie (stimulantia)",
+            "tekst": "Intoxicatie",
             "past": true
           },
           {
@@ -1133,11 +1145,11 @@
             "past": true
           },
           {
-            "tekst": "Hyperthermie / hitteberoerte",
+            "tekst": "Hyperthermie",
             "past": true
           },
           {
-            "tekst": "Psychose",
+            "tekst": "Agitatie / onrust",
             "past": true
           },
           {
@@ -1152,8 +1164,11 @@
             "e_koorts",
             "e_letsel"
           ],
-          "ok": [
+          "aanwezig": [
             "b_tachy",
+            "e_huid"
+          ],
+          "ok": [
             "c_hyper"
           ]
         },
@@ -1331,15 +1346,7 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "Terecht ICD-vuren bij ventrikeltachycardie",
-            "past": true
-          },
-          {
-            "tekst": "Onterecht ICD-vuren (bijv. bij atriumfibrilleren)",
-            "past": true
-          },
-          {
-            "tekst": "ICD- of leaddefect",
+            "tekst": "ICD-probleem",
             "past": true
           },
           {
@@ -1349,6 +1356,11 @@
           {
             "tekst": "Hypoglykemie",
             "past": false
+          },
+          {
+            "tekst": "Ritmestoornis (bradycardie / tachycardie)",
+            "past": true,
+            "neutraal": true
           }
         ],
         "bevindingen": {
@@ -1357,8 +1369,10 @@
             "c_irreg",
             "d_verward"
           ],
+          "aanwezig": [
+            "b_tachy"
+          ],
           "ok": [
-            "b_tachy",
             "e_pijn"
           ]
         },
@@ -1520,15 +1534,15 @@
       "pat": {
         "hypothesen": [
           {
-            "tekst": "LVAD-probleem met onvoldoende flow",
+            "tekst": "LVAD-probleem",
             "past": true
           },
           {
-            "tekst": "Hypovolemie / dehydratie",
+            "tekst": "Dehydratie / hypovolemische shock",
             "past": true
           },
           {
-            "tekst": "Ritmestoornis",
+            "tekst": "Ritmestoornis (bradycardie / tachycardie)",
             "past": true
           },
           {
@@ -1536,7 +1550,7 @@
             "past": true
           },
           {
-            "tekst": "Hyperventilatie",
+            "tekst": "Paniekaanval",
             "past": false
           }
         ],
@@ -1545,8 +1559,10 @@
             "d_verward",
             "c_perifeer"
           ],
+          "aanwezig": [
+            "d_emv"
+          ],
           "ok": [
-            "d_emv",
             "c_hypo",
             "c_tachy",
             "c_irreg"
@@ -1727,16 +1743,13 @@
             "past": true
           },
           {
-            "tekst": "Natuurlijk overlijden",
-            "past": true
-          },
-          {
-            "tekst": "Niet-natuurlijk overlijden",
+            "tekst": "Overleden",
             "past": true
           },
           {
             "tekst": "Hypoglykemie",
-            "past": false
+            "past": true,
+            "neutraal": true
           }
         ],
         "bevindingen": {
@@ -1744,8 +1757,10 @@
             "b_brady",
             "d_emv"
           ],
+          "aanwezig": [
+            "c_perifeer"
+          ],
           "ok": [
-            "c_perifeer",
             "e_koud"
           ]
         },
@@ -1959,7 +1974,7 @@
             "past": true
           },
           {
-            "tekst": "Hyperventilatie",
+            "tekst": "Paniekaanval",
             "past": false
           },
           {
@@ -1977,6 +1992,9 @@
             "d_uitval",
             "e_pijn",
             "e_huid"
+          ],
+          "aanwezig": [
+            "c_hyper"
           ],
           "ok": [
             "b_tachy",

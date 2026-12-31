@@ -43,15 +43,22 @@ export type Inzet = {
   pat: {
     /**
      * ook = andere toestandsbeelden uit de zoeklijst die in deze inzet hetzelfde bedoelen;
-     * algemeen = passende overkoepelende term: telt mee als je hem kiest, maar geldt nooit als gemist
+     * algemeen = passende overkoepelende term: telt mee als je hem kiest, maar geldt nooit als gemist;
+     * neutraal = goed te verdedigen, maar geen punten erbij of eraf
      */
-    hypothesen: { tekst: string; past: boolean; ook?: string[]; algemeen?: boolean }[];
-    /** afwijkende bevindingen die je ter plaatse aantreft (kern) en die ook goed te verdedigen zijn (ok) */
-    bevindingen: { kern: string[]; ok?: string[] };
+    hypothesen: { tekst: string; past: boolean; ook?: string[]; algemeen?: boolean; neutraal?: boolean }[];
+    /**
+     * kern = hoofdbevindingen die je aantreft; ook gemeld als je ze niet verwachtte.
+     * aanwezig = bijbevindingen die je ook aantreft (grenzen: LPA Normaalwaarden); goed als je ze verwachtte, niet gemeld als je ze miste.
+     * ok = niet aangetroffen, maar bij dit beeld goed te verdedigen. Alles daarbuiten geldt als "past niet bij dit beeld".
+     */
+    bevindingen: { kern: string[]; aanwezig?: string[]; ok?: string[] };
     /** functie-id's uit ./materiaal.ts (niet: welke tas). kern = nodig, nuttig = goed te verdedigen, afgeraden = met reden */
     materiaal: { kern: string[]; nuttig?: string[]; afgeraden?: Record<string, string> };
     /** kern = hoort erbij, nuttig = goed te verdedigen; redenen per extra inzet voor de terugkoppeling */
     extra: { kern: string[]; nuttig?: string[]; redenen?: Record<string, string> };
+    /** wat er in deze inzet achter een hypothese met een oorzaakvraag zat (zie OORZAKEN); alleen voor de nabespreking */
+    oorzaak?: { hypothese: string; tekst: string };
     uitleg: string;
   };
   terPlaatse: string;
@@ -198,14 +205,14 @@ export type PatKeuze = {
 };
 
 export function scorePat(inzet: Inzet, k: PatKeuze) {
-  const pastIdx = inzet.pat.hypothesen.map((h, i) => (h.past && !h.algemeen ? i : -1)).filter((i) => i >= 0);
-  const hypGoed = k.hypothesen.filter((i) => inzet.pat.hypothesen[i]?.past).length;
-  const hypFout = k.hypothesen.length - hypGoed;
+  const pastIdx = inzet.pat.hypothesen.map((h, i) => (h.past && !h.algemeen && !h.neutraal ? i : -1)).filter((i) => i >= 0);
+  const hypGoed = k.hypothesen.filter((i) => inzet.pat.hypothesen[i]?.past && !inzet.pat.hypothesen[i].neutraal).length;
+  const hypFout = k.hypothesen.filter((i) => !inzet.pat.hypothesen[i]?.past).length;
   const hyp = clamp(hypGoed / Math.max(1, pastIdx.length) - 0.15 * hypFout - 0.05 * (k.vrij ?? 0));
 
   const bv = inzet.pat.bevindingen;
   const bevGemist = bv.kern.filter((x) => !k.bevindingen.includes(x));
-  const bevOnterecht = k.bevindingen.filter((x) => !bv.kern.includes(x) && !(bv.ok ?? []).includes(x));
+  const bevOnterecht = k.bevindingen.filter((x) => !bv.kern.includes(x) && !(bv.aanwezig ?? []).includes(x) && !(bv.ok ?? []).includes(x));
   // verwachte bevindingen zijn een leermoment en tellen niet mee in de score
 
   const m = inzet.pat.materiaal;
@@ -292,7 +299,7 @@ const TOESTANDSBEELDEN = [
   "Contusie - Been",
 ];
 
-/** andere woorden waarop je een toestandsbeeld ook vindt */
+/** andere woorden waarop je een hypothese ook vindt, waaronder specifiekere varianten die onder hetzelfde protocol vallen */
 const ZOEKTERMEN: Record<string, string[]> = {
   "Duikmedisch incident - algemeen": ["Duikongeval", "Duikerziekte"],
   "Duikmedisch incident - barotrauma": ["Arteriële gasembolie"],
@@ -301,59 +308,123 @@ const ZOEKTERMEN: Record<string, string[]> = {
   "Buiktrauma scherp": ["Scherp buikletsel", "Penetrerend buikletsel"],
   "Buiktrauma stomp": ["Stomp buikletsel"],
   "Contusie - Been": ["Kneuzing been"],
+  "Acuut coronair syndroom": ["Acuut coronair syndroom (STEMI)", "Hartinfarct"],
+  "Circulatiestilstand": ["Circulatiestilstand door een acuut coronair syndroom", "Circulatiestilstand door een ritmestoornis", "Circulatiestilstand na verdrinking", "Reanimatie", "Hartstilstand"],
+  "Bijnierschorsinsufficiëntie (Addisoncrisis)": ["Addisoncrisis"],
+  "Allergie / anafylaxie": ["Anafylaxie", "Distributieve shock"],
+  "Intoxicatie": ["Andere intoxicatie", "Intoxicatie of onttrekking", "Opiaatintoxicatie", "CO-intoxicatie", "Cyanide-intoxicatie", "Alcoholintoxicatie", "Overdosis", "Koolmonoxidevergiftiging"],
+  "Verbloeding / hypovolemische shock": ["Arteriële bloeding met hypovolemische shock", "Hypovolemische shock", "Hemothorax / verbloeding", "Inwendig bloedverlies"],
+  "Exacerbatie astma / COPD": ["Astma-aanval", "Exacerbatie COPD", "Exacerbatie COPD / astma", "COPD", "Astma"],
+  "Hemorraghia post partum (HPP)": ["Baringsletsel / scheur", "Achtergebleven placentaresten", "Haemorrhagia post partum (HPP)", "Haemorrhagia post partum (HPP) door uterusatonie"],
+  "Pasgeborene (ondersteuning transitie / reanimatie)": ["Bedreigde pasgeborene na de geboorte"],
+  "Bekkenletsel": ["Bekkenletsel met inwendige bloeding"],
+  "Beroerte": ["Intracerebrale bloeding (CVA)", "CVA", "TIA", "Herseninfarct", "Hersenbloeding"],
+  "Brandwonden": ["Inhalatieletsel"],
+  "Collaps / syncope": ["Cardiogene syncope", "Reflex syncope", "Vasovagale collaps / syncope", "Medische oorzaak van de val", "Medische oorzaak", "Flauwvallen", "Vasovagaal", "Wegraking", "Orthostatische syncope"],
+  "Convulsie": ["Epilepsie", "Epileptisch insult", "Koortsconvulsie", "Postictale toestand na een insult", "Status epilepticus", "Koortsstuip"],
+  "Corpus alienum": ["Corpus alienum in de luchtweg"],
+  "Dehydratie / hypovolemische shock": ["Dehydratie", "Hypovolemie / dehydratie", "Gastro-enteritis met dehydratie"],
+  "Hyperglykemie": ["Diabetische keto-acidose", "Keto-acidose (DKA)"],
+  "(Pre-)eclampsie / hypertensieve aandoening": ["Eclampsie", "Pre-eclampsie"],
+  "Bloedverlies / buikpijn in zwangerschap": ["Ectopische zwangerschap (EUG), geruptureerd", "Abruptio placentae", "Buitenbaarmoederlijke zwangerschap", "Miskraam"],
+  "Traumatisch hoofd-/hersenletsel": ["Epiduraal hematoom", "Hersenschudding", "Hoofdletsel", "Hoofdwond of hematoom zonder hersenletsel", "Hoofd- of wervelletsel", "Schedelbasisfractuur"],
+  "Extremiteitenletsel": ["Femurfractuur", "Pees- of zenuwletsel", "Amputatieletsel", "Val met heupfractuur", "Fractuur"],
+  "Uitgezakte navelstreng": ["Foetale nood"],
+  "Obstructieve shock": ["Harttamponade", "Spanningspneumothorax"],
+  "Traumatisch letsel wervelkolom": ["Wervelletsel", "Nekletsel"],
+  "Ruggenmergletsel / neurogene shock": ["Cervicaal ruggenmergletsel", "Neurogene shock"],
+  "Hyperthermie": ["Hyperthermie / hitteberoerte", "Hitteberoerte"],
+  "Paniekaanval": ["Hyperventilatie"],
+  "ICD-probleem": ["ICD- of leaddefect", "Onterecht ICD-vuren", "Terecht ICD-vuren bij ventrikeltachycardie"],
+  "Huiselijk geweld / kindermishandeling": ["Kindermishandeling"],
+  "Laryngitis subglottica (pseudokroep)": ["Laryngitis subglottica"],
+  "LVAD-probleem": ["LVAD-probleem met onvoldoende flow"],
+  "Sepsis": ["Meningitis / sepsis", "Septische shock", "Meningitis"],
+  "Overleden": ["Natuurlijk overlijden", "Niet-natuurlijk overlijden"],
+  "Partus": [],
+  "Agitatie / onrust": ["Psychose", "Delier"],
+  "Ritmestoornis (bradycardie / tachycardie)": ["Cardiale ritmestoornis", "Ritmestoornis", "Tachycardie / ritmestoornis", "Supraventriculaire tachycardie (SVT)", "Bradycardie", "Tachycardie", "Ventrikeltachycardie"],
+  "Verdrinking": ["Verdrinking / aspiratie", "Drenkeling"],
+  "Hypothermie": ["Onderkoeling"],
+  "Hypoglykemie": ["Hypo"],
 };
 
+/** hypothesen die in geen enkele inzet staan, maar die je wel mag overwegen */
 const EXTRA_HYPOTHESEN = [
+  "Penetrerend letsel",
+  "Pijnlijke sikkelcelcrisis",
+  "Kaakletsel",
+  "Neusbloeding",
+  "Oogletsel",
+  "Tandletsel",
   "Pneumothorax",
-  "Hyperventilatie",
-  "Vasovagale collaps / syncope",
-  "Hyperglykemie",
-  "Delier",
-  "Dehydratie",
   "Urineweginfectie",
   "Abdominaal aorta-aneurysma (AAA)",
   "Ileus",
   "Nierkoliek",
   "Pericarditis",
+  "Myocarditis",
   "Bronchiolitis",
   "Kinkhoest",
-  "CO-intoxicatie",
-  "Hyperthermie / hitteberoerte",
-  "Verdrinking",
-  "Brandwonden",
-  "Schedelbasisfractuur",
-  "Ectopische zwangerschap (EUG)",
-  "Abruptio placentae",
-  "Psychose",
-  "Suïcidepoging",
-  "Alcoholintoxicatie",
-  "Myocarditis",
-  "Hypovolemische shock",
+  "Suïcidepoging"
 ];
+
+/**
+ * Hypothesen waarbij de oorzaak telt: na het kiezen volgt een korte vraag naar de mogelijke oorzaken. Die verschijnt
+ * altijd, ook als de hypothese hier niet past, zodat de vraag niets verraadt. Telt niet mee in de score.
+ * Bronnen: LPA Syncope, LPA Reanimatie volwassene (reversibele factoren), LPA Obstructieve shock.
+ */
+export const OORZAKEN: Record<string, { vraag: string; opties: { id: string; label: string; uitleg: string }[] }> = {
+  "Collaps / syncope": {
+    vraag: "Welke oorzaken houd je open?",
+    opties: [
+      { id: "cardiogeen", label: "Cardiogeen (ritme)", uitleg: "ritmestoornis of structurele hartziekte; denk eraan bij inspanning, palpitaties of geen prodromen" },
+      { id: "reflex", label: "Reflex (vasovagaal)", uitleg: "bijvoorbeeld bij pijn, warmte, lang staan of mictie, met prodromen" },
+      { id: "orthostatisch", label: "Orthostatisch", uitleg: "kort na opstaan; denk aan dehydratie" },
+    ],
+  },
+  Circulatiestilstand: {
+    vraag: "Waar loop je de oorzaak mee na?",
+    opties: [
+      {
+        id: "4h4t",
+        label: "4 H's en 4 T's",
+        uitleg:
+          "hypoxie, hypovolemie, hypo-/hyperkaliëmie en metabole afwijkingen, hypo-/hyperthermie, trombose (coronair of pulmonaal), tensiepneumothorax, tamponade en toxinen",
+      },
+    ],
+  },
+  "Obstructieve shock": {
+    vraag: "Welke oorzaken houd je open?",
+    opties: [
+      { id: "spanningspneumothorax", label: "Spanningspneumothorax", uitleg: "ontlasten met een thoracocentese" },
+      { id: "longembolie", label: "Massale longembolie", uitleg: "onmiddellijk transfer ziekenhuis" },
+      { id: "tamponade", label: "Harttamponade", uitleg: "onmiddellijk transfer ziekenhuis" },
+    ],
+  },
+};
 
 /** alle hypothesen uit alle inzetten plus veelvoorkomende differentiaaldiagnosen: zo verraden de suggesties niets */
 export const ALLE_HYPOTHESEN: string[] = [...new Set([...INZETTEN.flatMap((i) => i.pat.hypothesen.map((h) => h.tekst)), ...TOESTANDSBEELDEN, ...EXTRA_HYPOTHESEN])].sort((a, b) =>
   a.localeCompare(b, "nl"),
 );
 
-const ALIAS: Record<string, string[]> = {
-  acs: ["coronair"],
-  stemi: ["coronair"],
-  nstemi: ["coronair"],
-  hartinfarct: ["coronair"],
-  infarct: ["coronair", "beroerte"],
-  cva: ["beroerte"],
-  tia: ["beroerte"],
-  le: ["longembolie"],
-  svt: ["ritmestoornis"],
-  hpp: ["post partum"],
-  dka: ["keto-acidose"],
-  hypo: ["hypoglykemie"],
-  pneu: ["pneumo"],
-  shock: ["shock", "verbloeding", "bloeding"],
-  epilepsie: ["insult"],
-  pseudokroep: ["laryngitis"],
-  allergie: ["anafylaxie"],
+/** afkortingen: tellen alleen als je precies dit typt */
+const ALIAS: Record<string, string> = {
+  acs: "Acuut coronair syndroom",
+  stemi: "Acuut coronair syndroom",
+  nstemi: "Acuut coronair syndroom",
+  ami: "Acuut coronair syndroom",
+  cva: "Beroerte",
+  tia: "Beroerte",
+  le: "Longembolie",
+  svt: "Ritmestoornis (bradycardie / tachycardie)",
+  vt: "Ritmestoornis (bradycardie / tachycardie)",
+  hpp: "Hemorraghia post partum (HPP)",
+  dka: "Hyperglykemie",
+  co: "Intoxicatie",
+  eug: "Bloedverlies / buikpijn in zwangerschap",
+  thl: "Traumatisch hoofd-/hersenletsel",
 };
 
 const norm = (s: string) =>
@@ -365,17 +436,19 @@ const norm = (s: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
-/** suggesties bij getypte tekst: eerst woorden die ermee beginnen, dan tekst die het bevat, dan afkortingen */
+/** suggesties bij getypte tekst: eerst exacte woorden en afkortingen, dan woorden die ermee beginnen, dan tekst die het bevat */
 export function hypotheseSuggesties(q: string, max = 6): string[] {
   const n = norm(q);
   if (!n) return [];
   const score = (t: string) => {
     const x = norm(t);
+    const z = (ZOEKTERMEN[t] ?? []).map(norm);
+    if (x === n || ALIAS[n] === t || z.includes(n)) return -1;
     if (x.startsWith(n)) return 0;
     if (x.split(" ").some((w) => w.startsWith(n))) return 1;
-    if (x.includes(n)) return 2;
-    if ((ZOEKTERMEN[t] ?? []).some((z) => norm(z).includes(n))) return 2;
-    if ((ALIAS[n] ?? []).some((a) => x.includes(a))) return 3;
+    if (z.some((y) => y.split(" ").some((w) => w.startsWith(n)))) return 2;
+    if (x.includes(n)) return 3;
+    if (z.some((y) => y.includes(n))) return 4;
     return 9;
   };
   return ALLE_HYPOTHESEN.map((t) => ({ t, s: score(t) }))
@@ -391,21 +464,28 @@ const woorden = (s: string) => norm(s).split(" ").filter((w) => w.length >= 8 &&
 const zonderHaakjes = (s: string) => norm(s.replace(/\([^)]*\)/g, " "));
 const BEKEND = new Set(ALLE_HYPOTHESEN.map(norm));
 
+/** de benaming uit de zoeklijst bij een zoekterm of afkorting ("vasovagale collaps" wordt "Collaps / syncope"), anders de tekst zelf */
+export function benaming(tekst: string): string {
+  const n = norm(tekst);
+  return ALLE_HYPOTHESEN.find((t) => norm(t) === n) ?? ALIAS[n] ?? ALLE_HYPOTHESEN.find((t) => (ZOEKTERMEN[t] ?? []).some((z) => norm(z) === n)) ?? tekst.trim();
+}
+
 /**
  * welke hypothese van deze inzet bedoel je met deze tekst? (index, of -1)
- * - exact dezelfde tekst (eventueel zonder toelichting tussen haakjes) telt altijd, net als een zoekterm ervan;
+ * - exact dezelfde tekst (eventueel zonder toelichting tussen haakjes) telt altijd, net als een zoekterm of afkorting ervan;
  * - een toestandsbeeld dat in deze inzet hetzelfde bedoelt (ook) telt als die hypothese;
- * - koos je een bestaande suggestie, dan alleen die: "Intoxicatie" wordt geen "Opiaatintoxicatie";
+ * - koos je een bestaande suggestie, dan alleen die: "Pneumothorax" wordt geen "Pneumonie";
  * - vrij getypte tekst mag losser matchen, maar alleen als er precies één kandidaat is,
  *   of als de overkoepelende term (algemeen) ertussen zit, zodat we bij twijfel nooit stilletjes de passende hypothese kiezen (dat verraadt het antwoord).
  */
 export function matchHypothese(inzet: Inzet, tekst: string): number {
-  const n = norm(tekst);
+  const naam = benaming(tekst);
+  const n = norm(naam);
   if (!n) return -1;
   const hyps = inzet.pat.hypothesen.map((h, i) => ({ i, x: norm(h.tekst), kort: zonderHaakjes(h.tekst) }));
-  const exact = hyps.find((h) => h.x === n) ?? hyps.find((h) => h.kort === n || h.kort === zonderHaakjes(tekst));
+  const exact = hyps.find((h) => h.x === n) ?? hyps.find((h) => h.kort === n || h.kort === zonderHaakjes(naam));
   if (exact) return exact.i;
-  const zelfde = inzet.pat.hypothesen.findIndex((h) => [...(h.ook ?? []), ...(ZOEKTERMEN[h.tekst] ?? [])].some((z) => norm(z) === n));
+  const zelfde = inzet.pat.hypothesen.findIndex((h) => (h.ook ?? []).some((z) => norm(z) === n));
   if (zelfde >= 0) return zelfde;
   if (BEKEND.has(n)) return -1;
   const kandidaten = hyps.filter(({ x }) => x.includes(n) || n.includes(x) || woorden(x).some((w) => woorden(n).includes(w)));

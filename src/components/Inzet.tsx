@@ -20,7 +20,9 @@ import {
   onderzoekLabel,
   ZIJDEN,
   hintPagina,
+  benaming,
   hypotheseSuggesties,
+  OORZAKEN,
   inzetKey,
   matchHypothese,
   scoreOnderzoek,
@@ -185,6 +187,10 @@ type Lopend = {
   fase: Fase;
   hyp: number[];
   vrij?: string[];
+  /** de gekozen hypothesen als tekst: nummers verschuiven als een inzet andere hypothesen krijgt */
+  hypTeksten?: string[];
+  /** overwogen oorzaken, als "hypothese|oorzaak" */
+  oorzaken?: string[];
   verwacht: string[];
   mat: string[];
   /** gekozen RAV-profiel (null = functioneel) */
@@ -225,6 +231,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
   const [fase, setFase] = useState<Fase>("melding");
   const [hyp, setHyp] = useState<number[]>([]);
   const [vrij, setVrij] = useState<string[]>([]);
+  const [oorzaken, setOorzaken] = useState<string[]>([]);
   const [verwacht, setVerwacht] = useState<string[]>([]);
   const [profielId, setProfielId] = useState<string | null>(null);
   const profiel = ravProfiel(profielId);
@@ -249,7 +256,8 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     if (!l) setMat(standaardKeuze(p));
     if (l) {
       setFase(l.fase);
-      setHyp(l.hyp);
+      setHyp((l.hypTeksten ?? []).map((t) => inzet.pat.hypothesen.findIndex((h) => h.tekst === t)).filter((i) => i >= 0));
+      setOorzaken(l.oorzaken ?? []);
       setVrij(l.vrij ?? []);
       setVerwacht(l.verwacht);
       setMat(herstelKeuze(l.mat, p));
@@ -273,13 +281,13 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     try {
       if (fase === "melding" || fase === "klaar") localStorage.removeItem(lopendKey(inzet.id));
       else {
-        const l: Lopend = { fase, hyp, vrij, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, keuzes, aantalVragen: inzet.vragen.length };
+        const l: Lopend = { fase, hyp, hypTeksten: hyp.map((i) => inzet.pat.hypothesen[i].tekst), vrij, oorzaken, verwacht, mat, profiel: profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, keuzes, aantalVragen: inzet.vragen.length };
         localStorage.setItem(lopendKey(inzet.id), JSON.stringify(l));
       }
     } catch {
       /* opslag vol of geblokkeerd: dan maar niet bewaren */
     }
-  }, [geladen, inzet.id, inzet.vragen.length, fase, hyp, vrij, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, keuzes]);
+  }, [geladen, inzet, fase, hyp, vrij, oorzaken, verwacht, mat, profielId, extra, onderzoek, onderzocht, zijden, zorg, vraag, keuzes]);
 
   const pat = useMemo(() => {
     const alle = materiaalKeuzes(profiel);
@@ -304,6 +312,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
     setFase("melding");
     setHyp([]);
     setVrij([]);
+    setOorzaken([]);
     setVerwacht([]);
     setMat(standaardKeuze(profiel));
     setExtra([]);
@@ -379,8 +388,9 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
           <div className="rounded-2xl bg-ambu-geel/30 p-3 text-sm">
             <b>PAP: patiënt-assessment-plan.</b> Dit bespreek je onderweg met je chauffeur: wat verwacht je, wat neem je mee en wat vraag je extra aan?
           </div>
-          <Blok titel="1. Wat verwacht je?" sub="Typ je werkhypothesen. Enter kiest de bovenste suggestie.">
+          <Blok titel="1. Wat verwacht je?" sub="Typ je werkhypothesen: het protocol of toestandsbeeld. Enter kiest de bovenste suggestie.">
             <HypotheseInvoer inzet={inzet} volgorde={hypVolgorde} hyp={hyp} setHyp={setHyp} vrij={vrij} setVrij={setVrij} />
+            <OorzaakVragen teksten={hypTeksten(inzet, hyp, vrij)} oorzaken={oorzaken} setOorzaken={setOorzaken} />
           </Blok>
           <Blok titel="2. Welke afwijkingen verwacht je?" sub="Tik per letter aan wat je denkt aan te treffen. Laat een letter leeg als je daar niets afwijkends verwacht.">
             <div className="space-y-2">
@@ -458,13 +468,15 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
                 // koorts en onderkoeling blijken pas uit je eigen meting; verklap ze hier niet
                 const bekend = (x: string) => !BEVINDING_METING[x] || (onderzocht && onderzoek.includes(BEVINDING_METING[x]));
                 const kern = inzet.pat.bevindingen.kern.filter((x) => x[0] === lk && bekend(x));
+                const aanwezig = inzet.pat.bevindingen.aanwezig ?? [];
                 const ok = inzet.pat.bevindingen.ok ?? [];
                 const verwachtHier = verwacht.filter((x) => x[0] === lk);
                 const mijn = verwachtHier.filter(bekend);
                 const chips = [
                   ...kern.map((x) => (mijn.includes(x) ? { x, t: " ✓", c: "bg-green-100 text-green-800" } : { x, t: " · niet verwacht", c: "bg-red-100 text-red-800" })),
+                  ...mijn.filter((x) => aanwezig.includes(x)).map((x) => ({ x, t: " ✓", c: "bg-green-100 text-green-800" })),
                   ...mijn
-                    .filter((x) => !kern.includes(x))
+                    .filter((x) => !kern.includes(x) && !aanwezig.includes(x))
                     .map((x) => (ok.includes(x) ? { x, t: " · goed te verdedigen", c: "bg-ambu-blauw/10 text-ambu-blauw" } : { x, t: " · past niet bij dit beeld", c: "bg-slate-100 text-slate-500" })),
                   ...verwachtHier.filter((x) => !bekend(x)).map((x) => ({ x, t: " · niet gemeten", c: "border border-dashed border-slate-300 text-slate-500" })),
                 ];
@@ -489,7 +501,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
               })}
             </div>
             <p className="pt-1 text-xs text-slate-500">
-              Groen = verwacht en gevonden. Rood = gevonden, maar niet verwacht. Blauw = kun je bij dit beeld goed verwachten. Grijs = past in principe niet bij
+              Groen = verwacht en gevonden. Rood = hoofdbevinding die je niet had verwacht. Blauw = kun je bij dit beeld goed verwachten, maar hier niet gevonden. Grijs = past in principe niet bij
               zo&apos;n casus. Niet gemeten = weet je pas na een meting bij het aanvullend onderzoek.
             </p>
           </Blok>
@@ -588,7 +600,7 @@ export function InzetSpeler({ inzet }: { inzet: Inzet }) {
 
       {fase === "klaar" && <BevindingenTotDusver inzet={inzet} hyp={hyp} vrij={vrij} onderzoek={onderzoek} totVraag={inzet.vragen.length} />}
 
-      {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} profiel={profiel} ond={ond} antwoorden={antwoorden} hyp={hyp} vrij={vrij} verwacht={verwacht} opnieuw={opnieuw} />}
+      {fase === "klaar" && <Nabespreking inzet={inzet} pat={pat} profiel={profiel} ond={ond} antwoorden={antwoorden} hyp={hyp} vrij={vrij} oorzaken={oorzaken} verwacht={verwacht} opnieuw={opnieuw} />}
     </div>
   );
 }
@@ -784,6 +796,55 @@ function PatDriehoek({
   );
 }
 
+const hypTeksten = (inzet: Inzet, hyp: number[], vrij: string[]) => [...hyp.map((i) => inzet.pat.hypothesen[i].tekst), ...vrij];
+
+/** korte vervolgvraag bij hypothesen waarbij de oorzaak telt, zoals collaps en circulatiestilstand */
+function OorzaakVragen({ teksten, oorzaken, setOorzaken }: { teksten: string[]; oorzaken: string[]; setOorzaken: (o: string[]) => void }) {
+  return teksten
+    .filter((t) => OORZAKEN[t])
+    .map((t) => {
+      const gekozen = OORZAKEN[t].opties.filter((o) => oorzaken.includes(`${t}|${o.id}`));
+      return (
+        <div key={t} className="pop mt-3 rounded-xl bg-slate-50 p-3">
+          <p className="mb-2 text-sm">
+            <b>{t}:</b> {OORZAKEN[t].vraag}
+          </p>
+          <div className="flex flex-wrap gap-1.5">
+            {OORZAKEN[t].opties.map((o) => (
+              <Chip key={o.id} aan={gekozen.includes(o)} onClick={() => setOorzaken(toggle(oorzaken, `${t}|${o.id}`))}>
+                {o.label}
+              </Chip>
+            ))}
+          </div>
+          {gekozen.map((o) => (
+            <p key={o.id} className="mt-2 text-xs text-slate-600">
+              <b>{o.label}:</b> {o.uitleg}.
+            </p>
+          ))}
+        </div>
+      );
+    });
+}
+
+/** terugblik op de oorzaken: wat je overwoog, wat je nog had kunnen openhouden en wat het hier was */
+function OorzaakTerugblik({ inzet, teksten, oorzaken }: { inzet: Inzet; teksten: string[]; oorzaken: string[] }) {
+  const { oorzaak, hypothesen } = inzet.pat;
+  const regels = teksten.filter((t) => OORZAKEN[t] && hypothesen.some((h) => h.past && h.tekst === t));
+  if (oorzaak && !regels.includes(oorzaak.hypothese)) regels.push(oorzaak.hypothese);
+  return regels.map((t) => {
+    const { opties } = OORZAKEN[t];
+    const niet = opties.filter((o) => !oorzaken.includes(`${t}|${o.id}`));
+    const wel = opties.filter((o) => !niet.includes(o));
+    return (
+      <li key={t}>
+        <b>Oorzaak bij {t}.</b> {teksten.includes(t) && wel.length > 0 && <>Overwogen: {wel.map((o) => o.label).join(", ")}. </>}
+        {teksten.includes(t) && niet.length > 0 && <>Ook openhouden: {niet.map((o) => o.label).join(", ")}. </>}
+        {oorzaak?.hypothese === t && <>Hier: {oorzaak.tekst}</>}
+      </li>
+    );
+  });
+}
+
 function HypotheseInvoer({
   inzet,
   volgorde,
@@ -805,7 +866,7 @@ function HypotheseInvoer({
   const sugg = useMemo(() => hypotheseSuggesties(tekst), [tekst]);
 
   function voegToe(t: string) {
-    const schoon = t.trim();
+    const schoon = benaming(t);
     if (!schoon) return;
     const i = matchHypothese(inzet, schoon);
     if (i >= 0) {
@@ -1008,6 +1069,7 @@ function Nabespreking({
   antwoorden,
   hyp,
   vrij = [],
+  oorzaken,
   verwacht,
   opnieuw,
 }: {
@@ -1018,12 +1080,13 @@ function Nabespreking({
   antwoorden: boolean[];
   hyp: number[];
   vrij?: string[];
+  oorzaken: string[];
   verwacht: string[];
   opnieuw: () => void;
 }) {
   const goed = antwoorden.filter(Boolean).length;
   const score = totaalScore(pat.totaal, ond.score, goed / inzet.vragen.length);
-  const gemisteHyp = inzet.pat.hypothesen.filter((h, i) => h.past && !h.algemeen && !hyp.includes(i)).map((h) => h.tekst);
+  const gemisteHyp = inzet.pat.hypothesen.filter((h, i) => h.past && !h.algemeen && !h.neutraal && !hyp.includes(i)).map((h) => h.tekst);
   const fouteHyp = inzet.pat.hypothesen.filter((h, i) => !h.past && hyp.includes(i)).map((h) => h.tekst);
   const nietVerwacht = pat.bevGemist;
   const teVeelVerwacht = pat.bevOnterecht.filter((x) => verwacht.includes(x));
@@ -1058,6 +1121,7 @@ function Nabespreking({
           {gemisteHyp.length > 0 && <li>Niet overwogen: {gemisteHyp.join(", ")}.</li>}
           {fouteHyp.length > 0 && <li>Minder passend: {fouteHyp.join(", ")}.</li>}
           {vrij.length > 0 && <li>Ook overwogen (past hier niet direct): {vrij.join(", ")}.</li>}
+          <OorzaakTerugblik inzet={inzet} teksten={hypTeksten(inzet, hyp, vrij)} oorzaken={oorzaken} />
           {nietVerwacht.length > 0 && <li>Aanwezig maar niet verwacht: {nietVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
           {teVeelVerwacht.length > 0 && <li>Verwacht, maar past niet bij dit beeld: {teVeelVerwacht.map((x) => BEVINDING_LABEL[x]).join(", ")}.</li>}
           {pat.vergeten.length > 0 && <li>Vergeten mee te nemen: {pat.vergeten.map((x) => functieLabel(x, profiel)).join(", ")}.</li>}
