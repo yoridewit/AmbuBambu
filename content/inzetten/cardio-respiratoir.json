@@ -1286,7 +1286,8 @@
         ],
         "bevindingen": {
           "kern": [
-            "b_brady",
+            "b_geen",
+            "c_geen",
             "d_emv"
           ],
           "aanwezig": [
@@ -1296,7 +1297,8 @@
             "a_obstr",
             "c_hypo",
             "c_irreg",
-            "b_hypox"
+            "b_hypox",
+            "b_brady"
           ]
         },
         "materiaal": {

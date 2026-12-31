@@ -1772,18 +1772,20 @@
         "bevindingen": {
           "kern": [
             "a_secreet",
-            "b_brady",
-            "c_brady",
+            "b_geen",
+            "c_geen",
             "d_emv",
             "e_koud"
           ],
           "aanwezig": [
-            "c_perifeer"
+            "c_perifeer",
+            "c_brady"
           ],
           "ok": [
             "b_hypox",
             "a_obstr",
-            "c_hypo"
+            "c_hypo",
+            "b_brady"
           ]
         },
         "materiaal": {

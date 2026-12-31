@@ -118,6 +118,7 @@ export const BEVINDINGEN: Record<Letter, { id: string; label: string }[]> = {
     { id: "a_secreet", label: "Secreet, braaksel of bloed in de mond" },
   ],
   B: [
+    { id: "b_geen", label: "Geen ademhaling" },
     { id: "b_tachy", label: "Tachypneu" },
     { id: "b_brady", label: "Te trage of oppervlakkige ademhaling" },
     { id: "b_hypox", label: "Lage saturatie" },
@@ -126,6 +127,7 @@ export const BEVINDINGEN: Record<Letter, { id: string; label: string }[]> = {
     { id: "b_asym", label: "Asymmetrische ademhaling" },
   ],
   C: [
+    { id: "c_geen", label: "Geen pulsaties" },
     { id: "c_tachy", label: "Tachycardie" },
     { id: "c_brady", label: "Bradycardie" },
     { id: "c_irreg", label: "Irregulaire pols" },
