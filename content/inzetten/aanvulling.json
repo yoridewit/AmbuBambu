@@ -1766,7 +1766,13 @@
           ],
           "ok": [
             "e_koud",
-            "b_brady"
+            "b_brady",
+            "a_obstr",
+            "a_secreet",
+            "b_hypox",
+            "c_hypo",
+            "b_geluid",
+            "c_brady"
           ]
         },
         "materiaal": {
