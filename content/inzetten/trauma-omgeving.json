@@ -1849,7 +1849,9 @@
             "d_emv",
             "c_bloed",
             "a_secreet",
-            "e_pijn"
+            "e_pijn",
+            "b_geen",
+            "c_geen"
           ]
         },
         "materiaal": {
@@ -2123,7 +2125,9 @@
             "e_letsel",
             "a_secreet",
             "c_hypo",
-            "d_insult"
+            "d_insult",
+            "b_geen",
+            "c_geen"
           ]
         },
         "materiaal": {

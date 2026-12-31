@@ -49,7 +49,9 @@
           "ok": [
             "a_stridor",
             "d_emv",
-            "c_perifeer"
+            "c_perifeer",
+            "b_geen",
+            "c_geen"
           ]
         },
         "materiaal": {
@@ -1560,7 +1562,8 @@
             "c_perifeer"
           ],
           "aanwezig": [
-            "d_emv"
+            "d_emv",
+            "c_geen"
           ],
           "ok": [
             "c_hypo",
@@ -1754,14 +1757,16 @@
         ],
         "bevindingen": {
           "kern": [
-            "b_brady",
+            "b_geen",
+            "c_geen",
             "d_emv"
           ],
           "aanwezig": [
             "c_perifeer"
           ],
           "ok": [
-            "e_koud"
+            "e_koud",
+            "b_brady"
           ]
         },
         "materiaal": {
