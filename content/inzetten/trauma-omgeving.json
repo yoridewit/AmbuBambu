@@ -160,6 +160,10 @@
         "extremiteit": {
           "uitkomst": "Alle ledematen: PMS intact, geen deformiteit.",
           "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Pijn bij de hoofdwond. Een betrouwbaar cijfer lukt niet door zijn verwardheid.",
+          "belang": "nuttig"
         }
       },
       "vragen": [
@@ -426,6 +430,18 @@
         "temp": {
           "uitkomst": "36,3 °C.",
           "belang": "nuttig"
+        },
+        "buik": {
+          "uitkomst": "Soepel. Of drukken pijn doet, is door zijn EMV van 7 niet betrouwbaar te beoordelen.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Niet te scoren: EMV 7. Trekt wel terug op een pijnprikkel.",
+          "belang": "weinig"
+        },
+        "fast": {
+          "uitkomst": "Niet uit te voeren: hij volgt geen opdrachten op (EMV 7).",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -1336,6 +1352,10 @@
         "vierb": {
           "uitkomst": "Borst, buik, bekken en bovenbenen zonder afwijkingen. Het bloedverlies is uitwendig.",
           "belang": "nuttig"
+        },
+        "buik": {
+          "uitkomst": "Soepel, niet pijnlijk.",
+          "belang": "nuttig"
         }
       },
       "vragen": [
@@ -1925,6 +1945,14 @@
         "vierb": {
           "uitkomst": "Borst: steekwond links, links nauwelijks thoraxexcursie. Buik: soepel. Bekken: stabiel. Bovenbenen: intact. De bron zit in de borst.",
           "belang": "nuttig"
+        },
+        "buik": {
+          "uitkomst": "Soepel, geen steekwond in de buik of flanken.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "NRS 7, bij de steekwond links op de borst.",
+          "belang": "nuttig"
         }
       },
       "vragen": [
@@ -2205,6 +2233,18 @@
         "etco2": {
           "uitkomst": "EtCO2 7,8 kPa (hypoventilatie).",
           "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Niet te scoren: hij reageert alleen op een pijnprikkel.",
+          "belang": "weinig"
+        },
+        "fast": {
+          "uitkomst": "Niet uit te voeren: hij volgt geen opdrachten op.",
+          "belang": "weinig"
+        },
+        "wervel": {
+          "uitkomst": "Geen zichtbaar letsel. Drukpijn is niet te beoordelen: hij reageert alleen op een pijnprikkel.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -2477,6 +2517,18 @@
         },
         "vierb": {
           "uitkomst": "Borst en buik zonder afwijkingen. Bekken: stabiel, pijn in de rechterlies. Rechterbovenbeen: verkort en naar buiten gedraaid, geen grote zwelling. Past bij een heupfractuur.",
+          "belang": "nuttig"
+        },
+        "buik": {
+          "uitkomst": "Soepel, geen afwijkingen.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Geen betrouwbaar cijfer: ze is suf en heeft dementie. Heeft duidelijk pijn als het rechterbeen beweegt.",
+          "belang": "nuttig"
+        },
+        "wervel": {
+          "uitkomst": "Geen zichtbare afwijking, maar door haar sufheid niet betrouwbaar te beoordelen.",
           "belang": "nuttig"
         }
       },
@@ -3071,6 +3123,26 @@
         "sample": {
           "uitkomst": "Gezond, geen medicatie. Twee biertjes gedronken. Hij is niet bewusteloos geweest.",
           "belang": "nuttig"
+        },
+        "extremiteit": {
+          "uitkomst": "Armen en benen: geen kracht en geen gevoel, links en rechts gelijk. Kan alleen zijn schouders licht optrekken. Huid warm, CRT < 2 s. Geen deformiteit.",
+          "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "NRS 5, hoog in de nek. Lager in zijn lichaam voelt hij niets: geen pijn sluit letsel daar dus niet uit.",
+          "belang": "nuttig"
+        },
+        "buik": {
+          "uitkomst": "Soepel. Hij voelt zijn buik niet, dus geen pijn sluit buikletsel niet uit.",
+          "belang": "nuttig"
+        },
+        "fast": {
+          "uitkomst": "Mond symmetrisch, spraak normaal. Armen niet te testen: hij kan ze door de uitval niet optillen.",
+          "belang": "weinig"
+        },
+        "meningeaal": {
+          "uitkomst": "Nekstijfheid niet getest: bij verdenking op nekletsel beweeg je het hoofd niet. Geen petechiën.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -3322,6 +3394,10 @@
         "ecg12": {
           "uitkomst": "Sinustachycardie 148/min, verder geen afwijkingen.",
           "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Geen betrouwbaar cijfer: ze is verward. Haar vriendin vertelt dat ze de laatste kilometers hoofdpijn had.",
+          "belang": "weinig"
         }
       },
       "vragen": [

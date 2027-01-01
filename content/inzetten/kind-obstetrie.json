@@ -114,6 +114,14 @@
         "glucose": {
           "uitkomst": "5,6 mmol/l.",
           "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Niet te scoren: ze is postictaal en reageert alleen op een pijnprikkel.",
+          "belang": "weinig"
+        },
+        "fast": {
+          "uitkomst": "Niet uit te voeren: ze is postictaal en volgt geen opdrachten op.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -1137,6 +1145,22 @@
         "buik": {
           "uitkomst": "Pijn bij drukken in de rechter bovenbuik. Uterus goed gecontraheerd.",
           "belang": "nuttig"
+        },
+        "ecg12": {
+          "uitkomst": "Niet betrouwbaar te maken: het schokken verstoort het signaal.",
+          "belang": "weinig"
+        },
+        "pijn": {
+          "uitkomst": "Niet te scoren tijdens het insult.",
+          "belang": "weinig"
+        },
+        "fast": {
+          "uitkomst": "Niet uit te voeren tijdens het insult.",
+          "belang": "weinig"
+        },
+        "wervel": {
+          "uitkomst": "Niet te beoordelen tijdens het insult.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -1868,6 +1892,18 @@
           "uitkomst": "Moeder: gezond kind, geen medicatie. Hij speelde alleen in de tuin, ze miste hem ongeveer 10 minuten. Vader begon direct met compressies, maar gaf geen beademingen.",
           "belang": "nuttig",
           "hetero": true
+        },
+        "pijn": {
+          "uitkomst": "Niet te beoordelen tijdens de reanimatie.",
+          "belang": "weinig"
+        },
+        "fast": {
+          "uitkomst": "Niet te beoordelen tijdens de reanimatie.",
+          "belang": "weinig"
+        },
+        "wervel": {
+          "uitkomst": "Niet te beoordelen tijdens de reanimatie.",
+          "belang": "weinig"
         }
       },
       "vragen": [

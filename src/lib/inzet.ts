@@ -74,8 +74,8 @@ export type Inzet = {
   abcde: Record<Letter, string>;
   /** letters die altijd rood zijn; letters met een bevinding uit kern of aanwezig worden vanzelf rood (zie afwijkendeLetters) */
   afwijkend: Letter[];
-  /** later = hoort nu nog niet (12-afleidingen-ECG tijdens een reanimatie); de uitkomst legt uit waarom. hetero (alleen bij sample): de patiënt kan zelf niet (betrouwbaar) antwoorden, de uitkomst komt van omstanders, familie of een SOS-kaart */
-  onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig" | "later"; hetero?: boolean }>;
+  /** later = hoort nu nog niet (12-afleidingen-ECG tijdens een reanimatie); de uitkomst legt uit waarom. weinig = telt als onderzoek dat hier weinig toevoegt, maar met een eigen uitkomst omdat de standaardtekst niet zou kloppen. hetero (alleen bij sample): de patiënt kan zelf niet (betrouwbaar) antwoorden, de uitkomst komt van omstanders, familie of een SOS-kaart */
+  onderzoek: Record<string, { uitkomst: string; belang: "kern" | "nuttig" | "later" | "weinig"; hetero?: boolean }>;
   vragen: InzetVraag[];
   nabespreking: string;
   /** punten die Yori nog moet controleren (onzeker of regionaal) */
@@ -172,10 +172,10 @@ export const LAAGDREMPELIG = ["glucose", "temp", "pijn"];
  * saturatie, ritme, RR, AVPU/EMV en pupillen standaard bij de primary survey; die staan daarom niet in deze lijst.
  * groep "abcde" = op indicatie binnen je ABCDE, groep "na" = aanvullend na je ABCDE.
  */
-export const ONDERZOEK: { id: string; label: string; min: number; groep: "abcde" | "na"; letter?: Letter }[] = [
+export const ONDERZOEK: { id: string; label: string; min: number; groep: "abcde" | "na"; letter?: Letter; wat?: string }[] = [
   { id: "ecg12", label: "12-afleidingen-ECG", min: 3, groep: "abcde", letter: "C" },
-  { id: "buik", label: "Buik beoordelen", min: 1, groep: "abcde", letter: "C" },
-  { id: "vierb", label: "4 B's: borst, buik, bekken, bovenbenen (trauma)", min: 1, groep: "abcde", letter: "C" },
+  { id: "buik", label: "Buikonderzoek bij buikklachten", min: 1, groep: "abcde", letter: "C", wat: "kijken, luisteren en voelen in vier kwadranten: pijn of loslaatpijn, défense, weerstand, pulserende zwelling. Ook de baarmoeder bij zwangerschap en na de bevalling." },
+  { id: "vierb", label: "4 B's: borst, buik, bekken, bovenbenen (trauma)", min: 1, groep: "abcde", letter: "C", wat: "bij trauma snel zoeken naar inwendig bloedverlies. De buik hoort daar al bij." },
   { id: "fast", label: "(BE)FAST-test", min: 2, groep: "abcde", letter: "D" },
   { id: "glucose", label: "Bloedglucose", min: 1, groep: "abcde", letter: "D" },
   { id: "temp", label: "Temperatuur", min: 1, groep: "abcde", letter: "E" },
@@ -193,6 +193,14 @@ export const ONDERZOEK_LABEL = Object.fromEntries(ONDERZOEK.map((m) => [m.id, m.
 export function onderzoekLabel(inzet: Inzet, id: string): string {
   if (inzet.onderzoek[id]?.hetero) return "Heteroanamnese: SAMPLE via omstanders, familie, SOS-kaart of medicatie";
   return ONDERZOEK_LABEL[id];
+}
+
+/** uitkomst van een onderzoek; zonder eigen uitkomst in de casus een tekst die de rest van de casus niet kan tegenspreken */
+export function onderzoekUitkomst(inzet: Inzet, id: string): string {
+  const r = inzet.onderzoek[id];
+  if (r) return r.uitkomst;
+  if (id === "vierb" && inzet.onderzoek.buik) return "Geen trauma, dus geen reden om naar inwendig letsel te zoeken. Wat er met de buik is, vind je met het buikonderzoek.";
+  return "Geen nieuwe bevindingen naast je primary survey.";
 }
 
 type Bestand = { inzetten: Inzet[] };
@@ -265,7 +273,7 @@ export function scoreOnderzoek(inzet: Inzet, gekozen: string[]) {
   const kern = Object.entries(inzet.onderzoek).filter(([, v]) => v.belang === "kern").map(([id]) => id);
   const gemist = kern.filter((id) => !gekozen.includes(id));
   // laagdrempelig onderzoek (glucose, temperatuur, pijnscore) telt nooit als overbodig
-  const overbodig = gekozen.filter((id) => (!inzet.onderzoek[id] || inzet.onderzoek[id].belang === "later") && !LAAGDREMPELIG.includes(id));
+  const overbodig = gekozen.filter((id) => ["later", "weinig", undefined].includes(inzet.onderzoek[id]?.belang) && !LAAGDREMPELIG.includes(id));
   const minuten = gekozen.filter((id) => inzet.onderzoek[id]?.belang !== "later").reduce((s, id) => s + (ONDERZOEK.find((o) => o.id === id)?.min ?? 1), 0);
   // zonder essentieel onderzoek valt er niets te missen: dan begin je op 100%
   const basis = kern.length ? (kern.length - gemist.length) / kern.length : 1;

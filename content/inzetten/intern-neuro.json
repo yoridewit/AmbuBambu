@@ -371,6 +371,10 @@
         "fast": {
           "uitkomst": "Geen asymmetrie, geen krachtsverlies.",
           "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Geen betrouwbaar cijfer: ze is verward. Reageert pijnlijk bij druk op de onderbuik.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -620,6 +624,10 @@
         "ecg12": {
           "uitkomst": "Sinustachycardie 108/min, geen ischemie.",
           "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Niet te scoren: hij is onrustig en geeft geen antwoord (EMV 10).",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -872,6 +880,14 @@
         "ecg12": {
           "uitkomst": "Sinustachycardie 124/min, geen ischemie.",
           "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "NRS 5, diffuus in de buik, sinds twee dagen.",
+          "belang": "nuttig"
+        },
+        "etco2": {
+          "uitkomst": "Verlaagd, passend bij de diepe, snelle (Kussmaul-)ademhaling.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -1085,6 +1101,10 @@
         "ecg12": {
           "uitkomst": "Atriumfibrilleren 88/min, geen ischemie.",
           "belang": "nuttig"
+        },
+        "extremiteit": {
+          "uitkomst": "Rechterarm: krachtsverlies, zakt weg. Geen letsel of deformiteit. Dit zag je ook al bij de FAST-test.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -1364,6 +1384,22 @@
         "secundair": {
           "uitkomst": "Schaafwond voorhoofd, tongbeet, verder geen letsel.",
           "belang": "nuttig"
+        },
+        "ecg12": {
+          "uitkomst": "Niet betrouwbaar te maken: het schokken verstoort het signaal.",
+          "belang": "weinig"
+        },
+        "pijn": {
+          "uitkomst": "Niet te scoren tijdens het insult.",
+          "belang": "weinig"
+        },
+        "fast": {
+          "uitkomst": "Niet uit te voeren tijdens het insult.",
+          "belang": "weinig"
+        },
+        "wervel": {
+          "uitkomst": "Niet te beoordelen tijdens het insult.",
+          "belang": "weinig"
         }
       },
       "vragen": [
@@ -1598,6 +1634,10 @@
         "temp": {
           "uitkomst": "37,9 °C.",
           "belang": "nuttig"
+        },
+        "pijn": {
+          "uitkomst": "Geen betrouwbaar cijfer: ze valt steeds weg. De buik is gevoelig bij druk.",
+          "belang": "weinig"
         }
       },
       "vragen": [
